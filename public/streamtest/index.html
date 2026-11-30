@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Streaming embed test</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --panel: #f3f5f9; --line: #c8cfdb; --text: #11151c; --muted: #4b5565; --accent: #0b5cff; --ok: #0a7a3d; --bad: #b42318; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b0f19; --panel: #141b2b; --line: #2d3a52; --text: #eef2f8; --muted: #a8b3c6; --accent: #7db2ff; --ok: #4ade80; --bad: #f87171; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px 16px 64px; }
+  h1 { font-size: 1.7rem; margin: 8px 0 4px; }
+  h2 { font-size: 1.2rem; margin: 0 0 4px; }
+  p { margin: 6px 0; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .steps { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px 12px 36px; margin: 12px 0 20px; }
+  .steps li { margin: 4px 0; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 14px 0; background: var(--panel); }
+  .card .tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  button, .btn { font: inherit; font-weight: 600; min-height: 44px; padding: 8px 16px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+  @media (prefers-color-scheme: dark) { button, .btn { color: #04122e; } }
+  button.secondary, .btn.secondary { background: transparent; color: var(--accent); }
+  button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+  .frame { margin: 10px 0; }
+  .frame iframe { width: 100%; border: 1px solid var(--line); border-radius: 10px; background: #000; }
+  fieldset { border: 0; margin: 10px 0 0; padding: 0; }
+  legend { font-weight: 600; padding: 0; }
+  .outcomes { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 4px; }
+  .outcomes label { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; }
+  input[type=text], input[type=number], textarea { font: inherit; width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  input[type=number] { width: 7em; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 8px 0; }
+  .row > div { flex: 1 1 160px; }
+  label.small { font-size: .9rem; color: var(--muted); display: block; margin-bottom: 2px; }
+  .note { font-size: .92rem; color: var(--muted); }
+  .warn { border-left: 4px solid #f59e0b; padding: 4px 10px; background: color-mix(in srgb, #f59e0b 12%, transparent); border-radius: 4px; }
+  #report { min-height: 220px; font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+  .links a { margin: 4px 8px 4px 0; }
+  #status { font-weight: 600; min-height: 1.5em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Streaming embed test</h1>
+  <p class="muted">A private test page for Mr. Arthur. It checks which kinds of music embeds your school network lets through. It is not linked from anywhere, search engines are told to skip it, and nothing loads until you press a Load button.</p>
+
+  <ol class="steps">
+    <li>Open this page on a <b>school Chromebook signed in as a student</b>. If you can, repeat it signed in as a teacher, and once more on a phone or home network.</li>
+    <li>Go down the list. Press <b>Load</b> on one option at a time and see what happens.</li>
+    <li>Tick the box that fits what you saw, for each option you tried.</li>
+    <li>At the bottom press <b>Make my results</b>, copy the text and paste it to Claude.</li>
+  </ol>
+
+  <!-- ================= YouTube ================= -->
+  <section class="card" id="yt-card">
+    <h2>1 and 2. YouTube (two kinds of embed)</h2>
+    <p class="note">Same video, two different web addresses. Your district may treat them differently, so test both.</p>
+    <div class="row">
+      <div style="flex: 3 1 260px"><label class="small" for="ytLink">YouTube link or video ID (any public video; the default is the sample)</label><input type="text" id="ytLink" autocomplete="off" spellcheck="false"></div>
+      <div><label class="small" for="ytStart">Start (seconds)</label><input type="number" id="ytStart" min="0" value="30"></div>
+      <div><label class="small" for="ytEnd">Stop (seconds)</label><input type="number" id="ytEnd" min="1" value="60"></div>
+    </div>
+    <p class="note">Start and Stop make the player run only that window (a 30-second sample). If it plays past the stop time, tell Claude.</p>
+
+    <div class="opt" data-opt="yt-standard" data-label="YouTube standard embed (youtube.com)">
+      <h3 style="margin:12px 0 2px">1. Standard embed <span class="tag">www.youtube.com</span></h3>
+      <button type="button" class="load">Load</button>
+      <div class="frame"></div>
+      <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+    </div>
+
+    <div class="opt" data-opt="yt-nocookie" data-label="YouTube privacy-enhanced embed (youtube-nocookie.com)">
+      <h3 style="margin:12px 0 2px">2. Privacy-enhanced embed <span class="tag">www.youtube-nocookie.com</span></h3>
+      <button type="button" class="load">Load</button>
+      <div class="frame"></div>
+      <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+    </div>
+  </section>
+
+  <!-- ================= other services ================= -->
+  <section class="card opt" data-opt="spotify" data-label="Spotify embed (open.spotify.com)">
+    <h2>3. Spotify <span class="tag">open.spotify.com</span></h2>
+    <p class="note warn">Listed only so you can see whether the district filter allows it. Spotify's own embed terms say a site targeted to children may not embed it, so Claude does not recommend it for the real site. Not signed in to Spotify, you normally hear a 30-second preview.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <section class="card opt" data-opt="apple" data-label="Apple Music embed (embed.music.apple.com)">
+    <h2>4. Apple Music <span class="tag">embed.music.apple.com</span></h2>
+    <p class="note">Not signed in to Apple Music, it normally plays a 30-second preview.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <section class="card opt" data-opt="deezer" data-label="Deezer widget (widget.deezer.com)">
+    <h2>5. Deezer <span class="tag">widget.deezer.com</span></h2>
+    <p class="note">Not signed in to Deezer, it normally plays a 30-second clip.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <section class="card opt" data-opt="soundcloud" data-label="SoundCloud embed (w.soundcloud.com)">
+    <h2>6. SoundCloud <span class="tag">w.soundcloud.com</span></h2>
+    <p class="note">The artist decides whether a track can be embedded and played in full.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <section class="card opt" data-opt="bandcamp" data-label="Bandcamp embed (bandcamp.com)">
+    <h2>7. Bandcamp <span class="tag">bandcamp.com</span></h2>
+    <p class="note">Independent artists. The artist decides whether the music streams.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <section class="card opt" data-opt="archive" data-label="Internet Archive embed (archive.org)">
+    <h2>8. Internet Archive <span class="tag">archive.org</span></h2>
+    <p class="note">Free, full-length old or public-domain recordings. No accounts.</p>
+    <button type="button" class="load">Load</button>
+    <div class="frame"></div>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <!-- ================= link-outs ================= -->
+  <section class="card opt" data-opt="links" data-label="Plain links that open the service in a new tab">
+    <h2>9. Plain links (no embed)</h2>
+    <p class="note">These simply open the service in a new tab. The simplest option: it needs nothing from the site, only that the district lets students open the page.</p>
+    <p class="links" id="linkOuts"></p>
+    <fieldset><legend>What happened?</legend><div class="outcomes"></div></fieldset>
+  </section>
+
+  <!-- ================= any embed ================= -->
+  <section class="card">
+    <h2>10. Try any other embed (optional)</h2>
+    <p class="note">Paste the address from an embed code (the <code>src="https://..."</code> part of an iframe) to test a service or track that is not above, for example one that Bandcamp or SoundCloud gave you.</p>
+    <div class="row"><div style="flex: 3 1 260px"><label class="small" for="anyUrl">Embed address</label><input type="text" id="anyUrl" placeholder="https://..." autocomplete="off" spellcheck="false"></div>
+    <div><label class="small" for="anyH">Height (px)</label><input type="number" id="anyH" value="200" min="30" max="800"></div></div>
+    <button type="button" id="anyLoad">Load</button>
+    <div class="frame" id="anyFrame"></div>
+  </section>
+
+  <!-- ================= results ================= -->
+  <section class="card">
+    <h2>Your results</h2>
+    <p class="note">Add anything else you noticed (for example what a block page said, or which account you were signed in with).</p>
+    <label class="small" for="extra">Notes</label>
+    <textarea id="extra" rows="3"></textarea>
+    <p><button type="button" id="make">Make my results</button> <button type="button" id="copy" class="secondary">Copy</button> <span id="status" role="status"></span></p>
+    <label class="small" for="report">Copy this text and paste it to Claude</label>
+    <textarea id="report" readonly></textarea>
+  </section>
+</main>
+
+<script>
+/* ======================= sample content (edit here) ======================= */
+const SAMPLES = {
+  youtube:    { id: 'Qj5x6pbJMyU', title: 'Fela Kuti, "Zombie" (official channel upload)' },
+  spotify:    { embed: 'https://open.spotify.com/embed/track/11GDQVqIEKAB4QKOcIVOvG', page: 'https://open.spotify.com/track/11GDQVqIEKAB4QKOcIVOvG', title: 'Fela Kuti and Afrika 70, "Zombie"' },
+  apple:      { embed: 'https://embed.music.apple.com/us/album/zombie/559710299?i=559710302', page: 'https://music.apple.com/us/album/zombie/559710299?i=559710302', title: 'Fela Kuti, "Zombie"' },
+  deezer:     { embed: 'https://widget.deezer.com/widget/dark/track/59693491', page: 'https://www.deezer.com/track/59693491', title: 'Fela Kuti, "Zombie"' },
+  soundcloud: { page: 'https://soundcloud.com/sauti-sol/afrikan-star-feat-burna-boy-1', title: 'Sauti Sol (Kenya), "Afrikan Star" with Burna Boy' },
+  bandcamp:   { embed: 'https://bandcamp.com/EmbeddedPlayer/v=2/album=4203570623/size=large/tracklist=false/artwork=small/', page: 'https://hailumergia.bandcamp.com/album/tezeta', title: 'Hailu Mergia (Ethiopia), album "Tezeta"' },
+  archive:    { id: 'ChrisABlignautSarieMaraisColumbiaLE13WEA196', title: 'Chris A. Blignaut, "Sarie Marais" (South African folk song, 78 rpm record)' },
+};
+
+/* ======================= small helpers ======================= */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const OUTCOMES = [
+  ['plays', 'It plays'],
+  ['preview', 'Plays, but only a short preview'],
+  ['block', 'Block page from the school filter'],
+  ['blank', 'Blank box or an error'],
+  ['skipped', 'Did not try'],
+];
+const results = {};            // option id -> {label, outcome}
+const policyNotes = [];        // our own site's report-only policy notices
+
+// the site sends a REPORT-ONLY content policy: it blocks nothing, but the browser tells us what it would block
+document.addEventListener('securitypolicyviolation', (e) => {
+  policyNotes.push(`${e.violatedDirective} -> ${(e.blockedURI || '').slice(0, 90)}`);
+});
+
+function youTubeId(input) {
+  const s = (input || '').trim();
+  if (/^[\w-]{11}$/.test(s)) return s;
+  try {
+    const u = new URL(s);
+    if (u.hostname === 'youtu.be') return u.pathname.slice(1).split('/')[0];
+    if (u.searchParams.get('v')) return u.searchParams.get('v');
+    const m = u.pathname.match(/\/(?:embed|shorts|live|v)\/([\w-]{11})/);
+    if (m) return m[1];
+  } catch { /* not a link */ }
+  return '';
+}
+
+function makeFrame(src, height, extra = {}) {
+  const f = document.createElement('iframe');
+  f.src = src;
+  f.height = String(height);
+  f.title = 'Test embed';
+  f.setAttribute('loading', 'lazy');
+  f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+  f.setAttribute('allow', extra.allow || 'encrypted-media; fullscreen; picture-in-picture');
+  f.setAttribute('allowfullscreen', '');
+  return f;
+}
+
+function ytSrc(host) {
+  const id = youTubeId($('#ytLink').value) || SAMPLES.youtube.id;
+  const start = Math.max(0, parseInt($('#ytStart').value, 10) || 0);
+  const end = Math.max(start + 1, parseInt($('#ytEnd').value, 10) || start + 30);
+  const q = new URLSearchParams({ start, end, rel: '0', playsinline: '1' });
+  return { src: `https://${host}/embed/${encodeURIComponent(id)}?${q}`, id };
+}
+
+/* how each option builds its iframe */
+const BUILD = {
+  'yt-standard': () => makeFrame(ytSrc('www.youtube.com').src, 315),
+  'yt-nocookie': () => makeFrame(ytSrc('www.youtube-nocookie.com').src, 315),
+  spotify:    () => makeFrame(SAMPLES.spotify.embed, 152, { allow: 'encrypted-media; fullscreen; clipboard-write' }),
+  apple:      () => makeFrame(SAMPLES.apple.embed, 175, { allow: 'autoplay *; encrypted-media *; fullscreen *; clipboard-write' }),
+  deezer:     () => makeFrame(SAMPLES.deezer.embed, 150, { allow: 'encrypted-media; clipboard-write' }),
+  soundcloud: () => makeFrame('https://w.soundcloud.com/player/?' + new URLSearchParams({ url: SAMPLES.soundcloud.page, color: '#0b5cff', auto_play: 'false', hide_related: 'true', show_comments: 'false', show_user: 'true', show_reposts: 'false', visual: 'false' }), 166, { allow: 'autoplay' }),
+  bandcamp:   () => makeFrame(SAMPLES.bandcamp.embed, 120, { allow: 'encrypted-media' }),
+  archive:    () => makeFrame('https://archive.org/embed/' + encodeURIComponent(SAMPLES.archive.id), 60, { allow: 'encrypted-media' }),
+};
+
+/* ======================= wire the page ======================= */
+$('#ytLink').placeholder = 'https://www.youtube.com/watch?v=' + SAMPLES.youtube.id;
+
+for (const opt of $$('.opt')) {
+  const id = opt.dataset.opt;
+  // outcome radio buttons
+  const box = $('.outcomes', opt);
+  box.innerHTML = OUTCOMES.map(([v, text]) => `<label><input type="radio" name="out-${id}" value="${v}"> ${text}</label>`).join('');
+  box.addEventListener('change', (e) => { results[id] = { label: opt.dataset.label, outcome: e.target.value }; });
+  // Load / Remove
+  const btn = $('.load', opt);
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const holder = $('.frame', opt);
+      if (holder.firstChild) { holder.innerHTML = ''; btn.textContent = 'Load'; return; }
+      try { holder.append(BUILD[id]()); btn.textContent = 'Remove'; } catch (err) { holder.textContent = 'Could not build this embed: ' + err.message; }
+    });
+  }
+}
+
+// samples shown next to the cards (so you know which track you are testing)
+const sampleLines = {
+  'yt-standard': `Sample video: ${SAMPLES.youtube.title}`,
+  'yt-nocookie': `Sample video: ${SAMPLES.youtube.title}`,
+  spotify: `Sample: ${SAMPLES.spotify.title}`, apple: `Sample: ${SAMPLES.apple.title}`, deezer: `Sample: ${SAMPLES.deezer.title}`,
+  soundcloud: `Sample: ${SAMPLES.soundcloud.title}`, bandcamp: `Sample: ${SAMPLES.bandcamp.title}`, archive: `Sample: ${SAMPLES.archive.title}`,
+};
+for (const [id, text] of Object.entries(sampleLines)) {
+  const p = document.createElement('p');
+  p.className = 'note';
+  p.textContent = text;
+  const opt = $(`.opt[data-opt="${id}"]`);
+  $('.load', opt).before(p);
+}
+
+// plain links
+$('#linkOuts').innerHTML = [
+  ['YouTube', 'https://www.youtube.com/watch?v=' + SAMPLES.youtube.id],
+  ['Spotify', SAMPLES.spotify.page],
+  ['Apple Music', SAMPLES.apple.page],
+  ['Deezer', SAMPLES.deezer.page],
+  ['SoundCloud', SAMPLES.soundcloud.page],
+  ['Bandcamp', SAMPLES.bandcamp.page],
+  ['Internet Archive', 'https://archive.org/details/' + SAMPLES.archive.id],
+].map(([n, u]) => `<a class="btn secondary" href="${u}" target="_blank" rel="noopener noreferrer">Open ${n}</a>`).join(' ');
+
+// any embed
+$('#anyLoad').addEventListener('click', () => {
+  const holder = $('#anyFrame');
+  holder.innerHTML = '';
+  const u = $('#anyUrl').value.trim();
+  if (!/^https:\/\//i.test(u)) { holder.textContent = 'Paste an address that starts with https://'; return; }
+  holder.append(makeFrame(u, Math.min(800, Math.max(30, parseInt($('#anyH').value, 10) || 200))));
+});
+
+/* ======================= results text ======================= */
+function buildReport() {
+  const lines = [];
+  lines.push('Streaming embed test results');
+  lines.push('Time: ' + new Date().toString());
+  lines.push('Page host: ' + location.host);
+  lines.push('Browser: ' + navigator.userAgent);
+  lines.push('Screen: ' + screen.width + 'x' + screen.height + ', window ' + innerWidth + 'x' + innerHeight);
+  lines.push('');
+  for (const opt of $$('.opt')) {
+    const r = results[opt.dataset.opt];
+    const nice = r ? (OUTCOMES.find(([v]) => v === r.outcome) || [0, r.outcome])[1] : '(no answer)';
+    lines.push(`${opt.dataset.label}: ${nice}`);
+  }
+  const ytTried = ytSrc('www.youtube.com').id;
+  lines.push('');
+  lines.push('YouTube id tested: ' + ytTried + ', window ' + $('#ytStart').value + 's to ' + $('#ytEnd').value + 's');
+  if ($('#anyUrl').value.trim()) lines.push('Extra embed tried: ' + $('#anyUrl').value.trim());
+  if (policyNotes.length) { lines.push(''); lines.push('Site policy notices (report-only, nothing was blocked by us):'); [...new Set(policyNotes)].forEach((n) => lines.push('  ' + n)); }
+  if ($('#extra').value.trim()) { lines.push(''); lines.push('Notes: ' + $('#extra').value.trim()); }
+  return lines.join('\n');
+}
+$('#make').addEventListener('click', () => { $('#report').value = buildReport(); $('#status').textContent = 'Ready: press Copy.'; });
+$('#copy').addEventListener('click', async () => {
+  if (!$('#report').value) $('#report').value = buildReport();
+  try { await navigator.clipboard.writeText($('#report').value); $('#status').textContent = 'Copied.'; }
+  catch { $('#report').select(); $('#status').textContent = 'Select the text and copy it (Ctrl+C).'; }
+});
+</script>
+</body>
+</html>
