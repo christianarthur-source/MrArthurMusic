@@ -644,5 +644,24 @@
    "label": "Brooklyn Arts Council Folk Arts: jíbaro music (Internet Archive)",
    "url": "https://archive.org/details/folka-021-01"
   }
- ]
+ ],
+ "artist": {
+  "name": "Plena Libre",
+  "line": "Plena band from Puerto Rico, formed in the 1990s",
+  "bio": "Plena Libre brought plena, a Puerto Rican music with hand drums called panderos, a güiro and horns, to new audiences. Plena was once called \"the sung newspaper\" because its songs told the news of the town.",
+  "tracks": [
+   {
+    "title": "Bambulae",
+    "album": "Amores En El Camino",
+    "coll": 1808521919,
+    "track": 1808521926
+   },
+   {
+    "title": "Que Bonita Bandera",
+    "album": "Corazón",
+    "coll": 584546048,
+    "track": 584546194
+   }
+  ]
+ }
 }
