@@ -120,8 +120,8 @@ export class Engine {
     }
     return g;
   }
-  volToGain(v) { return Math.max(0, Math.min(1.25, (v ?? 80) / 80)); }
-  /** vol = the song's volumes (0-100 per track, then the fun row). */
+  volToGain(v) { return Math.max(0, Math.min(1.5, (v ?? 80) / 80)); }
+  /** vol = the song's volumes (0-120 per track, 80 = normal, then the fun row). */
   setVols(vol) {
     this.vols = vol;
     if (!this.ctx || !this.trackGains) return;

@@ -1,7 +1,7 @@
 // Sound Blocks: the screen. Pick a world, drag blocks onto stripes, add effects, record your own voice, share a short link.
 import {
   LANES, MIN_LANES, MAX_LANES, FUN_TRACK, MIN_SLOTS, MAX_SLOTS, FUN_SPAN, FX_NAMES, emptySong, isEmpty, hasFx, isMic, micIdsIn, lastSlotEmpty, lastLaneEmpty,
-  placeLoop, moveLoop, removeLoop, placeFun, moveFun, removeFun, addSlot, removeSlot, addLane, removeLane, setVol, setFx, clearFx,
+  placeLoop, moveLoop, removeLoop, placeFun, moveFun, removeFun, addSlot, removeSlot, addLane, removeLane, setVol, setFx, clearFx, DEFAULT_VOL, MAX_VOL,
   toPayload, fromPayload, cleanSong, slotSeconds, eventsFor,
 } from './song.js';
 import { Engine } from './engine.js';
@@ -234,17 +234,18 @@ function buildBoard() {
     row.className = cls;
     const vol = document.createElement('div');
     vol.className = 'vol';
-    const ic = document.createElement('span');
-    ic.setAttribute('aria-hidden', 'true');
-    ic.textContent = '🔊';
-    const r = document.createElement('input');
-    r.type = 'range';
-    r.min = '0';
-    r.max = '100';
-    r.value = String(song.vol[track]);
+    const r = document.createElement('div');
+    r.className = 'knob';
+    r.tabIndex = 0;
+    r.setAttribute('role', 'slider');
+    r.setAttribute('aria-valuemin', '0');
+    r.setAttribute('aria-valuemax', String(MAX_VOL));
     r.dataset.track = String(track);
     r.setAttribute('aria-label', track === FUN_TRACK ? 'Volume of the fun sounds' : `Volume of track ${track + 1}`);
-    vol.append(ic, r);
+    r.title = 'Volume: drag to turn, double-click for normal';
+    r.innerHTML = '<span class="knob-dot"></span>';
+    setKnob(r, song.vol[track]);
+    vol.append(r);
     const cells = document.createElement('div');
     cells.className = 'cells';
     cellsFn(cells);
@@ -789,19 +790,68 @@ $('homeBtn').addEventListener('click', () => { if (!recording) goHome(); });
 
 // ------------------------------------------------------------------ tracks and volume
 
-function syncVolUi() {
-  for (const r of document.querySelectorAll('input[data-track]')) r.value = String(song.vol[+r.dataset.track]);
+// A volume knob: 12 o'clock = normal (80), turn left for quieter (down to 0), right for louder (up to 120).
+const knobAngle = (v) => (v <= DEFAULT_VOL ? (v / DEFAULT_VOL - 1) * 135 : ((v - DEFAULT_VOL) / (MAX_VOL - DEFAULT_VOL)) * 135);
+function setKnob(el, v) {
+  el.style.setProperty('--a', `${knobAngle(v)}deg`);
+  el.setAttribute('aria-valuenow', String(v));
+  el.setAttribute('aria-valuetext', v === DEFAULT_VOL ? 'normal' : `${Math.round((v / DEFAULT_VOL) * 100)} percent`);
+  el.classList.toggle('unity', v === DEFAULT_VOL);
 }
-$('lanes').addEventListener('input', (e) => {
-  const r = e.target.closest && e.target.closest('input[data-track]');
-  if (!r) return;
-  song = setVol(song, +r.dataset.track, r.value);
+function syncVolUi() {
+  for (const r of document.querySelectorAll('.knob[data-track]')) setKnob(r, song.vol[+r.dataset.track]);
+}
+function changeVol(el, v) {
+  const track = +el.dataset.track;
+  const next = setVol(song, track, v);
+  if (next === song) return;
+  song = next;
+  setKnob(el, song.vol[track]);
   engine.unlock();
   engine.song = song;
   engine.setVols(song.vol);
   clearTimeout(saveTimer);
   saveTimer = setTimeout(save, 400);
-});
+}
+{
+  const lanesEl = $('lanes');
+  let turn = null;
+  lanesEl.addEventListener('pointerdown', (e) => {
+    const el = e.target.closest && e.target.closest('.knob');
+    if (!el || e.button > 0) return;
+    e.preventDefault();
+    el.focus({ preventScroll: true });
+    try { el.setPointerCapture(e.pointerId); } catch { /* not capturable */ }
+    turn = { el, y: e.clientY, x: e.clientX, v: song.vol[+el.dataset.track], pid: e.pointerId };
+  });
+  lanesEl.addEventListener('pointermove', (e) => {
+    if (!turn || e.pointerId !== turn.pid) return;
+    // up or right = louder, down or left = quieter; about 120 pixels is the whole turn
+    const d = (turn.y - e.clientY) + (e.clientX - turn.x);
+    changeVol(turn.el, Math.round(turn.v + (d / 120) * MAX_VOL));
+  });
+  const end = (e) => { if (turn && e.pointerId === turn.pid) turn = null; };
+  lanesEl.addEventListener('pointerup', end);
+  lanesEl.addEventListener('pointercancel', end);
+  lanesEl.addEventListener('dblclick', (e) => { const el = e.target.closest && e.target.closest('.knob'); if (el) changeVol(el, DEFAULT_VOL); });
+  lanesEl.addEventListener('keydown', (e) => {
+    const el = e.target.closest && e.target.closest('.knob');
+    if (!el) return;
+    const v = song.vol[+el.dataset.track];
+    const step = e.shiftKey ? 10 : 4;
+    let n = null;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') n = v + step;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') n = v - step;
+    else if (e.key === 'Home') n = 0;
+    else if (e.key === 'End') n = MAX_VOL;
+    else if (e.key === 'Enter' || e.key === ' ' || e.key === '0') n = DEFAULT_VOL;
+    if (n === null) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.key.startsWith('Arrow') && ((v < DEFAULT_VOL && n > DEFAULT_VOL) || (v > DEFAULT_VOL && n < DEFAULT_VOL))) n = DEFAULT_VOL; // a click stop at normal
+    changeVol(el, n);
+  });
+}
 $('addTrackBtn').addEventListener('click', () => {
   if (recording) return;
   commit(addLane(song));

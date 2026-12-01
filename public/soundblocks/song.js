@@ -3,7 +3,7 @@
 // A song is a grid of blocks:
 //   grid: MAX_LANES rows x MAX_SLOTS columns (only the first `lanes` rows are in use), each cell holds a loop id, a recording id ('mic-...') or null (one block = one slot long)
 //   fun:  one row of MAX_SLOTS * FUN_SPAN cells (half a slot each) holding a fun-sound id or null
-//   lanes: how many tracks are in use (MIN_LANES to MAX_LANES); vol: volume 0-100 for each track, then the fun row
+//   lanes: how many tracks are in use (MIN_LANES to MAX_LANES); vol: volume 0-120 for each track, then the fun row
 //   slots: how many columns are in use (MIN_SLOTS to MAX_SLOTS; the "+" button adds one)
 //   fx:   the effect amounts, 0-100 each
 // Everything is replaced, never edited in place, so undo is just "keep the old object".
@@ -12,7 +12,8 @@ export const MIN_LANES = 4; // tracks at the start; the "add a track" button goe
 export const MAX_LANES = 8;
 export const LANES = MIN_LANES;
 export const FUN_TRACK = MAX_LANES; // the fun-sound row has its own volume, stored after the music tracks
-export const DEFAULT_VOL = 80;
+export const DEFAULT_VOL = 80; // unity (normal loudness); the knob sits at 12 o'clock here
+export const MAX_VOL = 120; // a little boost above unity (1.5x)
 export const MIN_SLOTS = 6;
 export const MAX_SLOTS = 12; // twice the starting length, so a song can never grow without limit
 export const FUN_SPAN = 2; // fun cells per slot
@@ -116,10 +117,10 @@ export function removeLane(s) {
   n.lanes -= 1;
   return n;
 }
-/** Volume of one track (index 0..MAX_LANES-1) or the fun row (FUN_TRACK), 0-100. */
+/** Volume of one track (index 0..MAX_LANES-1) or the fun row (FUN_TRACK), 0-120 (80 = normal). */
 export function setVol(s, index, value) {
   if (!Number.isInteger(index) || index < 0 || index > MAX_LANES) return s;
-  const v = Math.max(0, Math.min(100, Math.round(Number(value))));
+  const v = Math.max(0, Math.min(MAX_VOL, Math.round(Number(value))));
   if (!Number.isFinite(v) || s.vol[index] === v) return s;
   const n = copy(s);
   n.vol[index] = v;
