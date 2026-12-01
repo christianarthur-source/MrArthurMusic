@@ -16,7 +16,7 @@ const bucket = {
       const offset = +m[1], end = m[2] === '' ? 9 : +m[2];
       return { ...base, body: new Blob([DATA.slice(offset, end + 1)]).stream(), range: { offset, length: end - offset + 1 } };
     }
-    return { ...base, body: new Blob([DATA]).stream() };
+    return { ...base, body: new Blob([DATA]).stream(), range: { offset: 0, length: 10 } }; // like R2: a range even when none was asked for
   },
 };
 const env = { WM_MEDIA: bucket };
@@ -26,7 +26,7 @@ const check = async (name, fn) => { await fn(); passed++; console.log('ok  ', na
 
 await check('serves a file with type, etag and a week of caching', async () => {
   const r = await handleWorldMusicMedia(req('/worldmusic/media/thailand/a.mp3'), env);
-  assert.equal(r.status, 200);
+  assert.equal(r.status, 200); // not 206: no Range header was sent
   assert.equal(r.headers.get('Content-Type'), 'audio/mpeg');
   assert.equal(r.headers.get('ETag'), '"abc"');
   assert.equal(r.headers.get('Accept-Ranges'), 'bytes');

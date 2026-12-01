@@ -37,7 +37,8 @@ export async function handleWorldMusicMedia(request, env) {
   if (!('body' in object) || object.body === undefined) return new Response(null, { status: 304, headers });
 
   let status = 200;
-  if (object.range) {
+  // R2 reports a range even for a whole-file request; only a request that asked for a Range gets 206
+  if (object.range && request.headers.has('Range')) {
     const size = object.size;
     let start, end;
     if (object.range.suffix !== undefined) { start = Math.max(0, size - object.range.suffix); end = size - 1; }
