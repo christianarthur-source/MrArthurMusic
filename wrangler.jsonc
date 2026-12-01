@@ -3,7 +3,10 @@
   "main": "cloudflare/worker.mjs",
   "compatibility_date": "2026-10-01",
   // Branch builds run `wrangler preview`, which needs this block (it can stay empty).
-  "previews": {},
+  // Branch previews do not copy the bindings below, so the World Music Map media bucket is repeated here (read-only use).
+  "previews": {
+    "r2_buckets": [{ "binding": "WM_MEDIA", "bucket_name": "worldmusic-media" }]
+  },
   // Wolfi (the /wolfi notation app) accounts and saved scores. Separate from the K-6 classroom data.
   // The Music Teacher Hub (/Hub/) keeps its PIN, sessions and synced data in hub_* tables of the same database.
   "d1_databases": [
