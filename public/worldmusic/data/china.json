@@ -644,5 +644,24 @@
    "label": "Tan Dun (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Tan_Dun"
   }
- ]
+ ],
+ "artist": {
+  "name": "Teresa Teng (鄧麗君)",
+  "line": "Singer born in Taiwan, 1953–1995",
+  "bio": "Teresa Teng was one of the most loved singers in the Chinese-speaking world. Her soft voice made old and new Mandarin songs famous in China, Taiwan, Hong Kong and Japan. \"The Moon Represents My Heart\" is one of her best-known songs.",
+  "tracks": [
+   {
+    "title": "月亮代表我的心 (The Moon Represents My Heart)",
+    "album": "金鼎獎系列Ⅱ :鄧麗君精選, Vol. 1",
+    "coll": 1714141074,
+    "track": 1714141092
+   },
+   {
+    "title": "你怎麼說 (Nǐ zěnme shuō)",
+    "album": "天國的情人 - 鄧麗君逝世十周年紀念聲影存集  (10th Anniversary)",
+    "coll": 1440659594,
+    "track": 1440660173
+   }
+  ]
+ }
 }

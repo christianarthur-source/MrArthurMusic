@@ -769,5 +769,18 @@
    "label": "Maria Callas (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Maria_Callas"
   }
- ]
+ ],
+ "artist": {
+  "name": "Mikis Theodorakis",
+  "line": "Composer from Greece, 1925–2021",
+  "bio": "Mikis Theodorakis was Greece's most famous composer. He wrote music for the film Zorba the Greek, including the dance known as \"Zorba's Dance\" (sirtaki), and brought Greek folk sounds to the world.",
+  "tracks": [
+   {
+    "title": "Zorba's Dance",
+    "album": "100% Mikis Theodorakis",
+    "coll": 1842603704,
+    "track": 1842603707
+   }
+  ]
+ }
 }

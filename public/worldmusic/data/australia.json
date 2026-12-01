@@ -475,5 +475,30 @@
    "label": "Noongar language (Kaartdijin Noongar)",
    "url": "https://www.noongarculture.org.au/language/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Dr G Yunupingu",
+  "line": "Yolŋu singer from Elcho Island, 1971–2017",
+  "bio": "Dr G Yunupingu was born blind on Elcho Island in northern Australia. He sang in Yolŋu languages, played guitar, keyboard and drums, and became one of Australia's most loved voices. This page uses the name his family now allows after his passing.",
+  "tracks": [
+   {
+    "title": "Wiyathul",
+    "album": "Gurrumul",
+    "coll": 1537933612,
+    "track": 1537933617
+   },
+   {
+    "title": "Bayini",
+    "album": "Rrakala",
+    "coll": 1537933546,
+    "track": 1537933551
+   },
+   {
+    "title": "Djȁrimirri",
+    "album": "Gurrumul",
+    "coll": 1537933612,
+    "track": 1537933956
+   }
+  ]
+ }
 }

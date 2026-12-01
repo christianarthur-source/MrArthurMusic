@@ -559,5 +559,24 @@
    "label": "Jin Hi Kim (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Jin_Hi_Kim"
   }
- ]
+ ],
+ "artist": {
+  "name": "BTS (방탄소년단)",
+  "line": "K-pop group from Seoul, formed in 2013",
+  "bio": "BTS is a group of seven singers and dancers from South Korea. Their songs, in Korean and English, have been popular all over the world. K-pop (Korean pop) mixes pop, hip-hop and dance with very exact, practised choreography.",
+  "tracks": [
+   {
+    "title": "Spring Day",
+    "album": "YOU NEVER WALK ALONE",
+    "coll": 1596528839,
+    "track": 1596529381
+   },
+   {
+    "title": "Dynamite (Live)",
+    "album": "PERMISSION TO DANCE ON STAGE (LIVE)",
+    "coll": 1823627665,
+    "track": 1823627863
+   }
+  ]
+ }
 }

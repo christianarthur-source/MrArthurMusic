@@ -761,5 +761,24 @@
    "label": "Wooden maracas by juancamiloorjuela (Freesound)",
    "url": "https://freesound.org/people/juancamiloorjuela/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Totó la Momposina",
+  "line": "Singer from Colombia's Caribbean coast, born 1940",
+  "bio": "Totó la Momposina sings and researches the music of Colombia's Caribbean region, including cumbia and bullerengue. Her songs use drums, flutes and call-and-response singing, and she has toured the world.",
+  "tracks": [
+   {
+    "title": "La Candela Viva",
+    "album": "La Candela Viva",
+    "coll": 1653541278,
+    "track": 1653542206
+   },
+   {
+    "title": "El Pescador",
+    "album": "La Candela Viva",
+    "coll": 1653541278,
+    "track": 1653541294
+   }
+  ]
+ }
 }

@@ -593,5 +593,24 @@
    "label": "Carabao (band) (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Carabao_(band)"
   }
- ]
+ ],
+ "artist": {
+  "name": "Bird Thongchai (เบิร์ด ธงไชย)",
+  "line": "Pop singer from Thailand, born 1958",
+  "bio": "Thongchai McIntyre, nicknamed \"Bird\", is one of Thailand's biggest pop stars. He has sung and danced on stage and television for more than forty years, and his Thai songs are known to people of every age.",
+  "tracks": [
+   {
+    "title": "สบาย สบาย (Sabai Sabai)",
+    "album": "ธงไชย แมคอินไตย์ สบาย สบาย",
+    "coll": 1792753047,
+    "track": 1792753048
+   },
+   {
+    "title": "ถ่านไฟเก่า (Than Fai Kao)",
+    "album": "BIRD ALL TIME HITS",
+    "coll": 1792753303,
+    "track": 1792753458
+   }
+  ]
+ }
 }

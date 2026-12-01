@@ -488,5 +488,24 @@
    "label": "Sawubona (Dictionary of South African English)",
    "url": "https://dsae.co.za/entry/sawubona/e06271"
   }
- ]
+ ],
+ "artist": {
+  "name": "Ladysmith Black Mambazo",
+  "line": "Zulu choir from South Africa, formed in the 1960s",
+  "bio": "Ladysmith Black Mambazo is a men's choir founded by Joseph Shabalala. They sing isicathamiya, a gentle Zulu style that began with Zulu migrant workers. The world heard them on Paul Simon's 1986 album Graceland, and they have won several Grammy Awards.",
+  "tracks": [
+   {
+    "title": "Homeless",
+    "album": "Walking in the Footsteps of Our Fathers",
+    "coll": 1153579138,
+    "track": 1153579253
+   },
+   {
+    "title": "Shosholoza (Radio Mix)",
+    "album": "Shosholoza - EP",
+    "coll": 1627959066,
+    "track": 1627959084
+   }
+  ]
+ }
 }

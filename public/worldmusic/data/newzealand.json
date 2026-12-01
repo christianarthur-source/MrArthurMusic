@@ -954,5 +954,24 @@
    "label": "Alien Weaponry (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Alien_Weaponry"
   }
- ]
+ ],
+ "artist": {
+  "name": "Maisey Rika",
+  "line": "Māori singer-songwriter from Aotearoa New Zealand",
+  "bio": "Maisey Rika writes and sings songs in te reo Māori (the Māori language) and in English. Her music blends Māori language and ideas with soft, modern pop and soul sounds.",
+  "tracks": [
+   {
+    "title": "Ruaimoko (feat. Anika Moa)",
+    "album": "Whitiora",
+    "coll": 561300177,
+    "track": 561300431
+   },
+   {
+    "title": "Reconnect",
+    "album": "Maisey Rika",
+    "coll": 306423891,
+    "track": 306424029
+   }
+  ]
+ }
 }

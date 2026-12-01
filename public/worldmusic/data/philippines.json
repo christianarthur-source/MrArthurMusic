@@ -974,5 +974,24 @@
    "label": "Alonzo Saclag (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Alonzo_Saclag"
   }
- ]
+ ],
+ "artist": {
+  "name": "Freddie Aguilar",
+  "line": "Singer and songwriter from the Philippines, born 1953",
+  "bio": "Freddie Aguilar is a Filipino folk singer who plays guitar. His 1978 song \"Anak\" (\"Child\") became one of the best-known Filipino songs in the world and has been translated into many languages.",
+  "tracks": [
+   {
+    "title": "Anak",
+    "album": "Anak",
+    "coll": 1612139766,
+    "track": 1612139784
+   },
+   {
+    "title": "Bayan KO",
+    "album": "Best of Pinoy Folk Rock",
+    "coll": 1458903837,
+    "track": 1458903862
+   }
+  ]
+ }
 }

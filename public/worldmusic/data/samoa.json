@@ -378,5 +378,24 @@
    "label": "Napoleon Andrew Tuiteleleapaga (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Napoleon_Andrew_Tuiteleleapaga"
   }
- ]
+ ],
+ "artist": {
+  "name": "Te Vaka and Opetaia Foaʻi",
+  "line": "Pacific band from New Zealand, formed in the 1990s",
+  "bio": "Te Vaka is a Pacific band led by songwriter Opetaia Foaʻi. They sing in Samoan, Tokelauan and Tuvaluan and play log drums, guitars and ukulele. Foaʻi also wrote songs for the Disney film Moana, including \"We Know the Way\".",
+  "tracks": [
+   {
+    "title": "Manu Samoa",
+    "album": "Tutuki",
+    "coll": 294146772,
+    "track": 294146902
+   },
+   {
+    "title": "We Know The Way",
+    "album": "Moana (Original Motion Picture Soundtrack/Deluxe Edition)",
+    "coll": 1440639027,
+    "track": 1440639389
+   }
+  ]
+ }
 }

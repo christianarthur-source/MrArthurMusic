@@ -551,5 +551,24 @@
    "label": "Bhangra (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
   }
- ]
+ ],
+ "artist": {
+  "name": "Ravi Shankar",
+  "line": "Sitar master from India, 1920–2012",
+  "bio": "Ravi Shankar made the sitar known around the world. He played Hindustani classical music, built on ragas, and taught the Beatles' George Harrison. He played at the 1969 Woodstock festival. His daughters Anoushka Shankar and Norah Jones are also musicians.",
+  "tracks": [
+   {
+    "title": "Raga Jog",
+    "album": "Three Ragas",
+    "coll": 724481558,
+    "track": 724481942
+   },
+   {
+    "title": "Raga Mishra Piloo",
+    "album": "The Ravi Shankar Collection: A Morning Raga/An Evening Raga",
+    "coll": 724761936,
+    "track": 724762086
+   }
+  ]
+ }
 }

@@ -504,5 +504,24 @@
    "label": "Irish stepdance (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Irish_stepdance"
   }
- ]
+ ],
+ "artist": {
+  "name": "The Chieftains",
+  "line": "Irish traditional band, formed in Dublin in 1962",
+  "bio": "The Chieftains, led by uilleann piper Paddy Moloney (1938–2021), took Irish traditional music to concert halls everywhere. They play pipes, fiddle, flute, harp and bodhrán, and have worked with musicians from many countries. They won several Grammy Awards.",
+  "tracks": [
+   {
+    "title": "The Women Of Ireland (The Love Theme From Barry Lyndon)/The Morning Dew",
+    "album": "The Essential Chieftains",
+    "coll": 1656800577,
+    "track": 1656800587
+   },
+   {
+    "title": "The Foggy Dew",
+    "album": "The Long Black Veil",
+    "coll": 254976921,
+    "track": 254977121
+   }
+  ]
+ }
 }

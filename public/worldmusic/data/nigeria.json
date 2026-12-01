@@ -965,5 +965,24 @@
    "label": "Hausa phrasebook (Wikivoyage)",
    "url": "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
   }
- ]
+ ],
+ "artist": {
+  "name": "Fela Kuti",
+  "line": "Afrobeat creator from Lagos, 1938–1997",
+  "bio": "Fela Kuti was a saxophonist, singer and bandleader who created Afrobeat, a mix of Yoruba music, highlife, jazz and funk. His long songs have strong rhythms and speak out about fairness. Today, many Afrobeats artists follow his example.",
+  "tracks": [
+   {
+    "title": "Water No Get Enemy",
+    "album": "Expensive Shit",
+    "coll": 739004054,
+    "track": 739004068
+   },
+   {
+    "title": "Zombie",
+    "album": "Zombie",
+    "coll": 559710299,
+    "track": 559710302
+   }
+  ]
+ }
 }

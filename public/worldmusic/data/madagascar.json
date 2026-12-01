@@ -551,5 +551,24 @@
    "label": "Erick Manana (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Erick_Manana"
   }
- ]
+ ],
+ "artist": {
+  "name": "Jaojoby",
+  "line": "Salegy singer from Madagascar",
+  "bio": "Jaojoby is called the \"King of Salegy\". Salegy is a fast dance music from the northwest coast of Madagascar, played on electric guitar, keyboards and drums over old Malagasy rhythms. He sings in Malagasy.",
+  "tracks": [
+   {
+    "title": "E tiako",
+    "album": "E tiako : Madagascar",
+    "coll": 688263537,
+    "track": 688263540
+   },
+   {
+    "title": "Malemilemy",
+    "album": "E tiako : Madagascar",
+    "coll": 688263537,
+    "track": 688263635
+   }
+  ]
+ }
 }

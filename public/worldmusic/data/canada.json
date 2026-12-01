@@ -714,5 +714,24 @@
    "label": "tânisi (Wiktionary)",
    "url": "https://en.wiktionary.org/wiki/t%C3%A2nisi"
   }
- ]
+ ],
+ "artist": {
+  "name": "Joni Mitchell",
+  "line": "Singer-songwriter born in Alberta in 1943",
+  "bio": "Joni Mitchell grew up in Saskatchewan, Canada, and became one of the most admired songwriters in the world. She plays guitar and piano and paints. \"Big Yellow Taxi\" is about caring for nature.",
+  "tracks": [
+   {
+    "title": "Big Yellow Taxi",
+    "album": "Ladies of the Canyon",
+    "coll": 1492312524,
+    "track": 1492312808
+   },
+   {
+    "title": "Both Sides, Now",
+    "album": "Clouds",
+    "coll": 74769392,
+    "track": 74769301
+   }
+  ]
+ }
 }

@@ -628,5 +628,24 @@
    "label": "Joaquín Rodrigo (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Rodrigo"
   }
- ]
+ ],
+ "artist": {
+  "name": "Paco de Lucía",
+  "line": "Flamenco guitarist from Spain, 1947–2014",
+  "bio": "Paco de Lucía, from Algeciras in southern Spain, is often called the greatest flamenco guitarist ever. He brought flamenco to concert stages around the world and added instruments like the cajón (a box drum) to the sound.",
+  "tracks": [
+   {
+    "title": "Entre Dos Aguas",
+    "album": "Entre Dos Aguas",
+    "coll": 1451208136,
+    "track": 1451208220
+   },
+   {
+    "title": "María de la O",
+    "album": "Canción Andaluza",
+    "coll": 1444083038,
+    "track": 1444083202
+   }
+  ]
+ }
 }

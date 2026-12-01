@@ -536,5 +536,24 @@
    "label": "The Metropolitan Museum of Art: musical instruments",
    "url": "https://www.metmuseum.org/art/collection/search?department=18"
   }
- ]
+ ],
+ "artist": {
+  "name": "Fairouz (فيروز)",
+  "line": "Singer from Lebanon, born 1935",
+  "bio": "Fairouz is the best-loved singer in Lebanon. With her clear voice and songs written by the Rahbani brothers, she has sung about home, love and Beirut for more than sixty years. Many people in the Arab world hear her music in the morning.",
+  "tracks": [
+   {
+    "title": "Nassam Alayna El Hawa",
+    "album": "Bent El Hares",
+    "coll": 1421917895,
+    "track": 1421918281
+   },
+   {
+    "title": "Kifak Inta",
+    "album": "Kifak Inta",
+    "coll": 1486291925,
+    "track": 1486292443
+   }
+  ]
+ }
 }

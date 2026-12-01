@@ -407,5 +407,24 @@
    "label": "Mongolian greetings (mongolianlanguage.mn)",
    "url": "https://www.mongolianlanguage.mn/free-lessons/lesson-2-mongolian-greetings"
   }
- ]
+ ],
+ "artist": {
+  "name": "The Hu",
+  "line": "Mongolian band formed in Ulaanbaatar in 2016",
+  "bio": "The Hu mix rock with Mongolian instruments like the morin khuur (horsehead fiddle) and tovshuur, and with throat singing. They call their style \"hunnu rock\", and sing in Mongolian about heroes, ancestors and the land.",
+  "tracks": [
+   {
+    "title": "Wolf Totem",
+    "album": "The Gereg (Deluxe Edition)",
+    "coll": 1699420854,
+    "track": 1699420856
+   },
+   {
+    "title": "Yuve Yuve Yu",
+    "album": "The Gereg (Deluxe Edition)",
+    "coll": 1699420854,
+    "track": 1699420863
+   }
+  ]
+ }
 }

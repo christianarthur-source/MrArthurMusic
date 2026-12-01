@@ -702,5 +702,24 @@
    "label": "Aldina Duarte (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Aldina_Duarte"
   }
- ]
+ ],
+ "artist": {
+  "name": "Amália Rodrigues",
+  "line": "Fado singer from Lisbon, 1920–1999",
+  "bio": "Amália Rodrigues is called the \"Queen of Fado\". Fado is a Portuguese music of deep feeling, often sung with the Portuguese guitar. Her voice made fado famous far beyond Portugal.",
+  "tracks": [
+   {
+    "title": "Estranha Forma de Vida",
+    "album": "Amalia Rodrigues",
+    "coll": 41826114,
+    "track": 41826110
+   },
+   {
+    "title": "Barco Negro",
+    "album": "Amália Rodrigues - Antologia",
+    "coll": 415499999,
+    "track": 415500463
+   }
+  ]
+ }
 }

@@ -1046,5 +1046,24 @@
    "label": "Bağlama notes by fcerim (Freesound)",
    "url": "https://freesound.org/people/fcerim/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Barış Manço",
+  "line": "Rock and folk singer from Turkey, 1943–1999",
+  "bio": "Barış Manço mixed Turkish folk music with rock. He is famous for his songs, his long moustache and his television show, which children and families in Turkey loved. His song \"Gülpembe\" is one of the best-known Turkish songs.",
+  "tracks": [
+   {
+    "title": "Gülpembe",
+    "album": "Mançoloji 1",
+    "coll": 585078838,
+    "track": 585078840
+   },
+   {
+    "title": "Dağlar Dağlar",
+    "album": "Dağlar Dağlar - Barış Manço Klasikleri",
+    "coll": 321529293,
+    "track": 321529374
+   }
+  ]
+ }
 }

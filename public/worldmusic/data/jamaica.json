@@ -387,5 +387,30 @@
    "label": "“Wah gwaan” (Wiktionary)",
    "url": "https://en.wiktionary.org/wiki/wah_gwaan"
   }
- ]
+ ],
+ "artist": {
+  "name": "Bob Marley",
+  "line": "Reggae singer from Jamaica, 1945–1981",
+  "bio": "Bob Marley, with his band The Wailers, made reggae famous across the world. His songs speak of peace, hope and unity. Reggae grew in Jamaica out of ska and rocksteady, with its offbeat guitar rhythm.",
+  "tracks": [
+   {
+    "title": "Three Little Birds",
+    "album": "Legend – The Best Of Bob Marley & The Wailers",
+    "coll": 1469575763,
+    "track": 1469575900
+   },
+   {
+    "title": "One Love / People Get Ready",
+    "album": "Legend – The Best Of Bob Marley & The Wailers",
+    "coll": 1469575763,
+    "track": 1469576015
+   },
+   {
+    "title": "Redemption Song",
+    "album": "Legend – The Best Of Bob Marley & The Wailers",
+    "coll": 1469575763,
+    "track": 1469576035
+   }
+  ]
+ }
 }

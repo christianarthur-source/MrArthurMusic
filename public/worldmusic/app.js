@@ -387,6 +387,22 @@ function renderPlace(p) {
       ${t.img ? creditLine(t.img.credit, 'Picture') : ''}
     </li>`).join('');
 
+  const ar = p.artist;
+  const artist = ar ? `
+    <div class="artist-card card">
+      <h3>${esc(ar.name)}</h3>
+      <p class="meta">${esc(ar.line)}</p>
+      <p>${esc(ar.bio)}</p>
+      <ul class="am-list">${ar.tracks.map((t) => `
+        <li class="am-track">
+          <div class="am-title"><b>${esc(t.title)}</b> <span class="muted">${esc(t.album)}</span></div>
+          <button type="button" class="play-btn am-load" data-coll="${esc(t.coll)}" data-track="${esc(t.track)}" data-title="${esc(t.title)}">▶ Load player</button>
+          <a class="am-open" href="https://music.apple.com/us/album/${esc(t.coll)}?i=${esc(t.track)}" target="_blank" rel="noopener">Open in Apple Music</a>
+        </li>`).join('')}
+      </ul>
+      <p class="muted am-note">Players come from Apple Music and load only when you press the button. Without an Apple Music login you hear a short preview (about 30 seconds). If your school blocks it, the player will not show.</p>
+    </div>` : '';
+
   const watch = (p.watch || []).map((v) => `
     <li class="card video">
       <h3>${esc(v.title)}</h3>
@@ -443,12 +459,13 @@ function renderPlace(p) {
     </header>
 
     <nav class="jump" aria-label="On this page">
-      ${listen ? '<a href="#listen">🎧 Listen</a>' : ''}${watch ? '<a href="#watch">🎬 Watch</a>' : ''}
+      ${listen ? '<a href="#listen">🎧 Listen</a>' : ''}${ar ? '<a href="#artist">🎤 Artist</a>' : ''}${watch ? '<a href="#watch">🎬 Watch</a>' : ''}
       ${instruments ? '<a href="#instruments">🪕 Instruments</a>' : ''}${arts ? '<a href="#arts">💃 Dance &amp; arts</a>' : ''}
       ${people ? '<a href="#people">⭐ People</a>' : ''}${facts ? '<a href="#facts">💡 Did you know?</a>' : ''}
     </nav>
 
     ${listen ? `<section id="listen" class="block"><h2>🎧 Listen</h2><ul class="grid tracks${few(p.listen)}">${listen}</ul></section>` : ''}
+    ${artist ? `<section id="artist" class="block"><h2>🎤 Hear the artist</h2>${artist}</section>` : ''}
     ${watch ? `<section id="watch" class="block"><h2>🎬 Watch</h2><ul class="grid videos${few(p.watch)}">${watch}</ul></section>` : ''}
     ${instruments ? `<section id="instruments" class="block"><h2>🪕 Instruments</h2><ul class="grid instruments${few(p.instruments)}">${instruments}</ul></section>` : ''}
     ${arts ? `<section id="arts" class="block"><h2>💃 Dance &amp; arts</h2><ul class="grid arts${few(p.arts)}">${arts}</ul></section>` : ''}
@@ -807,3 +824,18 @@ document.addEventListener('click', (e) => {
   route();
   if (new URLSearchParams(location.search).has('debug')) window.__wm = state;
 })();
+
+
+// Apple Music players: nothing from Apple loads until the student presses the button.
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest && e.target.closest('.am-load');
+  if (!btn) return;
+  const f = document.createElement('iframe');
+  f.src = `https://embed.music.apple.com/us/album/album/${encodeURIComponent(btn.dataset.coll)}?i=${encodeURIComponent(btn.dataset.track)}`;
+  f.title = `Apple Music player: ${btn.dataset.title}`;
+  f.height = '150';
+  f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+  f.sandbox = 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation';
+  f.className = 'am-frame';
+  btn.replaceWith(f);
+});
