@@ -1124,6 +1124,106 @@
     }
    ]
   },
+  "korea-gayageum": {
+   "name": "Gayageum",
+   "layout": "strings",
+   "gain": 1,
+   "hint": "Ten real notes from a gayageum, the Korean plucked zither. A player plucked each string with a finger, one at a time, and let it ring. The recorder says this gayageum has 23 strings, but the traditional one has 12, so this is a newer kind. We picked five notes (C, D, E, G, A) in a low and a high set. Any order of these five notes sounds good, so try making a tune. A real player would also bend the notes with the left hand, which this tool cannot do.",
+   "credit": {
+    "by": "spt3125",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/spt3125/",
+    "note": "real notes of a 23-string gayageum, one recording each, not retuned; the five-note set is our choice"
+   },
+   "notes": [
+    {
+     "src": "media/play/korea-gayageum-C3.mp3",
+     "midi": 48,
+     "label": "C"
+    },
+    {
+     "src": "media/play/korea-gayageum-D3.mp3",
+     "midi": 50,
+     "label": "D"
+    },
+    {
+     "src": "media/play/korea-gayageum-E3.mp3",
+     "midi": 52,
+     "label": "E"
+    },
+    {
+     "src": "media/play/korea-gayageum-G3.mp3",
+     "midi": 55,
+     "label": "G"
+    },
+    {
+     "src": "media/play/korea-gayageum-A3.mp3",
+     "midi": 57,
+     "label": "A"
+    },
+    {
+     "src": "media/play/korea-gayageum-C4.mp3",
+     "midi": 60,
+     "label": "C (high)"
+    },
+    {
+     "src": "media/play/korea-gayageum-D4.mp3",
+     "midi": 62,
+     "label": "D (high)"
+    },
+    {
+     "src": "media/play/korea-gayageum-E4.mp3",
+     "midi": 64,
+     "label": "E (high)"
+    },
+    {
+     "src": "media/play/korea-gayageum-G4.mp3",
+     "midi": 67,
+     "label": "G (high)"
+    },
+    {
+     "src": "media/play/korea-gayageum-A4.mp3",
+     "midi": 69,
+     "label": "A (high)"
+    }
+   ]
+  },
+  "japan-taiko": {
+   "name": "Taiko drum",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Four real hits on one taiko, a big Japanese drum. The recorder says it is a semi-large nagado-daiko, a barrel-shaped drum, and it was played in a hall, so you can hear a little echo. It is the same drum each time, and the player hit it softly, then harder and harder. The pads go from Soft to Strongest. Taiko groups use loud and soft hits together, so try Soft, Soft, Strong, Strongest, or make up your own pattern.",
+   "credit": {
+    "by": "whatsanickname4u",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/whatsanickname4u/sounds/95624/",
+    "note": "real taiko hits cut from one recording; sorted soft to loud by measurement"
+   },
+   "notes": [
+    {
+     "src": "media/play/japan-taiko-soft.mp3",
+     "midi": 36,
+     "label": "Soft"
+    },
+    {
+     "src": "media/play/japan-taiko-medium.mp3",
+     "midi": 37,
+     "label": "Medium"
+    },
+    {
+     "src": "media/play/japan-taiko-strong.mp3",
+     "midi": 38,
+     "label": "Strong"
+    },
+    {
+     "src": "media/play/japan-taiko-strongest.mp3",
+     "midi": 39,
+     "label": "Strongest"
+    }
+   ]
+  },
   "saron": {
    "name": "Saron barung (slendro)",
    "layout": "bars",
@@ -1526,6 +1626,65 @@
      "src": "media/play/flamenco-castanet.mp3",
      "midi": 41,
      "label": "Castanet"
+    }
+   ]
+  },
+  "usa-harmonica": {
+   "name": "Harmonica",
+   "layout": "holes",
+   "hint": "Nine real notes from a harmonica, the little “blues harp” that is a favourite in blues, folk and country music. This is a 10-hole harmonica in the key of C, and every note here is a “blow” note (the player breathes out). That is only half of what a harmonica can do: a real player also draws air in for other notes and bends them to make the harmonica seem to cry. This tool cannot do that, and one hole (the third) is missing. Try a slow, sad tune on C and E, the way a blues player might start.",
+   "credit": {
+    "by": "Versilian Studios, VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Special20-C",
+    "note": "nine real blow notes of a Hohner Special 20, not retuned; the player is not named"
+   },
+   "notes": [
+    {
+     "src": "media/play/usa-harmonica-C4.mp3",
+     "midi": 60,
+     "label": "C4"
+    },
+    {
+     "src": "media/play/usa-harmonica-E4.mp3",
+     "midi": 64,
+     "label": "E4"
+    },
+    {
+     "src": "media/play/usa-harmonica-C5.mp3",
+     "midi": 72,
+     "label": "C5"
+    },
+    {
+     "src": "media/play/usa-harmonica-E5.mp3",
+     "midi": 76,
+     "label": "E5"
+    },
+    {
+     "src": "media/play/usa-harmonica-G5.mp3",
+     "midi": 79,
+     "label": "G5"
+    },
+    {
+     "src": "media/play/usa-harmonica-C6.mp3",
+     "midi": 84,
+     "label": "C6"
+    },
+    {
+     "src": "media/play/usa-harmonica-E6.mp3",
+     "midi": 88,
+     "label": "E6"
+    },
+    {
+     "src": "media/play/usa-harmonica-G6.mp3",
+     "midi": 91,
+     "label": "G6"
+    },
+    {
+     "src": "media/play/usa-harmonica-C7.mp3",
+     "midi": 96,
+     "label": "C7"
     }
    ]
   },
@@ -2264,6 +2423,60 @@
     }
    ]
   },
+  "nigeria-shekere": {
+   "name": "Shekere",
+   "layout": "pads",
+   "hint": "A shekere is a dried gourd wrapped in a net of beads or cowrie shells. These are eight real short hits of a very large Yoruba shekere, cut from one recording made in a studio in London. The pads go from deeper, rounder hits (Low) to brighter, hissier shakes (High). We have not named the technique behind each pad, because we cannot check it. Make a steady pattern: Low, High, High, Low, High, High. Then try your own.",
+   "credit": {
+    "by": "jonopodmore",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/jonopodmore/sounds/586994/",
+    "note": "real shekere hits cut from one recording; sorted low to high by measurement; recorded in London, not by a Nigerian group"
+   },
+   "notes": [
+    {
+     "src": "media/play/nigeria-shekere-low1.mp3",
+     "midi": 36,
+     "label": "Low 1"
+    },
+    {
+     "src": "media/play/nigeria-shekere-low2.mp3",
+     "midi": 37,
+     "label": "Low 2"
+    },
+    {
+     "src": "media/play/nigeria-shekere-low3.mp3",
+     "midi": 38,
+     "label": "Low 3"
+    },
+    {
+     "src": "media/play/nigeria-shekere-mid1.mp3",
+     "midi": 39,
+     "label": "Mid 1"
+    },
+    {
+     "src": "media/play/nigeria-shekere-mid2.mp3",
+     "midi": 40,
+     "label": "Mid 2"
+    },
+    {
+     "src": "media/play/nigeria-shekere-high1.mp3",
+     "midi": 41,
+     "label": "High 1"
+    },
+    {
+     "src": "media/play/nigeria-shekere-high2.mp3",
+     "midi": 42,
+     "label": "High 2"
+    },
+    {
+     "src": "media/play/nigeria-shekere-high3.mp3",
+     "midi": 43,
+     "label": "High 3"
+    }
+   ]
+  },
   "argentina-bombo": {
    "name": "Bombo legüero",
    "layout": "pads",
@@ -2286,6 +2499,146 @@
      "src": "media/play/argentina-bombo-agudo.mp3",
      "midi": 38,
      "label": "High"
+    }
+   ]
+  },
+  "thailand-ranat": {
+   "name": "Ranat ek",
+   "layout": "bars",
+   "gain": 1,
+   "hint": "Eight real notes of a ranat ek, the Thai xylophone, going from low to high. They come from one scale that a player played on a ranat ek, and we cut it into single notes. Thai classical music uses a scale with seven steps that are all about the same size, so these notes are not the same as the notes of a piano. The top note is about an octave above the bottom note. The notes are short, like real ranat notes. Try playing up and down, then skip around to make a short tune.",
+   "credit": {
+    "by": "Paul_012",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Thai_classical_music_scale.ogg",
+    "note": "real ranat ek notes cut from one recorded scale, not retuned; the scale is not piano tuning"
+   },
+   "notes": [
+    {
+     "src": "media/play/thailand-ranat-1.mp3",
+     "midi": 60,
+     "label": "Step 1"
+    },
+    {
+     "src": "media/play/thailand-ranat-2.mp3",
+     "midi": 61,
+     "label": "Step 2"
+    },
+    {
+     "src": "media/play/thailand-ranat-3.mp3",
+     "midi": 62,
+     "label": "Step 3"
+    },
+    {
+     "src": "media/play/thailand-ranat-4.mp3",
+     "midi": 63,
+     "label": "Step 4"
+    },
+    {
+     "src": "media/play/thailand-ranat-5.mp3",
+     "midi": 64,
+     "label": "Step 5"
+    },
+    {
+     "src": "media/play/thailand-ranat-6.mp3",
+     "midi": 65,
+     "label": "Step 6"
+    },
+    {
+     "src": "media/play/thailand-ranat-7.mp3",
+     "midi": 66,
+     "label": "Step 7"
+    },
+    {
+     "src": "media/play/thailand-ranat-8.mp3",
+     "midi": 67,
+     "label": "Step 8 (high)"
+    }
+   ]
+  },
+  "vietnam-dantranh": {
+   "name": "Đàn tranh",
+   "layout": "strings",
+   "hint": "Fourteen real notes from a đàn tranh, the Vietnamese zither with 16 strings. Each note is one pluck of one string (pitch measured, not heard). They make a five-note (pentatonic) set, B, C♯, D♯, F♯ and G♯, in three octaves, and any order sounds good, so try a tune with plenty of ringing. A real player plucks with the right hand and presses the strings with the left to make the notes bend and slide, which this tool cannot do. The recording does not name the player.",
+   "credit": {
+    "by": "Versilian Studios, VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Dan%20Tranh/Normal",
+    "note": "real plucks of a dan tranh; one note (C♯4) retuned down about 17 cents (rate 0.99), the rest not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/vietnam-dantranh-B2.mp3",
+     "midi": 47,
+     "label": "B"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Ds3.mp3",
+     "midi": 51,
+     "label": "D♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Fs3.mp3",
+     "midi": 54,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Gs3.mp3",
+     "midi": 56,
+     "label": "G♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-B3.mp3",
+     "midi": 59,
+     "label": "B"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Cs4.mp3",
+     "midi": 61,
+     "label": "C♯",
+     "rate": 0.99
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Ds4.mp3",
+     "midi": 63,
+     "label": "D♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Fs4.mp3",
+     "midi": 66,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Gs4.mp3",
+     "midi": 68,
+     "label": "G♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-B4.mp3",
+     "midi": 71,
+     "label": "B"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Cs5.mp3",
+     "midi": 73,
+     "label": "C♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Ds5.mp3",
+     "midi": 75,
+     "label": "D♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Fs5.mp3",
+     "midi": 78,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/vietnam-dantranh-Gs5.mp3",
+     "midi": 80,
+     "label": "G♯"
     }
    ]
   },

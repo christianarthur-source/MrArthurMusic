@@ -539,7 +539,9 @@ async function openPlayer(id) {
     // several bars or strings can share one real recording, retuned by a small amount (note.rate)
     const srcs = [...new Set(inst.notes.flatMap((n) => [n.src, ...(n.layer || [])]))];
     const decoded = new Map(await Promise.all(srcs.map(async (src) => [src, await ctx.decodeAudioData(await (await fetch(src)).arrayBuffer())])));
-    play.buffers = inst.notes.map((n) => ({ buf: decoded.get(n.src), rate: n.rate || 1, layer: (n.layer || []).map((l) => decoded.get(l)) }));
+    // some real recordings are very quiet (marimba, guiro): lift a quiet sample toward a comfortable peak (never more than 10x)
+    const lift = (buf) => { let pk = 0; const d = buf.getChannelData(0); for (let k = 0; k < d.length; k += 5) pk = Math.max(pk, Math.abs(d[k])); return pk > 0 && pk < 0.3 ? Math.min(10, 0.5 / pk) : 1; };
+    play.buffers = inst.notes.map((n) => ({ buf: decoded.get(n.src), rate: n.rate || 1, boost: lift(decoded.get(n.src)), layer: (n.layer || []).map((l) => decoded.get(l)) }));
   } catch (err) {
     status.textContent = 'Sorry, the sounds did not load. Check your connection and try again.';
     return;
@@ -564,7 +566,7 @@ function strike(i, velocity = 0.9) {
   if (!note) return;
   const ctx = audioCtx();
   const g = ctx.createGain();
-  g.gain.value = (0.25 + 0.75 * velocity) * (play.inst.gain || 1);
+  g.gain.value = (0.25 + 0.75 * velocity) * (play.inst.gain || 1) * (note.boost || 1);
   g.connect(play.master);
   for (const buf of [note.buf, ...note.layer]) {
     const src = ctx.createBufferSource();
@@ -618,7 +620,7 @@ function wirePlayer() {
     if (!el) return;
     e.preventDefault();
     down = true;
-    board.releasePointerCapture?.(e.pointerId);
+    try { board.releasePointerCapture?.(e.pointerId); } catch { /* the pointer is already gone */ }
     strike(+el.dataset.i);
   });
   // slide across bars or strings to play them one after another (a glissando)
@@ -650,6 +652,7 @@ function wirePlayer() {
 
 async function route() {
   const hash = location.hash || '#/';
+  const pd = document.getElementById('playDialog'); if (pd && pd.open) pd.close(); // back/forward must not leave a player open over another page
   const views = { map: $('#mapView'), place: $('#placeView'), credits: $('#creditsView') };
   const show = (name) => { for (const [k, el] of Object.entries(views)) el.hidden = k !== name; document.body.classList.toggle('on-map', name === 'map'); };
   document.querySelectorAll('audio, video').forEach((m) => m.pause());
