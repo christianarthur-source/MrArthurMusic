@@ -560,5 +560,24 @@
    "label": "Efya (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Efya"
   }
- ]
+ ],
+ "artist": {
+  "name": "Ebo Taylor",
+  "line": "Guitarist and bandleader from Ghana, born 1936",
+  "bio": "Ebo Taylor is a Ghanaian guitarist, composer and arranger who helped shape highlife and Afrobeat in the 1960s and 70s. Highlife is a Ghanaian dance music that mixes local rhythms with horns and guitars. Young listeners around the world rediscovered his records in the 2000s.",
+  "tracks": [
+   {
+    "title": "Love and Death",
+    "album": "Life Stories",
+    "coll": 1612452349,
+    "track": 1612452358
+   },
+   {
+    "title": "Heaven",
+    "album": "Ghana Soundz: Afro-Beat, Funk and Fusion in 70's Ghana",
+    "coll": 1612410724,
+    "track": 1612410877
+   }
+  ]
+ }
 }

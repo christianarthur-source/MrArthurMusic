@@ -769,5 +769,24 @@
    "label": "Bartók portrait and biography (World Digital Library via Commons)",
    "url": "https://commons.wikimedia.org/wiki/File:B%C3%A9la_Bart%C3%B3k_WDL11594.png"
   }
- ]
+ ],
+ "artist": {
+  "name": "Muzsikás",
+  "line": "Hungarian folk band from Budapest, formed in 1973",
+  "bio": "Muzsikás helped start the táncház (\"dance house\") movement, where people learn village dances to live folk music. With singer Márta Sebestyén, they play fiddles, viola and double bass in the style of Hungarian villages.",
+  "tracks": [
+   {
+    "title": "Szerelem, Szerelem",
+    "album": "Muzsikás: Nem arról hajnallik, amerről hajnallott...",
+    "coll": 399196350,
+    "track": 399196456
+   },
+   {
+    "title": "Azt Gondoltam Eső Esik",
+    "album": "Muzsikás: Nem arról hajnallik, amerről hajnallott...",
+    "coll": 399196350,
+    "track": 399196390
+   }
+  ]
+ }
 }

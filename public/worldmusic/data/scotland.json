@@ -520,5 +520,24 @@
    "label": "Gaelic phrases incl. “madainn mhath” (Freesound)",
    "url": "https://freesound.org/people/ingsey101/sounds/50399/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Capercaillie",
+  "line": "Scottish band formed in 1984",
+  "bio": "Capercaillie is a Scottish band led by singer Karen Matheson. They sing songs in Scottish Gaelic and play fiddle, pipes, accordion and guitar, blending traditional Highland music with modern sounds.",
+  "tracks": [
+   {
+    "title": "Coisich, A Ruin",
+    "album": "Delirium",
+    "coll": 1115294204,
+    "track": 1115295579
+   },
+   {
+    "title": "Skye Waulking Song",
+    "album": "Nadurra",
+    "coll": 1496879717,
+    "track": 1496879718
+   }
+  ]
+ }
 }

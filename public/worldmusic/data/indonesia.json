@@ -577,5 +577,24 @@
    "label": "Rhoma Irama (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Rhoma_Irama"
   }
- ]
+ ],
+ "artist": {
+  "name": "Chrisye",
+  "line": "Pop singer from Jakarta, 1949–2007",
+  "bio": "Chrisye was one of Indonesia's best-loved pop singers. His smooth voice and songs like \"Lilin-Lilin Kecil\" (\"Little Candles\") from 1977 are still sung by families across Indonesia.",
+  "tracks": [
+   {
+    "title": "Lilin Lilin Kecil (Remastered)",
+    "album": "Lilin Lilin Kecil - Single (Remastered)",
+    "coll": 1165306195,
+    "track": 1165306201
+   },
+   {
+    "title": "Anak Jalanan",
+    "album": "15th Years In Memoriam",
+    "coll": 1824108316,
+    "track": 1824108791
+   }
+  ]
+ }
 }
