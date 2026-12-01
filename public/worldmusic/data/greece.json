@@ -1,0 +1,773 @@
+{
+ "id": "greece",
+ "name": "Greece",
+ "tagline": "Bouzouki and rebetiko, Cretan lyra, bagpipes, circle dances and the oldest song we can read",
+ "region": "Europe",
+ "where": "Greece: the mainland (Epirus, Macedonia, Thrace), the island of Crete, the Aegean islands, and port cities like Athens and Piraeus",
+ "intro": "Greek music changes from place to place. In the mountains and villages of the north, a zurna and a big drum, or a bagpipe and a frame drum, play for dances at weddings and festivals. On Crete, the bowed lyra leads the dancing. In the port cities, bouzouki players made rebetiko, a music so important that UNESCO lists it as living heritage. Many Greek dances are circle dances where people hold hands or shoulders, and Greece also has one of the oldest songs we can still read: the Seikilos epitaph, carved on a gravestone about 2,000 years ago.",
+ "hello": "Say hello in Greek: \"Yassou!\" (YAH-soo) with friends, or \"Kalimera!\" (kah-lee-MEH-rah) in the morning",
+ "hero": {
+  "src": "media/greece/hero.webp",
+  "alt": "Three men sit on an outdoor stage lit with blue light, playing a round-backed mandolin-type lute, a small bowed lyra and a laouto, with microphones in front. The Commons description says a folk music group at the Chamezi festival in Crete.",
+  "credit": {
+   "by": "C messier",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Μουσική_Κομπανία_στη_Σητεία_P6221709.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "Hasapikos on the gaida, Volakas",
+   "performer": "Markos Pavlou, Dimitrios Sintos and Konstantinos Rados, recorded in Volakas, Drama, in 2001",
+   "instrument": "Gaida (bagpipe) and ntaharés (frame drum)",
+   "src": "media/greece/hasapikos-volakas.mp3",
+   "listenFor": "A bagpipe tune for the hasapikos, a dance in four beats. Listen for the steady hum of the bag and for the frame drum with jingles keeping the beat. This was recorded by researchers for a Greek music library.",
+   "credit": {
+    "by": "Music Library of Greece (Friends of Music Society)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Χασάπικος-1527.wav"
+   },
+   "img": {
+    "src": "media/greece/gaida-player-evros.webp",
+    "alt": "A black-and-white close-up of an older man in a flat cap and dark jacket with a white moustache, blowing into a bagpipe with a pale cloth bag under his arm and one hand on the pipe. The Commons description says a bagpipe player in Didymoteicho, Evros, in northern Greece. He is not one of the players in the recording.",
+    "credit": {
+     "by": "Ggia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:20091212_Gkaintes_Didymoteixo_Evros_1.jpg"
+    },
+    "w": 1200,
+    "h": 1822
+   }
+  },
+  {
+   "title": "Tsifteteli on zurna and daouli",
+   "performer": "Zisis Hintzios, Aristeidis Dramalis and Ioannis Dramalis, recorded in Drama in 2001",
+   "instrument": "Zurna (reed pipe) and daouli (big drum)",
+   "src": "media/greece/tsifteteli-drama.mp3",
+   "listenFor": "Two loud, reedy zurnas play over a deep daouli drum. The tsifteteli is a swaying dance: listen for the way the two zurnas weave around each other.",
+   "credit": {
+    "by": "Music Library of Greece (Friends of Music Society)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Τσιφτετέλι-1519.wav"
+   },
+   "img": {
+    "src": "media/greece/zurna-thessaloniki.webp",
+    "alt": "An old black-and-white photograph of two men playing zurnas, long reed pipes with flared bells, next to a man beating a very large drum with a stick, with children and a ruined stone wall behind them. The Commons description says it was taken in Thessaloniki. These are not the players in the recording.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danse_de_tziganes_%C3%A0_Thessalonique.png"
+    },
+    "w": 1200,
+    "h": 1536
+   }
+  },
+  {
+   "title": "Syrtos on zurna and daouli",
+   "performer": "Grigoris Goras, Nikos Stampoulis and Antonios Halatsis, recorded in Drama in 2001",
+   "instrument": "Zurna and daouli",
+   "src": "media/greece/syrtos-drama.mp3",
+   "listenFor": "The syrtos is a gliding dance done in a circle all over Greece. Listen for the long, flowing tune on the zurnas with the drum underneath.",
+   "credit": {
+    "by": "Music Library of Greece (Friends of Music Society)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Συρτός-1505.wav"
+   },
+   "img": {
+    "src": "media/greece/dance-almyros.webp",
+    "alt": "An old colorized postcard of villagers in traditional dress standing in a long line on a lawn under trees, with a man in a dark vest and pleated skirt at the left holding out a white cloth. Printed words say Almyros, a village dance (Danse de paysans). It is a century-old scene from a different place than the recording.",
+    "credit": {
+     "by": "Stephanos Stournaras",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Stefanos_Stournaras_Almyros_Danse_No13_c1910.jpg"
+    },
+    "w": 1200,
+    "h": 750
+   }
+  },
+  {
+   "title": "Syrtos and paitouska on the lyra",
+   "performer": "Nikolaos Touloumis, Theodoros Glavas, Nikolaos Kiakos and Antonios Loukas, recorded in Drama in 2001",
+   "instrument": "Lyra (small bowed instrument) and ntaharés (frame drums)",
+   "src": "media/greece/lyra-drama.mp3",
+   "listenFor": "A small bowed lyra plays the tune while frame drums with jingles keep the rhythm. This is village dance music from northern Greece, and it sounds different from the Cretan lyra.",
+   "credit": {
+    "by": "Music Library of Greece (Friends of Music Society)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Συρτός-παϊτούσκα-1458.wav"
+   },
+   "img": {
+    "src": "media/greece/rebec-met.webp",
+    "alt": "A Cretan lyra (left) and its bow (right) in a museum case in Athens. It is not the instrument in the recording.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cretan_lyre,_Museum_of_Greek_Folk_Instruments,_Athens_2008.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "A village song: Mila, Chrysanthi",
+   "performer": "Evangelia Sintou, Ourania Dermertsi, Virginia Staikou and Athanasia Pavlou, recorded in Volakas, Drama, in 2001",
+   "instrument": "Four women’s voices",
+   "src": "media/greece/song-volakas.mp3",
+   "listenFor": "Four women from Volakas sing a village song together. Listen for how one voice leads and the others join in.",
+   "credit": {
+    "by": "Music Library of Greece (Friends of Music Society)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Μίλα,_Χρυσάνθη-1530.wav"
+   },
+   "img": {
+    "src": "media/greece/tsabouna-gaida.webp",
+    "alt": "Greek bagpipes, the tsambouna and the gaida, in a museum display. The recording’s session is listed with gaida and frame drums; these are not the players’ instruments.",
+    "credit": {
+     "by": "Tilemahos Efthimiadis",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:TSABOUNA-GAIDA_(bagpipes).jpg"
+    },
+    "w": 1200,
+    "h": 1192
+   }
+  },
+  {
+   "title": "The Eight Peasants, a rehearsal in Kardamyli",
+   "performer": "Anna Siderus (voice), Elano Siderus (clarinet) and Petros Apostolidis (bouzouki)",
+   "instrument": "Voice, clarinet and bouzouki",
+   "src": "media/greece/eight-peasants.mp3",
+   "listenFor": "A singer, a clarinet and a bouzouki play a folk song together in a rehearsal room. You can hear how each instrument has its own job: voice and clarinet share the tune, and the bouzouki keeps the rhythm going.",
+   "credit": {
+    "by": "surrey_film",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/surrey_film/sounds/162236/"
+   },
+   "img": {
+    "src": "media/greece/bouzouki-street.webp",
+    "alt": "A man in a white shirt sits on a stone ledge among trees, smiling and playing a bouzouki. The Commons description says a bouzouki player in the street in Athens. He is not the player in the recording.",
+    "credit": {
+     "by": "Rakoon",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:DSC_3510_athens_Bouzouki_player_street_july_2018.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Music in a taverna in Athens",
+   "performer": "Two musicians in a traditional taverna, recorded by nickcase",
+   "instrument": "Voice and guitar",
+   "src": "media/greece/taverna-athens.mp3",
+   "listenFor": "This is what Greek folk music often sounds like in real life: two musicians playing songs while people talk and eat around them. Can you hear the voices in the background?",
+   "credit": {
+    "by": "nickcase",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/nickcase/sounds/553168/"
+   },
+   "img": {
+    "src": "media/greece/steki.webp",
+    "alt": "Music with dinner at To steki tou Artemi in Piraeus. A different place from the recording.",
+    "credit": {
+     "by": "Andrew Dalby",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Steki_1.jpg"
+    },
+    "w": 1200,
+    "h": 748
+   }
+  },
+  {
+   "title": "The Cretan lyra",
+   "performer": "An unnamed player, shared by a Cretan music workshop",
+   "instrument": "Cretan lyra",
+   "src": "media/greece/cretan-lyra.mp3",
+   "listenFor": "One bowed lyra plays a Cretan tune. The lyra has only three strings, so listen for the open strings humming underneath the melody.",
+   "credit": {
+    "by": "Aerakis Cretan Music Workshop - Seistron (unknown virtuoso)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cretan_Lyra_-_Sample.mp3"
+   },
+   "img": {
+    "src": "media/greece/cretan-lyra-player.webp",
+    "alt": "A man with long white hair sits in front of a microphone on a stage with a red curtain behind him, holding a pear-shaped lyra upright on his knee with a bow across it. The Commons description names him as Ross Daly, playing at a concert in Geneva. He is not the player in the recording.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra from Paris, France",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ross_Daly_aux_Nuits_du_Labyrinthe_(Gen%C3%A8ve,_Suisse)_(26721852309).jpg"
+    },
+    "w": 800,
+    "h": 1200
+   }
+  },
+  {
+   "title": "The kalamatianos rhythm on the darbuka",
+   "performer": "Stelios Togias, studio recording",
+   "instrument": "Darbuka (goblet drum)",
+   "src": "media/greece/kalamatianos-rhythm.mp3",
+   "listenFor": "Count seven beats: 1-2-3, 1-2, 1-2, and again. That is the rhythm under the kalamatianos, a circle dance. The drummer says this version is faster than the usual tempo.",
+   "credit": {
+    "by": "Stelios Togias",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/stetogias/sounds/156889/"
+   },
+   "img": {
+    "src": "media/greece/panepirotic.webp",
+    "alt": "A large crowd stands around a circle of dancers and musicians in a park under trees; a clarinet player is among them. The Commons description says a Greek folk festival in Athens. A different occasion from the recording.",
+    "credit": {
+     "by": "Pavlos1988",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:6th_Traditional_Festival_of_Panepirotic_Confederation_of_Greece_-_2026.jpg"
+    },
+    "w": 1200,
+    "h": 904
+   }
+  },
+  {
+   "title": "Epitaph of Seikilos, sung from the ancient notes",
+   "performer": "Marcus Harvey, singing alone",
+   "instrument": "Voice",
+   "src": "media/greece/seikilos-sung.mp3",
+   "listenFor": "The notes of this song are carved on a gravestone from about 2,000 years ago. A modern singer follows the score, so this is our best guess, not a recording of the past. Nobody knows exactly how it sounded.",
+   "credit": {
+    "by": "Marcus Harvey (User:Byz)",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ο_Επιτάφιος_του_Σεῖκιλου_-_Epitaph_of_Seikilos.ogg"
+   },
+   "img": {
+    "src": "media/greece/kithara-palermo.webp",
+    "alt": "A painting on an ancient Greek clay vase, about 450 BCE: a woman in a long robe holds a kithara, a large lyre, on her left arm and a pick (plektron) in her right hand. The vase is in a museum in Palermo, Sicily. It is not the Seikilos stone, and the modern singer in the recording sings without an instrument.",
+    "credit": {
+     "by": "Marie-Lan Nguyen (Jastrow)",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kithara_player_MAR_Palermo_NI38666.jpg"
+    },
+    "w": 1200,
+    "h": 2000
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Learn the kalamatianos steps",
+   "src": "media/greece/kalamatianos-dance.mp4",
+   "poster": "media/greece/kalamatianos-dance.poster.webp",
+   "watchFor": "This clip shows only the dancer’s feet and shadow. Follow the step pattern, which repeats. The dancer makes the rhythm with his voice, so no real drum is heard. The kalamatianos is a circle dance in seven beats.",
+   "credit": {
+    "by": "MythsOfAesop",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Καλαματιανός_χορός_Kalamatianos_dance.webm"
+   }
+  },
+  {
+   "title": "A Pontic dance, the “etere” (steps only)",
+   "src": "media/greece/pontic-etere.mp4",
+   "poster": "media/greece/pontic-etere.poster.webp",
+   "watchFor": "The Pontic Greeks come from the Black Sea coast. This old, small clip shows only the steps of the legs. The arms are just relaxed here, so remember that in the real dance the arms move too.",
+   "credit": {
+    "by": "Logictheo",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Greek_pontic_folk_dance_called_etere_v.0.1.ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Bouzouki",
+   "local": "(say \"boo-ZOO-kee\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/greece/bouzouki.webp",
+    "alt": "An eight-string bouzouki.",
+    "credit": {
+     "by": "John Manolo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Μπουζούκι_οκτάχορδο.jpg"
+    },
+    "w": 1200,
+    "h": 1604
+   },
+   "text": "A long-necked lute played with a plectrum. The classic bouzouki has three pairs of strings, and a later version has four pairs. It came to Greece in the early 1900s with refugees from Anatolia and became the voice of rebetiko."
+  },
+  {
+   "name": "Baglamas",
+   "local": "(say \"bah-glah-MAS\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/greece/baglamas.webp",
+    "alt": "Three baglamas of different sizes.",
+    "credit": {
+     "by": "Wisi eu",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:3_baglamas.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A small, portable cousin of the bouzouki. It is easy to carry, and it was a core instrument of rebetiko along with the bouzouki and the guitar."
+  },
+  {
+   "name": "Laouto",
+   "local": "(say \"lah-OO-toh\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/greece/laouto.webp",
+    "alt": "Several laouto in a museum, the first built in the 19th century.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Laghouto.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A larger lute with a long neck. In the photo at the top of this page, a laouto plays in a Cretan band together with a lyra and a mandolin."
+  },
+  {
+   "name": "Cretan lyra",
+   "local": "(say \"LEE-rah\")",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/greece/cretan-lyra.webp",
+    "alt": "A Cretan lyra with a pear-shaped body.",
+    "caption": "A lyra made by Nikolaos Nodarakis of Viannos, Crete.",
+    "credit": {
+     "by": "Lemur12",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cretan_lyra.jpg"
+    },
+    "w": 960,
+    "h": 1280
+   },
+   "text": "A pear-shaped instrument with three strings. The player holds it upright on the lap, not under the chin like a violin, and presses the strings with the fingernails of the left hand. It leads the dancing in Crete."
+  },
+  {
+   "name": "Tsambouna",
+   "local": "(say \"tsam-BOO-nah\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/greece/tsambouna.webp",
+    "alt": "Different types and pipes of tsambouna in a museum in Athens.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tsambouna.jpg"
+    },
+    "w": 1200,
+    "h": 1798
+   },
+   "text": "The bagpipe of the Greek islands. It has two melody pipes and no drone pipe. On Crete a similar bagpipe is called the askomandoura."
+  },
+  {
+   "name": "Gaida",
+   "local": "(say \"GAY-dah\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/greece/gaida.webp",
+    "alt": "Different types of Greek mainland bagpipes (gaida) in a museum in Athens.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Greek_bagpipes.jpg"
+    },
+    "w": 1200,
+    "h": 1798
+   },
+   "text": "The bagpipe of northern Greece and the Balkans. In Drama, in the north, it is often played with the ntaharés, a frame drum with jingles that is hit with the hands."
+  },
+  {
+   "name": "Zurna and daouli",
+   "local": "(say \"zoor-NAH\" and \"dah-OO-lee\")",
+   "family": "Wind and percussion",
+   "img": {
+    "src": "media/greece/zurna.webp",
+    "alt": "Different types of zurna from Greece in a museum in Athens.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zourna.jpg"
+    },
+    "w": 1200,
+    "h": 1798
+   },
+   "text": "The zurna is a very loud reed pipe and the daouli is a big drum. Together they play outdoors for weddings, festivals and dances. Listen to them in the tsifteteli and the syrtos above."
+  },
+  {
+   "name": "Pontic kemenche",
+   "local": "(say \"keh-men-CHEH\")",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/greece/kemenche.webp",
+    "alt": "A Pontic kemenche, a bottle-shaped bowed instrument made in 1900, in a museum in Athens.",
+    "caption": "A kemenche made by Ioannis Lypenidis in 1900.",
+    "credit": {
+     "by": "Catlemur",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lypenidis_Kemenche.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A bottle-shaped bowed instrument of the Pontic Greeks, who come from the Black Sea coast. Many Pontic Greek families moved to Greece in the 1900s, and they keep their music and dances alive."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Rebetiko",
+   "img": {
+    "src": "media/greece/quartet.webp",
+    "alt": "The Famous Quartet of Piraeus, four rebetiko musicians, about 1933.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Famous_Quartet_of_Pireaus_about_1934.jpg"
+    },
+    "w": 1200,
+    "h": 836
+   },
+   "text": "Rebetiko is the music of Greek port cities such as Piraeus. UNESCO added it to the list of living heritage in 2017. The photo shows the Famous Quartet of Piraeus: Stratos Pagioumtzis, Markos Vamvakaris, Yiorgos Batis and Anestis Delias, about 1933."
+  },
+  {
+   "name": "Circle dances",
+   "img": {
+    "src": "media/greece/folk-dance.webp",
+    "alt": "Men in white pleated kilts, black headscarves and dark vests dance on a stage floor, one kneeling and beating a large frame drum, with more dancers in red and white costumes behind. The Commons description says a Greek folk dance festival in summer.",
+    "credit": {
+     "by": "Kwstas pastras",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Greek_folk_dance.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "The kalamatianos is in seven beats, counted 3-2-2. The syrtos glides, the hasapiko is in four beats and the zeibekiko has nine. Many dances are done in a line or circle, where the leader decides what steps come next."
+  },
+  {
+   "name": "Cretan costume and dance",
+   "img": {
+    "src": "media/greece/cretan-dance.webp",
+    "alt": "Dancers in traditional Cretan costumes at the Gavoustima folk festival in 2022.",
+    "credit": {
+     "by": "Pavlos1988",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:IMG_Cretan_tradional_dance_in_Gavoustima.jpg"
+    },
+    "w": 1200,
+    "h": 904
+   },
+   "text": "Crete has its own costumes, dances and music. These dancers took part in the Gavoustima folk festival in 2022 in the village of Farangiana."
+  },
+  {
+   "name": "Village festivals",
+   "img": {
+    "src": "media/greece/ikaria.webp",
+    "alt": "People gathered at a summer festival on the island of Ikaria.",
+    "credit": {
+     "by": "Chrysadthi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ikaria's_Summer_Revelry.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "Many Greek islands and villages hold summer festivals, often linked to religious celebrations. Villagers and visitors share food, music and dancing together."
+  },
+  {
+   "name": "Byzantine chant",
+   "img": {
+    "src": "media/greece/kukuzelis.webp",
+    "alt": "A group photo of about thirty men in black robes standing in rows with an archbishop in the middle. The Commons description says the Byzantine choir “St. John Kukuzelis” with Archbishop Anastasios of Albania.",
+    "credit": {
+     "by": "ByzArtAlb",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Byzantine_choir_of_chanters_\"St._John_Kukuzelis\"_with_Archbishop_Anastasios.jpg"
+    },
+    "w": 1080,
+    "h": 622
+   },
+   "text": "Byzantine chant is the sacred singing of the Orthodox Church. It is a single melody line, sorted into eight modes. It is part of worship, so this page shows a choir photo but no recording. The choir in the photo, from Albania, is named after the chanter John Kukuzelis."
+  },
+  {
+   "name": "The Seikilos epitaph",
+   "img": {
+    "src": "media/greece/seikilos-stone.webp",
+    "alt": "The Seikilos epitaph, a gravestone with a song carved on it, in Copenhagen.",
+    "credit": {
+     "by": "Artem.G",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Seikilos_epitaph_01.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "This gravestone was found in 1883 near Aydin, in today’s Turkey, in what was once an ancient Greek town. It carries a short song with its notes, the oldest complete song we have. It is probably from the 1st or 2nd century CE and is kept in the National Museum of Denmark."
+  },
+  {
+   "name": "An ancient lyre player",
+   "img": {
+    "src": "media/greece/lyre-bronze-met.webp",
+    "alt": "A small bronze figure of a standing person in a long robe holding a lyre against the chest. The Commons title describes a Greek bronze statue of a man playing a lyre.",
+    "caption": "A Greek bronze lyre player from the 500s BCE, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_a_harp_(lyre)_player,_male_MET_DP21022.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1204
+   },
+   "text": "In ancient Greece the lyre was a plucked instrument with a body made from a tortoise shell. The kithara was a bigger, professional version, and the aulos was a pair of reed pipes. We cannot know how they sounded, but statues and vase paintings show how they were held."
+  },
+  {
+   "name": "A harp player from the Cyclades",
+   "img": {
+    "src": "media/greece/cycladic-harp-met.webp",
+    "alt": "A marble statue of a seated person playing a harp, from the Cyclades.",
+    "caption": "A marble harp player from the Cyclades, about 4,800 years old, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Marble_seated_harp_player_MET_DP256380.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1584
+   },
+   "text": "This marble figure from the Cycladic islands is dated 2800 to 2700 BCE. It shows that people on the Greek islands played string instruments almost 5,000 years ago."
+  }
+ ],
+ "people": [
+  {
+   "name": "Markos Vamvakaris",
+   "role": "Bouzouki player and songwriter",
+   "years": "1905–1972",
+   "text": "Born on the island of Syros, he moved to Piraeus as a teenager and became a bouzouki virtuoso. Other rebetes called him the “patriarch of the rebetiko”. He began recording in 1932.",
+   "img": {
+    "src": "media/greece/p-vamvakaris.webp",
+    "alt": "Markos Vamvakaris, photographed about 1933.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Markos_Vamvakaris_rebetiko_musician_as_a_young_man.jpg"
+    },
+    "w": 467,
+    "h": 600
+   }
+  },
+  {
+   "name": "Marika Ninou",
+   "role": "Rebetiko singer",
+   "years": "1922–1957",
+   "text": "She was born on a ship sailing from Smyrna to Piraeus. She sang in Athens clubs, worked with Vassilis Tsitsanis and Manolis Chiotis, and recorded 174 songs before she died at 35. A film, Rembetiko, is based on her life."
+  },
+  {
+   "name": "Domna Samiou",
+   "role": "Folk singer and collector",
+   "years": "1928–2012",
+   "text": "Born in Kaisariani, Athens. For more than fifty years she collected, recorded and sang traditional Greek songs, in Greece and abroad. The association she founded keeps about 800 hours of recordings.",
+   "img": {
+    "src": "media/greece/p-samiou.webp",
+    "alt": "Domna Samiou in 1991.",
+    "credit": {
+     "by": "Koula Giazitzoglou",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Δόμνα_Σαμίου.jpg"
+    },
+    "w": 900,
+    "h": 646
+   }
+  },
+  {
+   "name": "Mikis Theodorakis",
+   "role": "Composer",
+   "years": "1925–2021",
+   "text": "Born on the island of Chios, he wrote more than 1,000 works, including the music for the film Zorba the Greek and the song cycle Epitaphios. His songs were banned while Greece was under a military government from 1967 to 1974.",
+   "img": {
+    "src": "media/greece/p-theodorakis.webp",
+    "alt": "Mikis Theodorakis in Hamburg in 1971.",
+    "credit": {
+     "by": "Heinrich Klaffs",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mikis_Theodorakis_Fabrik_070004.jpg"
+    },
+    "w": 900,
+    "h": 1280
+   }
+  },
+  {
+   "name": "Manos Hatzidakis",
+   "role": "Composer and pianist",
+   "years": "1925–1994",
+   "text": "Born in Xanthi. In 1949 he gave a famous talk praising rebetiko as honest music worth taking seriously. His song “Never on Sunday” won the 1960 Academy Award for Best Original Song.",
+   "img": {
+    "src": "media/greece/p-hatzidakis.webp",
+    "alt": "Manos Hatzidakis playing the piano at the ancient odeum of Nicopolis in 1987.",
+    "credit": {
+     "by": "Nikos D. Karabelas",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hatzidakis_Nicopolis_1987.jpg"
+    },
+    "w": 900,
+    "h": 616
+   }
+  },
+  {
+   "name": "Maria Callas",
+   "role": "Opera singer (soprano)",
+   "years": "1923–1977",
+   "text": "Born in New York to Greek parents, she studied in Athens as a teenager and built her career in Italy. People called her “La Divina”, the divine one. She was famous for roles like Norma and Tosca.",
+   "img": {
+    "src": "media/greece/p-callas.webp",
+    "alt": "Maria Callas in 1958, in a still from a television talk show.",
+    "credit": {
+     "by": "CBS Television",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1958_(higher_resolution_cropped).jpg"
+    },
+    "w": 900,
+    "h": 1280
+   }
+  },
+  {
+   "name": "Psarantonis (Antonis Xylouris)",
+   "role": "Cretan lyra player and singer",
+   "years": "",
+   "text": "A Cretan musician who plays the lyra. Wikipedia lists him among the best-known Cretan lyra players.",
+   "img": {
+    "src": "media/greece/p-psarantonis.webp",
+    "alt": "Antonis Xylouris, known as Psarantonis, in 2006.",
+    "credit": {
+     "by": "Nomo (Michael Hoefner)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Psarantonis_in_2006_8254325.jpg"
+    },
+    "w": 550,
+    "h": 734
+   }
+  }
+ ],
+ "facts": [
+  "Rebetiko, the urban folk music of Greek port cities such as Piraeus, was added to UNESCO’s list of living heritage in 2017.",
+  "The bouzouki is a long-necked lute. The classic version has three pairs of strings (tuned D-A-D) and a later version has four pairs. It came to Greece in the early 1900s with refugees from Anatolia.",
+  "The kalamatianos is a circle dance in 7/8 time, counted 3+2+2. It is named after the town of Kalamata and is danced at weddings, at Easter and at other celebrations.",
+  "The Cretan lyra is a pear-shaped bowed instrument with three strings. The player holds it upright on the lap and presses the strings with fingernails.",
+  "The tsambouna is a bagpipe with two melody pipes and no drone, played mostly on the Greek islands. The gaida is a bagpipe of northern Greece and the Balkans.",
+  "The ntaharés is a big frame drum with jingles, played with the hands. In Drama, in northern Greece, it often goes with the lyra or the gaida.",
+  "The Seikilos epitaph, found in 1883, is called the oldest surviving complete musical composition. Its notes are carved on the stone.",
+  "The hasapiko is usually in 4/4 time, and the zeibekiko is in 9/4 or 9/8."
+ ],
+ "sources": [
+  {
+   "label": "Rebetiko (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/rebetiko-01291"
+  },
+  {
+   "label": "Rebetiko (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rebetiko"
+  },
+  {
+   "label": "Bouzouki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bouzouki"
+  },
+  {
+   "label": "Kalamatianos (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalamatianos"
+  },
+  {
+   "label": "Cretan lyra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cretan_lyra"
+  },
+  {
+   "label": "Greek bagpipes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Greek_bagpipes"
+  },
+  {
+   "label": "Νταχαρές (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9D%CF%84%CE%B1%CF%87%CE%B1%CF%81%CE%AD%CF%82"
+  },
+  {
+   "label": "Seikilos epitaph (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
+  },
+  {
+   "label": "Music of ancient Greece (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_ancient_Greece"
+  },
+  {
+   "label": "Byzantine music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Byzantine_music"
+  },
+  {
+   "label": "Markos Vamvakaris (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Markos_Vamvakaris"
+  },
+  {
+   "label": "Marika Ninou (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marika_Ninou"
+  },
+  {
+   "label": "Domna Samiou (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Domna_Samiou"
+  },
+  {
+   "label": "Mikis Theodorakis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  },
+  {
+   "label": "Manos Hatzidakis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  },
+  {
+   "label": "Maria Callas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maria_Callas"
+  }
+ ]
+}

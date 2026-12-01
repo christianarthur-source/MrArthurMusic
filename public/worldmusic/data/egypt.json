@@ -1,0 +1,547 @@
+{
+ "id": "egypt",
+ "name": "Egypt",
+ "tagline": "Oud, darbuka, maqam and the dance of the spinning skirt",
+ "region": "North Africa · Arab world",
+ "where": "Egypt, in the north-east corner of Africa. Cairo has long been a hub of Arab music, and this page also shows instruments shared across the Arab world",
+ "intro": "Egyptian and Arab music is built on maqam, a family of melodic modes that includes notes between the notes of a piano, quarter tones, so singers and players can slide and bend. A traditional band, called a takht, usually has an oud, a qanun, a nay and a violin, with a darbuka drum keeping the rhythm. The best musicians aim for tarab: a feeling of enchantment that passes between the music makers and the listeners.",
+ "hello": "Say hello in Arabic: \"As-salamu alaykum\" (ahs-sah-LAH-moo ah-LAY-koom), which means \"Peace be upon you\". To welcome someone, say \"Ahlan!\" (AH-lahn).",
+ "hero": {
+  "src": "media/egypt/hero-tanoura.webp",
+  "alt": "Tanoura dancers spin in wide, colourful skirts on a stage in Cairo.",
+  "credit": {
+   "by": "Violinistman",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves_of_dancers_Tanoura_show_in_Cairo_2021.jpg"
+  },
+  "w": 1600,
+  "h": 1280
+ },
+ "listen": [
+  {
+   "title": "Mizmar in a Cairo square",
+   "performer": "A street mizmar player (name not given), Attaba Square, Cairo, 2023",
+   "instrument": "Mizmar",
+   "src": "media/egypt/mizmar-cairo.mp3",
+   "listenFor": "A loud, buzzing, nasal sound, like an extra-strong oboe. You can also hear voices and cars, because this was recorded in the street.",
+   "credit": {
+    "by": "AhmadAiuby",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/AhmadAiuby/sounds/683129/"
+   },
+   "img": {
+    "src": "media/egypt/hassaballah-street.webp",
+    "alt": "A man in a white jacket and cap plays large brass cymbals in a street band show in Cairo, with an old building behind him (Commons: a folk band show in a Cairo street). Street bands like this also play the mizmar; this photo shows the cymbals, not the mizmar or the player in the recording.",
+    "credit": {
+     "by": "Tarekwajeh",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B1%D8%B6_%D9%84%D9%81%D8%B1%D9%82%D8%A9_%D8%AD%D8%B3%D8%A8_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D8%AD%D8%AF_%D8%B4%D9%88%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_(1).jpg"
+    },
+    "w": 1200,
+    "h": 1804
+   }
+  },
+  {
+   "title": "Violin, oud and darbuka",
+   "performer": "An Arab music group (names not given), Abu Dhabi, 2013",
+   "instrument": "Oud, violin, darbuka",
+   "src": "media/egypt/arab-trio.mp3",
+   "listenFor": "These three are the core of an Arab band. The oud plucks the tune, the violin slides between notes, and the darbuka keeps the beat. This group played in the United Arab Emirates, not Egypt.",
+   "credit": {
+    "by": "Xavier Serra (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/186703/"
+   },
+   "img": {
+    "src": "media/egypt/embassy-display.webp",
+    "alt": "An oud, a goblet-shaped darbuka drum, a frame drum and a tambourine laid out together on a display at the Egyptian Embassy in Washington. The oud and darbuka are two of the three instruments in the recording; there is no violin and no player in the photo.",
+    "credit": {
+     "by": "Djembayz",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Egyptian_embassy_display_oud_drums_doumbek.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "The oud on its own",
+   "performer": "Hamza Zeytinoglu (oud), Istanbul, 2011",
+   "instrument": "Oud",
+   "src": "media/egypt/oud-solo.mp3",
+   "listenFor": "A round, warm plucked sound. The oud has no frets, so the player can slide and bend notes. This player is from Turkey; the oud is loved across the Arab world and Turkey.",
+   "credit": {
+    "by": "Xavier Serra (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/115399/"
+   },
+   "img": {
+    "src": "media/egypt/oud-students.webp",
+    "alt": "Young players sit together with their ouds in a courtyard at the Beit el-Oud music school in Old Cairo. Not the player in the recording.",
+    "credit": {
+     "by": "Enas El Masry",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oud_students_practice_at_the_Beit_el-Oud_music_school_in_Old_Cairo.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The qanun",
+   "performer": "Ruhi Ayangil (qanun), Istanbul, 2011",
+   "instrument": "Qanun",
+   "src": "media/egypt/qanun.mp3",
+   "listenFor": "Bright, shimmering notes, like a harp lying flat on the player’s knees. Listen for fast runs and trills. This is a Turkish qanun player; the qanun is also a main instrument in Egypt.",
+   "credit": {
+    "by": "Xavier Serra (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/115223/"
+   },
+   "img": {
+    "src": "media/egypt/qanun-zaarur.webp",
+    "alt": "A musician with grey hair stands behind his qanun, a flat zither with many strings and decorated wood, which fills the right side of the picture. He is not the player in the recording, and the Commons file does not say the qanun is Egyptian.",
+    "credit": {
+     "by": "David regev zaarur",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%95%D7%93_%D7%A8%D7%92%D7%91_%D7%96%D7%A2%D7%A8%D7%95%D7%A8_%D7%95%D7%94%D7%A7%D7%90%D7%A0%D7%95%D7%9F.jpg"
+    },
+    "w": 1066,
+    "h": 1600
+   }
+  },
+  {
+   "title": "A riq rhythm",
+   "performer": "A riq player (name and place not given), 2017",
+   "instrument": "Riq",
+   "src": "media/egypt/riq.mp3",
+   "listenFor": "Low thumps in the middle of the drum, sharp taps near the edge, and the shimmer of the little metal jingles.",
+   "credit": {
+    "by": "musicbrain",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/musicbrain/sounds/394882/"
+   },
+   "img": {
+    "src": "media/egypt/tambourine-cairo.webp",
+    "alt": "Close view of Middle Eastern tambourines with metal jingles and mother-of-pearl inlay, stacked on display in Cairo. The riq is of this family; these are on display, not being played.",
+    "credit": {
+     "by": "Enas El Masry",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Middle_Eastern_version_of_tambourine_on_display_in_Cairo,_Egypt.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "A darbuka that speeds up",
+   "performer": "A darbuka player (name and place not given), 2017",
+   "instrument": "Darbuka",
+   "src": "media/egypt/darbuka.mp3",
+   "listenFor": "Deep “dum” hits and sharp “tek” hits from one goblet-shaped drum, getting faster and faster.",
+   "credit": {
+    "by": "musicbrain",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/musicbrain/sounds/394883/"
+   },
+   "img": {
+    "src": "media/egypt/darbuka-cairo.webp",
+    "alt": "A darbuka, a goblet-shaped drum with a mosaic of mother-of-pearl, bone and wood in red, blue and black patterns, standing on a wooden table (Commons: an Egyptian derbak). It is the instrument, not the player of the recording.",
+    "credit": {
+     "by": "Siffert80",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Darbuka_do_Cairo.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Tanoura: the spinning dance",
+   "src": "media/egypt/tanoura.mp4",
+   "poster": "media/egypt/tanoura.poster.webp",
+   "watchFor": "The dancer spins round and round without stopping while the heavy skirt lifts and opens like a disc. This show was filmed at a hotel in Sharm El Sheikh.",
+   "credit": {
+    "by": "Kora27",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanoura.Traditioneller_%C3%A4gyptischer_Volkstanz_2H1A0277.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Oud",
+   "local": "عود",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/egypt/oud-class.webp",
+    "alt": "Students holding ouds in a class at Beit el-Oud, the House of Oud, in Cairo.",
+    "caption": "An oud class at Beit el-Oud (House of Oud), Cairo.",
+    "credit": {
+     "by": "Enas El Masry",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oud_class_at_Cairo's_Beit_el-Oud_(House_of_Oud).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The oud is a pear-shaped lute with no frets and usually 11 strings. It is played with a pick. The word “lute” comes from al-ʿūd, and European lutes grew from the oud."
+  },
+  {
+   "name": "Qanun",
+   "local": "قانون",
+   "family": "String · zither",
+   "img": {
+    "src": "media/egypt/qanun.webp",
+    "alt": "A qanun, a flat, wide, wooden zither with many strings.",
+    "caption": "A qanun made in Cairo in the 1990s, in a museum in Osaka.",
+    "credit": {
+     "by": "Yanajin33",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Ethnology,_Osaka_-_Qanun_-_Cairo_in_Egypt_-_Made_in_the_1990s.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A flat box with many strings, played on the lap with two picks. Small levers under each set of strings let the player change the pitch a little, which helps with quarter tones."
+  },
+  {
+   "name": "Nay",
+   "local": "ناي",
+   "family": "Wind · reed flute",
+   "img": {
+    "src": "media/egypt/nay.webp",
+    "alt": "Six nays, end-blown reed flutes of different lengths, laid side by side.",
+    "caption": "A nay made in Cairo in 2000, in a museum in Osaka.",
+    "credit": {
+     "by": "Yanajin33",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Ethnology,_Osaka_-_Nay_-_Cairo_in_Egypt_-_Made_in_2000.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "An open reed pipe held at an angle and blown across the end. The nay has been played for over 4,500 years, going back to ancient Egypt. Its breathy sound is a favourite for slow, sad melodies."
+  },
+  {
+   "name": "Riq",
+   "local": "رق",
+   "family": "Percussion · tambourine",
+   "img": {
+    "src": "media/egypt/riq-met.webp",
+    "alt": "An old, round riq (a small tambourine) seen from the side.",
+    "caption": "A riq (tambourine), Egypt, late 1800s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500950"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 674
+   },
+   "text": "The riq is a small tambourine with pairs of metal jingles in its frame. The player holds it in one hand and hits the skin with the other, playing quick, shimmering patterns."
+  },
+  {
+   "name": "Darbuka (tabla)",
+   "local": "دربكة",
+   "family": "Percussion · goblet drum",
+   "img": {
+    "src": "media/egypt/darbuka-shop.webp",
+    "alt": "Darbuka drums laid out in the window of a music shop on Mohamed Ali Street in Cairo.",
+    "caption": "Darbuka drums in a music shop window, Cairo.",
+    "credit": {
+     "by": "Enas El Masry",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tabla_(darbuka)_laid_out_at_a_music_shop_window_display_on_Mohamed_Ali_Street_in_Cairo,_Egypt.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A drum shaped like a goblet. “Dum” is the deep sound from the middle of the skin. “Tek” is the sharp sound from the edge. In Egypt it is also called the tabla. The name darbuka comes from darb, “to strike”.",
+   "play": "darbuka"
+  },
+  {
+   "name": "Mizmar",
+   "local": "مزمار",
+   "family": "Wind · double reed",
+   "img": {
+    "src": "media/egypt/mizmar-wedding.webp",
+    "alt": "A mizmar player at a wedding celebration in Upper Egypt.",
+    "caption": "A mizmar player at a wedding in Upper Egypt.",
+    "credit": {
+     "by": "Mohammed khaleefa",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B8%D8%A7%D9%87%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84_%D8%A8%D8%A7%D9%84%D8%B2%D9%81%D8%A7%D9%81_%D9%81%D9%8A_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%88%D8%A7%D9%84%D9%85%D8%B2%D9%85%D8%A7%D8%B1.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "A loud folk oboe with a double reed. It is played at weddings and celebrations, often with a big bass drum called a tabl. It is made to be heard outdoors over crowds."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Tanoura",
+   "img": {
+    "src": "media/egypt/tanoura-drums.webp",
+    "alt": "A tanoura dancer spins in a wide, glowing skirt against a dark background.",
+    "credit": {
+     "by": "Dalia farid",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tanoura_dancer_with_drums.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A dance of spinning in a wide, heavy skirt, the tanoura. It grew out of Sufi whirling, a spiritual practice. Today people also perform it as a folk dance on stage, in Cairo and at shows. The colours of the skirt each stand for a Sufi order."
+  },
+  {
+   "name": "Tahtib",
+   "img": {
+    "src": "media/egypt/tahtib.webp",
+    "alt": "Men in robes with long sticks at a festival in Luxor.",
+    "credit": {
+     "by": "ولاء",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tahtib,_Mawlid_Al-Ashi,_Luxor_01.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Tahtib started as a stick-fighting art in Upper Egypt and became a folk dance with a long wooden stick. It is played to the sound of the mizmar and the tabl drum, and you can see it at festivals like this one in Luxor."
+  },
+  {
+   "name": "Nubian music",
+   "img": {
+    "src": "media/egypt/nubian-band.webp",
+    "alt": "A Nubian music band.",
+    "credit": {
+     "by": "Yasser Elrasoul",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nubian_music_band.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Nubia is a region of southern Egypt (and Sudan) with its own languages, songs and frame drums. When the Aswan High Dam was built in the 1960s, many Nubian villages were flooded and the people were moved. Songs became a way to remember home."
+  },
+  {
+   "name": "The mulid",
+   "img": {
+    "src": "media/egypt/mulid.webp",
+    "alt": "A crowd at the mulid of Abu el-Haggag in Luxor.",
+    "credit": {
+     "by": "Mr. Theklan",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maulid_Abu_el_Haggag_I_in_Luxor,_Egypt.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "A mulid is a street festival for the birthday of a local holy person (a Sufi saint). About 3,000 are held each year in Egypt, with processions and feasts. These are public festivals where families, food and music come together."
+  }
+ ],
+ "people": [
+  {
+   "name": "Umm Kulthum",
+   "role": "Singer",
+   "years": "1904–1975",
+   "text": "One of the best-known singers in Egypt’s history. For about forty years she gave a monthly radio concert on the first Thursday of the month. Her concerts could last up to five hours with only about three songs. About 4 million people were reported at her funeral. Her recordings are protected by copyright, so you will not hear them on this site.",
+   "img": {
+    "src": "media/egypt/p-umm-kulthum.webp",
+    "alt": "A memorial statue of Umm Kulthum on Roda island in Cairo.",
+    "credit": {
+     "by": "Roland Unger",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:CairoRodaUmmKulthumMonument.jpg"
+    },
+    "w": 530,
+    "h": 800
+   }
+  },
+  {
+   "name": "Mohamed Abdel Wahab",
+   "role": "Singer, composer and actor",
+   "years": "1902–1991",
+   "text": "Born in Cairo. He composed more than 1,820 songs, including ten for Umm Kulthum, and starred in the film The White Rose in 1933. His recordings are protected by copyright.",
+   "img": {
+    "src": "media/egypt/p-abdel-wahab.webp",
+    "alt": "Mohamed Abdel Wahab receiving the Order of the Republic from President Nasser in 1965.",
+    "credit": {
+     "by": "Not applicable",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nasser-Mohamed_Abdel_Wahab.jpg"
+    },
+    "w": 900,
+    "h": 620
+   }
+  },
+  {
+   "name": "Sayed Darwish",
+   "role": "Composer and singer",
+   "years": "1892–1923",
+   "text": "Born in Alexandria and called the father of Egyptian popular music. He wrote the song that became Egypt’s national anthem, “Bilady, Bilady, Bilady”. He died at 31.",
+   "img": {
+    "src": "media/egypt/p-darwish.webp",
+    "alt": "A portrait of Sayed Darwish.",
+    "credit": {
+     "by": "Unknown",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sayed_Darwish_El_Bahr.jpg"
+    },
+    "w": 900,
+    "h": 1190
+   }
+  },
+  {
+   "name": "Asmahan",
+   "role": "Singer and actress",
+   "years": "1912–1944",
+   "text": "Born to a Syrian family that moved to Egypt. She played the oud, sang at the Cairo Opera House and starred in films. She died at 31, and her recordings are still loved across the Arab world.",
+   "img": {
+    "src": "media/egypt/p-asmahan.webp",
+    "alt": "A photo of Asmahan.",
+    "credit": {
+     "by": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Asmahan_photo.jpg"
+    },
+    "w": 720,
+    "h": 894
+   }
+  },
+  {
+   "name": "Hamza El Din",
+   "role": "Nubian composer, oud and tar player",
+   "years": "1929–2006",
+   "text": "Born in a Nubian village in southern Egypt that was later flooded by the Aswan High Dam. He played the oud and the tar (a frame drum), and he recorded with the Kronos Quartet and played with the Grateful Dead."
+  },
+  {
+   "name": "Amr Diab",
+   "role": "Pop singer",
+   "years": "born 1961",
+   "text": "Born in Port Said. He is known as the father of Mediterranean music and has won the World Music Award seven times, more than any other Middle Eastern artist.",
+   "img": {
+    "src": "media/egypt/p-diab.webp",
+    "alt": "Amr Diab during the filming of a music video in 2009.",
+    "credit": {
+     "by": "Kareem Nour",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Amr_Abdul_Baset_Diab.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  }
+ ],
+ "facts": [
+  "A maqam is a melodic mode and a way of improvising. The word means “place”. Half-flat notes, about a quarter tone, are common, especially on E and B.",
+  "Tarab means “enchantment”. It is the shared, ecstatic feeling that music creates between musicians and listeners.",
+  "A traditional Egyptian ensemble, a takht, usually has oud, qanun, ney and violin, with darbuka drums for rhythm.",
+  "The oud is fretless and usually has 11 strings in six courses. European lutes developed from the medieval oud.",
+  "The ney, an end-blown reed flute, has been played for over 4,500 years, going back to ancient Egypt.",
+  "Shaabi means “of the people”. It is popular working-class music from Cairo, with roots in Sayed Darwish’s work in the 1920s to 1940s."
+ ],
+ "sources": [
+  {
+   "label": "Music of Egypt (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Egypt"
+  },
+  {
+   "label": "Arabic maqam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arabic_maqam"
+  },
+  {
+   "label": "Tarab (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tarab"
+  },
+  {
+   "label": "Oud (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oud"
+  },
+  {
+   "label": "Qanun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Qanun_(instrument)"
+  },
+  {
+   "label": "Ney (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ney"
+  },
+  {
+   "label": "Darbuka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Darbuka"
+  },
+  {
+   "label": "Tahtib (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tahtib"
+  },
+  {
+   "label": "Sufi whirling (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sufi_whirling"
+  },
+  {
+   "label": "Moulid (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Moulid"
+  },
+  {
+   "label": "Shaabi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shaabi"
+  },
+  {
+   "label": "Umm Kulthum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+  },
+  {
+   "label": "Mohammed Abdel Wahab (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohammed_Abdel_Wahab"
+  },
+  {
+   "label": "Sayed Darwish (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sayed_Darwish"
+  },
+  {
+   "label": "Asmahan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Asmahan"
+  },
+  {
+   "label": "Hamza El Din (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hamza_El_Din"
+  },
+  {
+   "label": "Amr Diab (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Amr_Diab"
+  }
+ ]
+}

@@ -1,0 +1,714 @@
+{
+ "id": "vietnam",
+ "name": "Vietnam",
+ "tagline": "The one-string dan bau, the 16-string dan tranh, ca tru, quan ho, court music and the gongs of the Central Highlands",
+ "region": "Asia",
+ "where": "Vietnam in Southeast Asia: Hanoi and the Red River Delta in the north, Hue in the centre, the Central Highlands, and the Mekong Delta in the south",
+ "intro": "Vietnam is a long country with many kinds of music. In the north, people sing quan ho, a song game where women and men answer each other in turns. Ca trù is a style where a woman singer beats a small wooden clapper and a lute player joins her. The old emperors of Hue had their own court music, called nhã nhạc. In the south, friends play đờn ca tài tử in small groups. And in the Central Highlands, peoples such as the Ede, Jarai and Bahnar play gongs and bamboo xylophones. One of the best-known sounds is the đàn bầu, an instrument with only one string.",
+ "hello": "Say hello in Vietnamese: \"Xin chào\" (sin CHOW)",
+ "hero": {
+  "src": "media/vietnam/hero.webp",
+  "wide": true,
+  "alt": "Four women in matching pink ao dai play together on a stage: a zither, a set of red drums, a bamboo flute and a long-necked lute. (Commons title: Traditional Vietnamese Music, 2009.)",
+  "credit": {
+   "by": "Eustaquio Santimano",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Traditional_Vietnamese_Music.jpg"
+  },
+  "w": 1600,
+  "h": 600
+ },
+ "listen": [
+  {
+   "title": "Plucked strings in Hanoi",
+   "performer": "Musicians in Hanoi, not named; recorded by kevp888 in October 2008 with a small recorder",
+   "instrument": "Plucked strings (zithers and lutes)",
+   "src": "media/vietnam/hanoi-strings.mp3",
+   "listenFor": "Several plucked string instruments playing together. Listen for bright, ringing notes that bend and slide up to the pitch. The recordist does not name the instruments.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440632/"
+   },
+   "img": {
+    "src": "media/vietnam/dan-nguyet-player.webp",
+    "alt": "A musician plays a dan nguyet, a long-necked moon lute with a round body, on a stage at a festival in Australia (Commons description). A plucked string instrument of Vietnam, but a different player and place from the recording.",
+    "credit": {
+     "by": "Michael Coghlan",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan_Nguyet_(Vietnamese_moon_lute).jpg"
+    },
+    "w": 1067,
+    "h": 1124
+   }
+  },
+  {
+   "title": "A woman singing with plucked strings",
+   "performer": "A woman singer with plucked-string players in Hanoi, not named; recorded by kevp888 in October 2008",
+   "instrument": "Voice with plucked strings",
+   "src": "media/vietnam/hanoi-singer.mp3",
+   "listenFor": "The singer and the strings shape the tune together. Listen to how her voice bends, swoops and ends each phrase.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440630/"
+   },
+   "img": {
+    "src": "media/vietnam/huong-thanh-dantranh.webp",
+    "alt": "A woman in a long white ao dai sings into a microphone on a dark stage while a man in traditional dress sits behind a 16-string dan tranh zither (the Huong Thanh Trio at the Musee Guimet in Paris, from the Commons description). A different singer and place from the recording.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra from Paris, France",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_dalbera_-_Huong_Thanh_Trio,_(mus%C3%A9e_Guimet,_Paris)_(6).jpg"
+    },
+    "w": 768,
+    "h": 1024
+   }
+  },
+  {
+   "title": "Plucked strings and bamboo drums",
+   "performer": "Musicians in Hanoi, not named; recorded by kevp888 in October 2008",
+   "instrument": "Plucked strings with bamboo drums",
+   "src": "media/vietnam/hanoi-bamboo-drums.mp3",
+   "listenFor": "The recordist hears bamboo drums under the strings. Listen for a hollow, woody beat and ask: is the beat steady, or does it change?",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440631/"
+   },
+   "img": {
+    "src": "media/vietnam/metropole-band.webp",
+    "alt": "Street musicians in Hanoi: a man plays a bamboo xylophone on a stand and a woman in a red ao dai plays a hammered zither, with a flute player beside them (a traditional music band in front of the Sofitel Legend Metropole Hanoi, Commons description). A different group from the recording.",
+    "credit": {
+     "by": "Vuong Tri Binh",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Vietnamese_music_band_at_the_Sofitel_Legend_Metropole_Hanoi.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "A traditional theatre show near Hoan Kiem Lake",
+   "performer": "Theatre musicians near Hoan Kiem Lake in Hanoi, not named; recorded by kevp888 in October 2008",
+   "instrument": "Music for traditional theatre (voices, strings, percussion)",
+   "src": "media/vietnam/hanoi-theatre.mp3",
+   "listenFor": "Music made to go with a stage show. Ask: what mood does it set? Is it happy, sad or funny?",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440650/"
+   },
+   "img": {
+    "src": "media/vietnam/thang-long-theatre.webp",
+    "alt": "The Thang Long Water Puppet Theatre building on a busy street in Hanoi, near Hoan Kiem Lake. The theatre itself, not the performers; the recording does not say which show it was.",
+    "credit": {
+     "by": "CEphoto, Uwe Aranas",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A dan bau, the one-string zither",
+   "performer": "An unnamed player; recorded by molinsky",
+   "instrument": "Dan bau",
+   "src": "media/vietnam/dan-bau-solo.mp3",
+   "listenFor": "Just one string, but many notes. The player bends the pitch with a flexible rod, so the tune sways like a voice.",
+   "credit": {
+    "by": "molinsky",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/molinsky/sounds/497060/"
+   },
+   "img": {
+    "src": "media/vietnam/dan-bau-player.webp",
+    "alt": "A musician in a gold-patterned jacket shows a visitor how to play a dan bau, the one-string zither, after a performance in Hanoi in 2013 (Commons description). A different player from the recording.",
+    "credit": {
+     "by": "U.S. Department of State from United States",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Receives_Instruction_on_Playing_a_Vietnamese_Monochord_(11403204466).jpg"
+    },
+    "w": 1200,
+    "h": 796
+   }
+  },
+  {
+   "title": "A bamboo flute in the night",
+   "performer": "A neighbour playing flute in a village, heard from a stilt house; recorded by kevp888",
+   "instrument": "Bamboo flute",
+   "src": "media/vietnam/flute-night.mp3",
+   "listenFor": "A flute with crickets and night sounds around it. This is how many people hear music at home: from the next house.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/578505/"
+   },
+   "img": {
+    "src": "media/vietnam/flute-six-hole.webp",
+    "alt": "A six-hole bamboo flute of Vietnam with a tassel, lying on a table (Commons: a six hole traditional Vietnamese flute). The instrument only, no player.",
+    "credit": {
+     "by": "Violetbonmua",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_flute.JPG"
+    },
+    "w": 1167,
+    "h": 772
+   }
+  },
+  {
+   "title": "Traditional music at a temple in Hanoi",
+   "performer": "Musicians at a temple in Hanoi, not named; recorded on a phone by lmartins",
+   "instrument": "Traditional Vietnamese instruments",
+   "src": "media/vietnam/hanoi-temple.mp3",
+   "listenFor": "A recording made by a visitor. Listen for who leads the tune, and for a steady drum beat.",
+   "credit": {
+    "by": "lmartins",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/lmartins/sounds/544003/"
+   },
+   "img": {
+    "src": "media/vietnam/nhi-ken-trong.webp",
+    "alt": "Musicians playing a dan nhi fiddle, a ken oboe and a drum (Commons description). A different group, not the recording.",
+    "credit": {
+     "by": "Lưu Ly",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan_nhi-_ken-_trong.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "Village songs and music from northern Vietnam",
+   "performer": "Villagers in northern Vietnam, a group that is not named; recorded by kevp888 in September 2008",
+   "instrument": "Songs and instruments of northern ethnic communities",
+   "src": "media/vietnam/village-north.mp3",
+   "listenFor": "Music from a village, not a stage. Which sounds are voices and which are instruments? The source does not say which community it is.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440569/"
+   },
+   "img": {
+    "src": "media/vietnam/lim-festival-singing.webp",
+    "alt": "Singers in traditional dress perform on an outdoor stage in front of a crowd at the Lim Festival in Bac Ninh province (Commons: quan ho singing). A village festival in the north, shown only as the kind of occasion; the recording does not say which village or people.",
+    "credit": {
+     "by": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quan_h%E1%BB%8D_giao_duy%C3%AAn_-_h%E1%BB%99i_Lim,_B%E1%BA%AFc_Ninh.JPG"
+    },
+    "w": 1024,
+    "h": 768
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Ca trù at a club in Hanoi",
+   "src": "media/vietnam/ca-tru-club.mp4",
+   "poster": "media/vietnam/ca-tru-club.poster.webp",
+   "watchFor": "A ca trù song: the woman singer in the middle keeps the beat on a clapper, a man plays the đàn đáy lute (right), and a listener beats a small drum (left) to praise the song. Watch how he joins in.",
+   "credit": {
+    "by": "Sound Futures",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ca_Tru_Club_performance.ogv"
+   }
+  },
+  {
+   "title": "Ca trù: singer and lute player",
+   "src": "media/vietnam/ca-tru-thang-long.mp4",
+   "poster": "media/vietnam/ca-tru-thang-long.poster.webp",
+   "watchFor": "Singer Nguyễn Thị Chúc and lute player Phạm Thị Huệ of the Thăng Long ca trù club in Hanoi. Watch how the two answer each other.",
+   "credit": {
+    "by": "Sound Futures",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_Futures_Ca_Tru_Music_Case_Study_-_Ca_tru_Thang_Long.ogv"
+   }
+  },
+  {
+   "title": "Traditional music in an old house in Vĩnh Long",
+   "src": "media/vietnam/vinh-long-music.mp4",
+   "poster": "media/vietnam/vinh-long-music.poster.webp",
+   "watchFor": "A short clip from a 200-year-old house in southern Vietnam. The film-maker points out a one-string fiddle, a lute and a pair of wooden clappers. This may be a show for visitors.",
+   "credit": {
+    "by": "Fuc Cao Vinh",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Vinh_Long_music-Vinh_Long-Vietnam-110927-13-45-20.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Đàn bầu",
+   "local": "(say \"dan BOW\")",
+   "family": "String · one-string zither",
+   "img": {
+    "src": "media/vietnam/dan-bau.webp",
+    "alt": "A dan bau, a one-string zither, shown as an exhibit in the Vietnam Museum of Ethnology in Hanoi.",
+    "credit": {
+     "by": "Daderot",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan_bau_(monochord)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02538.JPG"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "It has one string. The player touches the string lightly and bends a flexible rod, so one string can make a whole tune with swoops in it. Records of it go back to 1770, and many players were blind musicians. Today it also plays in bands and pop songs."
+  },
+  {
+   "name": "Đàn tranh",
+   "local": "(say \"dan CHAN\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/vietnam/dan-tranh.webp",
+    "alt": "A woman in traditional dress plays a 16-string dan tranh on a stage, according to the Commons description.",
+    "credit": {
+     "by": "Eustaquio Santimano",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ðàn_Tranh.jpg"
+    },
+    "w": 1200,
+    "h": 630
+   },
+   "text": "A long zither with a curved top and movable bridges. The standard one has 16 steel strings. It came from the Chinese guzheng, and it is a cousin of the Japanese koto and the Korean gayageum. It can play alone, with a band, or behind a singer."
+  },
+  {
+   "name": "Đàn nguyệt",
+   "local": "(say \"dan NGWEHT\", \"moon lute\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/vietnam/dan-nguyet.webp",
+    "alt": "A dan nguyet, a round-bodied two-string lute, shown in the Vietnam Museum of Ethnology in Hanoi.",
+    "caption": "A dan nguyet in a museum.",
+    "credit": {
+     "by": "Daderot",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan_nguyet_(two-stringed_lute)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02533.JPG"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "Its round body looks like the full moon, and it has a long neck and two strings. It is used in court music and in southern chamber music."
+  },
+  {
+   "name": "Đàn nhị",
+   "local": "(say \"dan NYEE\")",
+   "family": "String · two-string fiddle",
+   "img": {
+    "src": "media/vietnam/dan-nhi.webp",
+    "alt": "A dan nhi, a two-string fiddle with a long neck.",
+    "caption": "A dan nhi.",
+    "credit": {
+     "by": "Eustaquio Santimano",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Two-String_Fiddle_-_Ðàn_Nhi.jpg"
+    },
+    "w": 900,
+    "h": 1170
+   },
+   "text": "A bowed fiddle with two silk strings, a long neck and a small round body covered with snakeskin. In the south it is called đàn cò. Street singers of xẩm often play it."
+  },
+  {
+   "name": "Sáo trúc",
+   "local": "(say \"sow CHOOK\")",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/vietnam/sao-truc.webp",
+    "alt": "A player of the sao truc, a Vietnamese bamboo flute, according to the Commons description.",
+    "caption": "A sao truc player.",
+    "credit": {
+     "by": "Khyem",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Thổi_sáo.jpg"
+    },
+    "w": 408,
+    "h": 546
+   },
+   "text": "A bamboo flute played sideways. It is easy to make, and it is one of the oldest and most loved instruments in Vietnam. It plays tunes from folk songs."
+  },
+  {
+   "name": "Kèn bầu",
+   "local": "(say \"ken BOW\")",
+   "family": "Wind · double-reed oboe",
+   "img": {
+    "src": "media/vietnam/ken-bau.webp",
+    "alt": "A wind instrument with a round gourd body, a bamboo pipe with finger holes and two decorated side pipes, lying on a red carpet. It is filed on Commons as kèn bầu, but it has no flared bell, so it looks different from the court horn described in the text.",
+    "caption": "A ken bau.",
+    "credit": {
+     "by": "Hoangkid",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kèn_bầu.jpg"
+    },
+    "w": 900,
+    "h": 1780
+   },
+   "text": "A loud double-reed horn with a flared bell, a little like an oboe. It is one of the instruments of the old court music of Hue, nhã nhạc."
+  },
+  {
+   "name": "Đàn đáy",
+   "local": "(say \"dan DIE\")",
+   "family": "String · long-necked lute",
+   "img": {
+    "src": "media/vietnam/dan-day.webp",
+    "alt": "An older man in traditional dress plays a dan day, a long-necked lute.",
+    "caption": "A dan day player.",
+    "credit": {
+     "by": "spotter_nl",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan_day_player.jpg"
+    },
+    "w": 600,
+    "h": 896
+   },
+   "text": "A long-necked lute with three strings and a box-shaped body. It is the instrument that goes with the singer in ca trù."
+  },
+  {
+   "name": "T’rưng",
+   "local": "(say \"chung\")",
+   "family": "Percussion · bamboo xylophone",
+   "img": {
+    "src": "media/vietnam/trung.webp",
+    "alt": "A woman plays a large t’rung, a bamboo xylophone with tubes of different lengths, in a performance in Da Nang.",
+    "caption": "A t’rưng in Đà Nẵng.",
+    "credit": {
+     "by": "Daderot",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:T'rung_performance_-_Da_Nang,_Vietnam_-_DSC02193.JPG"
+    },
+    "w": 900,
+    "h": 1202
+   },
+   "text": "A bamboo xylophone from the Jarai and Bahnar peoples of the Central Highlands. The player hits tubes of different lengths. The big stage version is now used in Vietnamese ensembles to show the music of the highland peoples."
+  },
+  {
+   "name": "Cồng chiêng (gongs)",
+   "local": "(say \"kong chee-ENG\")",
+   "family": "Percussion · gongs",
+   "img": {
+    "src": "media/vietnam/cong-chieng.webp",
+    "alt": "One large and two small bronze gongs, photographed together (Commons: \"Chiêng lớn và hai chiêng nhỏ\").",
+    "caption": "One big and two small gongs.",
+    "credit": {
+     "by": "Trúc Đồng",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cồng_chiêng.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Gongs are at the heart of the music of the Central Highlands. In their own villages, peoples such as the Ede, Jarai and Bahnar link gongs to festivals and ceremonies, so on this page we show only public stage performances. In 2005 UNESCO named this gong culture a Masterpiece of Intangible Heritage. Try four real Vietnamese gong strokes in Play it! (the source does not say which people played them).",
+   "play": "vietnam-gong"
+  },
+  {
+   "name": "Khèn",
+   "local": "(say \"ken\")",
+   "family": "Wind · mouth organ",
+   "img": {
+    "src": "media/vietnam/khen-hmong.webp",
+    "alt": "A khen, a mouth organ made of pipes in a wooden wind chest, shown in the Vietnam Museum of Ethnology. The label says Hmong.",
+    "caption": "A Hmong khen in a museum.",
+    "credit": {
+     "by": "Daderot",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Khen_(mouth_organ),_Hmong_(Hmong_Trang)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC03058.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A mouth organ made of bamboo pipes joined to a small wooden chamber. Several peoples of northern Vietnam play versions of it, including the Hmong. This museum label calls it a Hmong khèn."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Ca trù",
+   "img": {
+    "src": "media/vietnam/ca-tru.webp",
+    "alt": "Three performers in traditional dress sit on a low platform among bronze lotus ornaments in front of a dragon backdrop; the man on the right plays a long-necked dan day. The Commons description for this Hanoi ca tru performance (2015) says the left person plays the drum and the centre singer keeps the beat on a clapper; neither is easy to see.",
+    "credit": {
+     "by": "Michael Coghlan",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ca_trù_performance.jpg"
+    },
+    "w": 1200,
+    "h": 882
+   },
+   "text": "In ca trù, a woman singer beats a bamboo clapper called the phách, a man plays the đàn đáy, and a listener beats a small drum to praise the best lines. Long ago it was music for the royal court and for scholars. UNESCO listed it in 2009 as heritage that needs urgent care."
+  },
+  {
+   "name": "Quan họ",
+   "img": {
+    "src": "media/vietnam/quan-ho.webp",
+    "alt": "A quan ho ensemble at the Den Do temple in Bac Ninh province, photographed in 2004 (Commons description).",
+    "credit": {
+     "by": "Chrisvomberg",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quan_Ho-Ensemble.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Quan họ is a song game from Bắc Ninh province. Two women sing a line, and two men must answer with the same tune. Then they swap roles. It is sung at spring festivals after Tết, the New Year. UNESCO named it heritage in 2009."
+  },
+  {
+   "name": "Nhã nhạc, the court music of Huế",
+   "img": {
+    "src": "media/vietnam/nha-nhac.webp",
+    "alt": "Court musicians in red and gold costumes march in a procession at Festival Hue 2008 (Commons description).",
+    "credit": {
+     "by": "Lưu Ly",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nhã_nhạc_cung_đình_Huế.JPG"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Nhã nhạc means \"elegant music\". It was played at the emperor’s court at coronations, anniversaries and holy days, by highly trained musicians in grand costumes. Its instruments include the kèn bầu, the đàn nhị, drums and flutes. This picture is from a festival in Huế."
+  },
+  {
+   "name": "Xẩm, the street singers",
+   "img": {
+    "src": "media/vietnam/xam.webp",
+    "alt": "Two people sit on a mat: one plays a drum called the trong com, and one plays a dan bau (Commons title: Trống cơm và đàn bầu trong hát Xẩm, 2024).",
+    "credit": {
+     "by": "Vũ Tài",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Trống_cơm_và_đàn_bầu_trong_hát_Xẩm.jpg"
+    },
+    "w": 1200,
+    "h": 726
+   },
+   "text": "Xẩm is folk singing from the north. It was traditionally sung by blind artists who travelled from town to town, on market days and at temple fairs, playing the đàn bầu or the đàn nhị. Today it is an endangered tradition, and young people are learning it again."
+  },
+  {
+   "name": "Water puppet music",
+   "img": {
+    "src": "media/vietnam/water-puppet-musicians.webp",
+    "alt": "Musicians of the Hanoi water puppet show, photographed in 2010 (Commons description).",
+    "credit": {
+     "by": "Davidlohr Bueso",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musicians_from_Hanoi.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "In water puppetry, wooden puppets dance on a pool, and a small band sits beside the stage to play and sing the story. This photo shows musicians of a Hanoi show."
+  },
+  {
+   "name": "Gongs on stage in Đà Lạt",
+   "img": {
+    "src": "media/vietnam/gong-dalat.webp",
+    "alt": "A stage show in Da Lat in 2024 for a gong event: dancers in dark patterned clothes on a lit floor, an audience in front, and a banner about gong exchange.",
+    "credit": {
+     "by": "Chuhai07",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cồng_Chiêng_Đà_Lạt_-_NTMKVT_(5)_(2024).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "This is a public stage show for a gong event in Đà Lạt, in 2024. It is not a village ceremony. The Highland peoples’ gong music in its own setting belongs to them, so here we only show a show made to be shared with visitors."
+  }
+ ],
+ "people": [
+  {
+   "name": "Trần Văn Khê",
+   "role": "Musicologist and teacher",
+   "years": "1921–2015",
+   "text": "He taught at the Sorbonne in Paris and wrote a book on traditional Vietnamese music that was a standard text for many years. He was also a performer of traditional music."
+  },
+  {
+   "name": "Thái Thanh",
+   "role": "Singer",
+   "years": "1934–2020",
+   "text": "Born in Hanoi to an artistic family, she started singing at 14 with no formal lessons. She learned from northern folk songs and French music books, and became one of the most loved voices in Vietnamese popular song."
+  },
+  {
+   "name": "Hương Thanh",
+   "role": "Singer of traditional and fusion music",
+   "years": "born in Saigon",
+   "text": "She grew up in a family of southern musicians. Her father, Hữu Phước, was a master of cải lương singing. In 2007 France Musique gave her its Musique du monde award.",
+   "img": {
+    "src": "media/vietnam/huong-thanh-trio.webp",
+    "alt": "Four performers in colourful Vietnamese dress standing in a row on a stage after a concert (the Commons title says the Huong Thanh Trio and a guest at the Musee Guimet in Paris, 2007). The trio is led by singer Huong Thanh; we do not say which person she is.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_dalbera_-_Huong_Thanh_Trio_avec_Mieko_Miyazaki_(musée_Guimet,_Paris).jpg"
+    },
+    "caption": "The Huong Thanh Trio in Paris, 2007.",
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Hồng Nhung",
+   "role": "Pop singer",
+   "years": "born 1970",
+   "text": "A leading pop singer since the 1990s. She is best known for songs by Trịnh Công Sơn and is called one of the \"four divas of Vietnam\".",
+   "img": {
+    "src": "media/vietnam/p-hong-nhung.webp",
+    "alt": "Hong Nhung singing at a concert in 2012.",
+    "credit": {
+     "by": "Quạ Con",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hồng_Nhung_at_concert_26-10-2012.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Đặng Thái Sơn",
+   "role": "Classical pianist",
+   "years": "born 1958",
+   "text": "He started piano with his mother in Hanoi. In 1980 he won the International Chopin Piano Competition in Warsaw, the first Asian to do so.",
+   "img": {
+    "src": "media/vietnam/p-dang-thai-son.webp",
+    "alt": "Đặng Thái Sơn speaking into a microphone at an event in Hà Nội in October 2021.",
+    "credit": {
+     "by": "DangTungDuong",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%B7ng_Th%C3%A1i_S%C6%A1n_H%C3%A0_N%E1%BB%99i_2021.jpg"
+    },
+    "w": 900,
+    "h": 900
+   }
+  },
+  {
+   "name": "Văn Cao",
+   "role": "Composer and poet",
+   "years": "1923–1995",
+   "text": "He wrote Tiến Quân Ca, which became the national anthem. With Phạm Duy and Trịnh Công Sơn, he is one of the three big names in 20th-century Vietnamese popular song.",
+   "img": {
+    "src": "media/vietnam/p-van-cao.webp",
+    "alt": "A young Văn Cao in a black-and-white photo taken around 1946 to 1947, according to the Commons description, when he was working in the Việt Bắc region.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musician_V%C4%83n_Cao.jpg"
+    },
+    "w": 900,
+    "h": 872
+   }
+  }
+ ],
+ "facts": [
+  "The đàn bầu has only one string. The earliest written records of it are from 1770, and blind musicians have often played it.",
+  "The standard đàn tranh has had 16 strings since the 19th century. It is related to the Chinese guzheng, the Japanese koto and the Korean gayageum.",
+  "Quan họ is call-and-answer singing from Bắc Ninh province. Pairs of women sing a challenge and pairs of men answer it. UNESCO named it heritage in 2009.",
+  "Ca trù is musical storytelling led by a woman singer. UNESCO listed it in 2009 as heritage in need of urgent safeguarding.",
+  "Nhã nhạc, \"elegant music\", is the court music that was played from the 13th century Trần dynasty to the Nguyễn dynasty.",
+  "UNESCO named the gong culture of the Central Highlands a Masterpiece of the Intangible Heritage of Humanity on 25 November 2005. It belongs to peoples such as the Rade, Jarai, Bahnar, Mạ and Koho.",
+  "The t’rưng is a bamboo xylophone of the Jarai and Bahnar peoples.",
+  "Đờn ca tài tử, the chamber music of the south, often uses five instruments called the \"Five Treasures\": đàn tranh, đàn tỳ bà, đàn kìm, đàn cò and đàn tam."
+ ],
+ "sources": [
+  {
+   "label": "Music of Vietnam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Vietnam"
+  },
+  {
+   "label": "Đàn bầu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_b%E1%BA%A7u"
+  },
+  {
+   "label": "Đàn tranh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_tranh"
+  },
+  {
+   "label": "Ca trù (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ca_tr%C3%B9"
+  },
+  {
+   "label": "Quan họ (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Quan_h%E1%BB%8D"
+  },
+  {
+   "label": "Nhã nhạc (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nh%C3%A3_nh%E1%BA%A1c"
+  },
+  {
+   "label": "Space of gong culture of the Central Highlands (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Space_of_gong_culture_of_Central_Highlands"
+  },
+  {
+   "label": "T’rưng (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/T%27r%C6%B0ng"
+  },
+  {
+   "label": "Xẩm (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/X%E1%BA%A9m"
+  },
+  {
+   "label": "Đờn ca tài tử (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BB%9Dn_ca_t%C3%A0i_t%E1%BB%AD"
+  },
+  {
+   "label": "Trần Văn Khê (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_Kh%C3%AA"
+  },
+  {
+   "label": "Thái Thanh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Th%C3%A1i_Thanh"
+  },
+  {
+   "label": "Hương Thanh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/H%C6%B0%C6%A1ng_Thanh"
+  },
+  {
+   "label": "Hồng Nhung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/H%E1%BB%93ng_Nhung"
+  },
+  {
+   "label": "Đặng Thái Sơn (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Th%C3%A1i_S%C6%A1n"
+  },
+  {
+   "label": "Văn Cao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/V%C4%83n_Cao"
+  }
+ ]
+}

@@ -1,0 +1,2401 @@
+{
+ "mapCredit": {
+  "by": "Natural Earth (1:50m countries and Natural Earth I shaded relief)",
+  "licence": "Public domain",
+  "licenceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "source": "https://www.naturalearthdata.com/"
+ },
+ "mapCredits": [
+  {
+   "what": "World map outlines and the soft relief shading in Colours by continent",
+   "by": "Natural Earth (1:50m countries and Natural Earth I shaded relief)",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "source": "https://www.naturalearthdata.com/"
+  },
+  {
+   "what": "Terrain view: Blue Marble Next Generation with topography and bathymetry",
+   "by": "Reto Stöckli, NASA Earth Observatory",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Next_Generation_%2B_topography_%2B_bathymetry.jpg"
+  },
+  {
+   "what": "Terrain detail when zoomed in: Blue Marble Shaded Relief and Bathymetry (NASA GIBS)",
+   "by": "NASA Earth Observatory / NASA GIBS (Blue Marble Next Generation by Reto Stöckli)",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "source": "https://earthdata.nasa.gov/gibs"
+  },
+  {
+   "what": "Night detail when zoomed in: Earth at night 2012 (NASA GIBS)",
+   "by": "NASA Earth Observatory / NOAA NGDC (Suomi NPP satellite), via NASA GIBS",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "source": "https://earthdata.nasa.gov/gibs"
+  },
+  {
+   "what": "Night view: Earth at night (city lights seen from space, 2012)",
+   "by": "NASA Earth Observatory / NOAA NGDC (Suomi NPP satellite)",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Composite_map_of_the_world_2012.jpg"
+  }
+ ],
+ "places": [
+  {
+   "id": "westafrica",
+   "name": "West Africa",
+   "group": "Africa",
+   "label": "top",
+   "tagline": "Griots, kora, balafon and djembe",
+   "thumb": "media/westafrica/thumb.webp",
+   "x": 948.6,
+   "y": 390.1
+  },
+  {
+   "id": "ghana",
+   "name": "Ghana",
+   "group": "Africa",
+   "label": "bottom",
+   "tagline": "Drums that talk, bells that lead and highlife guitars",
+   "thumb": "media/ghana/thumb.webp",
+   "x": 994.5,
+   "y": 435.5
+  },
+  {
+   "id": "zimbabwe",
+   "name": "Zimbabwe",
+   "group": "Africa",
+   "label": "right",
+   "tagline": "Mbira, hosho and the sound of Shona music",
+   "thumb": "media/zimbabwe/thumb.webp",
+   "x": 1159,
+   "y": 628.9
+  },
+  {
+   "id": "southafrica",
+   "name": "South Africa",
+   "group": "Africa",
+   "label": "bottom",
+   "tagline": "Choirs, gumboots and township sounds",
+   "thumb": "media/southafrica/thumb.webp",
+   "x": 1125.6,
+   "y": 706
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "group": "Middle East",
+   "label": "top",
+   "tagline": "Oud, darbuka, maqam and the dance of the spinning skirt",
+   "thumb": "media/egypt/thumb.webp",
+   "x": 1155.7,
+   "y": 294.6
+  },
+  {
+   "id": "india",
+   "name": "India",
+   "group": "Asia",
+   "label": "bottom",
+   "tagline": "Sitar, tabla, raga and dance",
+   "thumb": "media/india/thumb.webp",
+   "x": 1416.5,
+   "y": 326.2
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "group": "Asia",
+   "label": "top",
+   "tagline": "Erhu, guzheng, Peking opera and the lion dance",
+   "thumb": "media/china/thumb.webp",
+   "x": 1519.9,
+   "y": 240.3
+  },
+  {
+   "id": "korea",
+   "name": "Korea",
+   "group": "Asia",
+   "label": "left",
+   "tagline": "Farmers’ drums, pansori and the gayageum",
+   "thumb": "media/korea/thumb.webp",
+   "x": 1634.4,
+   "y": 231.7
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "group": "Asia",
+   "label": "right",
+   "tagline": "Koto, taiko, shakuhachi and festival music",
+   "thumb": "media/japan/thumb.webp",
+   "x": 1682.3,
+   "y": 227.1
+  },
+  {
+   "id": "indonesia",
+   "name": "Indonesia",
+   "group": "Asia",
+   "label": "bottom",
+   "tagline": "Gamelan, angklung, kecak and shadow puppets",
+   "thumb": "media/indonesia/thumb.webp",
+   "x": 1611.1,
+   "y": 545.3
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "group": "Europe",
+   "label": "left",
+   "tagline": "Jigs, reels, pipes and step dance",
+   "thumb": "media/ireland/thumb.webp",
+   "x": 962.5,
+   "y": 131.1
+  },
+  {
+   "id": "scotland",
+   "name": "Scotland",
+   "group": "Europe",
+   "label": "top",
+   "tagline": "Pipes, fiddles, Gaelic song and Highland dance",
+   "thumb": "media/scotland/thumb.webp",
+   "x": 982.2,
+   "y": 108.6
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "group": "Europe",
+   "label": "bottom",
+   "tagline": "Flamenco, guitar, bagpipes and human towers",
+   "thumb": "media/spain/thumb.webp",
+   "x": 982.1,
+   "y": 206.5
+  },
+  {
+   "id": "usa",
+   "name": "United States",
+   "group": "Americas",
+   "label": "top",
+   "tagline": "Blues, jazz, bluegrass, gospel and Native nations’ music",
+   "thumb": "media/usa/thumb.webp",
+   "x": 521.2,
+   "y": 214.2
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "group": "Americas",
+   "label": "bottom",
+   "tagline": "Mariachi, son jarocho, marimba and ancient drums",
+   "thumb": "media/mexico/thumb.webp",
+   "x": 467.8,
+   "y": 322.6
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "group": "Americas",
+   "label": "top",
+   "tagline": "Son, clave, rumba and Cuban percussion",
+   "thumb": "media/cuba/thumb.webp",
+   "x": 582,
+   "y": 331.1
+  },
+  {
+   "id": "trinidad",
+   "name": "Trinidad & Tobago",
+   "group": "Americas",
+   "label": "right",
+   "tagline": "Steelpan, calypso, soca and Carnival",
+   "thumb": "media/trinidad/thumb.webp",
+   "x": 667.4,
+   "y": 412.7
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "group": "Americas",
+   "label": "left",
+   "tagline": "Panpipes, charango, cajón and marinera",
+   "thumb": "media/peru/thumb.webp",
+   "x": 597.5,
+   "y": 563.6
+  },
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "group": "Americas",
+   "label": "right",
+   "tagline": "Samba, capoeira, forró and Carnival",
+   "thumb": "media/brazil/thumb.webp",
+   "x": 740.8,
+   "y": 592.8
+  },
+  {
+   "id": "hawaii",
+   "name": "Hawaiʻi",
+   "group": "Oceania",
+   "label": "bottom",
+   "tagline": "ʻUkulele, slack key and hula",
+   "thumb": "media/hawaii/thumb.webp",
+   "x": 166,
+   "y": 340.4
+  },
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "group": "Americas",
+   "label": "bottom",
+   "tagline": "Mento, ska, reggae, dancehall and the sound system",
+   "thumb": "media/jamaica/thumb.webp",
+   "x": 586.5,
+   "y": 357.6
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "group": "Europe",
+   "label": "left",
+   "tagline": "Tarantella, bagpipes, Sardinian voices and the birthplace of the piano",
+   "thumb": "media/italy/thumb.webp",
+   "x": 1059.7,
+   "y": 191.4
+  },
+  {
+   "id": "pakistan",
+   "name": "Pakistan",
+   "group": "Asia",
+   "label": "top",
+   "tagline": "Qawwali, Sufi poetry, dhol and dance",
+   "thumb": "media/pakistan/thumb.webp",
+   "x": 1355.1,
+   "y": 274
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "group": "Oceania",
+   "label": "bottom",
+   "tagline": "The world’s oldest living music, and a country of many songs",
+   "thumb": "media/australia/thumb.webp",
+   "x": 1699.8,
+   "y": 674.9
+  },
+  {
+   "id": "mongolia",
+   "name": "Mongolia",
+   "group": "Asia",
+   "label": "top",
+   "tagline": "Horse-head fiddles, long songs and throat singing",
+   "thumb": "media/mongolia/thumb.webp",
+   "x": 1480.6,
+   "y": 165.1
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "group": "Middle East",
+   "label": "top",
+   "tagline": "Saz and bards, ney and whirling, zurna and davul, and the first military band",
+   "thumb": "media/turkey/thumb.webp",
+   "x": 1171,
+   "y": 214.2
+  },
+  {
+   "id": "ethiopia",
+   "name": "Ethiopia",
+   "group": "Africa",
+   "label": "right",
+   "tagline": "Azmari singers, lyres and one-string fiddles, qenet scales, church chant and Ethio-jazz",
+   "thumb": "media/ethiopia/thumb.webp",
+   "x": 1215.2,
+   "y": 425.2
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "group": "Asia",
+   "label": "right",
+   "tagline": "Gongs of Mindanao, mountain dances, string bands and a bamboo organ",
+   "thumb": "media/philippines/thumb.webp",
+   "x": 1663.6,
+   "y": 398.1
+  },
+  {
+   "id": "colombia",
+   "name": "Colombia",
+   "group": "Americas",
+   "label": "left",
+   "tagline": "Gaitas and drums, vallenato accordions, marimba from the Pacific and harps of the plains",
+   "thumb": "media/colombia/thumb.webp",
+   "x": 597.8,
+   "y": 459
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "group": "Europe",
+   "label": "bottom",
+   "tagline": "Bouzouki and rebetiko, Cretan lyra, bagpipes, circle dances and the oldest song we can read",
+   "thumb": "media/greece/thumb.webp",
+   "x": 1108.8,
+   "y": 212.9
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "group": "Europe",
+   "label": "left",
+   "tagline": "Fado and the Portuguese guitar, the singing of the Alentejo, stick dances and student tunas",
+   "thumb": "media/portugal/thumb.webp",
+   "x": 961.1,
+   "y": 210.3
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "group": "Europe",
+   "label": "right",
+   "tagline": "Breton pipe bands and night dances, Paris accordions, gypsy jazz, Corsican voices and a festival that started here",
+   "thumb": "media/france/thumb.webp",
+   "x": 1011.6,
+   "y": 166.9
+  },
+  {
+   "id": "hungary",
+   "name": "Hungary",
+   "group": "Europe",
+   "label": "right",
+   "tagline": "Táncház dance houses, fiddles and cimbaloms, Roma bands, and Kodály’s singing classroom",
+   "thumb": "media/hungary/thumb.webp",
+   "x": 1089.7,
+   "y": 163.9
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "group": "Europe",
+   "label": "top",
+   "tagline": "Fiddle groups, the keyed nyckelharpa, herding calls and Midsummer dances",
+   "thumb": "media/sweden/thumb.webp",
+   "x": 1062.7,
+   "y": 83.9
+  },
+  {
+   "id": "bulgaria",
+   "name": "Bulgaria",
+   "group": "Europe",
+   "label": "bottom",
+   "tagline": "Bagpipes, shepherd flutes, women's choirs, masked dancers and rhythms in sevens, nines and elevens",
+   "thumb": "media/bulgaria/thumb.webp",
+   "x": 1120.2,
+   "y": 190.7
+  },
+  {
+   "id": "iran",
+   "name": "Iran",
+   "group": "Middle East",
+   "label": "right",
+   "tagline": "Radif and dastgah, tar, setar and santur, the zarb and daf, the zurkhaneh and Nowruz",
+   "thumb": "media/iran/thumb.webp",
+   "x": 1273.5,
+   "y": 257
+  },
+  {
+   "id": "lebanon",
+   "name": "Lebanon",
+   "group": "Middle East",
+   "label": "left",
+   "tagline": "Dabke, mijwiz and tablah, the oud and the buzuq, zajal poetry duels, and the voice of Fairuz",
+   "thumb": "media/lebanon/thumb.webp",
+   "x": 1180.5,
+   "y": 247.6
+  },
+  {
+   "id": "armenia",
+   "name": "Armenia",
+   "group": "Middle East",
+   "label": "top",
+   "tagline": "The apricot-wood duduk, dhol and zurna, the kanun, sharakan chant, Komitas, and the circle dance kochari",
+   "thumb": "media/armenia/thumb.webp",
+   "x": 1217.8,
+   "y": 206.5
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco",
+   "group": "Middle East",
+   "label": "left",
+   "tagline": "Gnawa guembri and iron castanets, Andalusi orchestras, Amazigh ahidous circles and the great square of Marrakesh",
+   "thumb": "media/morocco/thumb.webp",
+   "x": 967,
+   "y": 261.7
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigeria",
+   "group": "Africa",
+   "label": "right",
+   "tagline": "Talking drums, ogene bells, royal trumpets, highlife and Afrobeat from more than 250 peoples",
+   "thumb": "media/nigeria/thumb.webp",
+   "x": 1043.5,
+   "y": 420
+  },
+  {
+   "id": "argentina",
+   "name": "Argentina",
+   "group": "Americas",
+   "label": "bottom",
+   "tagline": "Tango and bandoneon, chamamé accordions, bombo drums, sikuri panpipes and the songs of the provinces",
+   "thumb": "media/argentina/thumb.webp",
+   "x": 679.2,
+   "y": 736.4
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "group": "Americas",
+   "label": "top",
+   "tagline": "Powwow drums and katajjaq throat singing, Métis fiddle, Cape Breton ceilidhs, ugly sticks and La Bolduc",
+   "thumb": "media/canada/thumb.webp",
+   "x": 575.1,
+   "y": 108.6
+  },
+  {
+   "id": "newzealand",
+   "name": "New Zealand (Aotearoa)",
+   "group": "Oceania",
+   "label": "bottom",
+   "tagline": "Kapa haka and haka, waiata and poi, taonga pūoro, Pasifika dance, brass bands and choirs",
+   "thumb": "media/newzealand/thumb.webp",
+   "x": 1825.6,
+   "y": 783.6
+  },
+  {
+   "id": "thailand",
+   "name": "Thailand",
+   "group": "Asia",
+   "label": "left",
+   "tagline": "Piphat bands with xylophones and gongs, masked dance, mor lam, luk thung and festival drums",
+   "thumb": "media/thailand/thumb.webp",
+   "x": 1543,
+   "y": 378.5
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "group": "Asia",
+   "label": "right",
+   "tagline": "The one-string dan bau, the 16-string dan tranh, ca tru, quan ho, court music and the gongs of the Central Highlands",
+   "thumb": "media/vietnam/thumb.webp",
+   "x": 1572,
+   "y": 369.1
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "group": "Europe",
+   "label": "top",
+   "tagline": "Chanted sagas, the one-string langspil, church choirs and a glass concert hall",
+   "thumb": "media/iceland/thumb.webp",
+   "x": 925.4,
+   "y": 70.7
+  },
+  {
+   "id": "capeverde",
+   "name": "Cabo Verde",
+   "group": "Africa",
+   "label": "left",
+   "tagline": "Morna, the soul of the islands, funaná with accordion and ferrinho, and the women’s drumming of batuque",
+   "thumb": "media/capeverde/thumb.webp",
+   "x": 872.8,
+   "y": 379.2
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "group": "Africa",
+   "label": "right",
+   "tagline": "The valiha bamboo zither, hira gasy theatre of song, sodina flutes, salegy and tsapiky dance music",
+   "thumb": "media/madagascar/thumb.webp",
+   "x": 1249.4,
+   "y": 632.5
+  },
+  {
+   "id": "puertorico",
+   "name": "Puerto Rico",
+   "group": "Americas",
+   "label": "top",
+   "tagline": "Bomba, plena, cuatro and the music of the island",
+   "thumb": "media/puertorico/thumb.webp",
+   "x": 644.4,
+   "y": 356.8
+  },
+  {
+   "id": "samoa",
+   "name": "Samoa",
+   "group": "Oceania",
+   "label": "bottom",
+   "tagline": "Siva, slit drums and song",
+   "thumb": "media/samoa/thumb.webp",
+   "x": 68.3,
+   "y": 590.6
+  }
+ ],
+ "instruments": {
+  "balafon": {
+   "name": "Balafon",
+   "layout": "bars",
+   "hint": "Hit the wooden bars! Each bar has a gourd under it that makes the buzz. These bars are tuned to seven almost-equal steps, the way many balafons in Mali and Guinea are tuned by ear, so it will not sound quite like a piano. Drag across the bars for a fast run.",
+   "credit": {
+    "by": "Versilian Studios - VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Balafon",
+    "note": "real balafon notes, retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/balafon-F3.mp3",
+     "rate": 1,
+     "midi": 53,
+     "label": "1"
+    },
+    {
+     "src": "media/play/balafon-F3.mp3",
+     "rate": 1.10409,
+     "midi": 54.714,
+     "label": "2"
+    },
+    {
+     "src": "media/play/balafon-F3.mp3",
+     "rate": 1.21901,
+     "midi": 56.429,
+     "label": "3"
+    },
+    {
+     "src": "media/play/balafon-C4.mp3",
+     "rate": 0.89828,
+     "midi": 58.143,
+     "label": "4"
+    },
+    {
+     "src": "media/play/balafon-C4.mp3",
+     "rate": 0.99178,
+     "midi": 59.857,
+     "label": "5"
+    },
+    {
+     "src": "media/play/balafon-C4.mp3",
+     "rate": 1.09502,
+     "midi": 61.571,
+     "label": "6"
+    },
+    {
+     "src": "media/play/balafon-F4.mp3",
+     "rate": 0.90572,
+     "midi": 63.286,
+     "label": "7"
+    },
+    {
+     "src": "media/play/balafon-F4.mp3",
+     "rate": 1,
+     "midi": 65,
+     "label": "1′"
+    },
+    {
+     "src": "media/play/balafon-F4.mp3",
+     "rate": 1.10409,
+     "midi": 66.714,
+     "label": "2′"
+    },
+    {
+     "src": "media/play/balafon-F4.mp3",
+     "rate": 1.21901,
+     "midi": 68.429,
+     "label": "3′"
+    },
+    {
+     "src": "media/play/balafon-C5.mp3",
+     "rate": 0.89828,
+     "midi": 70.143,
+     "label": "4′"
+    },
+    {
+     "src": "media/play/balafon-C5.mp3",
+     "rate": 0.99178,
+     "midi": 71.857,
+     "label": "5′"
+    },
+    {
+     "src": "media/play/balafon-C5.mp3",
+     "rate": 1.09502,
+     "midi": 73.571,
+     "label": "6′"
+    },
+    {
+     "src": "media/play/balafon-F5.mp3",
+     "rate": 0.90572,
+     "midi": 75.286,
+     "label": "7′"
+    },
+    {
+     "src": "media/play/balafon-F5.mp3",
+     "rate": 1,
+     "midi": 77,
+     "label": "1″"
+    }
+   ]
+  },
+  "djembe": {
+   "name": "Djembe",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "A djembe has three main sounds: BASS (hit the middle with a flat hand), TONE (fingers near the edge) and SLAP (fingertips snap at the edge). Try: bass, tone, tone, slap, slap.",
+   "credit": {
+    "by": "Michi Henning",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Djembe_bass,_tone,_tonpalo,_slap.ogg"
+   },
+   "notes": [
+    {
+     "src": "media/play/djembe-bass.mp3",
+     "midi": 36,
+     "label": "Bass"
+    },
+    {
+     "src": "media/play/djembe-tone.mp3",
+     "midi": 38,
+     "label": "Tone"
+    },
+    {
+     "src": "media/play/djembe-slap.mp3",
+     "midi": 40,
+     "label": "Slap"
+    }
+   ]
+  },
+  "ghana-bell": {
+   "name": "Ghanaian double bell",
+   "layout": "pads",
+   "hint": "A double bell has two iron bells joined by a handle: a lower bell and a higher bell. Hit one side, then the other, to make a pattern. In Ewe music a bell like the gankogui plays a repeating timeline that every other player listens to. Try low, high, high, low, high, high, high (or make your own). These are real bells from Ghana, each hit played with a wooden stick. We do not know which Ghanaian group made these bells, so we call them double bells, not gankogui.",
+   "credit": {
+    "by": "batchku",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/batchku/sounds/10448/",
+    "note": "real Ghanaian double bells, one hit per pad; three different bells"
+   },
+   "notes": [
+    {
+     "src": "media/play/ghana-bell-3-low.mp3",
+     "midi": 36,
+     "label": "Deep · low"
+    },
+    {
+     "src": "media/play/ghana-bell-3-high.mp3",
+     "midi": 37,
+     "label": "Deep · high"
+    },
+    {
+     "src": "media/play/ghana-bell-5-low.mp3",
+     "midi": 38,
+     "label": "Mid · low"
+    },
+    {
+     "src": "media/play/ghana-bell-5-high.mp3",
+     "midi": 39,
+     "label": "Mid · high"
+    },
+    {
+     "src": "media/play/ghana-bell-7-low.mp3",
+     "midi": 40,
+     "label": "Bright · low"
+    },
+    {
+     "src": "media/play/ghana-bell-7-high.mp3",
+     "midi": 41,
+     "label": "Bright · high"
+    }
+   ]
+  },
+  "ghana-drum": {
+   "name": "Ghanaian drum",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Seven real hits on one hand drum from Ghana. The recorder says it is like a djembe, but narrower and made from heavier wood. We do not know its name in a Ghanaian language, and we do not know which hand technique made each sound, so the pads are sorted by how low or high they sound. Try Low, High, High, Low, Mid.",
+   "credit": {
+    "by": "sandyrb",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/sandyrb/sounds/35641/",
+    "note": "real drum hits cut from one recording; sorted low to high by measurement"
+   },
+   "notes": [
+    {
+     "src": "media/play/ghana-drum-low.mp3",
+     "midi": 36,
+     "label": "Low"
+    },
+    {
+     "src": "media/play/ghana-drum-mid1.mp3",
+     "midi": 37,
+     "label": "Mid 1"
+    },
+    {
+     "src": "media/play/ghana-drum-mid2.mp3",
+     "midi": 38,
+     "label": "Mid 2"
+    },
+    {
+     "src": "media/play/ghana-drum-high1.mp3",
+     "midi": 39,
+     "label": "High 1"
+    },
+    {
+     "src": "media/play/ghana-drum-high2.mp3",
+     "midi": 40,
+     "label": "High 2"
+    },
+    {
+     "src": "media/play/ghana-drum-high3.mp3",
+     "midi": 41,
+     "label": "High 3"
+    },
+    {
+     "src": "media/play/ghana-drum-high4.mp3",
+     "midi": 42,
+     "label": "High 4"
+    }
+   ]
+  },
+  "mbira": {
+   "name": "Mbira dzavadzimu",
+   "layout": "bars",
+   "hint": "These are the real metal keys of a Zimbabwean mbira dzavadzimu, plucked one at a time. The notes are in the mbira’s own Nyamaropa tuning, not tuned like a piano: mostly B major notes plus an A, so some pitches may sound a little different from what you expect. Real players pluck with both thumbs and the right forefinger, and repeat patterns that change slowly. Drag across the keys to hear them one after another.",
+   "credit": {
+    "by": "Versilian Community Sample Library (Versilian Studios LLC)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Idiophones/Plucked%20Idiophones/Mbira%20dzaVadzimu%20Nyamaropa%2C%20Zimbabwe%2C%20Low%20B",
+    "note": "real mbira notes, one per key (22 of 24 keys)"
+   },
+   "notes": [
+    {
+     "src": "media/play/mbira-As1.mp3",
+     "midi": 34,
+     "label": "A♯1"
+    },
+    {
+     "src": "media/play/mbira-Ds2.mp3",
+     "midi": 39,
+     "label": "D♯2"
+    },
+    {
+     "src": "media/play/mbira-E2.mp3",
+     "midi": 40,
+     "label": "E2"
+    },
+    {
+     "src": "media/play/mbira-Fs2.mp3",
+     "midi": 42,
+     "label": "F♯2"
+    },
+    {
+     "src": "media/play/mbira-Gs2.mp3",
+     "midi": 44,
+     "label": "G♯2"
+    },
+    {
+     "src": "media/play/mbira-A2.mp3",
+     "midi": 45,
+     "label": "A2"
+    },
+    {
+     "src": "media/play/mbira-B2.mp3",
+     "midi": 47,
+     "label": "B2"
+    },
+    {
+     "src": "media/play/mbira-Cs3.mp3",
+     "midi": 49,
+     "label": "C♯3"
+    },
+    {
+     "src": "media/play/mbira-Ds3.mp3",
+     "midi": 51,
+     "label": "D♯3"
+    },
+    {
+     "src": "media/play/mbira-E3.mp3",
+     "midi": 52,
+     "label": "E3"
+    },
+    {
+     "src": "media/play/mbira-Fs3.mp3",
+     "midi": 54,
+     "label": "F♯3"
+    },
+    {
+     "src": "media/play/mbira-Gs3.mp3",
+     "midi": 56,
+     "label": "G♯3"
+    },
+    {
+     "src": "media/play/mbira-A3.mp3",
+     "midi": 57,
+     "label": "A3"
+    },
+    {
+     "src": "media/play/mbira-B3.mp3",
+     "midi": 59,
+     "label": "B3"
+    },
+    {
+     "src": "media/play/mbira-Cs4.mp3",
+     "midi": 61,
+     "label": "C♯4"
+    },
+    {
+     "src": "media/play/mbira-Ds4.mp3",
+     "midi": 63,
+     "label": "D♯4"
+    },
+    {
+     "src": "media/play/mbira-E4.mp3",
+     "midi": 64,
+     "label": "E4"
+    },
+    {
+     "src": "media/play/mbira-Fs4.mp3",
+     "midi": 66,
+     "label": "F♯4"
+    },
+    {
+     "src": "media/play/mbira-Gs4.mp3",
+     "midi": 68,
+     "label": "G♯4"
+    },
+    {
+     "src": "media/play/mbira-A4.mp3",
+     "midi": 69,
+     "label": "A4"
+    },
+    {
+     "src": "media/play/mbira-B4.mp3",
+     "midi": 71,
+     "label": "B4"
+    },
+    {
+     "src": "media/play/mbira-Cs5.mp3",
+     "midi": 73,
+     "label": "C♯5"
+    }
+   ]
+  },
+  "marimbaza": {
+   "name": "Marimba (a concert marimba)",
+   "layout": "bars",
+   "hint": "Hit the wooden bars! These are real marimba notes, set up as the white-key scale of C major. This is a concert marimba, like the ones in orchestras. It is a cousin of the Chopi timbila from Mozambique, but it is not a timbila, so the sound and the tuning are different. Drag across the bars for a fast run.",
+   "credit": {
+    "by": "Versilian Studios LLC, VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Marimba",
+    "note": "real marimba notes, nearest note retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/marimba-za-C4.mp3",
+     "midi": 60,
+     "label": "C4",
+     "rate": 1
+    },
+    {
+     "src": "media/play/marimba-za-C4.mp3",
+     "midi": 62,
+     "label": "D4",
+     "rate": 1.12246
+    },
+    {
+     "src": "media/play/marimba-za-G4.mp3",
+     "midi": 64,
+     "label": "E4",
+     "rate": 0.8409
+    },
+    {
+     "src": "media/play/marimba-za-G4.mp3",
+     "midi": 65,
+     "label": "F4",
+     "rate": 0.8909
+    },
+    {
+     "src": "media/play/marimba-za-G4.mp3",
+     "midi": 67,
+     "label": "G4",
+     "rate": 1
+    },
+    {
+     "src": "media/play/marimba-za-G4.mp3",
+     "midi": 69,
+     "label": "A4",
+     "rate": 1.12246
+    },
+    {
+     "src": "media/play/marimba-za-B4.mp3",
+     "midi": 71,
+     "label": "B4",
+     "rate": 1
+    },
+    {
+     "src": "media/play/marimba-za-B4.mp3",
+     "midi": 72,
+     "label": "C5",
+     "rate": 1.05946
+    },
+    {
+     "src": "media/play/marimba-za-B4.mp3",
+     "midi": 74,
+     "label": "D5",
+     "rate": 1.18921
+    },
+    {
+     "src": "media/play/marimba-za-F5.mp3",
+     "midi": 76,
+     "label": "E5",
+     "rate": 0.94387
+    },
+    {
+     "src": "media/play/marimba-za-F5.mp3",
+     "midi": 77,
+     "label": "F5",
+     "rate": 1
+    }
+   ]
+  },
+  "darbuka": {
+   "name": "Darbuka",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "A darbuka has a deep sound from the middle of the skin (DUM) and sharp sounds near the edge (TEK, KA). Try the classic Arab rhythm: Dum Tek, Tek Dum, Tek. Say it out loud as you play.",
+   "credit": {
+    "by": "Versilian Community Sample Library (Versilian Studios LLC)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Darbuka",
+    "note": "five real darbuka hits"
+   },
+   "notes": [
+    {
+     "src": "media/play/darbuka-dum.mp3",
+     "midi": 36,
+     "label": "Dum"
+    },
+    {
+     "src": "media/play/darbuka-tek.mp3",
+     "midi": 37,
+     "label": "Tek"
+    },
+    {
+     "src": "media/play/darbuka-ka.mp3",
+     "midi": 38,
+     "label": "Ka"
+    },
+    {
+     "src": "media/play/darbuka-slap.mp3",
+     "midi": 39,
+     "label": "Slap"
+    },
+    {
+     "src": "media/play/darbuka-pa.mp3",
+     "midi": 40,
+     "label": "Pa"
+    }
+   ]
+  },
+  "tabla": {
+   "name": "Tabla",
+   "layout": "pads",
+   "hint": "Tabla players say each stroke out loud before they play it. These sounds are called bols. Say it, then play it: “Dha Dhin Dhin Dha”. That is the start of teentaal, a 16-beat rhythm cycle.",
+   "credit": {
+    "by": "Ajay Srinivasamurthy (ajaysm, CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/ajaysm/packs/10737/"
+   },
+   "notes": [
+    {
+     "src": "media/play/tabla-dha.mp3",
+     "midi": 36,
+     "label": "Dha"
+    },
+    {
+     "src": "media/play/tabla-dhin.mp3",
+     "midi": 37,
+     "label": "Dhin"
+    },
+    {
+     "src": "media/play/tabla-na.mp3",
+     "midi": 38,
+     "label": "Na"
+    },
+    {
+     "src": "media/play/tabla-tin.mp3",
+     "midi": 39,
+     "label": "Tin"
+    },
+    {
+     "src": "media/play/tabla-tun.mp3",
+     "midi": 40,
+     "label": "Tun"
+    },
+    {
+     "src": "media/play/tabla-te.mp3",
+     "midi": 41,
+     "label": "Te"
+    },
+    {
+     "src": "media/play/tabla-ga.mp3",
+     "midi": 42,
+     "label": "Ga"
+    },
+    {
+     "src": "media/play/tabla-ka.mp3",
+     "midi": 43,
+     "label": "Ka"
+    }
+   ]
+  },
+  "china-opera-percussion": {
+   "name": "Peking opera percussion",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Real strokes from the percussion of Peking opera. Top row: the big gong (daluo), the small gong (xiaoluo), and three kinds of cymbals (danao, naobo and qibo). Bottom row: the wooden clapper (ban), a small drum (danpigu) and a big drum. The big drum is a different recording from a different player, and its label is just “Big drum”. Try gong, gong, then a crash of cymbals, then drum and clapper together.",
+   "credit": {
+    "by": "Ying Wan (performer, London Jing Kun Opera Association) and Mi Tian (recording), via Freesound; big drum by CAT-FOX_ALEX, via Freesound",
+    "licence": "CC BY 4.0, CC0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/s/205972/",
+    "note": "real single strokes, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/china-daluo.mp3",
+     "midi": 36,
+     "label": "Daluo (big gong)"
+    },
+    {
+     "src": "media/play/china-xiaoluo.mp3",
+     "midi": 37,
+     "label": "Xiaoluo (small gong)"
+    },
+    {
+     "src": "media/play/china-danao.mp3",
+     "midi": 38,
+     "label": "Danao (cymbals)"
+    },
+    {
+     "src": "media/play/china-naobo.mp3",
+     "midi": 39,
+     "label": "Naobo (cymbals)"
+    },
+    {
+     "src": "media/play/china-qibo.mp3",
+     "midi": 40,
+     "label": "Qibo (small cymbals)"
+    },
+    {
+     "src": "media/play/china-ban.mp3",
+     "midi": 41,
+     "label": "Ban (clapper)"
+    },
+    {
+     "src": "media/play/china-danpigu.mp3",
+     "midi": 42,
+     "label": "Danpigu (drum)"
+    },
+    {
+     "src": "media/play/china-bigdrum.mp3",
+     "midi": 43,
+     "label": "Big drum"
+    }
+   ]
+  },
+  "saron": {
+   "name": "Saron barung (slendro)",
+   "layout": "bars",
+   "hint": "These are real bars from a Javanese saron barung, the medium-size saron, in slendro tuning. Javanese players call the notes by number: 1, 2, 3, 5 and 6 (there is no 4 in slendro). The bars are not tuned like a piano, so the steps between them are different from Do Re Mi. Play them in any order: gamelan melodies often move in simple patterns like 2 3 5 3 2 1. The recordings are of a gamelan in a concert hall in Porto, Portugal.",
+   "credit": {
+    "by": "Digitópia, Casa da Música",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/Digitopia_CdM/sounds/261726/",
+    "note": "real saron notes of a Javanese gamelan, 5 bars, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/saron-1.mp3",
+     "midi": 60,
+     "label": "1"
+    },
+    {
+     "src": "media/play/saron-2.mp3",
+     "midi": 62,
+     "label": "2"
+    },
+    {
+     "src": "media/play/saron-3.mp3",
+     "midi": 64,
+     "label": "3"
+    },
+    {
+     "src": "media/play/saron-5.mp3",
+     "midi": 67,
+     "label": "5"
+    },
+    {
+     "src": "media/play/saron-6.mp3",
+     "midi": 69,
+     "label": "6"
+    }
+   ]
+  },
+  "kendang": {
+   "name": "Kendang and gong",
+   "layout": "pads",
+   "hint": "Real strokes from the drums of a Javanese gamelan, with the big gong. Kendang players name each stroke with a sound: Dha is on the big kendang ageng. Tak, Thung, Dlang and Lung are strokes on the medium kendang ciblon. The two Ketipung pads are the small drum. Try Dha, Tak, Tak, Dlang, and end with the Gong. In a real gamelan the drummer also leads the speed of the whole group.",
+   "credit": {
+    "by": "Digitópia, Casa da Música",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/Digitopia_CdM/sounds/261989/",
+    "note": "real kendang strokes and gong ageng of a Javanese gamelan"
+   },
+   "notes": [
+    {
+     "src": "media/play/kendang-dha.mp3",
+     "midi": 36,
+     "label": "Dha (big drum)"
+    },
+    {
+     "src": "media/play/kendang-tak.mp3",
+     "midi": 37,
+     "label": "Tak"
+    },
+    {
+     "src": "media/play/kendang-thung.mp3",
+     "midi": 38,
+     "label": "Thung"
+    },
+    {
+     "src": "media/play/kendang-dlang.mp3",
+     "midi": 39,
+     "label": "Dlang"
+    },
+    {
+     "src": "media/play/kendang-lung.mp3",
+     "midi": 40,
+     "label": "Lung"
+    },
+    {
+     "src": "media/play/kendang-ketipung-tak.mp3",
+     "midi": 41,
+     "label": "Ketipung tak"
+    },
+    {
+     "src": "media/play/kendang-ketipung-dhung.mp3",
+     "midi": 42,
+     "label": "Ketipung dhung"
+    },
+    {
+     "src": "media/play/kendang-gong-ageng.mp3",
+     "midi": 43,
+     "label": "Gong ageng"
+    }
+   ]
+  },
+  "harp": {
+   "name": "Harp",
+   "layout": "strings",
+   "hint": "A real lever harp (folk harp), the kind most Irish harpers play today. The strings are set to D major, like lots of Irish tunes. Just like on a real harp, the red strings are C and the blue strings are F. Drag across the strings to strum.",
+   "credit": {
+    "by": "Versilian Community Sample Library (VCSL), Folk Harp",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Chordophones/Composite%20Chordophones/Folk%20Harp",
+    "note": "real harp notes; some retuned by a half step"
+   },
+   "notes": [
+    {
+     "src": "media/play/harp-D3.mp3",
+     "rate": 1,
+     "midi": 50,
+     "label": "D3",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-E3.mp3",
+     "rate": 1,
+     "midi": 52,
+     "label": "E3",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-Fs3.mp3",
+     "rate": 1,
+     "midi": 54,
+     "label": "F♯3",
+     "color": "blue"
+    },
+    {
+     "src": "media/play/harp-Fs3.mp3",
+     "rate": 1.05946,
+     "midi": 55,
+     "label": "G3",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-Gs3.mp3",
+     "rate": 1.05946,
+     "midi": 57,
+     "label": "A3",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-As3.mp3",
+     "rate": 1.05946,
+     "midi": 59,
+     "label": "B3",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-C4.mp3",
+     "rate": 1.05946,
+     "midi": 61,
+     "label": "C♯4",
+     "color": "red"
+    },
+    {
+     "src": "media/play/harp-D4.mp3",
+     "rate": 1,
+     "midi": 62,
+     "label": "D4",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-E4.mp3",
+     "rate": 1,
+     "midi": 64,
+     "label": "E4",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-Fs4.mp3",
+     "rate": 1,
+     "midi": 66,
+     "label": "F♯4",
+     "color": "blue"
+    },
+    {
+     "src": "media/play/harp-Fs4.mp3",
+     "rate": 1.05946,
+     "midi": 67,
+     "label": "G4",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-Gs4.mp3",
+     "rate": 1.05946,
+     "midi": 69,
+     "label": "A4",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-As4.mp3",
+     "rate": 1.05946,
+     "midi": 71,
+     "label": "B4",
+     "color": ""
+    },
+    {
+     "src": "media/play/harp-C5.mp3",
+     "rate": 1.05946,
+     "midi": 73,
+     "label": "C♯5",
+     "color": "red"
+    },
+    {
+     "src": "media/play/harp-D5.mp3",
+     "rate": 1,
+     "midi": 74,
+     "label": "D5",
+     "color": ""
+    }
+   ]
+  },
+  "whistle": {
+   "name": "Tin whistle",
+   "layout": "holes",
+   "hint": "A D tin whistle has six finger holes and plays the D major scale. Play it up and down, then try making up a tune that ends on D.",
+   "credit": {
+    "by": "Mirjam Plas (ESMUC)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Whistle.wav",
+    "note": "one real scale, cut into notes"
+   },
+   "notes": [
+    {
+     "src": "media/play/whistle-1.mp3",
+     "midi": 74,
+     "label": "D5"
+    },
+    {
+     "src": "media/play/whistle-2.mp3",
+     "midi": 76,
+     "label": "E5"
+    },
+    {
+     "src": "media/play/whistle-3.mp3",
+     "midi": 78,
+     "label": "F♯5"
+    },
+    {
+     "src": "media/play/whistle-4.mp3",
+     "midi": 79,
+     "label": "G5"
+    },
+    {
+     "src": "media/play/whistle-5.mp3",
+     "midi": 81,
+     "label": "A5"
+    },
+    {
+     "src": "media/play/whistle-6.mp3",
+     "midi": 83,
+     "label": "B5"
+    },
+    {
+     "src": "media/play/whistle-7.mp3",
+     "midi": 85,
+     "label": "C♯6"
+    },
+    {
+     "src": "media/play/whistle-8.mp3",
+     "midi": 86,
+     "label": "D6"
+    }
+   ]
+  },
+  "chanter": {
+   "name": "Highland bagpipe chanter",
+   "layout": "holes",
+   "hint": "These are nine real notes from the chanter (melody pipe) of a Great Highland bagpipe, played at the pipe’s own pitch: about a quarter of a tone above a B flat, so it will not match a piano or a keyboard. The nine notes (low G up to high A) are all a Highland piper has. Each note lasts a few seconds. There are no drones in these recordings, so imagine them humming underneath!",
+   "credit": {
+    "by": "IowaSpaceWizard",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/IowaSpaceWizard/sounds/527268/",
+    "note": "nine real chanter notes, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/chanter-lowG.mp3",
+     "midi": 67,
+     "label": "Low G"
+    },
+    {
+     "src": "media/play/chanter-lowA.mp3",
+     "midi": 69,
+     "label": "Low A"
+    },
+    {
+     "src": "media/play/chanter-B.mp3",
+     "midi": 71,
+     "label": "B"
+    },
+    {
+     "src": "media/play/chanter-Cs.mp3",
+     "midi": 73,
+     "label": "C♯"
+    },
+    {
+     "src": "media/play/chanter-D.mp3",
+     "midi": 74,
+     "label": "D"
+    },
+    {
+     "src": "media/play/chanter-E.mp3",
+     "midi": 76,
+     "label": "E"
+    },
+    {
+     "src": "media/play/chanter-Fs.mp3",
+     "midi": 78,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/chanter-highG.mp3",
+     "midi": 79,
+     "label": "High G"
+    },
+    {
+     "src": "media/play/chanter-highA.mp3",
+     "midi": 81,
+     "label": "High A"
+    }
+   ]
+  },
+  "pipedrums": {
+   "name": "Pipe band drums",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "A pipe band has snare, tenor and bass drums. These pads are real concert-band and orchestra drums used as stand-ins, so they do not sound exactly like marching pipe-band drums (those are tuned tighter and played in a different way). Try a march: bass, snare, snare, tenor, then a snare roll.",
+   "credit": {
+    "by": "Versilian Community Sample Library (VCSL), Snare Drum Modern 1",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201",
+    "note": "real concert drums standing in for pipe-band drums (VCSL, CC0)"
+   },
+   "notes": [
+    {
+     "src": "media/play/pipedrum-bass.mp3",
+     "midi": 36,
+     "label": "Bass drum"
+    },
+    {
+     "src": "media/play/pipedrum-snare.mp3",
+     "midi": 37,
+     "label": "Snare"
+    },
+    {
+     "src": "media/play/pipedrum-tenor.mp3",
+     "midi": 38,
+     "label": "Tenor (tom)"
+    },
+    {
+     "src": "media/play/pipedrum-roll.mp3",
+     "midi": 39,
+     "label": "Snare roll"
+    }
+   ]
+  },
+  "flamenco-kit": {
+   "name": "Flamenco rhythm kit",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "A mini flamenco rhythm section! The first three pads are real hits on a cajón, the box drum that came from Peru to flamenco: a deep thump, a lower tap and a bright slap. The two clap pads are real hand claps standing in for palmas, and the last pad is a plastic castanet. Try a steady beat with the deep pad, then add claps on top. Flamenco often counts 12 beats.",
+   "credit": {
+    "by": "Versilian Studios VCSL (cajón, hand claps), JarredGibb (castanet)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL",
+    "note": "real single hits; claps are not from flamenco palmeros and the castanet is a plastic one"
+   },
+   "notes": [
+    {
+     "src": "media/play/flamenco-cajon-deep.mp3",
+     "midi": 36,
+     "label": "Cajón deep"
+    },
+    {
+     "src": "media/play/flamenco-cajon-tap.mp3",
+     "midi": 37,
+     "label": "Cajón tap"
+    },
+    {
+     "src": "media/play/flamenco-cajon-slap.mp3",
+     "midi": 38,
+     "label": "Cajón slap"
+    },
+    {
+     "src": "media/play/flamenco-palmas-strong.mp3",
+     "midi": 39,
+     "label": "Palmas (clap)"
+    },
+    {
+     "src": "media/play/flamenco-palmas-soft.mp3",
+     "midi": 40,
+     "label": "Palmas (soft)"
+    },
+    {
+     "src": "media/play/flamenco-castanet.mp3",
+     "midi": 41,
+     "label": "Castanet"
+    }
+   ]
+  },
+  "marimbamx": {
+   "name": "Marimba",
+   "layout": "bars",
+   "hint": "Hit the wooden bars! These are real marimba notes, set up as the white-key scale of C major. This is a concert marimba, like the ones in orchestras, so it is not the same as a Chiapas marimba, but the idea is the same: wooden bars, a pipe under each bar and mallets. Drag across the bars for a fast run.",
+   "credit": {
+    "by": "Versilian Studios LLC, VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Marimba",
+    "note": "real marimba notes, some retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/marimba-B2.mp3",
+     "rate": 1.05946,
+     "midi": 48,
+     "label": "C3"
+    },
+    {
+     "src": "media/play/marimba-B2.mp3",
+     "rate": 1.18921,
+     "midi": 50,
+     "label": "D3"
+    },
+    {
+     "src": "media/play/marimba-F3.mp3",
+     "rate": 0.94387,
+     "midi": 52,
+     "label": "E3"
+    },
+    {
+     "src": "media/play/marimba-F3.mp3",
+     "rate": 1,
+     "midi": 53,
+     "label": "F3"
+    },
+    {
+     "src": "media/play/marimba-F3.mp3",
+     "rate": 1.12246,
+     "midi": 55,
+     "label": "G3"
+    },
+    {
+     "src": "media/play/marimba-C4.mp3",
+     "rate": 0.8409,
+     "midi": 57,
+     "label": "A3"
+    },
+    {
+     "src": "media/play/marimba-C4.mp3",
+     "rate": 0.94387,
+     "midi": 59,
+     "label": "B3"
+    },
+    {
+     "src": "media/play/marimba-C4.mp3",
+     "rate": 1,
+     "midi": 60,
+     "label": "C4"
+    },
+    {
+     "src": "media/play/marimba-C4.mp3",
+     "rate": 1.12246,
+     "midi": 62,
+     "label": "D4"
+    },
+    {
+     "src": "media/play/marimba-G4.mp3",
+     "rate": 0.8409,
+     "midi": 64,
+     "label": "E4"
+    },
+    {
+     "src": "media/play/marimba-G4.mp3",
+     "rate": 0.8909,
+     "midi": 65,
+     "label": "F4"
+    },
+    {
+     "src": "media/play/marimba-G4.mp3",
+     "rate": 1,
+     "midi": 67,
+     "label": "G4"
+    },
+    {
+     "src": "media/play/marimba-G4.mp3",
+     "rate": 1.12246,
+     "midi": 69,
+     "label": "A4"
+    },
+    {
+     "src": "media/play/marimba-B4.mp3",
+     "rate": 1,
+     "midi": 71,
+     "label": "B4"
+    },
+    {
+     "src": "media/play/marimba-B4.mp3",
+     "rate": 1.05946,
+     "midi": 72,
+     "label": "C5"
+    },
+    {
+     "src": "media/play/marimba-B4.mp3",
+     "rate": 1.18921,
+     "midi": 74,
+     "label": "D5"
+    },
+    {
+     "src": "media/play/marimba-F5.mp3",
+     "rate": 0.94387,
+     "midi": 76,
+     "label": "E5"
+    },
+    {
+     "src": "media/play/marimba-F5.mp3",
+     "rate": 1,
+     "midi": 77,
+     "label": "F5"
+    },
+    {
+     "src": "media/play/marimba-F5.mp3",
+     "rate": 1.12246,
+     "midi": 79,
+     "label": "G5"
+    },
+    {
+     "src": "media/play/marimba-C6.mp3",
+     "rate": 0.8409,
+     "midi": 81,
+     "label": "A5"
+    },
+    {
+     "src": "media/play/marimba-C6.mp3",
+     "rate": 0.94387,
+     "midi": 83,
+     "label": "B5"
+    },
+    {
+     "src": "media/play/marimba-C6.mp3",
+     "rate": 1,
+     "midi": 84,
+     "label": "C6"
+    }
+   ]
+  },
+  "cuban-kit": {
+   "name": "Cuban percussion",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Build a son groove! Start with the claves, then add the bongos, the congas, the güiro and the shaker. These are real single hits of real instruments. The shaker stands in for maracas, and the cowbell is a plain orchestral cowbell, close to the Cuban campana. Quinto is the high conga and tumba is the low one.",
+   "credit": {
+    "by": "Versilian Studios (VCSL, Versilian Community Sample Library)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL",
+    "note": "real single hits; the shaker stands in for maracas"
+   },
+   "notes": [
+    {
+     "src": "media/play/cuba-claves.mp3",
+     "midi": 36,
+     "label": "Claves"
+    },
+    {
+     "src": "media/play/cuba-bongo-high.mp3",
+     "midi": 37,
+     "label": "Bongo (high)"
+    },
+    {
+     "src": "media/play/cuba-bongo-low.mp3",
+     "midi": 38,
+     "label": "Bongo (low)"
+    },
+    {
+     "src": "media/play/cuba-quinto.mp3",
+     "midi": 39,
+     "label": "Quinto (high conga)"
+    },
+    {
+     "src": "media/play/cuba-conga.mp3",
+     "midi": 40,
+     "label": "Conga"
+    },
+    {
+     "src": "media/play/cuba-tumba.mp3",
+     "midi": 41,
+     "label": "Tumba (low conga)"
+    },
+    {
+     "src": "media/play/cuba-guiro.mp3",
+     "midi": 42,
+     "label": "Güiro"
+    },
+    {
+     "src": "media/play/cuba-shaker.mp3",
+     "midi": 43,
+     "label": "Shaker (like maracas)"
+    },
+    {
+     "src": "media/play/cuba-cowbell.mp3",
+     "midi": 44,
+     "label": "Cowbell"
+    }
+   ]
+  },
+  "cajon-peru": {
+   "name": "Cajón",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "The cajón is a box drum from Peru. Slap the front for a sharp, high sound, hit the middle for a deep thump, and make a pattern. Try Deep, Slap, Slap, Deep, Mid or make your own. These are real hits on a real cajón, each one a separate recording; the soft pads are the same hits played more gently. We do not know who built this drum or where, so we call it a cajón, not a Peruvian one. The names Slap, Mid and Deep come from measuring the sounds, not from listening.",
+   "credit": {
+    "by": "Versilian Studios, VCSL",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Cajon",
+    "note": "real hits on one cajón, loud and soft; pad names chosen by measurement"
+   },
+   "notes": [
+    {
+     "src": "media/play/peru-cajon-deep.mp3",
+     "midi": 36,
+     "label": "Deep"
+    },
+    {
+     "src": "media/play/peru-cajon-deep-soft.mp3",
+     "midi": 37,
+     "label": "Deep (soft)"
+    },
+    {
+     "src": "media/play/peru-cajon-mid.mp3",
+     "midi": 38,
+     "label": "Mid"
+    },
+    {
+     "src": "media/play/peru-cajon-mid-soft.mp3",
+     "midi": 39,
+     "label": "Mid (soft)"
+    },
+    {
+     "src": "media/play/peru-cajon-slap.mp3",
+     "midi": 40,
+     "label": "Slap"
+    },
+    {
+     "src": "media/play/peru-cajon-slap-soft.mp3",
+     "midi": 41,
+     "label": "Slap (soft)"
+    }
+   ]
+  },
+  "samba-kit": {
+   "name": "Samba and capoeira percussion",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "A mini bateria! The low drum is a concert bass drum standing in for the surdo (the big samba bass drum). Try a steady low beat, then add the pandeiro and the two agogô bells, and the shaker. The cuíca squeaks, and the last pad is a berimbau.",
+   "credit": {
+    "by": "Paulo Gonçalves (pandeiro, berimbau), reinsamba (cuíca), Versilian Studios VCSL (agogô, shaker, bass drum)",
+    "licence": "CC BY 4.0, CC0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/pgonsilva/sounds/182567/",
+    "note": "real single hits from several recordings"
+   },
+   "notes": [
+    {
+     "src": "media/play/samba-bass-drum.mp3",
+     "midi": 36,
+     "label": "Bass drum"
+    },
+    {
+     "src": "media/play/samba-pandeiro-low.mp3",
+     "midi": 37,
+     "label": "Pandeiro (head)"
+    },
+    {
+     "src": "media/play/samba-pandeiro-jingles.mp3",
+     "midi": 38,
+     "label": "Pandeiro (jingles)"
+    },
+    {
+     "src": "media/play/samba-agogo-low.mp3",
+     "midi": 39,
+     "label": "Agogô low"
+    },
+    {
+     "src": "media/play/samba-agogo-high.mp3",
+     "midi": 40,
+     "label": "Agogô high"
+    },
+    {
+     "src": "media/play/samba-shaker.mp3",
+     "midi": 41,
+     "label": "Shaker"
+    },
+    {
+     "src": "media/play/samba-cuica.mp3",
+     "midi": 42,
+     "label": "Cuíca"
+    },
+    {
+     "src": "media/play/samba-berimbau.mp3",
+     "midi": 43,
+     "label": "Berimbau"
+    }
+   ]
+  },
+  "hawaii-ukulele": {
+   "name": "ʻUkulele",
+   "layout": "strings",
+   "hint": "Twelve real notes from one soprano ʻukulele, played in a C major scale from C up to G. Each note was plucked on one string at one fret, and none is stretched or re-tuned. The ʻukulele has four strings, G-C-E-A, and the G is a high G, so the scale starts on the C string and climbs. This ʻukulele was recorded in France, so it is a real ʻukulele but not a Hawaiian-made one. Its tuning may be a little different from a piano, so it can sound slightly off if you play along with a keyboard. Drag across the strings to strum them one after another.",
+   "credit": {
+    "by": "Sadiquecat",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Sadiquecat/packs/40584/",
+    "note": "twelve real ʻukulele notes, not retuned (soprano ʻukulele recorded in France)"
+   },
+   "notes": [
+    {
+     "src": "media/play/hawaii-ukulele-C4.mp3",
+     "midi": 60,
+     "label": "C4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-D4.mp3",
+     "midi": 62,
+     "label": "D4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-E4.mp3",
+     "midi": 64,
+     "label": "E4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-F4.mp3",
+     "midi": 65,
+     "label": "F4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-G4.mp3",
+     "midi": 67,
+     "label": "G4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-A4.mp3",
+     "midi": 69,
+     "label": "A4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-B4.mp3",
+     "midi": 71,
+     "label": "B4"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-C5.mp3",
+     "midi": 72,
+     "label": "C5"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-D5.mp3",
+     "midi": 74,
+     "label": "D5"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-E5.mp3",
+     "midi": 76,
+     "label": "E5"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-F5.mp3",
+     "midi": 77,
+     "label": "F5"
+    },
+    {
+     "src": "media/play/hawaii-ukulele-G5.mp3",
+     "midi": 79,
+     "label": "G5"
+    }
+   ]
+  },
+  "italy-putipu": {
+   "name": "Putipù",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Four real sounds from a putipù, the friction drum of Naples. It is not hit like a normal drum: a stick fixed in the skin is rubbed or pumped, and air escapes with a funny “burping” sound. The four pads are four different strokes from the same drum, in no special order. Tap them in a pattern and try to make a rhythm for a tarantella (fast, in groups of three).",
+   "credit": {
+    "by": "bbmario",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/bbmario/",
+    "note": "four real putipù strokes, not retuned; the strokes are not named by the recordist"
+   },
+   "notes": [
+    {
+     "src": "media/play/italy-putipu-1.mp3",
+     "midi": 36,
+     "label": "Putipù 1"
+    },
+    {
+     "src": "media/play/italy-putipu-2.mp3",
+     "midi": 37,
+     "label": "Putipù 2"
+    },
+    {
+     "src": "media/play/italy-putipu-3.mp3",
+     "midi": 38,
+     "label": "Putipù 3"
+    },
+    {
+     "src": "media/play/italy-putipu-4.mp3",
+     "midi": 39,
+     "label": "Putipù 4"
+    }
+   ]
+  },
+  "pakistan-harmonium": {
+   "name": "Harmonium",
+   "layout": "bars",
+   "gain": 1,
+   "hint": "A harmonium is a hand-pumped reed organ, and it is central to qawwali and ghazal. These are 13 real notes of one harmonium, tuned like a piano. Try playing a short tune, then play a low C and sing along with it.",
+   "credit": {
+    "by": "Donya Quick (Yale Euterpea Studio), cut by cabled_mess, Freesound",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/cabled_mess/packs/29512/",
+    "note": "real harmonium notes, one per key (13 keys)"
+   },
+   "notes": [
+    {
+     "src": "media/play/pakistan-harmonium-C3.mp3",
+     "midi": 48,
+     "label": "C"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-Cs3.mp3",
+     "midi": 49,
+     "label": "C♯"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-D3.mp3",
+     "midi": 50,
+     "label": "D"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-Ds3.mp3",
+     "midi": 51,
+     "label": "D♯"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-E3.mp3",
+     "midi": 52,
+     "label": "E"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-F3.mp3",
+     "midi": 53,
+     "label": "F"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-Fs3.mp3",
+     "midi": 54,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-G3.mp3",
+     "midi": 55,
+     "label": "G"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-Gs3.mp3",
+     "midi": 56,
+     "label": "G♯"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-A3.mp3",
+     "midi": 57,
+     "label": "A"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-As3.mp3",
+     "midi": 58,
+     "label": "A♯"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-B3.mp3",
+     "midi": 59,
+     "label": "B"
+    },
+    {
+     "src": "media/play/pakistan-harmonium-C4.mp3",
+     "midi": 60,
+     "label": "C"
+    }
+   ]
+  },
+  "turkey-baglama": {
+   "name": "Bağlama (saz)",
+   "layout": "strings",
+   "gain": 1,
+   "hint": "These are thirteen real single notes played on a short-neck bağlama, the most common folk instrument of Turkey. The note names (A, B, C, and so on) are the ones the player gave them, from low to high. The bağlama has its own tuning and moveable frets, so some notes can sound a little different from a piano, and that is part of its sound. Try going up and down, then make a short tune and repeat it.",
+   "credit": {
+    "by": "fcerim",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/fcerim/",
+    "note": "real notes of a short-neck bağlama, one recording each, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/turkey-baglama-gl.mp3",
+     "midi": 55,
+     "label": "G (low)"
+    },
+    {
+     "src": "media/play/turkey-baglama-a.mp3",
+     "midi": 57,
+     "label": "A"
+    },
+    {
+     "src": "media/play/turkey-baglama-b.mp3",
+     "midi": 59,
+     "label": "B"
+    },
+    {
+     "src": "media/play/turkey-baglama-c.mp3",
+     "midi": 60,
+     "label": "C"
+    },
+    {
+     "src": "media/play/turkey-baglama-d.mp3",
+     "midi": 62,
+     "label": "D"
+    },
+    {
+     "src": "media/play/turkey-baglama-e.mp3",
+     "midi": 64,
+     "label": "E"
+    },
+    {
+     "src": "media/play/turkey-baglama-fsharp.mp3",
+     "midi": 66,
+     "label": "F♯"
+    },
+    {
+     "src": "media/play/turkey-baglama-g.mp3",
+     "midi": 67,
+     "label": "G"
+    },
+    {
+     "src": "media/play/turkey-baglama-ah.mp3",
+     "midi": 69,
+     "label": "A (high)"
+    },
+    {
+     "src": "media/play/turkey-baglama-bh.mp3",
+     "midi": 71,
+     "label": "B (high)"
+    },
+    {
+     "src": "media/play/turkey-baglama-ch.mp3",
+     "midi": 72,
+     "label": "C (high)"
+    },
+    {
+     "src": "media/play/turkey-baglama-dh.mp3",
+     "midi": 74,
+     "label": "D (high)"
+    },
+    {
+     "src": "media/play/turkey-baglama-eh.mp3",
+     "midi": 76,
+     "label": "E (high)"
+    }
+   ]
+  },
+  "colombia-maracas": {
+   "name": "Colombian wooden maracas",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "Nine real sounds from a pair of wooden maracas, recorded at home. In joropo from the plains, maracas (called capachos) play with the harp and the cuatro. Try the three “dry hits” for short, light shakes, the “hits” for stronger ones, then the pattern and the roll. Tap them to make a steady joropo-style groove.",
+   "credit": {
+    "by": "juancamiloorjuela",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/juancamiloorjuela/",
+    "note": "real wooden maracas, not retuned; pad names are the recordist’s file names"
+   },
+   "notes": [
+    {
+     "src": "media/play/colombia-maracas-1.mp3",
+     "midi": 36,
+     "label": "Dry hit low"
+    },
+    {
+     "src": "media/play/colombia-maracas-2.mp3",
+     "midi": 37,
+     "label": "Dry hit mid"
+    },
+    {
+     "src": "media/play/colombia-maracas-3.mp3",
+     "midi": 38,
+     "label": "Dry hit intense"
+    },
+    {
+     "src": "media/play/colombia-maracas-4.mp3",
+     "midi": 39,
+     "label": "Hit 1"
+    },
+    {
+     "src": "media/play/colombia-maracas-5.mp3",
+     "midi": 40,
+     "label": "Hit 2"
+    },
+    {
+     "src": "media/play/colombia-maracas-6.mp3",
+     "midi": 41,
+     "label": "Strong hit"
+    },
+    {
+     "src": "media/play/colombia-maracas-7.mp3",
+     "midi": 42,
+     "label": "Strong hit 2"
+    },
+    {
+     "src": "media/play/colombia-maracas-8.mp3",
+     "midi": 43,
+     "label": "Pattern"
+    },
+    {
+     "src": "media/play/colombia-maracas-9.mp3",
+     "midi": 44,
+     "label": "Roll"
+    }
+   ]
+  },
+  "iran-setar": {
+   "name": "Setar",
+   "layout": "strings",
+   "gain": 1,
+   "hint": "These are 17 real single notes played on the first string of a setar, a quiet Persian lute, one note for each fret from the open string up to the 16th fret. The names (C, D koron, F sori and so on) are the player’s own Persian note names. Koron means a quarter tone lower and sori a quarter tone higher, so some notes fall between the keys of a piano, and that is part of Persian music. Go up and down slowly, then make a short tune and repeat it.",
+   "credit": {
+    "by": "Jacqke",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/Category:Setar",
+    "note": "real notes of a setar, one recording each, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/iran-setar-open.mp3",
+     "midi": 55,
+     "label": "Open (C)"
+    },
+    {
+     "src": "media/play/iran-setar-1.mp3",
+     "midi": 56,
+     "label": "1: D koron"
+    },
+    {
+     "src": "media/play/iran-setar-2.mp3",
+     "midi": 57,
+     "label": "2: D"
+    },
+    {
+     "src": "media/play/iran-setar-3.mp3",
+     "midi": 58,
+     "label": "3: E♭"
+    },
+    {
+     "src": "media/play/iran-setar-4.mp3",
+     "midi": 59,
+     "label": "4: E koron"
+    },
+    {
+     "src": "media/play/iran-setar-5.mp3",
+     "midi": 60,
+     "label": "5: E"
+    },
+    {
+     "src": "media/play/iran-setar-6.mp3",
+     "midi": 61,
+     "label": "6: F"
+    },
+    {
+     "src": "media/play/iran-setar-7.mp3",
+     "midi": 62,
+     "label": "7: F sori"
+    },
+    {
+     "src": "media/play/iran-setar-8.mp3",
+     "midi": 63,
+     "label": "8: F♯"
+    },
+    {
+     "src": "media/play/iran-setar-9.mp3",
+     "midi": 64,
+     "label": "9: G"
+    },
+    {
+     "src": "media/play/iran-setar-10.mp3",
+     "midi": 65,
+     "label": "10: A♭"
+    },
+    {
+     "src": "media/play/iran-setar-11.mp3",
+     "midi": 66,
+     "label": "11: A koron"
+    },
+    {
+     "src": "media/play/iran-setar-12.mp3",
+     "midi": 67,
+     "label": "12: A"
+    },
+    {
+     "src": "media/play/iran-setar-13.mp3",
+     "midi": 68,
+     "label": "13: B♭"
+    },
+    {
+     "src": "media/play/iran-setar-14.mp3",
+     "midi": 69,
+     "label": "14: B koron"
+    },
+    {
+     "src": "media/play/iran-setar-15.mp3",
+     "midi": 70,
+     "label": "15: B"
+    },
+    {
+     "src": "media/play/iran-setar-16.mp3",
+     "midi": 71,
+     "label": "16: C"
+    }
+   ]
+  },
+  "argentina-bombo": {
+   "name": "Bombo legüero",
+   "layout": "pads",
+   "gain": 1,
+   "hint": "The bombo legüero is the big drum of Argentine folk music. Hit the Deep pad for the low, dark sound and the High pad for the higher one. Try Deep, High, Deep, Deep to feel a zamba or chacarera pulse. These are real hits on a real drum; the player is not named.",
+   "credit": {
+    "by": "ZappaMidiPF",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bombo_Legüero_Grave.ogg",
+    "note": "real hits on a bombo legüero; second pad by the same uploader (ZappaMidiPF)"
+   },
+   "notes": [
+    {
+     "src": "media/play/argentina-bombo-grave.mp3",
+     "midi": 36,
+     "label": "Deep"
+    },
+    {
+     "src": "media/play/argentina-bombo-agudo.mp3",
+     "midi": 38,
+     "label": "High"
+    }
+   ]
+  },
+  "vietnam-gong": {
+   "name": "Vietnamese gongs",
+   "layout": "pads",
+   "hint": "Four real strokes of Vietnamese gongs: two big ones, about 43 cm across, and two small ones, about 30 cm. Big gongs sound deeper and ring longer. Try a slow pattern: big, small, small, big. The recordings do not say which people made or played these gongs, so they are not claimed to be Central Highlands chieng.",
+   "credit": {
+    "by": "cdrk",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/cdrk/sounds/467111/",
+    "note": "real gong strokes, not retuned"
+   },
+   "notes": [
+    {
+     "src": "media/play/vietnam-gong-big1.mp3",
+     "midi": 36,
+     "label": "Big gong 1"
+    },
+    {
+     "src": "media/play/vietnam-gong-big2.mp3",
+     "midi": 37,
+     "label": "Big gong 2"
+    },
+    {
+     "src": "media/play/vietnam-gong-small1.mp3",
+     "midi": 38,
+     "label": "Small gong 1"
+    },
+    {
+     "src": "media/play/vietnam-gong-small2.mp3",
+     "midi": 39,
+     "label": "Small gong 2"
+    }
+   ]
+  }
+ },
+ "detail": {
+  "cols": 8,
+  "rows": 4,
+  "tiles": {
+   "terrain": [
+    "0-0",
+    "0-1",
+    "0-2",
+    "0-3",
+    "1-0",
+    "1-1",
+    "1-2",
+    "1-3",
+    "2-0",
+    "2-1",
+    "2-2",
+    "2-3",
+    "3-0",
+    "3-1",
+    "3-2",
+    "3-3",
+    "4-0",
+    "4-1",
+    "4-2",
+    "4-3",
+    "5-0",
+    "5-1",
+    "5-2",
+    "5-3",
+    "6-0",
+    "6-1",
+    "6-2",
+    "6-3",
+    "7-0",
+    "7-1",
+    "7-2",
+    "7-3"
+   ],
+   "night": [
+    "0-0",
+    "0-1",
+    "0-2",
+    "0-3",
+    "1-0",
+    "1-1",
+    "1-2",
+    "1-3",
+    "2-0",
+    "2-1",
+    "2-2",
+    "2-3",
+    "3-0",
+    "3-1",
+    "3-2",
+    "3-3",
+    "4-0",
+    "4-1",
+    "4-2",
+    "4-3",
+    "5-0",
+    "5-1",
+    "5-2",
+    "5-3",
+    "6-0",
+    "6-1",
+    "6-2",
+    "6-3",
+    "7-0",
+    "7-1",
+    "7-2",
+    "7-3"
+   ]
+  }
+ }
+}

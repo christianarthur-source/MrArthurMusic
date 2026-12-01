@@ -1,0 +1,527 @@
+{
+ "id": "peru",
+ "name": "Peru",
+ "tagline": "Panpipes, charango, cajón and marinera",
+ "region": "South America",
+ "where": "Peru, on the Pacific coast of South America: a dry coast, the high Andes mountains and the Amazon rainforest",
+ "intro": "Peruvian music mixes three roots: Andean, African and Spanish. In the high Andes, Quechua- and Aymara-speaking communities play panpipes, flutes and big drums for festivals. On the coast, the descendants of enslaved Africans made the cajón box drum and the rhythms of Afro-Peruvian music. The marinera is a dance from the coast. Many young musicians today are keeping all these sounds alive.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" In Quechua (Cusco): \"Rimaykullayki!\" (roughly ree-my-koo-YAH-yee-kee). In Aymara: \"Kamisaraki!\" (roughly kah-mee-sah-RAH-kee).",
+ "hero": {
+  "src": "media/peru/hero-sikuris-taquile.webp",
+  "alt": "Dancers of the Sikuris de Taquile group at the Candelaria festival in Puno, Peru.",
+  "credit": {
+   "by": "De los Ordoño, Ortega, Mendoza, Cahuana, Gomez, Holguin de PLATERIA",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Sikuris_De_Taquile_%2827_De_Junio-Nueva_Era%29%2C_Puno-Peru.jpg"
+  },
+  "w": 1600,
+  "h": 820
+ },
+ "listen": [
+  {
+   "title": "A sikuri parade in Huancané",
+   "performer": "Seven sikuri groups in the town square of Huancané, Puno, 2025",
+   "instrument": "Siku (panpipes)",
+   "src": "media/peru/sikuri-huancane.mp3",
+   "listenFor": "Each siku player has only some of the notes. They take turns, so the tune jumps from player to player. Sikuri groups usually have big drums too. Can you hear them? Seven groups played in this concert before the Feast of the Holy Cross.",
+   "credit": {
+    "by": "Abel Christian Apaza Amanqui",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gran_Retreta_de_Sikuris_en_Huancan%C3%A9_en_honor_a_la_Sant%C3%ADsima_Cruz_del_3_de_mayo.wav"
+   },
+   "img": {
+    "src": "media/peru/sikuris-huancane.webp",
+    "alt": "Sikuri players of the group Claveles Rojos de Huancané march down a street in red ponchos and tall red hats with white feathers, blowing panpipes, with big bass drums marked with the group’s name. The photo is from the Candelaria festival in Puno in 2024. Claveles Rojos is one of the seven groups named for the recording, but this is a different event.",
+    "credit": {
+     "by": "QM Keen",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sikuris_Los_Claveles_Rojos_de_Huancan%C3%A9_en_la_Festividad_de_la_Virgen_de_la_Candelaria_2024.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Mula Lunthata, played on a pair of sikus",
+   "performer": "Sikuris of Sangre Indomable, Azángaro (Puno), studio recording, 2025",
+   "instrument": "Siku pair and bombo (bass drum)",
+   "src": "media/peru/siku-mula-lunthata.mp3",
+   "listenFor": "Two sikus play one tune together. Each one holds half of the notes, so they pass the melody back and forth. The bombo keeps the beat. There is no crowd in this one, so you can hear every note.",
+   "credit": {
+    "by": "Abel Christian Apaza Amanqui",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Interpretaci%C3%B3n_del_tema_%22Mula_Lunthata%22_-_Maqueta_ejecutada_con_pareja_de_sikus_Malta_y_bombo.wav"
+   },
+   "img": {
+    "src": "media/peru/siku-bombo-azangaro.webp",
+    "alt": "A black-and-white photo of two sikuri musicians playing indoors at a recording session in Azángaro in 2025. One blows a siku. The other blows a siku while he plays a big bombo drum hung from his shoulder. It is from the same recording project, but it may not show the same players as this recording.",
+    "credit": {
+     "by": "Abelchristian111",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Grabaci%C3%B3n-Doble_ejecuci%C3%B3n_del_siku_y_bombo.jpg"
+    },
+    "w": 1200,
+    "h": 1500
+   }
+  },
+  {
+   "title": "Girls sing a huayno",
+   "performer": "A group of girls in Peru, 2021 (recorded by Hanuna)",
+   "instrument": "Voices",
+   "src": "media/peru/huayno-girls.mp3",
+   "listenFor": "The girls sing together on the same notes. A huayno has a strong first beat, then two quick beats. Can you hear a cow nearby? This is a real field recording, not a stage show.",
+   "credit": {
+    "by": "Hanuna, Remezcla Tu Ciudad (Freesound)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/_RemezclaTuCiudad_/sounds/831533/"
+   },
+   "img": {
+    "src": "media/peru/melodicos-cusco.webp",
+    "alt": "Los Melodicos del Cusco, a Cusco music group, photographed at Huarocondo in 2023. Huaynos are sung and played all over the Andes. These are not the girls in the recording.",
+    "credit": {
+     "by": "WBDelgadoL",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Los_Melodicos_del_Cusco,_Huarocondo_2023.jpg"
+    },
+    "w": 1024,
+    "h": 684
+   }
+  },
+  {
+   "title": "Music on a bus in Lima",
+   "performer": "A father and his son, Lima, 2022",
+   "instrument": "Zampoña (siku) and drums",
+   "src": "media/peru/bus-musicians.mp3",
+   "listenFor": "Andean music has travelled to the big city. Listen for the panpipe tune over the drum, and for the bus noise all around.",
+   "credit": {
+    "by": "QM Keen",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%BAsicos_ambulantes_tocan_m%C3%BAsica_folkl%C3%B3rica_en_el_transporte_p%C3%BAblico_de_la_Ciudad_de_Lima_en_Per%C3%BA_durante_la_pandemia.ogg"
+   },
+   "img": {
+    "src": "media/peru/zampona-sanmarcos.webp",
+    "alt": "Members of the Conjunto de Zampoñas San Marcos play zampoñas (sikus) and big drums on a street, in brown ponchos, white scarves and black hats. The photo is from a sikuri meeting. It is a different group than the father and son on the bus.",
+    "credit": {
+     "by": "QM Keen",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Conjunto_de_Zampo%C3%B1as_San_Marcos_en_el_Inkari_XVII_Encuentro_de_Sikuris_y_Sikumorenos.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "A quena, note by note",
+   "performer": "A quena player (not named), 2021",
+   "instrument": "Quena (flute)",
+   "src": "media/peru/quena-scale.mp3",
+   "listenFor": "This player goes slowly up a scale with each note separate, so you can hear the quena’s dark, breathy sound. It is a practice scale, not a tune.",
+   "credit": {
+    "by": "MarleneAyni (Freesound)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/MarleneAyni/sounds/569392/"
+   },
+   "img": {
+    "src": "media/peru/quenistas-acora.webp",
+    "alt": "Two dancers in red caps and bright vests play long quenas while a dance group performs on a grass field at a festival in Ácora, Puno, in 2025. They are different players than in the recording.",
+    "credit": {
+     "by": "Abelchristian111",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quenistas,_conjunto_Chacareros_Flor_de_Sankayu.jpg"
+    },
+    "w": 1200,
+    "h": 1500
+   }
+  },
+  {
+   "title": "A street band in Lima plays \"Anaconda\"",
+   "performer": "A marching band of musicians and dancers, Barranco, Lima, 2026",
+   "instrument": "Flutes and drums",
+   "src": "media/peru/rainforest-band.mp3",
+   "listenFor": "The recordist says this tune is linked to Peru’s rainforest region, the Amazon. But the band is marching down a street in Lima, the capital! Listen for the flutes over the drums.",
+   "credit": {
+    "by": "cesar-gutierrez-99 (Freesound)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/cesar-gutierrez-99/sounds/856514/"
+   },
+   "img": {
+    "src": "media/peru/banda-luchaytambo.webp",
+    "alt": "A marching drum band in black T-shirts plays big painted drums while dancers with colored ribbons move along a street in Lima. This is the band Lucha y Tambo at a parade in 2022 (the Lima Pride march). It is a different group than in the recording, and it plays drums but no flutes.",
+    "credit": {
+     "by": "Hilario Florián Raquel Elizabeth",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Banda_%22Lucha_y_Tambo%22_presente_en_el_Pride_en_Lima_2022.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Afro-Peruvian dance in a Lima street",
+   "src": "media/peru/afroperuano-lima.mp4",
+   "poster": "media/peru/afroperuano-lima.poster.webp",
+   "watchFor": "Dancers perform right on a street in downtown Lima. This video was filmed in 2014. It is listed with cajón players, so listen for the cajón’s deep thump and its sharp slap.",
+   "credit": {
+    "by": "Juan Arellano",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Baile_afroperuano_en_las_calles_de_Lima.webm"
+   }
+  },
+  {
+   "title": "Quijada de burro: the jawbone",
+   "src": "media/peru/quijada.mp4",
+   "poster": "media/peru/quijada.poster.webp",
+   "watchFor": "A quijada is a dried jawbone from a donkey. The teeth are loose, so they rattle and buzz. Listen for that buzzing. This video was filmed at the Afro-Peruvian Museum in Zaña.",
+   "credit": {
+    "by": "KijadaStudio",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Quijada_de_burro.webm"
+   }
+  },
+  {
+   "title": "Raúl Cisneros Cárdenas plays the charango",
+   "src": "media/peru/charango.mp4",
+   "poster": "media/peru/charango.poster.webp",
+   "watchFor": "Watch the strumming hand. The charango has ten strings in five pairs, and they ring out bright and fast.",
+   "credit": {
+    "by": "Ovruni",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Cisneros_C%C3%A1rdenas_tocando_el_charango.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Siku",
+   "local": "(Aymara; antara in Quechua, zampoña in Spanish)",
+   "family": "Wind · panpipe",
+   "img": {
+    "src": "media/peru/siku-family.webp",
+    "alt": "A family of sikus, panpipes of different sizes.",
+    "caption": "A siku family. The biggest pipes play the lowest notes.",
+    "credit": {
+     "by": "Ana Orero",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Familia_de_sikus.jpg"
+    },
+    "w": 1200,
+    "h": 1022
+   },
+   "text": "A siku is a panpipe made of cane pipes of different lengths tied together in two rows. One row has half of the notes, and the other row has the rest. Traditionally two players share one siku and pass the melody back and forth. It is played across the Andes, especially around Lake Titicaca."
+  },
+  {
+   "name": "Quena",
+   "local": "(qina in Quechua)",
+   "family": "Wind · notched flute",
+   "img": {
+    "src": "media/peru/quena-met.webp",
+    "alt": "An old quena in a museum: a short, straight flute with finger holes and a pale green surface, labelled by The Met as possibly Moche.",
+    "caption": "A quena in The Met’s collection, labelled possibly Moche (ancient Peru).",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quena_(Kena)_MET_DP157400.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The quena is the traditional flute of the Andes. It has six finger holes and one thumb hole. The player blows across a notch at the top end. Its sound is dark and textured. It is often played in the key of G."
+  },
+  {
+   "name": "Charango",
+   "family": "String · small lute",
+   "img": {
+    "src": "media/peru/charango.webp",
+    "alt": "A Peruvian charango, a small Andean string instrument.",
+    "caption": "A charango from Peru: 64 cm long, with strings tuned E-A-E-C-G.",
+    "credit": {
+     "by": "Markus Schmid (Charangohabsburg)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Charango_Peruano_1.jpg"
+    },
+    "w": 680,
+    "h": 510
+   },
+   "text": "The charango is a small lute, about 66 cm long, with ten strings in five pairs. Quechua and Aymara people of the high plains developed it after Spanish string instruments arrived in the Andes. The first ones were made from an armadillo shell. Today most are made of wood."
+  },
+  {
+   "name": "Cajón",
+   "local": "(Spanish for “box”)",
+   "family": "Percussion · box drum",
+   "img": {
+    "src": "media/peru/cajon-lima.webp",
+    "alt": "Two cajón box drums made by a workshop in Lima, Peru.",
+    "caption": "Two cajones made in Lima.",
+    "credit": {
+     "by": "Castilloivan.f",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cajon_de_la_marca_Gon_Bops_fabricado_por_A_Tempo_Percusion_%28Lima%2C_Per%C3%BA%29.jpg"
+    },
+    "w": 1200,
+    "h": 848
+   },
+   "text": "You sit on a cajón and slap the front with your hands. A sound hole in the back lets the bass boom out. It was developed in coastal Peru by enslaved people of African origin. Now it is played all over the world, even in flamenco.",
+   "play": "cajon-peru"
+  },
+  {
+   "name": "Quijada",
+   "local": "(Spanish for “jaw”)",
+   "family": "Percussion · jawbone",
+   "img": {
+    "src": "media/peru/quijada.webp",
+    "alt": "A jawbone with its teeth, used as a percussion instrument.",
+    "credit": {
+     "by": "Laubrau",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quijada.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The quijada is a real jawbone from a donkey, horse or cow. It is cleaned and dried so the teeth come loose. When it is struck, the teeth rattle and buzz. It is used in Afro-Peruvian music."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Marinera",
+   "img": {
+    "src": "media/peru/marinera.webp",
+    "alt": "Marinera dancers perform a partner dance.",
+    "credit": {
+     "by": "Bukowskiperuano",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danzantes_de_Marinera.jpg"
+    },
+    "w": 1200,
+    "h": 854
+   },
+   "text": "The marinera is a partner dance from the coast of Peru. The dancers use handkerchiefs and move like a story of courtship. It is often played with cajón, guitars, drums and bugles. Trujillo is known as its home, and contests have been held since 1960."
+  },
+  {
+   "name": "Candelaria festival in Puno",
+   "img": {
+    "src": "media/peru/candelaria-puno.webp",
+    "alt": "A dance group performs in the Plaza de Armas of Puno during the Candelaria festival, 2013.",
+    "credit": {
+     "by": "Ciudades",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Diablada_Pune%C3%B1a_en_la_Plaza_de_Armas.jpg"
+    },
+    "w": 1200,
+    "h": 830
+   },
+   "text": "Every February the city of Puno, near Lake Titicaca, holds the Festival of the Virgen de la Candelaria. Several thousand dancers and musicians take part, mainly Quechua and Aymara people of the Puno region. They parade in costumes with bands and sikuri groups. UNESCO lists the festival as part of the world’s cultural heritage. Besides the public parades, it also has a religious side, with Mass and a procession."
+  },
+  {
+   "name": "Afro-Peruvian dance",
+   "img": {
+    "src": "media/peru/afro-chincha.webp",
+    "alt": "Afro-Peruvian dancers perform at the Festichincha festival in Pueblo Nuevo, Chincha, 2017.",
+    "credit": {
+     "by": "Pitxiquin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dan%C3%A7ants_afroperuanes_a_Pueblo_Nuevo_durant_el_Festichincha.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "These dancers belong to the Asociación Cultural Afro Chincha Perú, and they performed at the Festichincha festival in 2017. Afro-Peruvian music began with enslaved people from West Africa. It mixed with Spanish music and Andean ways of life, and it is full of joy."
+  },
+  {
+   "name": "Flutes from Caral",
+   "img": {
+    "src": "media/peru/caral-flutes.webp",
+    "alt": "Flutes found at Caral, an ancient city in Peru.",
+    "caption": "Some of the flutes found at Caral.",
+    "credit": {
+     "by": "Markschreibber",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flautas_de_Caral_2500_a.C.jpg"
+    },
+    "w": 518,
+    "h": 600
+   },
+   "text": "Caral is a city in Peru that is about 5,000 years old. In one of its temples, researchers found 32 flutes made of condor and pelican bones. Music in Peru is very, very old."
+  }
+ ],
+ "people": [
+  {
+   "name": "Susana Baca",
+   "role": "Singer and researcher of Afro-Peruvian music",
+   "years": "born 1944",
+   "text": "She sings, teaches and studies Afro-Peruvian music, and she helped bring it back to life. She has won three Latin Grammys. In 2011 she became Peru’s Minister of Culture.",
+   "img": {
+    "src": "media/peru/p-susana-baca.webp",
+    "alt": "Susana Baca.",
+    "credit": {
+     "by": "Monocityjim",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Susana_baca.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Eva Ayllón",
+   "role": "Singer and composer",
+   "years": "born 1956",
+   "text": "One of Peru’s best-known Afro-Peruvian singers. She is called La Reina del Landó (the Queen of Landó). In 2019 she received a Latin Grammy Lifetime Achievement Award.",
+   "img": {
+    "src": "media/peru/p-eva-ayllon.webp",
+    "alt": "Eva Ayllón at the Sydney Opera House.",
+    "credit": {
+     "by": "Eddie81",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Eva_ayllon_2010.jpg"
+    },
+    "w": 900,
+    "h": 1390
+   }
+  },
+  {
+   "name": "Victoria Santa Cruz",
+   "role": "Choreographer, composer and poet",
+   "years": "1922–2014",
+   "text": "She is called “the mother of Afro-Peruvian dance and theatre”. With her brother Nicomedes she helped bring Afro-Peruvian culture back in the 1960s and 1970s. Her poem “Me gritaron negra” is famous."
+  },
+  {
+   "name": "Amador Ballumbrosio",
+   "role": "Afro-Peruvian musician and dancer",
+   "years": "died 2009",
+   "text": "He lived in El Carmen, in the Chincha area. A filmmaker who knew him called him one of the most important Afro-Peruvian musicians and dancers.",
+   "img": {
+    "src": "media/peru/p-amador-ballumbrosio.webp",
+    "alt": "Amador Ballumbrosio at his home in El Carmen, Chincha.",
+    "credit": {
+     "by": "Franck Schneider",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Amador_Ballumbrosio_chez_lui_%C3%A0_El_Carmen.JPG"
+    },
+    "w": 900,
+    "h": 606
+   }
+  },
+  {
+   "name": "William Luna",
+   "role": "Singer-songwriter of Andean music",
+   "years": "born 1967",
+   "text": "Born in Cusco. He writes and sings songs in an Andean style that the press calls “trova andina”. He has performed in many countries in the Americas and Europe.",
+   "img": {
+    "src": "media/peru/p-william-luna.webp",
+    "alt": "William Luna.",
+    "credit": {
+     "by": "William Luna",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Luna.jpg"
+    },
+    "w": 900,
+    "h": 926
+   }
+  },
+  {
+   "name": "Jaime Guardia",
+   "role": "Charango master",
+   "years": "1933–2018",
+   "text": "Born in Pauza, in the Ayacucho region. He sang and played the charango, and he is considered a master of the Ayacucho style of Andean music."
+  }
+ ],
+ "facts": [
+  "The cajón comes from Peru. It was developed during slavery on the coast, and enslaved people of West and Central African origin are considered its source.",
+  "A siku has two rows of pipes. Traditionally two players share one siku, and their notes interlock to make the melody.",
+  "The charango is about 66 cm long and usually has ten strings in five pairs. It was first made with an armadillo shell.",
+  "A huayno has a special beat: the first beat is stressed, followed by two short beats. Huayno (waynu in Quechua) is especially popular among Quechua people.",
+  "The Festival of the Virgen de la Candelaria in Puno takes place every February. UNESCO listed it as cultural heritage in 2014.",
+  "In a temple at Caral, a city in Peru about 5,000 years old, researchers found 32 flutes made of condor and pelican bones."
+ ],
+ "sources": [
+  {
+   "label": "Music of Peru (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Peru"
+  },
+  {
+   "label": "Afro-Peruvian music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Afro-Peruvian_music"
+  },
+  {
+   "label": "Cajón (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Caj%C3%B3n"
+  },
+  {
+   "label": "Siku (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siku_(instrument)"
+  },
+  {
+   "label": "Sikuri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sikuri"
+  },
+  {
+   "label": "Charango (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charango"
+  },
+  {
+   "label": "Quena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Quena"
+  },
+  {
+   "label": "Jawbone / quijada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jawbone_(instrument)"
+  },
+  {
+   "label": "Huayno (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Huayno"
+  },
+  {
+   "label": "Marinera (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marinera"
+  },
+  {
+   "label": "Caral (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Caral"
+  },
+  {
+   "label": "Festivity of the Virgen de la Candelaria in Puno (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/festivity-of-virgen-de-la-candelaria-in-puno-00956"
+  },
+  {
+   "label": "Quechua phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Quechua_phrasebook"
+  },
+  {
+   "label": "Aymara phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Aymara_phrasebook"
+  }
+ ]
+}

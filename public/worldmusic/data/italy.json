@@ -1,0 +1,649 @@
+{
+ "id": "italy",
+ "name": "Italy",
+ "tagline": "Tarantella, bagpipes, Sardinian voices and the birthplace of the piano",
+ "region": "Europe",
+ "where": "Italy: Campania and Puglia in the south, the island of Sardinia, and cities like Venice, Florence and Cremona",
+ "intro": "Italy has two musical stories. One is folk music that changes from region to region: fast tarantella and pizzica dances in the south, drums in Naples, bagpipes at Christmas, and four-voice singing in Sardinia. The other is classical music: the piano was invented in Florence, the best violins come from Cremona, and the words we use for speed in music, like allegro and presto, are Italian.",
+ "hello": "Say hello in Italian: \"Ciao!\" (CHOW) with friends, or \"Buongiorno!\" (bwohn-JOR-noh) in the morning",
+ "hero": {
+  "src": "media/italy/hero-street-orchestra.webp",
+  "alt": "A street orchestra of costumed violinists with painted faces, with a drummer among them, walks through a stone-paved square in San Leo, Italy, while a crowd looks on.",
+  "credit": {
+   "by": "Tulumnes",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_orchestra_playing_music_during_the_AlchimiAlchimie_event_in_San_Leo,_Italy.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Neapolitan tarantella on the street",
+   "performer": "Street musicians in Italy, recorded in 2025",
+   "instrument": "Street band",
+   "src": "media/italy/tarantella-street.mp3",
+   "listenFor": "A fast, bouncy dance tune played outdoors. Tarantella music is usually in 6/8 time, so feel the beat in two big swings, each split in three. You can hear the street around the band too.",
+   "credit": {
+    "by": "davidebug",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/davidebug/sounds/807927/"
+   },
+   "img": {
+    "src": "media/italy/tammorra-player.webp",
+    "alt": "A young man in glasses holds a tammorra frame drum in a street in Campania. This is not the band in the recording.",
+    "credit": {
+     "by": "Mariano Rocco",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Marianotammorra.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "title": "Tammurriata at a party in Naples",
+   "performer": "Folk musicians and a crowd in Naples, recorded in 2024",
+   "instrument": "Drums, voices, crowd",
+   "src": "media/italy/tammurriata-naples.mp3",
+   "listenFor": "People celebrating in the street with folk music from Campania. Listen for the drums and for the crowd joining in.",
+   "credit": {
+    "by": "YannSauvin",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/YannSauvin/sounds/777669/"
+   },
+   "img": {
+    "src": "media/italy/tammurriata-girl-pompeii.webp",
+    "alt": "People of all ages dance and play at an outdoor tammurriata gathering in the Vesuvius area, near Naples: a girl holds small castanets and a drum with red ribbons, a man in a straw hat plays a red button accordion, and others hold frame drums. A different party from the recording.",
+    "credit": {
+     "by": "LauraNoviello",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_little_girl_learns_how_to_dance_during_a_traditional_ritual_near_Pompeii.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   }
+  },
+  {
+   "title": "The tammorra, a big frame drum",
+   "performer": "Baledcuram, recorded at home in 2021",
+   "instrument": "Tammorra",
+   "src": "media/italy/tammorra.mp3",
+   "listenFor": "A deep thump from the middle of the skin and a shimmer from the jingles in the frame. This drum keeps the beat for the tammurriata dance.",
+   "credit": {
+    "by": "Baledcuram",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/Baledcuram/sounds/580936/"
+   },
+   "img": {
+    "src": "media/italy/tammorra-girl-vesuvius.webp",
+    "alt": "A girl with curly hair holds a tammorra, a frame drum with a red painted rim and slots for jingles, in a vegetable field with a mountain behind her (the photo title names Vesuvius). She is not the player in the recording.",
+    "credit": {
+     "by": "LauraNoviello",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_little_girl_learns_to_play_the_drum_in_the_shadow_of_the_volcano_Vesuvius.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   }
+  },
+  {
+   "title": "Tu scendi dalle stelle on zampogna and ciaramella",
+   "performer": "Mario Spolidoro (zampogna) and Giovanni Borraro (ciaramella), from Salerno, 2026",
+   "instrument": "Zampogna (bagpipe) and ciaramella (shawm)",
+   "src": "media/italy/zampogna-carol.mp3",
+   "listenFor": "The zampogna hums a steady low sound and plays harmony underneath. The ciaramella is a louder, reedy pipe that plays the tune on top. This is a Christmas carol.",
+   "credit": {
+    "by": "Al*from*Lig",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mario_Spolidoro_(zampogna)_e_Giovanni_Borraro_(ciaramella),_salernitani,_in_visita_a_Loano,_Monte_Carmelo.ogg"
+   },
+   "img": {
+    "src": "media/italy/zampogna-players.webp",
+    "alt": "Mario Spolidoro (zampogna) and Giovanni Borraro of Salerno, the two players in this recording.",
+    "credit": {
+     "by": "Al*from*Lig",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Suonatori_zampogna_e_ciaramella.jpg"
+    },
+    "w": 900,
+    "h": 1152
+   }
+  },
+  {
+   "title": "Saltarello, an Italian dance from the 1300s",
+   "performer": "The band Pøbel (three musicians), recorded in Denmark in 2013",
+   "instrument": "Medieval band",
+   "src": "media/italy/saltarello.mp3",
+   "listenFor": "A skipping, jumping rhythm: saltare means “to jump” in Italian. Note that this is a Danish band playing a medieval Italian dance, not an Italian recording.",
+   "credit": {
+    "by": "Kyster",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/Kyster/sounds/197110/"
+   },
+   "img": {
+    "src": "media/italy/saltarello.webp",
+    "alt": "An old lithograph of two women dancing the saltarello while another woman plays the tambourine.",
+    "credit": {
+     "by": "Hortense Haudebourt-Lescot (Wellcome Collection)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Il_saltarello_(Two_women_dance_as_another_plays_the_tambourine)_-_Lithograph_by_Hortense_Lescot,_Wellcome.jpg"
+    },
+    "w": 900,
+    "h": 1244
+   }
+  },
+  {
+   "title": "Vivaldi, Spring: Allegro",
+   "performer": "John Harrison (violin) and the Wichita State University Chamber Players, live",
+   "instrument": "Violin and strings",
+   "src": "media/italy/vivaldi-spring.mp3",
+   "listenFor": "Allegro means fast and lively. Antonio Vivaldi wrote this in Venice about 300 years ago. Listen for the happy main tune that keeps coming back, and for violins that sound like birds.",
+   "credit": {
+    "by": "John Harrison (violin)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga"
+   },
+   "img": {
+    "src": "media/italy/baroque-violins-vienna.webp",
+    "alt": "Close-up of a baroque violin, the kind used in Vivaldi’s time: curling black ornaments run along its sides, a bow rests on the strings, and its reflection shows below. It is an instrument photo, not the violin in the recording.",
+    "credit": {
+     "by": "Jorge Royan",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Two_Baroque_Violins_-_9522.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Vivaldi, Winter: Largo",
+   "performer": "John Harrison (violin) and the Wichita State University Chamber Players, live",
+   "instrument": "Violin and strings",
+   "src": "media/italy/vivaldi-winter-largo.mp3",
+   "listenFor": "Largo means slow and broad. Compare it with the Allegro: the solo violin sings a long, calm tune while the other strings play soft plucked notes.",
+   "credit": {
+    "by": "John Harrison (violin)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:11_-_Vivaldi_Winter_mvt_2_Largo_-_John_Harrison_violin.ogg"
+   },
+   "img": {
+    "src": "media/italy/pieta-venezia-facade.webp",
+    "alt": "The white front of the church of la Pietà on the water in Venice, next to the orphanage music school where Vivaldi taught. The church was rebuilt after his lifetime. This is a photo of the place, not of the performers in the recording.",
+    "credit": {
+     "by": "Didier Descouens",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chiesa_della_Piet%C3%A0_Venezia.jpg"
+    },
+    "w": 1200,
+    "h": 1824
+   }
+  },
+  {
+   "title": "Vivaldi, Concerto for Two Mandolins",
+   "performer": "The Modena Chamber Orchestra",
+   "instrument": "Two mandolins and strings",
+   "src": "media/italy/vivaldi-mandolins.mp3",
+   "listenFor": "Two mandolins trade quick plucked notes, a bit like two friends chatting over the strings. Mandolin players repeat a note very fast (tremolo) to make it last.",
+   "credit": {
+    "by": "The Modena Chamber Orchestra",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi's_Concerto_for_2_Mandolins_in_G_major,_RV_532_-_I._Allegro.ogg"
+   },
+   "img": {
+    "src": "media/italy/mandolin-orchestra-tyneside.webp",
+    "alt": "The Tyneside Mandolin Orchestra, about twenty players seated at music stands, plays in a church in England. It is a different group from the Modena Chamber Orchestra in the recording.",
+    "credit": {
+     "by": "Les Hull",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tyneside_Mandolin_Orchestra_playing_at_Emmanuel_Church,_Saltburn_-_geograph.org.uk_-_7586448.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Zampogna and ciaramella, Christmas players",
+   "src": "media/italy/zampogna-molise.mp4",
+   "poster": "media/italy/zampogna-molise.poster.webp",
+   "watchFor": "Watch how the zampogna player holds the bag under one arm and squeezes it to keep the air flowing. The second player blows the ciaramella. These Christmas players come from Ailano and are playing in Peschiera Borromeo.",
+   "credit": {
+    "by": "Marcuscalabresus",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zampogna_e_ciaramella_molisana_in_chiave_di_Sol.ogg"
+   }
+  },
+  {
+   "title": "’E Zezi: tammorriata in a square in Naples",
+   "src": "media/italy/tammorriata-ezezi.mp4",
+   "poster": "media/italy/tammorriata-ezezi.poster.webp",
+   "watchFor": "A short clip of the group ’E Zezi in Piazza del Gesù, Naples. Watch the drummers and the dancers: in tammorriata the dance and the drum answer each other.",
+   "credit": {
+    "by": "Carlo Raso",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Folkloristic_dance_in_Naples_(tammorriata).webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Zampogna",
+   "local": "(say \"zahm-POH-nya\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/italy/zampogna-met.webp",
+    "alt": "A zampogna player in a dark cloak holding the white bag under one arm, with the pipes pointing down.",
+    "caption": "A zampogna from Molise, played by a Christmas piper from Ailano.",
+    "credit": {
+     "by": "Marcuscalabresus",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zampogna_molisana_in_chiave_di_Sol.jpg"
+    },
+    "w": 1200,
+    "h": 1966
+   },
+   "text": "An Italian bagpipe with two melody pipes (chanters) and drones, played with a bag of air under the arm. It is usually played with a shawm called the ciaramella (chah-rah-MEL-la), which plays the tune while the zampogna adds harmony and bass. Today zampogna players are most often heard at Christmas."
+  },
+  {
+   "name": "Launeddas",
+   "local": "(say \"low-NED-dahs\")",
+   "family": "Wind · triple clarinet",
+   "img": {
+    "src": "media/italy/launeddas.webp",
+    "alt": "Launeddas, the Sardinian triple pipe, shown with its three reed pipes.",
+    "credit": {
+     "by": "Giorgio Pili",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Launeddas.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A Sardinian instrument with three pipes, each with one reed. Two pipes play the tune and one plays a drone. The player uses circular breathing, breathing in through the nose while air from the cheeks keeps the sound going, so the music never stops. There is evidence of launeddas from at least 2,800 years ago."
+  },
+  {
+   "name": "Tammorra",
+   "local": "(say \"tam-MOR-ra\")",
+   "family": "Percussion · frame drum",
+   "img": {
+    "src": "media/italy/tammorra.webp",
+    "alt": "A tammorra, a large round frame drum.",
+    "credit": {
+     "by": "Matdoo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tammorra_(tambour_italien).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A big frame drum with jingles in the frame, typical of Campania around Naples. It keeps the beat for the tammurriata dance, which is often sung with voice and drums alone."
+  },
+  {
+   "name": "Putipù",
+   "local": "(say \"poo-tee-POO\")",
+   "family": "Percussion · friction drum",
+   "img": {
+    "src": "media/italy/putipu.webp",
+    "alt": "An older man in a red jacket and straw hat smiles and holds up a decorated stick and a drum at a carnival in Campania, with costumed children behind him. The putipù itself is not clearly visible.",
+    "credit": {
+     "by": "Nunziata Tecnologie",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Putipù.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "A drum from Naples that you do not hit. A stick or handle fixed in the skin is rubbed or pumped, and air escapes with a funny “burping” sound. That is where the name comes from. It is also called caccavella. Try four real putipù sounds in Play it!",
+   "play": "italy-putipu"
+  },
+  {
+   "name": "Mandolin",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/italy/mandolin-vinaccia.webp",
+    "alt": "A small round-backed Italian mandolin with a decorated face.",
+    "caption": "A mandolin made by Antonius Vinaccia in 1781, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mandolin_MET_DP235275.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1792
+   },
+   "text": "A small plucked instrument with four pairs of strings, usually tuned like a violin. Because its notes fade quickly, players repeat a note very fast (tremolo) to make it last. It is loved in Neapolitan song and in tarantella music, and Vivaldi wrote concertos for it."
+  },
+  {
+   "name": "Violin (Cremona)",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/italy/violin-stradivari.webp",
+    "alt": "A violin made by Antonio Stradivari, with a golden-brown varnished body.",
+    "caption": "The “Antonius” violin, made in Cremona in 1711, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%22The_Antonius%22_Violin_MET_DP105130.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1402
+   },
+   "text": "Cremona is the city where Andrea Amati, Antonio Stradivari and others made violins that people still play today. Each violin is built by hand from more than 70 pieces of wood. Violin making in Cremona is on UNESCO’s list of living heritage."
+  },
+  {
+   "name": "Piano",
+   "local": "(pianoforte)",
+   "family": "Keyboard · struck strings",
+   "img": {
+    "src": "media/italy/piano-cristofori.webp",
+    "alt": "An old grand piano in a long, plain wooden case.",
+    "caption": "A piano made by Bartolomeo Cristofori in Florence in 1720, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Grand_Piano_MET_DP300941.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The piano was invented in Florence around 1700 by Bartolomeo Cristofori. Its name comes from the Italian words for soft and loud (piano e forte), because, unlike a harpsichord, you could play soft or loud by touching the keys differently."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Pizzica and tarantella",
+   "img": {
+    "src": "media/italy/pizzica-dance.webp",
+    "alt": "A pizzica dance in Puglia.",
+    "credit": {
+     "by": "Clamend",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pizzica_dance_in_Puglia.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Pizzica comes from the Salento area of Puglia, the “heel” of Italy’s boot. It is a fast couple dance, often danced by two women, with tambourines. It belongs to the tarantella family, and every summer the Notte della Taranta festival mixes famous musicians with pizzica bands."
+  },
+  {
+   "name": "Tammurriata",
+   "img": {
+    "src": "media/italy/monte-coppola.webp",
+    "alt": "A tammurriata at Monte Coppola, Castellammare di Stabia.",
+    "credit": {
+     "by": "Nino galasso",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tammurriata_monte_coppola.jpg"
+    },
+    "w": 881,
+    "h": 552
+   },
+   "text": "Tammurriata is the folk dance of Campania, around Naples and Mount Vesuvius. Drummers and dancers answer each other, and families pass the dance from one generation to the next."
+  },
+  {
+   "name": "Canto a tenore",
+   "img": {
+    "src": "media/italy/tenores-neoneli.webp",
+    "alt": "The Tenores di Neoneli singing in concert in Cagliari.",
+    "credit": {
+     "by": "Cristiano Cani",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tenores_di_Neoneli.jpg"
+    },
+    "w": 1200,
+    "h": 554
+   },
+   "text": "In Sardinia, four singers stand in a close circle and sing with no instruments. One sings the solo (boche) and the other three answer with deep, steady sounds: mesu ’oche, contra and bassu. It is on UNESCO’s list of living heritage."
+  },
+  {
+   "name": "Women sing tenore too",
+   "img": {
+    "src": "media/italy/fizas-tenore.webp",
+    "alt": "Four women of the canto a tenore group Fizas de Sardigna, seen from above, leaning in close together.",
+    "credit": {
+     "by": "Ed781",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Canto_a_tenore_Fizas_de_sardigna.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Canto a tenore was traditionally sung by men, but today women’s groups sing it as well. This group is called Fizas de Sardigna, “daughters of Sardinia”."
+  },
+  {
+   "name": "Cremona, city of violins",
+   "img": {
+    "src": "media/italy/cremona-museum.webp",
+    "alt": "The entrance of the Museo del Violino in Cremona.",
+    "credit": {
+     "by": "Meriadoc Brandibuck",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cremona,_ingresso_del_Museo_del_Violino,_Italia.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The Museo del Violino (Violin Museum) in Cremona is run by the Stradivari Foundation. In Cremona, violin makers still train at a special school and then in local workshops, where they build instruments by hand."
+  }
+ ],
+ "people": [
+  {
+   "name": "Antonio Vivaldi",
+   "role": "Violinist and composer",
+   "years": "1678–1741",
+   "text": "Born in Venice and nicknamed “the Red Priest”. He taught violin to orphan girls at the Ospedale della Pietà and wrote more than 500 concertos, including The Four Seasons.",
+   "img": {
+    "src": "media/italy/p-vivaldi.webp",
+    "alt": "An engraved portrait of Antonio Vivaldi.",
+    "credit": {
+     "by": "Francois Morellon la Cave",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg"
+    },
+    "w": 511,
+    "h": 638
+   }
+  },
+  {
+   "name": "Barbara Strozzi",
+   "role": "Singer and composer",
+   "years": "1619–1677",
+   "text": "A Venetian singer and composer who published eight volumes of her own music. She was the most prolific composer of printed secular vocal music in Venice in the middle of the 1600s.",
+   "img": {
+    "src": "media/italy/p-strozzi.webp",
+    "alt": "A painting of a woman holding a viola da gamba. The library that holds the photo titles it as the singer Barbara Strozzi.",
+    "credit": {
+     "by": "Bernardo Strozzi (photo: Bibliotheque nationale de France)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Femme_tenant_une_viole_de_gambe_-_la_cantatrice_Barbara_Strozzi_-_Bernardo_Strozzi_-_btv1b84339302.jpg"
+    },
+    "w": 900,
+    "h": 1154
+   }
+  },
+  {
+   "name": "Maria Carta",
+   "role": "Sardinian folk singer",
+   "years": "1934–1994",
+   "text": "Born in Siligo, Sardinia. She sang Sardinian lullabies and sacred chants in new, personal ways and also acted in films and plays.",
+   "img": {
+    "src": "media/italy/p-carta.webp",
+    "alt": "Maria Carta in 1974.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maria_Carta.jpg"
+    },
+    "w": 900,
+    "h": 826
+   }
+  },
+  {
+   "name": "Eugenio Bennato",
+   "role": "Folk singer and guitarist",
+   "years": "born 1948",
+   "text": "Born in Naples. He helped start folk groups that revived songs from southern Italy, and in 1998 began the Taranta Power movement to share the folk culture of the south.",
+   "img": {
+    "src": "media/italy/p-bennato.webp",
+    "alt": "Eugenio Bennato at Tarantella Power in Caulonia, 2007.",
+    "credit": {
+     "by": "Mikuzz",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Eugenio_Bennato_Taranta.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Bartolomeo Cristofori",
+   "role": "Instrument maker",
+   "years": "1655–1731",
+   "text": "Born in Padua, he worked in Florence for the Medici family. His new keyboard, which could play soft and loud, became the piano. Only three of his pianos survive.",
+   "img": {
+    "src": "media/italy/p-cristofori.webp",
+    "alt": "A black-and-white reproduction of a painted portrait of Bartolomeo Cristofori, a man in a white wig and a dark embroidered coat, standing beside a keyboard. The original painting is lost.",
+    "caption": "A copy of a painted portrait from 1726. The original is lost.",
+    "credit": {
+     "by": "Unidentified painter",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Cristofori.jpg"
+    },
+    "w": 600,
+    "h": 830
+   }
+  },
+  {
+   "name": "Antonio Stradivari",
+   "role": "Violin maker",
+   "years": "about 1644–1737",
+   "text": "He worked all his life in Cremona. He made about 1,100 instruments, and about 650 of them still exist.",
+   "img": {
+    "src": "media/italy/p-stradivari.webp",
+    "alt": "A coloured 19th-century print of Antonio Stradivari in his workshop, holding a violin up to look at it. It is an artist’s imagined scene, not a portrait from his lifetime.",
+    "caption": "An artist’s imagined scene from the 1800s, not a portrait from his lifetime.",
+    "credit": {
+     "by": "Viktor Bobrov",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Antonio_stradivari.jpg"
+    },
+    "w": 900,
+    "h": 588
+   }
+  }
+ ],
+ "facts": [
+  "Tarantella music is fast and lively, usually in 6/8 time, with tambourines. The dance is linked to the area around Taranto, the place the tarantula spider is named after.",
+  "Cantu a tenore from Sardinia is sung by four voices with no instruments at all: bassu, contra, mesu ’oche and boche (the solo voice).",
+  "The zampogna is an Italian bagpipe, usually played together with a shawm called the ciaramella. Zampogna players are heard most often at Christmas.",
+  "The piano was invented in Florence around 1700 by Bartolomeo Cristofori. His 1720 piano in The Met in New York is one of only three that survive.",
+  "Traditional violin making in Cremona joined UNESCO’s list of living heritage in 2012.",
+  "Music words like largo (slow and broad), andante (walking pace), allegro (fast and bright) and presto (very fast) are Italian, because Italian composers led the way in the 1600s and 1700s.",
+  "The mandolin is usually tuned like a violin (G, D, A, E) and has four pairs of strings.",
+  "The putipù is a friction drum from Naples. Air escapes from it with a “burping” sound when the stick is rubbed."
+ ],
+ "sources": [
+  {
+   "label": "Tarantella (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tarantella"
+  },
+  {
+   "label": "Pizzica (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pizzica"
+  },
+  {
+   "label": "Cantu a tenore (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cantu_a_tenore"
+  },
+  {
+   "label": "Launeddas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Launeddas"
+  },
+  {
+   "label": "Zampogna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zampogna"
+  },
+  {
+   "label": "Bartolomeo Cristofori (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori"
+  },
+  {
+   "label": "Traditional violin craftsmanship in Cremona (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/traditional-violin-craftsmanship-in-cremona-00719"
+  },
+  {
+   "label": "Antonio Stradivari (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Antonio_Stradivari"
+  },
+  {
+   "label": "Tempo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tempo"
+  },
+  {
+   "label": "Mandolin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mandolin"
+  },
+  {
+   "label": "Antonio Vivaldi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+  },
+  {
+   "label": "Barbara Strozzi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Barbara_Strozzi"
+  },
+  {
+   "label": "Maria Carta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maria_Carta"
+  },
+  {
+   "label": "Eugenio Bennato (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eugenio_Bennato"
+  },
+  {
+   "label": "Putipù recordings by bbmario (Freesound)",
+   "url": "https://freesound.org/people/bbmario/sounds/107898/"
+  }
+ ]
+}

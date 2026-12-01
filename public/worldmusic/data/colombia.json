@@ -1,0 +1,765 @@
+{
+ "id": "colombia",
+ "name": "Colombia",
+ "tagline": "Gaitas and drums, vallenato accordions, marimba from the Pacific and harps of the plains",
+ "region": "South America",
+ "where": "Colombia: the Caribbean coast (Cartagena, Barranquilla, Valledupar), the Pacific coast (Buenaventura, Quibdó, Cali), the Andes, and the eastern plains called the Llanos",
+ "intro": "Colombia has three coasts of music. On the Caribbean coast, cumbia mixes Indigenous flutes, African drums and Spanish songs, and vallenato is played on the accordion. On the Pacific coast, Afro-Colombian communities play the marimba de chonta, a wooden xylophone with bamboo tubes. In the eastern plains, joropo is played on the harp, the cuatro and maracas. Colombia also has the Andes (tiple and bandola) and Indigenous peoples such as the Wayuu, each with their own songs and dances.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-lah)",
+ "hero": {
+  "src": "media/colombia/hero.webp",
+  "alt": "A street band in matching camouflage-pattern shirts plays in a town street: a snare drummer, a bass drum, cymbals, a clarinet and a trombone, with a woman in a white ruffled dress behind them. The Commons description says a porro band at the San Pelayo Music Festival. This is not the band in the recording.",
+  "credit": {
+   "by": "Lombana",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Banda_14_de_Septiembre.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "A cumbia band on a parade float",
+   "performer": "An unnamed cumbia band at a town anniversary party in Saravena, recorded in 2016",
+   "instrument": "Cumbia band",
+   "src": "media/colombia/cumbia-saravena.mp3",
+   "listenFor": "A live cumbia band playing for a street party, recorded from the street, so you can hear the crowd too. Cumbia has a steady, rocking beat that people dance to. The band and its instruments are not named by the person who recorded it.",
+   "credit": {
+    "by": "kyles",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/kyles/sounds/405031/"
+   },
+   "img": {
+    "src": "media/colombia/porro-band.webp",
+    "alt": "A porro band at the San Pelayo Music Festival in Colombia. This is not the band in the recording.",
+    "credit": {
+     "by": "Lombana",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Banda_14_de_Septiembre.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Petronio Álvarez festival in Cali",
+   "performer": "Musicians at the 2017 Petronio Álvarez Pacific music festival, recorded by AdrienPola",
+   "instrument": "Pacific festival music (a mix of field recordings)",
+   "src": "media/colombia/petronio-mix.mp3",
+   "listenFor": "This is a mix of recordings from the big Pacific music festival in Cali. The recordist tagged it “marimba”. Listen for the music, and for the crowd around it. The people playing are not named.",
+   "credit": {
+    "by": "AdrienPola",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/AdrienPola/sounds/404320/"
+   },
+   "img": {
+    "src": "media/colombia/petronio-stage.webp",
+    "alt": "On a stage in front of a banner for the XV Festival Petronio Álvarez, Música del Pacífico, women in white dresses with red trim and straw hats sing at microphones, with men in white playing drums and other instruments behind them. The Commons title says XV Petronio Álvarez, so this is an earlier festival than the 2017 one in the recording.",
+    "credit": {
+     "by": "Sol Robayo",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:XV_Petronio_%C3%81lvarez.jpg"
+    },
+    "w": 1200,
+    "h": 652
+   }
+  },
+  {
+   "title": "Cachirí at the Pasto carnival",
+   "performer": "Murga la Bomboná, a traditional street band of the Carnaval de Negros y Blancos, Pasto (recorded 2004)",
+   "instrument": "Murga (street band)",
+   "src": "media/colombia/cachiri.mp3",
+   "listenFor": "A street band from the south of Colombia playing “Cachirí”, a tune by Luis “Chato” Guerrero. A murga is a band that plays and marches in the carnival, which runs from 28 December to 6 January.",
+   "credit": {
+    "by": "Cristianmarquez (Murga la Bomboná)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cachiri.ogg"
+   },
+   "img": {
+    "src": "media/colombia/murga-pasto.webp",
+    "alt": "A murga, a street brass band, posed in costumes covered in giant fruit, with trumpets, cymbals and two big drums. The painted drumhead in front reads Murga la Bombona. The Commons description says it was taken at the end of the Carnaval de Negros y Blancos parade in Pasto in January 2004. The recording may be from a different day.",
+    "credit": {
+     "by": "Cristianmarquez",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Murga_de_Carnaval.jpg"
+    },
+    "w": 1200,
+    "h": 784
+   }
+  },
+  {
+   "title": "The cuatro llanero",
+   "performer": "A cuatro made by luthier Oscar Olimpo Díaz Ortegón in Villavicencio. The player is not named. Artesanías de Colombia, 2023",
+   "instrument": "Cuatro llanero",
+   "src": "media/colombia/cuatro-llanero.mp3",
+   "listenFor": "The cuatro is a small guitar with four strings. In joropo, the music of the plains, it strums the rhythm while the harp plays the tune. A short, clean recording so you can hear the instrument on its own.",
+   "credit": {
+    "by": "Artesanías de Colombia",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuatro_llanero.wav"
+   },
+   "img": {
+    "src": "media/colombia/cuatro-museum.webp",
+    "alt": "A Venezuelan cuatro lying on a white background in a museum: a small guitar-shaped instrument with a round soundhole and a neck decorated with inlaid triangles. The cuatro is played in Venezuela as well as in Colombia. A museum piece, not the luthier’s cuatro in the recording.",
+    "credit": {
+     "by": "Fernando da Rosa (Fedaro)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cuatro_Venezolano_stringed_musical_instrument.jpg"
+    },
+    "w": 1200,
+    "h": 422
+   }
+  },
+  {
+   "title": "Jayeechi, a Wayuu song",
+   "performer": "Leonardy Fernandez, singing in Wayuunaiki (recorded 2013)",
+   "instrument": "Voice",
+   "src": "media/colombia/jayeechi.mp3",
+   "listenFor": "Singing in Wayuunaiki, the language of the Wayuu people of La Guajira in northern Colombia. The Wikimedia page does not say what the song is for. Listen to the melody and the voice.",
+   "credit": {
+    "by": "Leonardy Fernandez",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jayeechi_01.ogg"
+   },
+   "img": {
+    "src": "media/colombia/wayuu-kasha.webp",
+    "alt": "Three people in traditional Wayuu dress (black and orange tunics, a red mantle, a feather headband and a straw hat) stand in a dirt yard at a gathering with two large kasha drums, one played with sticks. The Commons title says traditional practice of playing the kasha. A drum photo, not the singer in the recording.",
+    "credit": {
+     "by": "Jesús D Molina",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A1ctica_tradicional_del_toque_de_la_Kasha.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Traditional dancing in Cartagena: cumbia",
+   "src": "media/colombia/cumbia-cartagena.mp4",
+   "poster": "media/colombia/cumbia-cartagena.poster.webp",
+   "watchFor": "Cumbia began as a courtship dance among African enslaved people on Colombia’s Caribbean coast, and later mixed with European instruments and music. Watch how the dancers move to the drums.",
+   "credit": {
+    "by": "MrPiettu",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Dancing_in_Cartagena,_Colombia_--_Cumbia.webm"
+   }
+  },
+  {
+   "title": "Yonna, a Wayuu dance",
+   "src": "media/colombia/yonna-wayuu.mp4",
+   "poster": "media/colombia/yonna-wayuu.poster.webp",
+   "watchFor": "The yonna is a dance of the Wayuu people. A woman and a man dance around each other in a circle to the rhythm of a drum. This is a short phone video, so it is not very sharp.",
+   "credit": {
+    "by": "Majayut8",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Yonna_wayuu.mpg"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Gaita",
+   "local": "(say \"GUY-tah\"; also called kuisi)",
+   "family": "Wind · duct flute",
+   "img": {
+    "src": "media/colombia/gaiteros.webp",
+    "alt": "A close-up of a man in a woven sombrero and orange neckerchief playing a long wooden gaita flute at a microphone. The Commons description says Los Gaiteros de San Jacinto, a gaita group from San Jacinto; only one player is in this picture.",
+    "caption": "Los Gaiteros de San Jacinto.",
+    "credit": {
+     "by": "SolReyes",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:SolReyes20120906_195.JPG"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "A long flute made from a cactus stem, with a mouthpiece of beeswax and charcoal. There are two kinds: the gaita hembra (female) has five holes and plays the tune, and the gaita macho (male) has two holes and plays a simple partner part. Gaitas play with drums in cumbia. San Jacinto is a famous gaita town. (Not the same as the Spanish bagpipe, which is also called gaita.)"
+  },
+  {
+   "name": "Caja vallenata",
+   "local": "(say \"KAH-hah vah-yeh-NAH-tah\")",
+   "family": "Percussion · hand drum",
+   "img": {
+    "src": "media/colombia/caja.webp",
+    "alt": "A caja vallenata, a small drum.",
+    "caption": "A caja vallenata.",
+    "credit": {
+     "by": "Jdvillalobos",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:CajaVallenata.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A small drum held between the knees and played with the hands. With the accordion and the guacharaca, it is one of the three traditional instruments of vallenato."
+  },
+  {
+   "name": "Vallenato accordion",
+   "family": "Free reed · button accordion",
+   "img": {
+    "src": "media/colombia/accordion.webp",
+    "alt": "A vallenato accordion.",
+    "caption": "A vallenato accordion.",
+    "credit": {
+     "by": "Jdvillalobos",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Acordeón_vallenato.jpg"
+    },
+    "w": 1034,
+    "h": 752
+   },
+   "text": "Vallenato uses a three-row button accordion that came to Colombia from Germany. The accordion plays the tune. Every year, accordion players compete at the Vallenato Legend Festival in Valledupar for the title Rey Vallenato (Vallenato King)."
+  },
+  {
+   "name": "Marimba de chonta",
+   "local": "(say \"mah-REEM-bah deh CHOHN-tah\")",
+   "family": "Percussion · xylophone",
+   "img": {
+    "src": "media/colombia/marimbato.webp",
+    "alt": "A product-style photo on a white background: an accordion resting on a marimba with wooden bars. The Commons description says marimbato, a style created in Buenaventura; no players are in the picture.",
+    "caption": "A marimbato group from Buenaventura mixes the marimba with an accordion.",
+    "credit": {
+     "by": "andres felipe paz taborda",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:GON_2993.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A xylophone made of palm wood, with bamboo tubes under the bars that make the sound louder. It is played on the Pacific coast of Colombia by Afro-Colombian communities, with drums and maracas, for songs and dances at family and community celebrations. UNESCO listed marimba music of the Colombian South Pacific in 2015. The picture shows a modern group that mixes marimba and accordion."
+  },
+  {
+   "name": "Tiple",
+   "local": "(say \"TEE-pleh\")",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/colombia/tiple.webp",
+    "alt": "A tiple requinto, a small twelve-string instrument.",
+    "caption": "A tiple requinto bought in Bogotá.",
+    "credit": {
+     "by": "MatthewVanitas",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nicetiple.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "Colombia’s tiple has 12 strings in four groups of three. It is used in bambuco and pasillo, the music of the Andes, to play along with other musicians or to play solos."
+  },
+  {
+   "name": "Bandola llanera",
+   "local": "(say \"bahn-DOH-lah yah-NEH-rah\")",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/colombia/bandola.webp",
+    "alt": "A bandola llanera, a pear-shaped plucked string instrument.",
+    "caption": "A bandola llanera.",
+    "credit": {
+     "by": "Cristobal Alvarado Minic",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bandolallanera.jpg"
+    },
+    "w": 1200,
+    "h": 1632
+   },
+   "text": "In joropo from the plains, the lead tune is usually played on the harp, but in some places the bandola llanera plays it instead."
+  },
+  {
+   "name": "Capachos (maracas)",
+   "local": "(say \"kah-PAH-chohs\")",
+   "family": "Percussion · shaker",
+   "img": {
+    "src": "media/colombia/capachos.webp",
+    "alt": "A man in a black hat at a microphone shakes a pair of maracas. The Commons description says a llanero musician with capachos, the maracas of the plains.",
+    "caption": "A llanero musician with capachos.",
+    "credit": {
+     "by": "Canal Global Televisión",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Capachos.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   },
+   "text": "Maracas are called capachos in the plains. With the harp and the cuatro, they make the three main sounds of joropo. Try nine real maraca sounds in Play it!",
+   "play": "colombia-maracas"
+  },
+  {
+   "name": "Gold rattle (Quimbaya or Zenú)",
+   "family": "Percussion · rattle",
+   "img": {
+    "src": "media/colombia/met-rattle.webp",
+    "alt": "A black-and-white photo of a small metal object with a round bulb and a long hollow neck, which the museum describes as a rattle.",
+    "caption": "A rattle made 300 BCE to 1000 CE, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rattle_MET_vs1979_206_529.jpg"
+    },
+    "fit": "contain",
+    "w": 1124,
+    "h": 1460
+   },
+   "text": "Music in Colombia is much older than the Spanish arrival. This gold-alloy rattle was made long before then, by the Early Quimbaya or Zenú culture between 300 BCE and 1000 CE. It is 21.6 cm (8.5 inches) tall."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Cumbia",
+   "img": {
+    "src": "media/colombia/mompox-cumbia.webp",
+    "alt": "A cumbia dance at the independence-day fiestas in Mompox.",
+    "credit": {
+     "by": "NatalyG2",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Baile_de_cumbia_en_Mompox,_Bolivar.jpg"
+    },
+    "w": 1200,
+    "h": 914
+   },
+   "text": "Cumbia mixes Indigenous, African and Spanish music from the Caribbean coast. Traditional cumbia uses three drums (tambora, tambor alegre and llamador) and gaita flutes, with the guacharaca scraper."
+  },
+  {
+   "name": "Children dancing cumbia",
+   "img": {
+    "src": "media/colombia/cumbia-kids.webp",
+    "alt": "Children dancing cumbia in San Pelayo, Córdoba.",
+    "credit": {
+     "by": "Luis Pérez",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bailando_Cumbia.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "Children dancing cumbia in San Pelayo, in the department of Córdoba, on the Caribbean side of Colombia."
+  },
+  {
+   "name": "Child gaiteros",
+   "img": {
+    "src": "media/colombia/gaiteros-kids.webp",
+    "alt": "Children in white clothes, straw hats and green neckerchiefs hold drums and maracas in a street, with adults around them. The Commons description says child gaiteros at the Festival del Porro in Córdoba.",
+    "credit": {
+     "by": "Luis Pérez",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gaiteros_en_el_Festival_del_Porro_en_Cordoba.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "Child gaita players at the Festival del Porro in Córdoba. Children learn this flute from a young age."
+  },
+  {
+   "name": "Vallenato Legend Festival",
+   "img": {
+    "src": "media/colombia/vallenato-festival.webp",
+    "alt": "A big stage structure lit up at night with a large crowd in front. The Commons title says the Vallenato Festival.",
+    "credit": {
+     "by": "Jdvillalobos",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Festival_vallenato.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Every year around the end of April, Valledupar holds the Vallenato Legend Festival, with a contest for Rey Vallenato (Vallenato King). The first festival was in 1968. Traditional vallenato is on UNESCO’s list of living heritage in need of urgent protection."
+  },
+  {
+   "name": "Mapalé",
+   "img": {
+    "src": "media/colombia/mapale.webp",
+    "alt": "Mapalé at the Carnaval de Barranquilla.",
+    "credit": {
+     "by": "Aquos",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mapalé.JPG"
+    },
+    "w": 1200,
+    "h": 1200
+   },
+   "text": "Mapalé is a dance you can see at the Carnaval de Barranquilla, which UNESCO put on its Representative List in 2008."
+  },
+  {
+   "name": "Petronio Álvarez festival",
+   "img": {
+    "src": "media/colombia/petronio.webp",
+    "alt": "Long orange, yellow and blue ribbons hang in a street decoration, with a woman standing among them. Taken at the Festival Petronio Álvarez in Cali in 2022, according to the Commons description.",
+    "credit": {
+     "by": "Julián Salazar Valencia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Festival_Petronio_Álvarez_(Cali).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Each August, the city of Cali holds the Festival de Música del Pacífico Petronio Álvarez. It started in 1997 and has contests for marimba groups, chirimía groups and other styles of Pacific music."
+  },
+  {
+   "name": "Chirimía from Chocó",
+   "img": {
+    "src": "media/colombia/chirimia.webp",
+    "alt": "People dancing to Chirimía La Contundencia, a chirimía group from Quibdó, at a festival in Washington DC in 2011.",
+    "credit": {
+     "by": "Elvert Barnes",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:108.ChirimiaLaContundencia.45thSFF.WDC.4July2011_(6638402813).jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A chirimía is a music style from the north of Chocó, on the Pacific side. It also names the small band that plays it, usually with cane flutes, a guacharaca, a tambora drum and a triangle. This group from Quibdó played at the Smithsonian Folklife Festival in Washington DC."
+  },
+  {
+   "name": "Carnaval de Negros y Blancos",
+   "img": {
+    "src": "media/colombia/pasto-dance.webp",
+    "alt": "A dance group at the Carnaval de Blancos y Negros in Pasto in 2023.",
+    "credit": {
+     "by": "Dannia Sofía Melo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danza_en_los_Carnaval_de_Blancos_y_Negros_2023.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "In San Juan de Pasto, in the south, carnival runs from 28 December to 6 January, with dancers, floats and street bands called murgas. UNESCO listed it in 2009."
+  },
+  {
+   "name": "Yonna",
+   "img": {
+    "src": "media/colombia/wayuu-cortejo.webp",
+    "alt": "A Wayuu courtship dance.",
+    "credit": {
+     "by": "Tanenhaus",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Baile_de_cortejo_Wayuu.jpg"
+    },
+    "w": 1200,
+    "h": 790
+   },
+   "text": "The yonna is a dance of the Wayuu people of La Guajira. A woman and a man dance around a circle to the rhythm of a drum."
+  },
+  {
+   "name": "Palenque de San Basilio",
+   "img": {
+    "src": "media/colombia/palenque.webp",
+    "alt": "A school yard seen from above, with a basketball hoop, low buildings, trees and a few children walking. The Commons description says San Basilio de Palenque.",
+    "credit": {
+     "by": "kosmel bonfante",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:San_basilio_de_palenque_-_panoramio_(2).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "San Basilio de Palenque was founded around 1600 by Benkos Biohó and other people who escaped slavery. It is called the first free African town in the Americas. The people of Palenque speak Palenquero, and music is central to life there. UNESCO listed its cultural space in 2008."
+  },
+  {
+   "name": "Benkos Biohó",
+   "img": {
+    "src": "media/colombia/benkos.webp",
+    "alt": "A statue of Benkos Biohó.",
+    "credit": {
+     "by": "kosmel bonfante",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Estatua_de_Benkos_Biohó_-_panoramio_(1).jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "Benkos Biohó and other people who escaped slavery founded Palenque around 1600. This statue remembers him."
+  },
+  {
+   "name": "Champeta",
+   "img": {
+    "src": "media/colombia/champeta.webp",
+    "alt": "Young people dancing close together under bright coloured lights. The photo is titled Champeta.",
+    "credit": {
+     "by": "Fundación Gabo",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Champeta-_Wana.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Champeta began on the Caribbean coast in the early 1980s. It grew out of chalusonga, which started in Palenque de San Basilio in the 1970s. It mixes African music styles with Caribbean and Afro-Colombian sounds."
+  },
+  {
+   "name": "Joropo from the plains",
+   "img": {
+    "src": "media/colombia/joropodromo.webp",
+    "alt": "A line of couples dancing in the street in yellow and white clothes. The Commons description says couples dancing joropo in the joropódromo.",
+    "credit": {
+     "by": "Canal Global Televisión",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Joropódromo_en_2023_(1).jpg"
+    },
+    "w": 1200,
+    "h": 550
+   },
+   "text": "Joropo from the Llanos is danced with stamping steps (zapateo) and sweeping steps (escobillao). It is played on a harp, a cuatro and maracas. The plains are shared by Colombia and Venezuela, and their work songs are on UNESCO’s list of living heritage in need of protection."
+  },
+  {
+   "name": "Llaneros",
+   "img": {
+    "src": "media/colombia/llaneros.webp",
+    "alt": "Men in white hats and white shirts stand on a small stage with a tall harp, a bass and microphones. The Commons description says a group that plays joropo with harp, cuatro, maracas and bass. Not the player in the recording.",
+    "credit": {
+     "by": "Juan David 04",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Llaneros.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A joropo band from the plains: harp, cuatro, maracas and bass."
+  }
+ ],
+ "people": [
+  {
+   "name": "Totó la Momposina",
+   "role": "Singer and dancer",
+   "years": "born 1940",
+   "text": "Born Sonia Bazanta Vides in Talaigua Nuevo, Bolívar. She sings cumbia, bullerengue, porro and chalupa, and received the Latin Grammy Lifetime Achievement Award in 2013.",
+   "img": {
+    "src": "media/colombia/p-toto.webp",
+    "alt": "Totó la Momposina in Bogotá in 2010.",
+    "credit": {
+     "by": "Francois Viguie",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Toto-la-Momposina-by-Francois-Viguie-Hasselblad.jpg"
+    },
+    "w": 1200,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Petrona Martínez",
+   "role": "Bullerengue singer",
+   "years": "born 1939",
+   "text": "She sings bullerengue, a traditional music of the Colombian Caribbean, learned from her grandmother and great-grandmother. Her album Ancestras won the Latin Grammy for Best Folk Album in 2021."
+  },
+  {
+   "name": "Leonor González Mina",
+   "role": "Singer and actress",
+   "years": "1934–2024",
+   "text": "Born in Jamundí and known as “la Negra grande de Colombia”. She began at 18 as a dancer in the ballet of Delia and Manuel Zapata Olivella, and sang cumbia, pasillo, bambuco and bolero.",
+   "img": {
+    "src": "media/colombia/p-leonor.webp",
+    "alt": "Leonor González Mina, Colombian singer.",
+    "credit": {
+     "by": "Juaneslv",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:LEONOR12.jpg"
+    },
+    "w": 780,
+    "h": 1182
+   }
+  },
+  {
+   "name": "Etelvina Maldonado",
+   "role": "Bullerengue singer and songwriter",
+   "years": "1932–2010",
+   "text": "Born in Santa Ana, Bolívar. She began her career singing with Totó la Momposina, later sang with groups such as Kasabe and Alé Kumá, and won best-voice prizes at bullerengue festivals."
+  },
+  {
+   "name": "Shakira",
+   "role": "Singer and songwriter",
+   "years": "born 1977",
+   "text": "Born in Barranquilla. She has won four Grammy Awards and fifteen Latin Grammy Awards, and has a charity called the Barefoot Foundation.",
+   "img": {
+    "src": "media/colombia/p-shakira.webp",
+    "alt": "Shakira performing at the Rock in Rio concert in 2008.",
+    "credit": {
+     "by": "Andres Arranz",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Shakira_Rio_04.jpg"
+    },
+    "w": 1200,
+    "h": 1792
+   }
+  },
+  {
+   "name": "Carlos Vives",
+   "role": "Singer, songwriter and actor",
+   "years": "born 1961",
+   "text": "Born in Santa Marta. His 1993 album Clásicos de la Provincia mixed vallenato with rock and pop and helped make vallenato popular around the world.",
+   "img": {
+    "src": "media/colombia/p-vives.webp",
+    "alt": "Carlos Vives at the World Economic Forum on Latin America in Cartagena in 2010.",
+    "credit": {
+     "by": "World Economic Forum",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg"
+    },
+    "w": 1200,
+    "h": 1072
+   }
+  },
+  {
+   "name": "Joe Arroyo",
+   "role": "Singer and bandleader",
+   "years": "1955–2011",
+   "text": "Born Álvaro Arroyo González in Cartagena and nicknamed “El Joe”. He sang salsa, cumbia and porro, and wrote “La Rebelión” and “En Barranquilla me quedo”. This is his statue in Barranquilla.",
+   "img": {
+    "src": "media/colombia/p-arroyo.webp",
+    "alt": "The statue of Joe Arroyo in Barranquilla.",
+    "credit": {
+     "by": "Jdvillalobos",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Estatua_Joe_Arroyo.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "name": "Alejo Durán",
+   "role": "Vallenato accordionist and composer",
+   "years": "1919–1989",
+   "text": "Born in El Paso, Colombia. He was the first winner of the accordion competition at the very first Vallenato Legend Festival in 1968."
+  }
+ ],
+ "facts": [
+  "Traditional vallenato music was put on UNESCO’s list of living heritage in need of urgent protection in 2015.",
+  "Vallenato has three traditional instruments: the caja vallenata (a small hand drum), the guacharaca (a ribbed stick scraped with a fork) and a three-row button accordion that came from Germany.",
+  "Marimba music, chants and dances of the Colombian Pacific joined UNESCO’s Representative List in 2015. The marimba is a palm-wood xylophone with bamboo tubes under it.",
+  "Traditional cumbia uses three drums (tambora, tambor alegre and llamador) and gaita flutes, with a guacharaca scraper.",
+  "The gaita hembra (female) has five holes and plays the tune. The gaita macho (male) has two holes and plays the partner part.",
+  "San Basilio de Palenque, founded around 1600, is called the first free African town in the Americas.",
+  "The Colombian tiple has 12 strings in four groups of three.",
+  "The Petronio Álvarez festival in Cali has contests for marimba groups and chirimía groups.",
+  "Colombian and Venezuelan llano work songs, sung alone about herding and milking, joined UNESCO’s urgent protection list in 2017."
+ ],
+ "sources": [
+  {
+   "label": "Traditional Vallenato music (UNESCO)",
+   "url": "https://ich.unesco.org/en/USL/traditional-vallenato-music-of-the-greater-magdalena-region-01095"
+  },
+  {
+   "label": "Marimba music of the Colombian South Pacific (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+  },
+  {
+   "label": "Llano work songs (UNESCO)",
+   "url": "https://ich.unesco.org/en/USL/colombian-venezuelan-llano-work-songs-01285"
+  },
+  {
+   "label": "Colombia on UNESCO’s lists",
+   "url": "https://ich.unesco.org/en/state/colombia-CO?info=elements-on-the-lists"
+  },
+  {
+   "label": "Vallenato (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vallenato"
+  },
+  {
+   "label": "Cumbia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cumbia"
+  },
+  {
+   "label": "San Basilio de Palenque (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/San_Basilio_de_Palenque"
+  },
+  {
+   "label": "Tiple (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tiple"
+  },
+  {
+   "label": "Joropo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joropo"
+  },
+  {
+   "label": "Champeta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Champeta"
+  },
+  {
+   "label": "Gaita colombiana (Wikipedia, in Spanish)",
+   "url": "https://es.wikipedia.org/wiki/Gaita_colombiana"
+  },
+  {
+   "label": "Chirimía (Colombia) (Wikipedia, in Spanish)",
+   "url": "https://es.wikipedia.org/wiki/Chirim%C3%ADa_(Colombia)"
+  },
+  {
+   "label": "Festival Petronio Álvarez (City of Cali)",
+   "url": "https://petronio.cali.gov.co/?page_id=80026"
+  },
+  {
+   "label": "Totó la Momposina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tot%C3%B3_la_Momposina"
+  },
+  {
+   "label": "Petrona Martínez (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Petrona_Mart%C3%ADnez"
+  },
+  {
+   "label": "Leonor González Mina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Leonor_Gonz%C3%A1lez_Mina"
+  },
+  {
+   "label": "Etelvina Maldonado (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Etelvina_Maldonado"
+  },
+  {
+   "label": "Shakira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shakira"
+  },
+  {
+   "label": "Carlos Vives (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Vives"
+  },
+  {
+   "label": "Joe Arroyo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joe_Arroyo"
+  },
+  {
+   "label": "Alejo Durán (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alejo_Dur%C3%A1n"
+  },
+  {
+   "label": "Wooden maracas by juancamiloorjuela (Freesound)",
+   "url": "https://freesound.org/people/juancamiloorjuela/"
+  }
+ ]
+}

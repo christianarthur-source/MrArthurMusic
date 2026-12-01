@@ -1,0 +1,540 @@
+{
+ "id": "lebanon",
+ "name": "Lebanon",
+ "tagline": "Dabke, mijwiz and tablah, the oud and the buzuq, zajal poetry duels, and the voice of Fairuz",
+ "region": "Middle East · Levant",
+ "where": "Lebanon, a small country on the eastern shore of the Mediterranean Sea. The mountains run down to Beirut, the capital, and the old Roman temples of Baalbek stand in the Beqaa Valley",
+ "intro": "Lebanon is small, but its music is big. At weddings and village parties people dance dabke, a line dance with stamping feet, to the sound of the mijwiz (a double reed pipe), the arghul and the tablah drum. Poets also make up songs on the spot in zajal duels. Lebanon’s stars, Fairuz, Sabah and Wadih El Safi, grew famous across the Arab world, and in 1957 the Rahbani brothers and Fairuz brought Lebanese songs to the Baalbeck International Festival in front of Roman temples. People of many religions live in Lebanon, and each community has its own sacred music. We show only public performances here.",
+ "hello": "Say hello in Arabic: \"Marhaba!\" (MAR-ha-ba). It is how friends greet each other in Lebanon.",
+ "hero": {
+  "src": "media/lebanon/hero.webp",
+  "alt": "Dabke in a garden by a stone arcade: one man plays a double-headed drum, another plays a pipe, and three more join arms to dance. The Commons file names the Nasser Makhoul Troupe; the photo comes from the Lebanon Ministry of Tourism.",
+  "credit": {
+   "by": "Lebanon Ministry of Tourism",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Lebanese_Dabke_Nasser_Makhoul_Troupe.jpg"
+  },
+  "w": 1200,
+  "h": 1042
+ },
+ "listen": [
+  {
+   "title": "A Lebanese wedding: zaffeh and dabke",
+   "performer": "Wedding guests and musicians (not named), recorded in Lebanon by The_Sound_Side",
+   "instrument": "Wedding celebration with clapping and rhythm",
+   "src": "media/lebanon/zaffeh-wedding.mp3",
+   "listenFor": "A real wedding celebration, not a studio. Listen for the clapping, the cheering and the strong beat that makes people want to dance. The recordist does not say which instruments play.",
+   "credit": {
+    "by": "The_Sound_Side",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/The_Sound_Side/sounds/389782/"
+   },
+   "img": {
+    "src": "media/lebanon/festival-zakrit.webp",
+    "alt": "A bride in a white dress is carried on a decorated canopy platform by men in matching costumes. Torch bearers, a large frame drum and a tambourine walk beside her. This is a printed photo from the Zakrit festival in Lebanon, and it looks like a staged folk procession, not the wedding in the recording.",
+    "credit": {
+     "by": "Roy Hayek",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Festival_Zakrit.jpg"
+    },
+    "w": 1200,
+    "h": 830
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Dabke dancing in the UNESCO Theatre, Beirut",
+   "src": "media/lebanon/dabke-unesco.mp4",
+   "poster": "media/lebanon/dabke-unesco.poster.webp",
+   "watchFor": "A dabke dance filmed in a theatre in Lebanon in 2007. Watch the feet: dabke means stamping. The video is small and not very sharp.",
+   "credit": {
+    "by": "loulwa kalash",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dabke_Dancing_in_UNESCO_Theater_Lebanon_-_Mar_28,_2007.webm"
+   }
+  },
+  {
+   "title": "Female dabke dancers from Lebanon",
+   "src": "media/lebanon/dabke-women.mp4",
+   "poster": "media/lebanon/dabke-women.poster.webp",
+   "watchFor": "Women dance dabke together in a line, moving in step. The Commons description says only that the dancers are from Lebanon.",
+   "credit": {
+    "by": "Noventa Group",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Dabke_dancers_from_Lebanon_by_Noventa_Group_on_You_Tube,_Published_on_Sep_6,_2017.ogv"
+   }
+  },
+  {
+   "title": "Layal Abboud at the Maimes Festival",
+   "src": "media/lebanon/layal-abboud.mp4",
+   "poster": "media/lebanon/layal-abboud.poster.webp",
+   "watchFor": "A live concert by the Lebanese singer Layal Abboud, at the Maimes Festival in August 2017. She sings Arabic pop and Lebanese folk songs.",
+   "credit": {
+    "by": "Fonoon.Uploader",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Layal_Abboud_-_Maimes_Festival,_Lebanon_-_August_8,_2017_(1).ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Mijwiz",
+   "local": "مجوز",
+   "family": "Wind · double single-reed pipe",
+   "img": {
+    "src": "media/lebanon/mijwiz.webp",
+    "alt": "Reed pipes laid on a table in a museum, with a label that reads Mijwes, Jordània (Jordan). The mijwiz is also played in Lebanon.",
+    "caption": "A mijwiz (mijwes) from Jordan, in a museum in Spain. The same kind of pipe is played in Lebanon.",
+    "credit": {
+     "by": "Kippelboy",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Museu_de_la_Mediterr%C3%A0nia_de_Torroella_de_Montgr%C3%AD_(84)-_mijwes_jord%C3%A0nia.jpg"
+    },
+    "w": 1200,
+    "h": 1816
+   },
+   "text": "The mijwiz has two short bamboo pipes joined together, each with a single reed. Players use circular breathing, breathing in through the nose while the cheeks keep pushing air out, to make one sound that never stops. It is played for dabke and other dances."
+  },
+  {
+   "name": "Arghul",
+   "local": "أرغول",
+   "family": "Wind · double pipe with drone",
+   "img": {
+    "src": "media/lebanon/arghul.webp",
+    "alt": "An arghul, a double reed pipe with one pipe for the tune and one long drone pipe, ending in a bell, in a museum. It is from Egypt.",
+    "caption": "An arghul from Egypt, about 1970–75. The arghul is also played in Lebanon.",
+    "credit": {
+     "by": "Joan",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Arghul_Egypt.jpg"
+    },
+    "w": 1200,
+    "h": 372
+   },
+   "text": "The arghul is a cousin of the mijwiz. One pipe has finger holes and plays the tune. A second, longer pipe has no holes and plays one long low note, a drone. In dabke bands it is often used for the opening solo."
+  },
+  {
+   "name": "Oud",
+   "local": "عود",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/lebanon/marcel-oud.webp",
+    "alt": "Marcel Khalife plays the oud and sings at a concert in Ottawa.",
+    "caption": "Marcel Khalife playing the oud at a concert in Ottawa.",
+    "credit": {
+     "by": "عمرو بن كلثوم",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A7%D8%B1%D8%B3%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B9%D9%88%D8%AF-2.jpg"
+    },
+    "w": 1200,
+    "h": 1340
+   },
+   "text": "A pear-shaped lute with no frets, usually 11 strings in six pairs. It is played with a pick called a risha, which means \"feather\". Marcel Khalife is a Lebanese oud player and composer."
+  },
+  {
+   "name": "Buzuq",
+   "local": "بزق",
+   "family": "String · long-necked lute",
+   "img": {
+    "src": "media/lebanon/buzuq.webp",
+    "alt": "A buzuq, a long-necked lute with a small round body, from the Baron d’Erlanger collection of instruments.",
+    "caption": "A buzuq from the Baron d’Erlanger collection (Tunisia). The buzuq is also played in Lebanon.",
+    "credit": {
+     "by": "IssamBarhoumi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Buzuk_-_Collection_des_instruments_de_musique_du_Baron_d'Erlanger.jpg"
+    },
+    "w": 1200,
+    "h": 1056
+   },
+   "text": "The buzuq has a long neck and a smaller body than the oud, and its frets can be moved. This lets the player make the in-between notes of Arabic music. It has metal strings played with a pick. It is a larger, deeper relative of the Turkish saz and is important in Lebanese, Syrian and Palestinian music."
+  },
+  {
+   "name": "Nay",
+   "local": "ناي",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/lebanon/nay.webp",
+    "alt": "A Persian ney, a long, thin reed flute with metal bands and six finger holes. The Arabic nay is the same kind of flute.",
+    "caption": "A Persian ney with six finger holes. The nay of Lebanon is the same kind of flute.",
+    "credit": {
+     "by": "Zimbricchio",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_ney_with_6_holes.jpg"
+    },
+    "w": 1200,
+    "h": 2800
+   },
+   "text": "The nay is a reed flute you blow across the end, with no mouthpiece. The Arabic nay usually has six holes in front and one for the thumb at the back. The sound is breathy and airy."
+  },
+  {
+   "name": "Riqq",
+   "local": "رق",
+   "family": "Percussion · tambourine",
+   "img": {
+    "src": "media/lebanon/riqq.webp",
+    "alt": "A stack of Middle Eastern tambourines in different colours, with metal jingles in their frames, on display in Cairo.",
+    "caption": "Tambourines with metal jingles, the same family as the riqq, on display in Cairo, Egypt.",
+    "credit": {
+     "by": "Enas El Masry",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Middle_Eastern_version_of_tambourine_on_display_in_Cairo,_Egypt.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A small frame drum with pairs of metal jingles set in the wooden frame. The player taps the skin with the fingers and shakes the frame, so the beat and the shimmer come together. The riqq keeps time in many Arab ensembles."
+  },
+  {
+   "name": "Tablah (darbuka)",
+   "local": "طبلة",
+   "family": "Percussion · goblet drum",
+   "img": {
+    "src": "media/lebanon/tablah.webp",
+    "alt": "A darbuka, a goblet-shaped drum, decorated with mosaic patterns, from Egypt.",
+    "caption": "A darbuka from Cairo, Egypt. The same kind of drum, the tablah, is played in Lebanon.",
+    "credit": {
+     "by": "Siffert80",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Darbuka_do_Cairo.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The tablah is a hand drum that the player holds under one arm or between the knees. In dabke it keeps the dance steady. A deep \"dum\" comes from the middle of the skin and a sharp \"tek\" from the edge."
+  },
+  {
+   "name": "Rababa",
+   "local": "ربابة",
+   "family": "String · bowed, one string",
+   "img": {
+    "src": "media/lebanon/rababa.webp",
+    "alt": "A rababy, a bowed one-string instrument, photographed by David Rababy.",
+    "caption": "A rababa (rababy) said to come from Lebanon, photographed in 2009.",
+    "credit": {
+     "by": "David Rababy",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rababy.JPG"
+    },
+    "w": 1200,
+    "h": 1598
+   },
+   "text": "A one-string instrument played with a bow, sitting cross-legged, according to the photographer. The photographer says its exact origins are not known, and that a Lebanese family name, Rababy, comes from it."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Dabke",
+   "img": {
+    "src": "media/lebanon/dabke-2.webp",
+    "alt": "Dancers of the Nasser Makhoul Troupe performing Lebanese dabke.",
+    "credit": {
+     "by": "Lebanon Ministry of Tourism",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lebanese_Dabke_Nasser_Makhoul_Troupe_2.jpg"
+    },
+    "w": 1200,
+    "h": 1054
+   },
+   "text": "Dabke is a line dance. The dancers stamp their feet together, and the leader at the front turns between facing the audience and facing the other dancers. It is danced at weddings and celebrations across the Levant. In Lebanon the band is the mijwiz, the tablah drum and the arghul, sometimes with a shubabeh flute and a riqq."
+  },
+  {
+   "name": "The dabke masters of Baalbek",
+   "img": {
+    "src": "media/lebanon/solh.webp",
+    "alt": "Abu Yehya Solh, a dabke master from Baalbek, in a photo from 2015.",
+    "credit": {
+     "by": "Dabke Baalbackieh",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Abo_Yehya_Solh_-_Master_of_Lebanese_Dabke.jpg"
+    },
+    "w": 500,
+    "h": 500
+   },
+   "text": "The Solh family of Baalbek is described as one of the most talented dabke families. Zakariah Solh (Abu Yahya) and Mohamad Solh (Abu Majid) were considered dabke masters. Skills like this pass from person to person, and from one generation to the next."
+  },
+  {
+   "name": "Baalbeck International Festival",
+   "img": {
+    "src": "media/lebanon/baalbek.webp",
+    "alt": "The Temple of Jupiter at Baalbek, lit for the Baalbeck International Festival in 2009.",
+    "credit": {
+     "by": "Dchallita",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Baalbek_Lebanon.JPG"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "The festival began in 1955 in the ruins of the Roman temples at Baalbek. In 1957 the Rahbani brothers and Fairuz gave the first Lebanese show there. Stars from around the world have played in front of the columns. The festival paused during the civil war and came back in 1997."
+  },
+  {
+   "name": "A band from a school, 1893",
+   "img": {
+    "src": "media/lebanon/antoura-band.webp",
+    "alt": "An 1893 photograph of a pupils’ band (fanfare) at the Collège d’Antoura in Lebanon.",
+    "credit": {
+     "by": "André Salles",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Syrie_(Liban)._Collège_d'Antoura,_la_musique_(10_h_15)_-_(photogr.)_A._S(alles)_-_btv1b531992612_(1_of_3).jpg"
+    },
+    "w": 1600,
+    "h": 1162
+   },
+   "text": "Brass bands came to Lebanon long ago too. This photograph shows a pupils’ band at a school in Antoura in 1893. Brass bands are part of Lebanon’s music history too, beside the mijwiz and the oud."
+  },
+  {
+   "name": "Lebanese bands today",
+   "img": {
+    "src": "media/lebanon/mashrou-leila.webp",
+    "alt": "The Lebanese indie band Mashrou’ Leila at a concert in Malmö, Sweden, in July 2017.",
+    "credit": {
+     "by": "Anteger11",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Libanesiska_indiegruppen_Mashrou’_Leila.jpg"
+    },
+    "w": 1200,
+    "h": 730
+   },
+   "text": "Mashrou’ Leila started at the American University of Beirut in 2008. It plays indie rock with Lebanese Arabic words and has a violin in its sound. Here the band is on stage in Sweden. Lebanon has bands in many styles, from rock to jazz."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fairuz",
+   "role": "Singer, the most famous voice of Lebanon",
+   "years": "born 1934 or 1935 (sources differ)",
+   "text": "Born Nouhad Haddad in Beirut. She started as a chorus singer on Lebanese radio in the late 1940s, and her song \"Itab\" in 1952 made her a star across the Arab world. In 1957 she gave her first large concert at the Baalbeck International Festival with the Rahbani brothers. Her recordings are copyrighted, so we only link them in words.",
+   "img": {
+    "src": "media/lebanon/p-fairuz.webp",
+    "alt": "Fairuz at the Beiteddine concert in 2001.",
+    "credit": {
+     "by": "Wissam Chidiak",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fairuz_in_btd_concert_2001.jpg"
+    },
+    "w": 564,
+    "h": 754
+   }
+  },
+  {
+   "name": "Assi and Mansour Rahbani",
+   "role": "Brothers, composers and playwrights",
+   "years": "Assi 1923–1986; Mansour 1925–2009",
+   "text": "Lebanese brothers from Rahbeh in the north. They wrote songs and musical plays about village life, and Fairuz sang most of their music. Assi married Fairuz. In 1957 they performed at Baalbek, the first time local Lebanese artists appeared at the festival.",
+   "img": {
+    "src": "media/lebanon/p-mansour.webp",
+    "alt": "A portrait of Mansour Rahbani (1925-2009).",
+    "credit": {
+     "by": "Farah Chaya",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mansour_Rahbani_(1925-2009).jpg"
+    },
+    "w": 399,
+    "h": 500
+   }
+  },
+  {
+   "name": "Sabah",
+   "role": "Singer and film actress",
+   "years": "1927–2014",
+   "text": "Born Jeanette Feghali in Wadi Chahrour. Her stage name means \"morning\". She worked mainly in Egypt and Lebanon, appeared in 98 films, and recorded more than 3,000 songs (sources give different numbers).",
+   "img": {
+    "src": "media/lebanon/p-sabah.webp",
+    "alt": "The singer Sabah in a restaurant near Beirut in 2007.",
+    "credit": {
+     "by": "Alibazaar",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sabah_in_2007_in_Beirut.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Majida El Roumi",
+   "role": "Soprano and singer",
+   "years": "born 1956",
+   "text": "Born in Kfarshima. At about 16 she won a gold medal for oriental singing on the talent show Studio El Fan (1974). She has sung at the Olympia in Paris and the Royal Albert Hall in London.",
+   "img": {
+    "src": "media/lebanon/p-majida.webp",
+    "alt": "A black-and-white portrait of Majida El Roumi taken in 1991.",
+    "credit": {
+     "by": "Maya Kanakry",
+     "licence": "CC BY-SA 1.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Majida_El_Roumi_-_Portrait_in_1991.jpg"
+    },
+    "w": 900,
+    "h": 1208
+   }
+  },
+  {
+   "name": "Wadih El Safi",
+   "role": "Singer",
+   "years": "1921–2013",
+   "text": "Born in Niha in the Chouf mountains. At sixteen he won a Radio Lebanon singing contest against 40 other singers. In the late 1950s he worked with the Rahbani brothers to bring Lebanese folk music to Baalbeck. He is known for improvised mawwal, and is said to have sung over 5,000 songs.",
+   "img": {
+    "src": "media/lebanon/p-wadih.webp",
+    "alt": "Wajdi Shaya and Wadih El Safi at a reception in Sawfar, 2015.",
+    "credit": {
+     "by": "Farah Chaya",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wajdi_Shaya_and_Wadih_Al_Safi.jpg"
+    },
+    "w": 720,
+    "h": 478
+   }
+  },
+  {
+   "name": "Marcel Khalife",
+   "role": "Oud player, singer and composer",
+   "years": "born 1950",
+   "text": "Born in Amsheet, Mount Lebanon. He studied oud at the Beirut National Conservatory, founded the Al Mayadine Ensemble in 1976, and was named a UNESCO Artist for Peace in 2005. He has set poems by the poet Mahmoud Darwish to music.",
+   "img": {
+    "src": "media/lebanon/p-marcel.webp",
+    "alt": "A bearded man playing the oud on a stage beside a microphone, with a saxophone player and other musicians behind him. The Commons file says this is Marcel Khalife at the Bizerte festival in 2012.",
+    "credit": {
+     "by": "Rais58",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MarcelKhalifeFestivalBizerte2012.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Ziad Rahbani",
+   "role": "Composer, pianist and playwright",
+   "years": "1956–2025",
+   "text": "The son of Fairuz and Assi Rahbani, born in Antelias. He wrote his first music for his mother at 17, in 1973. His music drew on jazz, and he is described as one of the most influential artists in modern Lebanese history."
+  }
+ ],
+ "facts": [
+  "Dabke is a Levantine folk line dance, danced at weddings and other celebrations in Lebanon, Syria, Jordan and Palestine. The name probably comes from a word meaning stamping the feet.",
+  "Dabke bands can use the mijwiz, a tablah hand drum, the arghul (often for the opening solo) and the shubabeh, a flute.",
+  "The mijwiz has two short bamboo pipes of equal length joined together, with a single reed in each. Players use circular breathing to make one unbroken sound.",
+  "The arghul is a double-pipe reed instrument with a melody pipe that has finger holes and a longer drone pipe that has none.",
+  "The buzuq is a long-necked fretted lute with a smaller body than the oud. Its movable frets let players make the in-between notes of Arabic maqam music.",
+  "Zajal is poetry that poets make up and sing in a duel, often with a chorus that repeats lines, and tambourines and other percussion. It is one of the best-known forms of traditional Lebanese music.",
+  "The Baalbeck International Festival began in 1955 in the ruins of the Roman temples at Baalbek. It paused for about 25 years during and after the Lebanese Civil War and reopened in 1997.",
+  "Baalbek, in the Beqaa Valley, has been a UNESCO World Heritage Site since 1984.",
+  "The Lebanese national anthem has music by Wadih Sabra (1925) and words by Rashid Nakhle, and was adopted in 1927.",
+  "The Maronite Church, based at Bkerke near Beirut, uses Classical Syriac, a form of Aramaic, as its liturgical language. Lebanon’s religious communities each have their own sacred music, and this page shows only public performances."
+ ],
+ "sources": [
+  {
+   "label": "Music of Lebanon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Lebanon"
+  },
+  {
+   "label": "Dabke (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dabke"
+  },
+  {
+   "label": "Mijwiz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mijwiz"
+  },
+  {
+   "label": "Arghul (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arghul"
+  },
+  {
+   "label": "Buzuq (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Buzuq"
+  },
+  {
+   "label": "Oud (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oud"
+  },
+  {
+   "label": "Ney (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ney"
+  },
+  {
+   "label": "Zajal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zajal"
+  },
+  {
+   "label": "Baalbeck International Festival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baalbeck_International_Festival"
+  },
+  {
+   "label": "Baalbek (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baalbek"
+  },
+  {
+   "label": "Fairuz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fairuz"
+  },
+  {
+   "label": "Rahbani brothers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rahbani_brothers"
+  },
+  {
+   "label": "Sabah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sabah_(singer)"
+  },
+  {
+   "label": "Majida El Roumi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Majida_El_Roumi"
+  },
+  {
+   "label": "Wadih El Safi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wadih_El_Safi"
+  },
+  {
+   "label": "Marcel Khalife (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Khalife"
+  },
+  {
+   "label": "Ziad Rahbani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ziad_Rahbani"
+  },
+  {
+   "label": "National anthem of Lebanon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/National_anthem_of_Lebanon"
+  },
+  {
+   "label": "Maronite Church (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maronite_Church"
+  },
+  {
+   "label": "Mashrou’ Leila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mashrou%27_Leila"
+  },
+  {
+   "label": "Layal Abboud (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Layal_Abboud"
+  },
+  {
+   "label": "The Metropolitan Museum of Art: musical instruments",
+   "url": "https://www.metmuseum.org/art/collection/search?department=18"
+  }
+ ]
+}

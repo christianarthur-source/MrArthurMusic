@@ -1,0 +1,648 @@
+{
+ "id": "puertorico",
+ "name": "Puerto Rico",
+ "tagline": "Bomba, plena, cuatro and the music of the island",
+ "region": "Americas",
+ "where": "The island of Puerto Rico in the Caribbean, and Puerto Rican communities in the United States and around the world",
+ "intro": "Puerto Rican music mixes the music of the Taíno, the first people of the island, with African and Spanish music. Bomba is the oldest tradition: a dancer and a lead drummer talk to each other while singers call and answer. Plena grew up in Ponce around 1900 and is played on hand-held frame drums called panderos. In the mountains, jíbaro musicians sing ten-line poems called décimas with the cuatro, the national instrument. At Christmas, friends visit homes in a parranda and sing aguinaldos. Puerto Rican musicians also helped create salsa.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-lah). \"¡Wepa!\" (WEH-pah) is a shout of celebration in Spanish.",
+ "hero": {
+  "src": "media/puertorico/hero.webp",
+  "alt": "A full band on a stage with a blue backdrop: three singers at microphones in front, and behind them conga players, two trombones, a keyboard, a drum kit and an electric bass. The Commons file names the band Plena Libre, a Puerto Rican plena and bomba group, in Santa Barbara, California.",
+  "credit": {
+   "by": "Valeriecox",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Plena_Libre.jpg"
+  },
+  "w": 1600,
+  "h": 1064
+ },
+ "listen": [
+  {
+   "title": "Bomba",
+   "performer": "The Brown Afro Latin Jazz Ensemble with Lydia Perez-Nieves of the Puerto Rican group Yoruba2 (concert in 2005, Rhode Island)",
+   "instrument": "Bomba drums, percussion and voices",
+   "src": "media/puertorico/bomba-brown.mp3",
+   "listenFor": "Drums and voices playing a bomba. This is a mixed group: university student percussionists with a Puerto Rican bomba artist as guest. Listen for a singer calling and the others answering, and for the lead drum on top of the steady drums.",
+   "credit": {
+    "by": "Brown Afro Latin Jazz Ensemble with Lydia Perez-Nieves (Internet Archive)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/brown_afro_latin_jazz_concert_Dec_05"
+   },
+   "img": {
+    "src": "media/puertorico/bomba-yoruba2.webp",
+    "alt": "Yoruba2, a Puerto Rican bomba group from Rhode Island, directed by Lydia Perez. It is her own group, not the Brown ensemble on the recording.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Grupo_Yoruba_2.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Bomba drums and voices from a dance in Wisconsin",
+   "performer": "Two members of the bomba group Panadanza and their drummers (Milwaukee, Wisconsin)",
+   "instrument": "Bomba, sica style",
+   "src": "media/puertorico/bomba-panadanza-audio.mp3",
+   "listenFor": "The sound of the video on this page. In a bomba the lead drum answers every move of the dancer, so listen for the drum \"talking\" back.",
+   "credit": {
+    "by": "Vana Cabell",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bomba-1.ogv"
+   },
+   "img": {
+    "src": "media/puertorico/bomba-panadanza.poster.webp",
+    "alt": "A still from the video of two members of the bomba group Panadanza performing a sica-style bomba.",
+    "credit": {
+     "by": "Vana Cabell",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bomba-1.ogv"
+    },
+    "w": 960,
+    "h": 540
+   }
+  },
+  {
+   "title": "Jíbaro music in Brooklyn",
+   "performer": "Amaury Corujo, Ismael Bater, Woldcmar Jesus and Ivan Perez, for the Brooklyn Arts Council Folk Arts program",
+   "instrument": "Jíbaro music (cuatro and voices)",
+   "src": "media/puertorico/jibaro-brooklyn.mp3",
+   "listenFor": "Jíbaro music from the countryside of Puerto Rico, played by Puerto Rican musicians in New York. Listen for the singer and the bright, ringing cuatro. We chose this clip without listening to the whole concert.",
+   "credit": {
+    "by": "Brooklyn Arts Council Folk Arts collection, via Internet Archive (Brooklyn Public Library)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/folka-021-01"
+   },
+   "img": {
+    "src": "media/puertorico/cuatro-player-1938.webp",
+    "alt": "A black-and-white photo from January 1938: a man in a white hat and white clothes sits in a narrow gap between wooden houses in San Juan and plays a cuatro, a small guitar-like instrument with a decorated body. The Library of Congress title calls it a Puerto Rican cuatro. He is a different player from the recording, in a different place and time, but it shows a cuatro being played.",
+    "credit": {
+     "by": "Edwin Rosskam, Farm Security Administration / Library of Congress",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:El_Cuatro_Puertorrique%C3%B1o_Guitar_player_above_the_swamp_water._The_workers%27_quarter_of_Puerto_de_Tierra._San_Juan,_Puerto_Rico.tif"
+    },
+    "w": 1200,
+    "h": 1200
+   }
+  },
+  {
+   "title": "A night of music in a Puerto Rican social club",
+   "performer": "Musicians in a Puerto Rican basement bar and social club in Sunset Park, Brooklyn",
+   "instrument": "Live music in a social club",
+   "src": "media/puertorico/social-club-sunset-park.mp3",
+   "listenFor": "Many Puerto Ricans live in New York, and social clubs are places where friends play music together. Listen for the room as well: voices, clapping and instruments. We do not know the songs or the players.",
+   "credit": {
+    "by": "Brooklyn Arts Council Folk Arts collection, via Internet Archive (Brooklyn Public Library)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/folka-022-01"
+   },
+   "img": {
+    "src": "media/puertorico/bomba-community-ri.webp",
+    "alt": "Indoors at a community bomba event: a smiling woman in a long white dress raises one arm and sings at a microphone, while men in white shirts and straw hats play bomba drums and hold sticks. The Commons file does not say where it was taken or who they are. It is not the Brooklyn club on the recording, but it shows the same kind of community music night.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bomba,_Bomba.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Bomba sica dance",
+   "src": "media/puertorico/bomba-panadanza.mp4",
+   "poster": "media/puertorico/bomba-panadanza.poster.webp",
+   "watchFor": "Two members of the group Panadanza from Milwaukee dance a sica-style bomba. Watch how the dancer and the drummers answer each other: the drummer follows the dancer, not the other way around.",
+   "credit": {
+    "by": "Vana Cabell",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bomba-1.ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Barriles de bomba",
+   "local": "(bomba barrels)",
+   "family": "Percussion · drums",
+   "img": {
+    "src": "media/puertorico/barril.webp",
+    "alt": "A barril de cuña, a drum used in bomba music from Puerto Rico.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Barril_de_Cuña.JPG"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "Bomba drums were first made from rum barrels with goatskin heads. A group needs at least two barriles of different sizes. The smaller one, the subidor, plays the solo part and answers the dancer. The bigger one, the buleador, keeps the steady beat."
+  },
+  {
+   "name": "Cuá and maracas",
+   "local": "(KWAH)",
+   "family": "Percussion · struck and shaken",
+   "img": {
+    "src": "media/puertorico/bomba-instruments.webp",
+    "alt": "The instruments of bomba, a subidor, buleador drums, a cuá and a maraca.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bomba_Instruments.JPG"
+    },
+    "w": 1200,
+    "h": 1606
+   },
+   "text": "The cuá is a piece of bamboo that someone hits with sticks to make a sharp, steady click. The maraca is a gourd shaker with a handle. The maraca came from the Taíno people."
+  },
+  {
+   "name": "Panderos",
+   "local": "(also panderetas)",
+   "family": "Percussion · frame drums",
+   "img": {
+    "src": "media/puertorico/pleneros.webp",
+    "alt": "Los Pleneros de la Cresta playing live at the San Sebastián festival in San Juan in 2024. Plena groups play panderos, though the photo description does not name the instruments.",
+    "credit": {
+     "by": "Fabriemo",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Los_Pleneros_de_la_Cresta.png"
+    },
+    "w": 1200,
+    "h": 1206
+   },
+   "text": "Panderos are round hand drums, like tambourines without jingles. In plena, a group of players each hold one and play together, and the lead pandero adds lively extra rhythms. They are light, so people can bring them to a parade or a party."
+  },
+  {
+   "name": "Cuatro",
+   "local": "(KWAH-troh, \"four\")",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/puertorico/cuatro.webp",
+    "alt": "A cuatro from Ciales, Puerto Rico, made around 1900 to 1915, in a museum.",
+    "credit": {
+     "by": "Marine 69-71",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg"
+    },
+    "w": 1200,
+    "h": 766
+   },
+   "text": "The national instrument of Puerto Rico. It looks like a small guitar and has ten strings in five pairs. The first cuatro had four strings, which is why it is called \"four\". A cuatro player is a cuatrista."
+  },
+  {
+   "name": "Tiple",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/puertorico/tiple.webp",
+    "alt": "A tiple requinto from Puerto Rico, made in 1880, in a museum.",
+    "credit": {
+     "by": "Marine 69-71",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Tiple_Requinto--1800s.jpg"
+    },
+    "w": 1200,
+    "h": 2768
+   },
+   "text": "The tiple is a Puerto Rican string instrument. With the cuatro and the bordonúa, it makes up the jíbaro orchestra, the string group of the Puerto Rican countryside."
+  },
+  {
+   "name": "Güiro",
+   "family": "Percussion · scraped",
+   "img": {
+    "src": "media/puertorico/guiro.webp",
+    "alt": "A scraper made from a calabash (a güiro) from Puerto Rico, in a museum collection.",
+    "credit": {
+     "by": "Collectie Nationaal Museum van Wereldculturen",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Collectie_Nationaal_Museum_van_Wereldculturen_TM-854-49_Rasp_van_kalebas_Puerto_Rico.jpg"
+    },
+    "w": 1200,
+    "h": 846
+   },
+   "text": "A güiro is a hollow gourd with notches cut in it. You scrape a stick across the notches to make a \"ch-ch-ch\" sound. The Taíno people are credited with the first güiros. Jíbaro groups still use them."
+  },
+  {
+   "name": "Timbales",
+   "family": "Percussion · drums",
+   "img": {
+    "src": "media/puertorico/timbales.webp",
+    "alt": "Timbales used by Tito Puente at the 1996 Olympics closing ceremony.",
+    "credit": {
+     "by": "RadioFan at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Puente_timbales.JPG"
+    },
+    "w": 1024,
+    "h": 684
+   },
+   "text": "Timbales are two shallow drums on a stand, played with sticks. They are a main drum in salsa and Latin jazz bands. These are the timbales the bandleader Tito Puente used at the 1996 Olympics."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The dancer and the drum",
+   "img": {
+    "src": "media/puertorico/brendaliz.webp",
+    "alt": "A challenge between the lead dancer Brendaliz and the lead drummer Eddie.",
+    "caption": "A bomba dancer and the lead drummer in a challenge (Rhode Island).",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Brendaliz_Cepeda_(Dancer).jpg"
+    },
+    "w": 960,
+    "h": 720
+   },
+   "text": "In bomba, one person at a time steps out of the circle of singers and dances in front of the drums. The lead drummer has to match each step. Then another dancer takes a turn."
+  },
+  {
+   "name": "The bomba circle",
+   "img": {
+    "src": "media/puertorico/bomba-dancer-drummers.webp",
+    "alt": "A bomba dancer and the drummers.",
+    "caption": "A bomba dancer and drummers.",
+    "credit": {
+     "by": "TechyLibrarian",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bomba_Dancer_and_Drummers.jpg"
+    },
+    "w": 1200,
+    "h": 886
+   },
+   "text": "In a bomba, the singers stand in a circle. One person at a time steps out and dances in front of the drummers. The traditional clothes are a white shirt, and women wear skirts with big petticoats that they swing in the dance."
+  },
+  {
+   "name": "Seis: naming the rhythms",
+   "img": {
+    "src": "media/puertorico/bomba-seis.webp",
+    "alt": "Bomba drummers waiting to hear which seis rhythm to play next.",
+    "caption": "Drummers waiting for the next seis.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tocadores_atento_para_tocar_los_seis.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Bomba has many rhythms with their own names, such as seis corrido, seis de sica, yubá and leró. The photo shows drummers listening for the next seis the singer calls."
+  },
+  {
+   "name": "Plena Libre",
+   "img": {
+    "src": "media/puertorico/plena-front.webp",
+    "alt": "Five men in light clothes posing outdoors by the sea with panderos, a hand drum with the words Plena Libre and an upright bass. The Commons file names them as the front line of Plena Libre.",
+    "caption": "The front line of Plena Libre.",
+    "credit": {
+     "by": "Valeriecox",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:PLENA_LIBRE.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Plena Libre is a plena and bomba group from Puerto Rico. They have toured around the world and have been nominated for Grammy and Latin Grammy awards."
+  },
+  {
+   "name": "The singer in charge",
+   "img": {
+    "src": "media/puertorico/bomba-instruccion.webp",
+    "alt": "The cantadora, the lead singer, speaks to the drummers.",
+    "caption": "The cantadora speaks to the drummers.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Instrucción_en_la_Bomba.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The cantadora (lead singer) starts the songs, and the chorus answers. She also tells the drummers which rhythm to play next, such as a seis de sica or a yubá."
+  },
+  {
+   "name": "Plena: the sung newspaper",
+   "img": {
+    "src": "media/puertorico/san-anton.webp",
+    "alt": "A sign in Barrio San Antón, Ponce: \"Cuna de la bomba y plena\", Cradle of bomba and plena.",
+    "caption": "Barrio San Antón in Ponce, \"Cradle of bomba and plena\".",
+    "credit": {
+     "by": "Roca Ruiz",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Barrio_San_Anton,_Ponce,_Puerto_Rico_(IMG_2741A).jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "Plena was born around 1900 in Barrio San Antón in Ponce. People called it the \"sung newspaper\" because the songs told the news of the neighbourhood. The panderos are easy to carry, so plena can start anywhere: at a parade, a protest or a party."
+  },
+  {
+   "name": "Parrandas and the Christmas season",
+   "img": {
+    "src": "media/puertorico/parrandas.webp",
+    "alt": "A crowd in a narrow city street, with several men playing panderos (hand frame drums) and one holding a maraca. The Commons file is called Parrandas; the photo does not show the season.",
+    "caption": "Panderos and a maraca in a Puerto Rican street (Commons title: Parrandas).",
+    "credit": {
+     "by": "Maria Beatriz Colon",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Parrandas.jpg"
+    },
+    "w": 980,
+    "h": 652
+   },
+   "text": "At Christmas, a parranda is a group of friends who go from house to house with instruments, singing aguinaldos. The singer sings a line and the others sing the chorus. Then the people in the house join the party."
+  },
+  {
+   "name": "Fiestas de la Calle San Sebastián",
+   "img": {
+    "src": "media/puertorico/san-sebastian.webp",
+    "alt": "A packed night-time crowd, many holding cups, at the Fiestas de la Calle San Sebastián in Old San Juan, according to the Commons file.",
+    "caption": "The San Sebastián Street Festival, Old San Juan.",
+    "credit": {
+     "by": "David Trawin",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fiestas_de_la_Calle_San_Sebastián,_San_Juan,_Puerto_Rico.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "This street festival in Old San Juan is a place where plena bands play. Los Pleneros de la Cresta played at the festival in 2024, and Plena Libre has performed there too."
+  },
+  {
+   "name": "Vejigante masks of Loíza",
+   "img": {
+    "src": "media/puertorico/vejigante.webp",
+    "alt": "A vejigante mask and costume from Loíza, Puerto Rico, on show in a museum.",
+    "caption": "A vejigante mask and costume from Loíza.",
+    "credit": {
+     "by": "Marine 69-71",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Phoenix-Phoenix-Musical_Instrument_Museum-Vejigante_Mask_and_Costume.jpg"
+    },
+    "w": 1200,
+    "h": 1030
+   },
+   "text": "Loíza is one of the coastal towns where bomba grew up. This vejigante mask and costume from Loíza is on show in a music museum in Arizona, so it is a part of the island’s folk arts that goes with its music."
+  },
+  {
+   "name": "Music centers and schools",
+   "img": {
+    "src": "media/puertorico/criollo-center.webp",
+    "alt": "The José Ignacio Quintón Center for Criollo Music in Caguas, Puerto Rico.",
+    "caption": "The Quintón Center for Criollo Music, Caguas.",
+    "credit": {
+     "by": "Ian Poellet",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Centro_Musical_Criollo_Jose_Ignacio_Quinton_-_Caguas_Puerto_Rico.jpg"
+    },
+    "w": 1200,
+    "h": 978
+   },
+   "text": "The José Ignacio Quintón Center for Criollo Music in Caguas is one of the places in Puerto Rico that looks after the island’s own music. “Criollo” means local to the island."
+  }
+ ],
+ "people": [
+  {
+   "name": "Juan Morel Campos",
+   "role": "Composer of danzas, Ponce",
+   "years": "1857–1896",
+   "text": "Born in Ponce, he is considered by many to have taken the danza, a dance for couples, to its highest level. He wrote over 550 works and died at age 38. He also helped found the Ponce Firemen’s Band, later the Ponce Municipal Band.",
+   "img": {
+    "src": "media/puertorico/p-morel.webp",
+    "alt": "A black-and-white portrait of a man with a moustache in a dark jacket, named by the Commons file as the composer Juan Morel Campos.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Juan_Morel_Campos.JPG"
+    },
+    "w": 320,
+    "h": 436
+   }
+  },
+  {
+   "name": "Rafael Hernández Marín",
+   "role": "Songwriter, Aguadilla",
+   "years": "1892–1965",
+   "text": "Born in Aguadilla, he wrote hundreds of songs, including \"Lamento Borincano\" and \"El cumbanchero\". He learned many instruments as a boy and played in the municipal orchestra of San Juan.",
+   "img": {
+    "src": "media/puertorico/p-hernandez.webp",
+    "alt": "A portrait of the composer Rafael Hernández.",
+    "credit": {
+     "by": "IsabelMiranda2016",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rafael_Hernadez_Marin.jpg"
+    },
+    "w": 780,
+    "h": 1192
+   }
+  },
+  {
+   "name": "Lola Rodríguez de Tió",
+   "role": "Poet and activist, San Germán",
+   "years": "1843–1924",
+   "text": "A poet who supported women’s rights and the end of slavery. In 1868 she wrote revolutionary words for the tune of “La Borinqueña”, which became the island’s anthem. The official words are a different set from 1903.",
+   "img": {
+    "src": "media/puertorico/p-lola.webp",
+    "alt": "A portrait photo of Lola Rodríguez de Tió.",
+    "credit": {
+     "by": "Library of Congress photo (uploaded to by Marine 69-71)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lola_Rodriguez_de_Tio.jpg"
+    },
+    "w": 369,
+    "h": 450
+   }
+  },
+  {
+   "name": "Yomo Toro",
+   "role": "Cuatro player",
+   "years": "1933–2012",
+   "text": "Known as “The King of the Cuatro”. He was born in Guánica, started playing at age 6 and made over 150 albums in a 60-year career, working with salsa and pop artists.",
+   "img": {
+    "src": "media/puertorico/p-yomo.webp",
+    "alt": "An informal snapshot of two men at a table, one in a dark hat. The Commons file is titled for Yomo Toro; no instrument is visible.",
+    "credit": {
+     "by": "The Eloquent Peasant",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yomo_Toro,_Puerto_Rican_cuatro_player.png"
+    },
+    "w": 900,
+    "h": 622
+   }
+  },
+  {
+   "name": "Lydia Pérez",
+   "role": "Bomba singer, dancer and teacher",
+   "years": "living",
+   "text": "A bomba singer and dancer who lives in Rhode Island. She directs the group Yoruba2 and teaches Caribbean arts in New England. Many of the bomba photos on this page are hers.",
+   "img": {
+    "src": "media/puertorico/p-lydia.webp",
+    "alt": "A dancer in a long white skirt and head wrap swirling in front of seated drummers in white shirts and hats. The Commons file names her as Lydia Perez, director of Yoruba2.",
+    "credit": {
+     "by": "Yolydia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lydia_Perez,_Director_of_Yoruba2.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Giovanni Hidalgo",
+   "role": "Conga player",
+   "years": "born 1963",
+   "text": "Born in San Juan, he is seen as one of the greatest conga players in the world. His father was a conga player, and he got his first handmade conga at age 8. He has played with Dizzy Gillespie and Eddie Palmieri and taught at Berklee.",
+   "img": {
+    "src": "media/puertorico/p-hidalgo.webp",
+    "alt": "Giovanni Hidalgo performing at a summer festival in North Macedonia in 2012.",
+    "credit": {
+     "by": "Crnorizec",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Hidalgo_performing_2012.jpg"
+    },
+    "w": 818,
+    "h": 1032
+   }
+  },
+  {
+   "name": "Ivy Queen",
+   "role": "Singer and rapper",
+   "years": "born 1972",
+   "text": "Called the Queen of Reggaeton. She began in San Juan, where reggaeton grew up in the 1990s, and is one of its pioneers.",
+   "img": {
+    "src": "media/puertorico/p-ivy.webp",
+    "alt": "Ivy Queen at a concert in Orlando, Florida, in 2010.",
+    "credit": {
+     "by": "Ray Villalobos",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ivy_Queen,_2010.jpg"
+    },
+    "w": 900,
+    "h": 1110
+   }
+  }
+ ],
+ "facts": [
+  "Bomba is the oldest musical tradition of Puerto Rico. Enslaved Africans and their descendants developed it in the 1600s on sugar plantations in coastal towns such as Loíza, Mayagüez, Ponce and San Juan.",
+  "In bomba, the lead dancer and the lead drummer have a musical conversation. The drummer (the primo, playing the subidor) follows the dancer’s moves.",
+  "Plena began around 1900 in Barrio San Antón in Ponce. It was called the “sung newspaper” because its songs told news and stories of everyday life.",
+  "The cuatro is the national instrument of Puerto Rico. It has ten strings in five pairs, and its name means “four” because the earliest cuatro had four strings.",
+  "Jíbaro songs often use the décima, ten lines of eight syllables, and can be made up on the spot. Aguinaldos are sung at Christmas by parrandas, groups of friends who go from house to house.",
+  "Juan Morel Campos wrote more than 550 works, many of them danzas, before he died at age 38.",
+  "In 1868 the poet Lola Rodríguez de Tió wrote revolutionary words for the tune of “La Borinqueña”. The tune became the anthem of Puerto Rico in 1952.",
+  "Cellist Pablo Casals moved to Puerto Rico in 1956. He started the Casals Festival there and helped create the Puerto Rico Symphony Orchestra (1958) and the Conservatory of Music (1959).",
+  "The Taíno people, the first people of the island, are credited with the maraca and the güiro.",
+  "In the 1940s and 1950s, Rafael Cortijo and Ismael Rivera helped bring bomba to the whole of the Americas and beyond."
+ ],
+ "sources": [
+  {
+   "label": "Bomba (Puerto Rico) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)"
+  },
+  {
+   "label": "Plena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Plena"
+  },
+  {
+   "label": "Puerto Rican cuatro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Puerto_Rican_cuatro"
+  },
+  {
+   "label": "Music of Puerto Rico (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Puerto_Rico"
+  },
+  {
+   "label": "La Borinqueña (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/La_Borinque%C3%B1a"
+  },
+  {
+   "label": "Güiro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/G%C3%BCiro"
+  },
+  {
+   "label": "Maraca (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maraca"
+  },
+  {
+   "label": "Plena Libre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Plena_Libre"
+  },
+  {
+   "label": "Pablo Casals (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pablo_Casals"
+  },
+  {
+   "label": "Juan Morel Campos (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Juan_Morel_Campos"
+  },
+  {
+   "label": "Rafael Hernández Marín (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rafael_Hern%C3%A1ndez_Mar%C3%ADn"
+  },
+  {
+   "label": "Lola Rodríguez de Tió (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lola_Rodr%C3%ADguez_de_Ti%C3%B3"
+  },
+  {
+   "label": "Yomo Toro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yomo_Toro"
+  },
+  {
+   "label": "Giovanni Hidalgo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Hidalgo"
+  },
+  {
+   "label": "Ivy Queen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ivy_Queen"
+  },
+  {
+   "label": "wepa (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/wepa"
+  },
+  {
+   "label": "Brown Afro Latin Jazz Ensemble concert (Internet Archive)",
+   "url": "https://archive.org/details/brown_afro_latin_jazz_concert_Dec_05"
+  },
+  {
+   "label": "Brooklyn Arts Council Folk Arts: jíbaro music (Internet Archive)",
+   "url": "https://archive.org/details/folka-021-01"
+  }
+ ]
+}

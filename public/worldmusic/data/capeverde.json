@@ -1,0 +1,512 @@
+{
+ "id": "capeverde",
+ "name": "Cabo Verde",
+ "tagline": "Morna, the soul of the islands, funaná with accordion and ferrinho, and the women’s drumming of batuque",
+ "region": "Africa",
+ "where": "Cabo Verde (Cape Verde): ten volcanic islands in the Atlantic Ocean, west of Senegal. Music hubs include Mindelo on São Vicente, Brava, Santiago (Praia) and Fogo",
+ "intro": "Cabo Verde is a small country of islands, and its music is famous around the world. Morna is a slow, deep song about love, leaving home and the longing called sodade. Coladeira is its lighter, faster cousin. Funaná is dance music led by the accordion and a scraped iron bar, and batuque is women’s drumming and cloth-slapping from Santiago. Nobody lived on the islands until Portuguese settlers came in the 1400s, and the first people to come were brought as enslaved Africans. Their music and the settlers’ guitars and violins slowly grew into something new, sung in Kriolu. Many Cabo Verdeans have also moved away, so more of them now live abroad than at home, and the music travelled with them.",
+ "hello": "Say hello in Portuguese: \"Olá!\" (oh-LAH). In the morning say \"Bom dia!\" (bohm DEE-ah). In Kriolu, the Cabo Verdean language, \"Bon dia\" is pronounced about the same",
+ "hero": {
+  "src": "media/capeverde/hero.webp",
+  "alt": "Four musicians in Chã das Caldeiras on Fogo island play together at an outdoor table: a violin, a small cavaquinho-type guitar, a metal ferrinho scraper and a hand drum, while another man watches from behind.",
+  "credit": {
+   "by": "Ji-Elle",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Chã_das_Caldeiras-Musiciens.jpg"
+  },
+  "w": 1600,
+  "h": 1146
+ },
+ "listen": [
+  {
+   "title": "A carnival band on a restaurant terrace, Brava",
+   "performer": "A carnival band after the official parade in Vila Nova Sintra, Brava island, recorded in February 2024 by noid for radio aporee",
+   "instrument": "Carnival band",
+   "src": "media/capeverde/carnival-band-brava.mp3",
+   "listenFor": "After the parade, a carnival band takes over a restaurant terrace in the town of Vila Nova Sintra. The recordist does not name the instruments, so listen for yourself: how many different sounds can you pick out, and what keeps the beat? Brava is the island of the morna poet Eugénio Tavares.",
+   "credit": {
+    "by": "noid (radio aporee), via Internet Archive",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/aporee_63284_72799"
+   },
+   "img": {
+    "src": "media/capeverde/vila-nova-sintra.webp",
+    "alt": "Vila Nova Sintra on the island of Brava, seen from a viewpoint above the town. It is the town of the recording, not the band.",
+    "credit": {
+     "by": "Ingo Wölbern",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vila_Nova_Sintra.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Women singing in a procession, Santa Maria, Sal",
+   "performer": "Women singing in a public church procession in Santa Maria, Sal island, recorded by olavodaluz on a phone",
+   "instrument": "Women’s voices",
+   "src": "media/capeverde/procession-sal.mp3",
+   "listenFor": "Women’s voices sing a church song as a procession passes through the town. It is not morna or funaná, but it shows how important group singing is in Cabo Verdean life. Listen for the way the voices blend, and for the street around them.",
+   "credit": {
+    "by": "olavodaluz",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/olavodaluz/sounds/735363/"
+   },
+   "img": {
+    "src": "media/capeverde/sal-church.webp",
+    "alt": "The inside of the Santa Maria das Dores church in Santa Maria on Sal island. It is the town of the recording; the photo does not show the procession.",
+    "credit": {
+     "by": "Cayambe",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Sal_Sta_Maria_das_Dores_church_int_b.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "The house of the morna “Sodade”",
+   "src": "media/capeverde/sodade-praia-branca.mp4",
+   "poster": "media/capeverde/sodade-praia-branca.poster.webp",
+   "watchFor": "A Portuguese news report from 2022. The morna “Sodade” is the best known in Cabo Verde and Cesária Évora sang it. The report says it was born in Praia Branca on São Nicolau, where a house now carries the name of the song. You hear Portuguese narration.",
+   "credit": {
+    "by": "Agencia LUSA",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Morna_Sodade_na_Praia_Branca.webm"
+   }
+  },
+  {
+   "title": "Tito Paris talks about 40 years of music",
+   "src": "media/capeverde/tito-paris-interview.mp4",
+   "poster": "media/capeverde/tito-paris-interview.poster.webp",
+   "watchFor": "An interview, in Portuguese, with the Cabo Verdean musician Tito Paris, who celebrates 40 years of career. He speaks about Bana and Paulino Vieira, who taught him a lot.",
+   "credit": {
+    "by": "VOA Português",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Um_artista_não_morre,_um_artista_viaja_-_a_entrevista_com_Tito_Paris.webm"
+   }
+  },
+  {
+   "title": "Mindelo gets ready for Carnival",
+   "src": "media/capeverde/carnaval-mindelo.mp4",
+   "poster": "media/capeverde/carnaval-mindelo.poster.webp",
+   "watchFor": "A Portuguese news report from 2023. Carnival groups rehearse at night in Mindelo, on São Vicente, and the Escola de Samba Tropical will again lead the big opening parade with 1,200 revellers.",
+   "credit": {
+    "by": "Agencia LUSA",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnaval_já_mexe_foliões_do_Mindelo_com_1.200_para_desfilar_na_abertura.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Cavaquinho",
+   "local": "(say \"kah-vah-KEEN-yoh\")",
+   "family": "String · plucked, four strings",
+   "img": {
+    "src": "media/capeverde/cavaquinhos-two.webp",
+    "alt": "Two cavaquinhos: a Portuguese-made Cape Verdean cavaquinho on the left and an 8-string Minho cavaquinho on the right.",
+    "caption": "A Cape Verdean cavaquinho (left) and a Minho cavaquinho (right).",
+    "credit": {
+     "by": "TenIslands",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2_cavaquinhos.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A small guitar that is strummed to keep the chords and rhythm going. It is one of the typical instruments of morna, together with clarinet, accordion, violin, piano and guitar, and it plays in the coladeira too. It came to the islands from Portugal."
+  },
+  {
+   "name": "Ferrinho",
+   "local": "(say \"feh-HEEN-yoh\"; in Kriolu, ferrinhu)",
+   "family": "Percussion · scraped metal bar",
+   "img": {
+    "src": "media/capeverde/ferrinho-bino-branco.webp",
+    "alt": "Bino Branco of the band Ferro Gaita playing the ferrinho at the Rudolstadt festival in 2015.",
+    "caption": "Bino Branco of Ferro Gaita playing the ferrinho.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bino_Branco_02.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A metal bar, about 90 centimetres long, held upright with its lower end in one hand and its top against the shoulder. The player scrapes it with another piece of metal. It plays the rhythm in funaná, like a washboard or a güiro, while the accordion plays the tune."
+  },
+  {
+   "name": "Cimboa",
+   "local": "(a one-string fiddle)",
+   "family": "String · bowed spike lute",
+   "img": {
+    "src": "media/capeverde/cimboa.webp",
+    "alt": "A cimboa, photographed at the Pentagrama music school.",
+    "caption": "A cimboa at the Pentagrama music school.",
+    "credit": {
+     "by": "Xandu",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cimboa.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A bowed instrument made from gourd, wood, goatskin and horsehair. Wikipedia says that in older times batuque began with a cimboa introduction and that today it is rarely used. Rare today, it is part of the story of how the islands’ music grew."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Morna and Brava",
+   "img": {
+    "src": "media/capeverde/eugenio-tavares-monument.webp",
+    "alt": "The monument to Eugénio Tavares in Vila Nova de Sintra on Brava island.",
+    "credit": {
+     "by": "Torbenbrinker",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:VilaNovaMonumento.jpg"
+    },
+    "w": 1200,
+    "h": 876
+   },
+   "text": "Morna is widely seen as the national music of Cabo Verde, and UNESCO listed it as world heritage in 2019. It is slow, usually in Kriolu, and the words are often about leaving, coming home, love, the sea and sodade, a feeling of longing. Eugénio Tavares, a poet from Brava, wrote many famous mornas, and the photo shows his monument."
+  },
+  {
+   "name": "Funaná",
+   "img": {
+    "src": "media/capeverde/bulimundo.webp",
+    "alt": "The band Bulimundo at the world music festival in Sines, Portugal, in 2018.",
+    "credit": {
+     "by": "Bunks",
+     "licence": "CC BY-SA 3.0 DE",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulimundo1.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Funaná is dance music from Santiago, led by the diatonic accordion (the gaita) with the rhythm on the ferrinho. Before independence, the colonial authorities looked down on it. Since then bands like Bulimundo, shown here in 2018, have taken funaná to bigger audiences."
+  },
+  {
+   "name": "Dancing funaná",
+   "img": {
+    "src": "media/capeverde/funana-dancers.webp",
+    "alt": "Two people dancing on a wooden floor in a lit bar or restaurant in the evening. The Commons title calls them funaná dancers on Sal island. The original photo is small.",
+    "credit": {
+     "by": "Adriao",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dançarinas_de_funaná.jpg"
+    },
+    "w": 640,
+    "h": 480
+   },
+   "text": "Funaná is a couple dance. The partners hold each other with one arm and clasp hands with the other, and they bend each knee quickly and strongly to mark the beat. In the countryside the dancers lean forward, shoulder to shoulder."
+  },
+  {
+   "name": "Batuque: the women’s drums",
+   "img": {
+    "src": "media/capeverde/batukaderas.webp",
+    "alt": "Women and girls in matching red tops and headscarves clapping and dancing outdoors. The Commons title names the batuku group Batukaderas Delta Cultura on Santiago island.",
+    "credit": {
+     "by": "Jennifer Jane Smith",
+     "licence": "CC BY-SA 2.0 DE",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Batukaderas_deltacultura.jpg"
+    },
+    "w": 900,
+    "h": 600
+   },
+   "text": "Batuque comes from Santiago and was traditionally played by women, who are called batukaderas. A leader sings a line, the group answers, and the women clap or slap a cloth held on the knees. One dancer at a time steps into the circle. It is the one Cabo Verdean music that is polyrhythmic: a rhythm of three beats over a rhythm of two."
+  },
+  {
+   "name": "Coladeira and Os Tubarões",
+   "img": {
+    "src": "media/capeverde/tubaroes.webp",
+    "alt": "A singer in a white jacket with one arm raised on a coloured-lit stage, with band members behind. The Commons title names the band Os Tubarões, 2017.",
+    "credit": {
+     "by": "Nicola Di Nunzio",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Os_Tubarões_2017_by_Nicola_Di_Nunzio_(DNN_6755).jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "Coladeira is lighter and faster than morna. By oral tradition it began in the 1930s when the composer Anton’ Tchitch’ sped up a morna. Its songs are often joyful, funny and about everyday life. The band Os Tubarões is one of the groups named for it."
+  },
+  {
+   "name": "Carnival on Santiago",
+   "img": {
+    "src": "media/capeverde/carnaval-santiago.webp",
+    "alt": "Men playing a large yellow drum and other drums as they walk along a road above the sea in a Carnival procession near Porto Formoso on Santiago island.",
+    "credit": {
+     "by": "Ji-Elle",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santiago-Carnaval_(3).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Carnival is a big event in Cabo Verde. This photo shows a procession in the north of Santiago. The biggest carnival is in Mindelo on São Vicente, where groups rehearse for months. See the video above."
+  },
+  {
+   "name": "Music on Fogo island",
+   "img": {
+    "src": "media/capeverde/fogo-loja.webp",
+    "alt": "Musicians in a loja, a small shop-bar, on Fogo island, according to the Commons description.",
+    "credit": {
+     "by": "imke.stahlmann",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fogo-Loja.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Music happens in small places as well as on stages. On Fogo island, musicians play in shops, bars and restaurants. The hero photo shows four players in the volcano village of Chã das Caldeiras, and this one is from a loja."
+  },
+  {
+   "name": "Restaurant musicians in São Filipe",
+   "img": {
+    "src": "media/capeverde/sao-filipe-musicians.webp",
+    "alt": "Musicians in a restaurant in São Filipe on Fogo island, according to the Commons description.",
+    "credit": {
+     "by": "Ji-Elle",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:São_Filipe-Musiciens.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "São Filipe is the main town of Fogo island. Musicians play in restaurants there for visitors and neighbours, as in this photo from 2012."
+  },
+  {
+   "name": "A cavaquinho player in the crater",
+   "img": {
+    "src": "media/capeverde/cavaquinho-player.webp",
+    "alt": "A cavaquinho player in Chã das Caldeiras on Fogo island.",
+    "credit": {
+     "by": "Ji-Elle",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chã_das_Caldeiras-Musicien.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Cavaquinho players keep the chords moving in the group. This player is in Chã das Caldeiras, a village on Fogo island."
+  },
+  {
+   "name": "Music abroad: Simentera and the diaspora",
+   "img": {
+    "src": "media/capeverde/simentera.webp",
+    "alt": "The group Simentera from Cabo Verde at the FMM festival in Sines, Portugal, in 2003.",
+    "credit": {
+     "by": "Bunks",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Simentera.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "There are more Cabo Verdeans abroad than at home, in places like the United States, Portugal and France. The music travels with them, and Cabo Verdean groups play at world music festivals. Simentera, shown here at a festival in Portugal in 2003, recorded a traditional song called “Nha nobo”."
+  }
+ ],
+ "people": [
+  {
+   "name": "Cesária Évora",
+   "role": "Singer of morna, the “Barefoot Diva”",
+   "years": "1941–2011",
+   "text": "She sang morna in Kriolu, often about love, homesickness and nostalgia, and she was known for singing barefoot. She began singing in local bars at sixteen and won a Grammy Award in 2004. People also call her the Queen of Morna.",
+   "img": {
+    "src": "media/capeverde/p-cesaria.webp",
+    "alt": "Cesária Évora in concert on 26 April 2008, according to the Commons title and date.",
+    "credit": {
+     "by": "As fotos da Virada!",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cesária_Évora_(2458627860).jpg"
+    },
+    "w": 900,
+    "h": 602
+   }
+  },
+  {
+   "name": "Mayra Andrade",
+   "role": "Singer and songwriter",
+   "years": "born 1985",
+   "text": "Born in Havana, Cuba, to Cabo Verdean parents, and back in Cabo Verde a few days later. She lived in several countries as a child, moved to Paris at 17 and now lives in Lisbon. Most of her lyrics are in Kriolu.",
+   "img": {
+    "src": "media/capeverde/p-mayra.webp",
+    "alt": "Mayra Andrade at the Cabaret Frappé festival in Grenoble, France, on 18 July 2019.",
+    "credit": {
+     "by": "Opsylac",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mayra_Andrade_Cabaret_Frappé_Grenoble_18_Juillet_2019.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Lura",
+   "role": "Singer and musician",
+   "years": "born 1975",
+   "text": "Born in Lisbon to Cabo Verdean parents: her father came from Santiago and her mother from Santo Antão. Her songs are based on morna, funaná and batuque, and she has sung with batuque dancers, the batucadeiras.",
+   "img": {
+    "src": "media/capeverde/p-lura.webp",
+    "alt": "A band on a dark stage under a Siesta Festival screen: a woman in a floral dress, a guitarist and a drummer. The Commons file names Lura at the festival in Gdańsk in April 2016; the photo is far away, so it does not show who is who.",
+    "credit": {
+     "by": "Pablo39pl",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lura.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Elida Almeida",
+   "role": "Singer and songwriter",
+   "years": "born 1993",
+   "text": "Born in Pedra Badejo on Santiago and raised in the mountains of the island. Her style leans more on funaná and batuque than on morna and coladeira. Her first album, “Ora doci, Ora margos”, came out in 2014.",
+   "img": {
+    "src": "media/capeverde/p-elida.webp",
+    "alt": "A singer on stage at the left edge while the audience stands and applauds in stage haze. The Commons file is filed under the Siesta Festival in Gdańsk in April 2016; the page names Elida Almeida as the singer.",
+    "credit": {
+     "by": "Pablo39pl",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:SiestaFestival.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Tito Paris",
+   "role": "Singer and musician (guitar and bass)",
+   "years": "born 1963",
+   "text": "Born in Mindelo on São Vicente into a musical family. At 19 he moved to Portugal when the singer Bana asked him to play bass. He has written songs for Bana and Cesária Évora. You can watch an interview with him above.",
+   "img": {
+    "src": "media/capeverde/p-tito.webp",
+    "alt": "Tito Paris at a celebration of 35 years of Cabo Verde’s independence, in June 2010.",
+    "credit": {
+     "by": "Ministério da Cultura",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tito_Paris.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Eugénio Tavares",
+   "role": "Poet and writer of mornas",
+   "years": "1867–1930",
+   "text": "Born on Brava on 18 October 1867 and died in Vila Nova Sintra on 1 June 1930. He is known for his poems, the mornas, mostly written in the Kriolu of Brava. His songs are still performed. The photo shows the museum named after him, not a portrait.",
+   "img": {
+    "src": "media/capeverde/eugenio-tavares-museum.webp",
+    "alt": "The Museum of Eugénio Tavares in Vila Nova de Sintra on Brava island: a small white house with a red tile roof and green doors, behind a low stone wall, with misty mountains behind it.",
+    "credit": {
+     "by": "Torbenbrinker",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:VilaNovaMuseo.jpg"
+    },
+    "w": 906,
+    "h": 852
+   }
+  }
+ ],
+ "facts": [
+  "Cabo Verde has ten volcanic islands in the Atlantic Ocean, west of Senegal. Nobody lived there until Portuguese settlers arrived in the 15th century, and the country became independent in 1975.",
+  "About 530,000 people live in Cabo Verde, and there are more Cabo Verdeans living abroad than at home. Big communities live in the United States and Portugal.",
+  "The official language is Portuguese, but most people speak Cape Verdean Creole (Kabuverdianu, or Kriolu), and most songs are sung in it.",
+  "Morna is widely seen as the national music. UNESCO added it to the Intangible Cultural Heritage list on 11 December 2019.",
+  "Morna songs are slow and often about leaving home, coming back, saudade, love for the homeland and the sea. Typical instruments are cavaquinho, clarinet, accordion, violin, piano and guitar.",
+  "Funaná is led by the accordion (gaita), with the rhythm played on the ferrinho, a scraped iron bar.",
+  "Batuque comes from Santiago. It was traditionally women’s music, with a leader, a group that answers, and cloth-slapping. It is the only polyrhythmic genre of Cabo Verde: three beats over two.",
+  "By oral tradition, coladeira began in the 1930s when the composer Anton’ Tchitch’ sped up a morna.",
+  "In 1896 the colonial governor banned tabanka in Praia. Together with funaná and batuque, it later became a symbol in the struggle for independence.",
+  "The ferrinho is a metal bar about 90 centimetres long, scraped with another piece of metal."
+ ],
+ "sources": [
+  {
+   "label": "Cape Verde (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cape_Verde"
+  },
+  {
+   "label": "Music of Cape Verde (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Cape_Verde"
+  },
+  {
+   "label": "Morna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Morna_(music)"
+  },
+  {
+   "label": "Funaná (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fun%C3%A1n%C3%A1"
+  },
+  {
+   "label": "Batuque (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)"
+  },
+  {
+   "label": "Coladeira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Coladeira"
+  },
+  {
+   "label": "Tabanka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tabanka"
+  },
+  {
+   "label": "Ferrinho (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ferrinho"
+  },
+  {
+   "label": "Cesária Évora (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora"
+  },
+  {
+   "label": "Mayra Andrade (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mayra_Andrade"
+  },
+  {
+   "label": "Lura (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lura_(singer)"
+  },
+  {
+   "label": "Elida Almeida (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Elida_Almeida"
+  },
+  {
+   "label": "Tito Paris (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tito_Paris"
+  },
+  {
+   "label": "Eugénio Tavares (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eug%C3%A9nio_Tavares"
+  }
+ ]
+}

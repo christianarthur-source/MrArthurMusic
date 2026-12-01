@@ -1,0 +1,506 @@
+{
+ "id": "japan",
+ "name": "Japan",
+ "tagline": "Koto, taiko, shakuhachi and festival music",
+ "region": "Asia",
+ "where": "Japan, a chain of islands in East Asia",
+ "intro": "Japan has music with a very long history and music made today. There is gagaku, the elegant court music played for about a thousand years. There are folk songs called min’yō, and village and city festivals called matsuri, where drums, flutes and dancing fill the street. Traditional instruments like the koto, the shakuhachi, the shamisen and the big taiko drums are still played in Japan, and all around the world.",
+ "hello": "Say hello in Japanese: \"Konnichiwa!\" (kohn-nee-chee-wah)",
+ "hero": {
+  "src": "media/japan/taiko-hero.webp",
+  "alt": "A taiko drummer from the group Taikoza plays a very large taiko drum.",
+  "credit": {
+   "by": "Shaku8taikoza",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiko_drums_artist_from_Taikoza.jpg"
+  },
+  "w": 1600,
+  "h": 1068
+ },
+ "listen": [
+  {
+   "title": "A koto",
+   "performer": "A woman playing a 13-string koto (recorded 2006)",
+   "instrument": "Koto",
+   "src": "media/japan/koto-performance.mp3",
+   "listenFor": "Plucked strings that ring and then fade. Each string has its own bridge, so each pluck is one clear note.",
+   "credit": {
+    "by": "Torsodog",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Koto_performance.ogg"
+   },
+   "img": {
+    "src": "media/japan/koto-kinyukai.webp",
+    "alt": "A woman in a pink kimono plays a koto, with finger picks on her right hand, while another koto player sits behind her. This is a different player from the one on the recording.",
+    "credit": {
+     "by": "U.S. Air Force photo by Staff Sgt. Josh Voyles",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kin-Yu-Kai_koto_player.JPG"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "A sake brewers’ song with shakuhachi",
+   "performer": "Hiroshi Minato and Mahito Yabuta (voice), Inoue Yuizan (shakuhachi), 2017",
+   "instrument": "Voice, shakuhachi",
+   "src": "media/japan/itami-song.mp3",
+   "listenFor": "A min’yō is a folk song. This one, “Itami Aki Arai Uta”, is a song of sake brewers. Listen to the airy sound of the bamboo flute (shakuhachi) with the singer.",
+   "credit": {
+    "by": "Hiroshi Minato, Mahito Yabuta and Inoue Yuizan; recorded by Mitsuyome",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E4%B8%B9%E3%81%AE%E7%A7%8B%E6%B4%97%E3%81%84%E5%94%84.wav"
+   },
+   "img": {
+    "src": "media/japan/shakuhachi-komuso.webp",
+    "alt": "Five men in white robes and tall woven baskets over their heads walk along a temple path playing shakuhachi flutes. They are komusō, traditional shakuhachi players, at a festival in Sasayama; a different group from the one on the recording.",
+    "credit": {
+     "by": "松岡明芳",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Daikokuji-Sasayama_Komus%C5%8D_Shakuhachi_%E5%A4%A7%E5%9B%BD%E5%AF%BA%EF%BC%88%E7%AF%A0%E5%B1%B1%E5%B8%82%EF%BC%89%E4%B8%B9%E6%B3%A2%E8%8C%B6%E7%A5%AD%E3%82%8A_%E8%99%9A%E7%84%A1%E5%83%A7_DSCF1443.jpg"
+    },
+    "w": 1200,
+    "h": 796
+   }
+  },
+  {
+   "title": "Shamisen and voice at a festival",
+   "performer": "Performers at a cultural festival in Tokyo (recorded 2006)",
+   "instrument": "Shamisen, voice",
+   "src": "media/japan/shamisen-festival.mp3",
+   "listenFor": "The shamisen has just three strings, and the player plays them with a big pick called a bachi. This recording is from a festival, so it is not studio quality.",
+   "credit": {
+    "by": "Nesnad",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shamisenwithvocals_2006.ogg"
+   },
+   "img": {
+    "src": "media/japan/shamisen-tsugaru.webp",
+    "alt": "A woman and a man sit on stools inside a train car and each hold a shamisen, a long-necked three-string lute, to play for the passengers. This is Tsugaru shamisen in Aomori, not the festival in the recording.",
+    "credit": {
+     "by": "Cheng-en Cheng from Taichung City, Taiwan",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%E6%B4%A5%E8%BB%BD%E4%B8%89%E5%91%B3%E7%B7%9A_(30683762751).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Taiko at a street fair in Tokyo",
+   "performer": "A local taiko group at a street fair in Shimbashi, Tokyo, 2009",
+   "instrument": "Taiko",
+   "src": "media/japan/taiko-shimbashi.mp3",
+   "listenFor": "Taiko drums play at the end of a street fair. At the very end, listen for the crowd cheering and clapping.",
+   "credit": {
+    "by": "volivieri",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/volivieri/sounds/76586/"
+   },
+   "img": {
+    "src": "media/japan/taiko-matsuyama.webp",
+    "alt": "Drummers in purple festival coats play large taiko and smaller drums on a stage truck on a city street at night, at the Matsuyama autumn festival. This is a different festival and group from the recording, which was in Tokyo.",
+    "credit": {
+     "by": "Maarten Heerlien from Voorschoten, The Netherlands",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Taiko_drummers_at_the_Matsuyama_Autumn_festival_(6454024691).jpg"
+    },
+    "w": 1200,
+    "h": 804
+   }
+  },
+  {
+   "title": "Festival drums and flute, Asakusa",
+   "performer": "Musicians at the Sanja Matsuri, Asakusa, Tokyo (recorded 2008)",
+   "instrument": "Drums, percussion, flute",
+   "src": "media/japan/sanja-matsuri.mp3",
+   "listenFor": "This was recorded outdoors at a matsuri, so you can hear the street too. Listen for the flute playing along with the drums.",
+   "credit": {
+    "by": "manuke",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/manuke/sounds/315888/"
+   },
+   "img": {
+    "src": "media/japan/matsuri-asakusa.webp",
+    "alt": "A gold and purple portable shrine (mikoshi) is carried through a packed street in Asakusa, Tokyo, with paper lanterns hanging above, during a matsuri procession in May 2017. The Sanja Matsuri is held in Asakusa every May, but the photo does not name the festival and shows no musicians.",
+    "credit": {
+     "by": "Celuici",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Matsuri_procession,_Asakusa,_May_2017.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Taiko at the Tsukiji Honganji Bon festival",
+   "src": "media/japan/tsukiji-taiko.mp4",
+   "poster": "media/japan/tsukiji-taiko.poster.webp",
+   "watchFor": "Watch the drummers and feel the beat. This festival, in Tokyo in 2013, is a Bon dance festival, where people dance to remember their ancestors.",
+   "credit": {
+    "by": "Guilhem Vellut",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiko_Tsukiji_Honganji_Festival.webm"
+   }
+  },
+  {
+   "title": "Shakuhachi: Markus Guhe",
+   "src": "media/japan/shakuhachi-guhe.mp4",
+   "poster": "media/japan/shakuhachi-guhe.poster.webp",
+   "watchFor": "Watch the player’s fingers and breath. This shakuhachi is from the Tozan school and was made in the early 1900s.",
+   "credit": {
+    "by": "St Cecilia's Hall: all things musical instruments (University of Edinburgh)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakuhachi_played_by_Markus_Guhe.webm"
+   }
+  },
+  {
+   "title": "Gagaku: the Imperial Household Agency musicians",
+   "src": "media/japan/gagaku-kunaicho.mp4",
+   "poster": "media/japan/gagaku-kunaicho.poster.webp",
+   "watchFor": "This is court music, played by musicians who work for the Imperial Household Agency. Notice the different instruments playing together.",
+   "credit": {
+    "by": "Imperial Household Agency of Japan (Kunaicho)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%AE%E5%86%85%E5%BA%81%E6%A5%BD%E9%83%A8%E7%A7%8B%E5%AD%A3%E9%9B%85%E6%A5%BD%E6%BC%94%E5%A5%8F%E4%BC%9A_%E5%8D%83%E7%A7%8B%E6%A5%BD.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Koto",
+   "local": "(箏)",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/japan/koto-met.webp",
+    "alt": "A koto from the early 17th century laid out in pieces in a museum: the long dark body, its red-tasselled cloth case and a set of bridges.",
+    "caption": "A koto from the early 1600s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Koto_MET_DP148476.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 762
+   },
+   "text": "The koto is the national instrument of Japan. It is about 180 cm (6 ft) long and made of paulownia wood. Most have 13 strings, each with its own movable bridge. The player moves the bridges to tune it and plucks with three finger picks. The koto came from China, and it has cousins in Korea and Vietnam. You can try a cousin, the Vietnamese dan tranh, in Play it!"
+  },
+  {
+   "name": "Shakuhachi",
+   "local": "(尺八)",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/japan/shakuhachi-boots.webp",
+    "alt": "A man plays a bamboo shakuhachi flute near redwood trees.",
+    "caption": "Cornelius Boots plays a shakuhachi in California.",
+    "credit": {
+     "by": "Felicia I. Chavez",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cornelius_Boots-Taimu_Shakuhachi-in-Redwoods.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A shakuhachi is a flute made from a piece of bamboo. It is an end-blown flute, so you blow into the top end. It was developed in Japan in the 1500s. Fuke Zen monks played it as a kind of “blowing meditation”. Its notes come from a five-note (pentatonic) scale."
+  },
+  {
+   "name": "Shamisen",
+   "local": "(三味線)",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/japan/shamisen-fukucho.webp",
+    "alt": "A Kyoto geiko in a purple kimono plays a shamisen with a large pick.",
+    "caption": "A Kyoto geiko plays the shamisen with a bachi (pick).",
+    "credit": {
+     "by": "Sethaphong Wongpoovarak",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fukucho_playing_shamisen.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Shamisen means “three strings”. The player hits the strings with a big pick called a bachi. Shamisens for kabuki theatre have a thin neck, and shamisens for folk songs have a thicker neck. A very fast, strong style called Tsugaru-jamisen comes from northern Japan."
+  },
+  {
+   "name": "Taiko",
+   "local": "(太鼓)",
+   "family": "Percussion · drum",
+   "img": {
+    "src": "media/japan/taiko-osu.webp",
+    "alt": "Drummers play large taiko drums at a summer festival in Nagoya.",
+    "caption": "Osu Taiko at the Osu Summer Festival, Nagoya.",
+    "credit": {
+     "by": "KKPCW",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wadaiko_drum_performance_in_Bansho-ji_-_1.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "In Japanese, taiko means “drum”. Outside Japan it usually means the group drumming you see at festivals and concerts. Groups use big barrel-shaped drums called nagado-daiko and smaller, higher drums called shime-daiko."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Gagaku: court music",
+   "img": {
+    "src": "media/japan/gagaku-kunaicho.webp",
+    "alt": "Two very large, richly decorated ceremonial drums with tall gold-topped poles stand in a high hall. The photo comes from the Music Department of the Imperial Household Agency, where gagaku musicians work. No players are in the picture.",
+    "credit": {
+     "by": "RSSFSO",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%AE%E5%86%85%E5%BA%81%E5%BC%8F%E9%83%A8%E8%81%B7%E6%A5%BD%E9%83%A8.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Gagaku means “elegant music”. It began as music for the court in Kyoto, and it got close to its present form about 1,000 years ago. Today the Imperial Household Agency musicians still play it. Gagaku uses winds, strings and drums, and a five-note scale called the yo scale."
+  },
+  {
+   "name": "Min’yō: folk songs",
+   "img": {
+    "src": "media/japan/minyo-dancers.webp",
+    "alt": "Women in matching floral happi jackets stand in a room in front of a small audience on benches, at a Japanese culture day in Seattle where min’yō folk dancers performed.",
+    "credit": {
+     "by": "Joe Mabel",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Minyo_Dancers_01.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Min’yō means Japanese folk music. “Itami Aki Arai Uta” on this page is a min’yō, a song of sake brewers. Shamisens with thicker necks are used for folk songs. These min’yō dancers are at a Japanese culture day in Seattle."
+  },
+  {
+   "name": "Matsuri and Bon Odori",
+   "img": {
+    "src": "media/japan/awa-odori.webp",
+    "alt": "The Awa Odori dance festival in Tokushima, Japan.",
+    "credit": {
+     "by": "Rosino",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Awa-odori_2008_Tokushima.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A matsuri is a festival. Many have drums, flutes and dancing in the street. Obon is a summer festival that honours the spirits of ancestors, and it has been celebrated for more than 500 years. The Obon dance is called Bon Odori. Awa Odori is a dance festival in Tokushima."
+  },
+  {
+   "name": "Kumi-daiko: drum groups",
+   "img": {
+    "src": "media/japan/ondekoza.webp",
+    "alt": "The drum ensemble Ondekoza on stage in Warsaw, Poland.",
+    "credit": {
+     "by": "Henryk Kotowski",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:WiKi_Ondekoza20120926.jpg"
+    },
+    "w": 1000,
+    "h": 666
+   },
+   "text": "Kumi-daiko is group drumming on a stage, with drums of many sizes played together. It was developed in the 1950s and 1960s. The group Ondekoza was founded in 1969 on Sado Island and showed this kind of taiko to the world. Today there are taiko groups in Japan, the USA, Europe and many other places."
+  }
+ ],
+ "people": [
+  {
+   "name": "Michio Miyagi",
+   "role": "Koto player and composer",
+   "years": "1894–1956",
+   "text": "He lost his sight when he was 8 and spent his life on the koto. He wrote more than 500 pieces, including “Haru no Umi” (The Sea in Spring), and he invented a 17-string bass koto.",
+   "img": {
+    "src": "media/japan/p-miyagi.webp",
+    "alt": "Michio Miyagi playing the koto, in a black-and-white photograph by Shigeru Tamura.",
+    "pos": "50% 0%",
+    "credit": {
+     "by": "Shigeru Tamura",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Miyagi_Michio_photographed_by_Shigeru_Tamura.jpg"
+    },
+    "w": 900,
+    "h": 1258
+   }
+  },
+  {
+   "name": "Mieko Miyazaki",
+   "role": "Koto player and composer",
+   "text": "She began learning the koto when she was nine and studied at the Tokyo National University of Fine Arts and Music. She plays in Asia, Europe and the USA, and she writes her own koto music.",
+   "img": {
+    "src": "media/japan/p-miyazaki.webp",
+    "alt": "Mieko Miyazaki playing the koto at a concert in Paris.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mieko_Miyazaki_jouant_du_Koto_(mus%C3%A9e_Guimet).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Hiromi Uehara",
+   "role": "Jazz pianist and composer",
+   "years": "born 1979",
+   "text": "Known as Hiromi, she mixes jazz, classical and rock in her own music. She played at the opening ceremony of the Tokyo Olympics.",
+   "img": {
+    "src": "media/japan/p-hiromi.webp",
+    "alt": "Hiromi Uehara at a jazz festival in Warsaw.",
+    "credit": {
+     "by": "Robert Drózd",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hiromi_Uehara_-_Jazz_na_Starowce_-_2.jpg"
+    },
+    "w": 900,
+    "h": 544
+   }
+  },
+  {
+   "name": "Joe Hisaishi",
+   "role": "Film composer and conductor",
+   "years": "born 1950",
+   "text": "He wrote the music for nearly all of Hayao Miyazaki’s animated films, beginning with Nausicaä of the Valley of the Wind.",
+   "img": {
+    "src": "media/japan/p-hisaishi.webp",
+    "alt": "Joe Hisaishi in Paris.",
+    "credit": {
+     "by": "citykane",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Joe_Hisaishi_2011.jpg"
+    },
+    "w": 554,
+    "h": 786
+   }
+  },
+  {
+   "name": "Yoshida Brothers",
+   "role": "Tsugaru-jamisen duo",
+   "text": "Two brothers who play the fast, strong Tsugaru-jamisen style of shamisen. They started performing as a duo in 1999 and mix the old style with new music.",
+   "img": {
+    "src": "media/japan/p-yoshida.webp",
+    "alt": "The Yoshida Brothers on stage at Webster Hall in New York.",
+    "credit": {
+     "by": "May S. Young",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yoshida_Brothers_at_Webster_Hall,_in_November_2012_(by_May_S._Young).jpg"
+    },
+    "w": 900,
+    "h": 614
+   }
+  },
+  {
+   "name": "Ryuichi Sakamoto",
+   "role": "Composer and keyboardist",
+   "years": "1952–2023",
+   "text": "He started the band Yellow Magic Orchestra in 1978 and wrote music for films. He won an Academy Award for film music.",
+   "img": {
+    "src": "media/japan/p-sakamoto.webp",
+    "alt": "Ryuichi Sakamoto in 2013.",
+    "credit": {
+     "by": "KAB America",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ryuichi_Sakamoto_side.jpg"
+    },
+    "w": 900,
+    "h": 1040
+   }
+  }
+ ],
+ "facts": [
+  "A koto has 13 strings and each string has its own movable bridge. Moving the bridges tunes the koto, and different pieces can need different tunings.",
+  "The shakuhachi is a bamboo flute. Fuke Zen monks played it for suizen, “blowing meditation”.",
+  "A pentatonic scale has only five notes. The shakuhachi plays a minor pentatonic scale, and gagaku uses the yo scale, with steps of 2, 3, 2, 2 and 3 semitones.",
+  "Taiko groups use big barrel-shaped drums called nagado-daiko and smaller shime-daiko. Group drumming (kumi-daiko) was developed in 1951 by Daihachi Oguchi.",
+  "Gagaku means “elegant music”. Its form was set about 1,000 years ago, and the Imperial Household Agency musicians still play it today.",
+  "Obon is a summer festival to honour ancestors. It has been celebrated for more than 500 years, and its dance is called Bon Odori."
+ ],
+ "sources": [
+  {
+   "label": "Koto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Koto_(instrument)"
+  },
+  {
+   "label": "Shakuhachi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shakuhachi"
+  },
+  {
+   "label": "Shamisen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shamisen"
+  },
+  {
+   "label": "Taiko (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taiko"
+  },
+  {
+   "label": "Gagaku (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gagaku"
+  },
+  {
+   "label": "Pentatonic scale (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pentatonic_scale"
+  },
+  {
+   "label": "Obon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Obon"
+  },
+  {
+   "label": "Ondekoza (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ondekoza"
+  },
+  {
+   "label": "Michio Miyagi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Michio_Miyagi"
+  },
+  {
+   "label": "Hiromi Uehara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hiromi_Uehara"
+  },
+  {
+   "label": "Joe Hisaishi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joe_Hisaishi"
+  },
+  {
+   "label": "Yoshida Brothers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yoshida_Brothers"
+  },
+  {
+   "label": "Ryuichi Sakamoto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto"
+  },
+  {
+   "label": "Mieko Miyazaki (concert biography on Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Mieko_Miyazaki_jouant_du_Koto_(mus%C3%A9e_Guimet).jpg"
+  }
+ ]
+}

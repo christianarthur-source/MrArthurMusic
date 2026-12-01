@@ -2,8 +2,9 @@
  * Cloudflare Worker entry for mrarthurmusic.com.
  *
  * Static files (the built site in dist/) are still served directly by Cloudflare: with
- * `run_worker_first: ["/api/*"]` in the Wrangler config, this script only runs for /api/
- * requests, so normal page and loop-library visits stay free and unlimited.
+ * `run_worker_first: ["/api/*", "/worldmusic/media/*"]` in the Wrangler config, this script only runs for /api/
+ * and World Music Map media requests, so normal page and loop-library visits stay free and unlimited.
+ * (Every /worldmusic/media/ file request runs the Worker once and counts toward the Workers request quota.)
  *
  * Routes:
  *   GET  /api/drive-video?id=<Google Drive file id>  Studio DAW: download a publicly shared Drive video
@@ -11,6 +12,7 @@
  *   POST /api/omr                                     Pro Staff: read a photo/PDF of sheet music into MusicXML (teacher PIN)
  *   POST /api/wolfi                                   Wolfi: accounts, classes and cloud-saved scores (D1 database WOLFI_DB)
  *   GET  /api/piano-room/<CODE>                     Chrome Music Lab EXTRA Shared Piano: WebSocket room (Durable Object PianoRoom)
+ *   GET  /worldmusic/media/<place>/<file>             World Music Map photos, recordings and videos from the R2 bucket worldmusic-media (WM_MEDIA)
  *   /api/hub/*                                        Music Teacher Hub (/Hub/): PIN lock, cloud sync (D1 HUB_DB), YouTube, calendar, Claude, free AI (AI binding) (hub/server)
  */
 import { handleDriveVideo } from './driveVideo.mjs';
@@ -19,6 +21,7 @@ import { handleOmr } from '../src/server/omr.ts';
 import { handleWolfi } from '../src/server/wolfi.ts';
 import { HUB_API_ROUTES } from '../hub/server/routes.mjs';
 import { handlePianoRoom, PianoRoom } from './pianoRoom.mjs';
+import { handleWorldMusicMedia } from './worldmusicMedia.mjs';
 
 // Durable Object classes must be exported from the Worker entry.
 export { PianoRoom };
@@ -32,6 +35,7 @@ export default {
     if (url.pathname === '/api/wolfi') return handleWolfi(request, env);
     if (url.pathname.startsWith('/api/piano-room/')) return handlePianoRoom(request, env);
     if (HUB_API_ROUTES[url.pathname]) return HUB_API_ROUTES[url.pathname](request, env);
+    if (url.pathname.startsWith('/worldmusic/media/')) return handleWorldMusicMedia(request, env);
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);
   },

@@ -1,0 +1,391 @@
+{
+ "id": "jamaica",
+ "name": "Jamaica",
+ "tagline": "Mento, ska, reggae, dancehall and the sound system",
+ "region": "Americas",
+ "where": "Jamaica, an island in the Caribbean Sea",
+ "intro": "Jamaica is a small island that has changed the music of the whole world. Mento, a folk music with a rumba box for a bass, came first. Then came ska, rocksteady, reggae and dancehall, each one born in Kingston. DJs with giant speakers called sound systems played the music in the street, and singers and deejays made new songs on top of the rhythms. In 2018 UNESCO named reggae music of Jamaica part of the cultural heritage of humanity.",
+ "hello": "Say hello in Jamaican Patois: “Wah gwaan?” (wah GWAAN) means “What’s going on?”",
+ "hero": {
+  "src": "media/jamaica/hero-skatalites.webp",
+  "alt": "The Jamaican band The Skatalites plays on stage at the Sala El Tren in Granada, Spain: electric guitar, saxophone, trumpet, trombone, bass and drum kit.",
+  "credit": {
+   "by": "Er Komandante (derivative work: Wilfredor)",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Concierto_Skatalites_mini.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "A Jamaican street musician",
+   "performer": "A Jamaican street musician (not named), recorded in a pedestrian street in Cologne, Germany",
+   "instrument": "Voice and guitar",
+   "src": "media/jamaica/street-musician.mp3",
+   "listenFor": "A real Jamaican musician singing and playing in the street. We do not know the song or the style, and it was recorded in Germany, not in Jamaica. Listen for the voice first, then the guitar. Can you hear footsteps and city sounds around the music?",
+   "credit": {
+    "by": "reinsamba",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/reinsamba/sounds/21683/"
+   },
+   "img": {
+    "src": "media/jamaica/ranglin-guitar.webp",
+    "alt": "An older man in glasses and a grey jacket looks down as he plays an electric guitar with a pick. This is Ernest Ranglin, a Jamaican guitarist, named in the Commons title, at a concert in Toronto in 2005. He is not the street musician on the recording.",
+    "credit": {
+     "by": "John Leeson",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ernest_Ranglin_2005.jpg"
+    },
+    "w": 1200,
+    "h": 1700
+   }
+  },
+  {
+   "title": "The reggae one-drop",
+   "performer": "Marc Lautenbacher, drummer, recorded in Canada (2024)",
+   "instrument": "Drum kit",
+   "src": "media/jamaica/one-drop.mp3",
+   "listenFor": "This is a drummer showing the reggae “one-drop” pattern, not a Jamaican band or a song. In many beats the strongest hit is on beat one. In reggae the first beat is left almost empty and the big hit comes later. Tap along and find where the drum “drops”.",
+   "credit": {
+    "by": "Marc Lautenbacher",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:LIVE_DRUMS_Reggae_One-drop-half-time-pattern.ogg"
+   },
+   "img": {
+    "src": "media/jamaica/sly-dunbar-drums.webp",
+    "alt": "A drummer in a black helmet sits behind a large kit of shiny toms, a snare and cymbals, with microphones on stands, on a stage lit in purple and blue. The Commons title says this is Sly Dunbar playing at the TFF Rudolstadt festival in Germany in 2015. He is not the drummer on this recording.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sly_Dunbar_TFF_01.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Rumba box",
+   "local": "(also called marímbula)",
+   "family": "Plucked · lamellophone",
+   "img": {
+    "src": "media/jamaica/rumba-box.webp",
+    "alt": "A Jamaican rumba box, shown in a museum collection.",
+    "caption": "A Jamaican rumba box at the International Slavery Museum, Liverpool.",
+    "credit": {
+     "by": "Rept0n1x",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jamaican_rumba_box,_International_Slavery_Museum_(1).JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The rumba box is a wooden box with metal strips over a sound hole. The player sits on the box and plucks the strips to make a bass line. The player can also slap the sides like a drum. In mento bands the rumba box does the job of a bass guitar."
+  },
+  {
+   "name": "Banjo, guitar and drums in a mento band",
+   "family": "Strings and percussion",
+   "img": {
+    "src": "media/jamaica/jolly-boys.webp",
+    "alt": "Joseph “Powda” Bennett of The Jolly Boys, a mento band from Port Antonio, performing at a festival in England. He is not the musician on the street recording.",
+    "caption": "Joseph “Powda” Bennett of The Jolly Boys, Cambridge Folk Festival, 2010.",
+    "credit": {
+     "by": "Bryan Ledgard",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Joseph_%27Powda%27_Bennett%2C_The_Jolly_Boys_(4854002891).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Mento bands play banjo, acoustic guitar, hand drums and shakers such as maracas, with a rumba box for the bass. Some also add a bamboo fife. The Jolly Boys, a mento band from Port Antonio, formed in 1945 and still play this music."
+  },
+  {
+   "name": "Drums and bass in reggae",
+   "family": "Drum kit and bass guitar",
+   "img": {
+    "src": "media/jamaica/sly-robbie.webp",
+    "alt": "Sly and Robbie, the Jamaican drum and bass team, in 2007. They are not the drummer on this recording.",
+    "caption": "Sly and Robbie in 2007.",
+    "credit": {
+     "by": "Bob Doran (Flickr)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sly_and_Robbie_in_August_2007.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Reggae slows the beat down and lets the bass and drums lead. The guitar or keyboard plays short chords on the off-beats, a sound called the “skank”. Drummer Sly Dunbar and bass player Robbie Shakespeare worked together from the mid-1970s and played on hundreds of records."
+  },
+  {
+   "name": "Nyabinghi drum",
+   "local": "(sacred to Rastafari)",
+   "family": "Percussion · hand drum",
+   "img": {
+    "src": "media/jamaica/nyabinghi-drum.webp",
+    "alt": "A hand-made drum with a goatskin head, seen from the side.",
+    "caption": "A hand-made nyabinghi drum with a goatskin head.",
+    "credit": {
+     "by": "RawWriter",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tambour_Nyabinghi.jpg"
+    },
+    "w": 1200,
+    "h": 1200
+   },
+   "text": "Nyabinghi drumming is part of Rastafari religious gatherings. It grew from older Afro-Jamaican drumming such as Burru and Kumina, which are also religious. This page only names them and shows one drum. We do not play them as a game, and we leave their meaning to the people who practise them."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The sound system",
+   "img": {
+    "src": "media/jamaica/coxsone-corner.webp",
+    "alt": "A street corner in Kingston, Jamaica, described as the corner where Coxsone Dodd began his sound system career.",
+    "caption": "The Kingston street corner where Coxsone Dodd began his sound system career.",
+    "credit": {
+     "by": "Christina Xu (Flickr)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Corner_Coxsone_Dodd_Kingston_Jamaica.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "A sound system is a team of a selector, who chooses the records, and a deejay or MC, who talks and sings over them. Sound systems began in the 1940s with trucks that carried a generator, turntables and huge speakers into the street. Coxsone Dodd, Duke Reid and King Edwards became the most famous. They needed new songs to play, so they made records of their own, and that helped to create ska."
+  },
+  {
+   "name": "Dancehall and the street dance",
+   "img": {
+    "src": "media/jamaica/hero.webp",
+    "alt": "People at a street dance at Passa Passa on Spanish Town Road in Kingston, Jamaica.",
+    "credit": {
+     "by": "nickolette (Flickr)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Street_dance_Kingston_Jamaica_passa_passa.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Dancehall began in the late 1970s among young people in inner-city Kingston. The name comes from the dance halls where sound systems played. A deejay chants, or “toasts”, over a recorded instrumental called a riddim. One riddim can carry many different songs. Street dances like Passa Passa are where people dance and hear new riddims first."
+  },
+  {
+   "name": "Studio One",
+   "img": {
+    "src": "media/jamaica/studio-one.webp",
+    "alt": "The Studio One sign in Kingston, Jamaica.",
+    "credit": {
+     "by": "Dubdem Sound System (Dubdem e FabDub)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Studio_one.jpg"
+    },
+    "w": 476,
+    "h": 618
+   },
+   "text": "Studio One was the recording studio and label of Clement “Coxsone” Dodd. Early ska records were made in studios in Kingston, and Studio One was one of them. Singers such as Marcia Griffiths recorded there."
+  },
+  {
+   "name": "Rebel Salute",
+   "img": {
+    "src": "media/jamaica/rebel-salute.webp",
+    "alt": "The main stage at the Rebel Salute festival in Jamaica.",
+    "caption": "Rebel Salute, Port Kaiser, St. Elizabeth, 2009.",
+    "credit": {
+     "by": "Dubdem Sound System (Dubdem e FabDub)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rebel_Salute_main_stage.jpg"
+    },
+    "w": 635,
+    "h": 476
+   },
+   "text": "Rebel Salute is a yearly festival of roots and conscious reggae. Promoter Tony Rebel began it in 1994. It does not allow alcohol or meat. Festivals like this give new artists a place to perform and learn from older ones."
+  }
+ ],
+ "people": [
+  {
+   "name": "Millie Small",
+   "role": "Singer",
+   "years": "1947–2020",
+   "text": "Born in Clarendon, Jamaica. Her song “My Boy Lollipop” reached number two in the UK and the US in 1964. She is called the Caribbean’s first international recording star.",
+   "img": {
+    "src": "media/jamaica/p-small.webp",
+    "alt": "Millie Small arriving at Schiphol airport in the Netherlands in 1964.",
+    "credit": {
+     "by": "Harry Pot for Anefo, Nationaal Archief",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aankomst_Milly_Small_uit_Jamaica_op_Schiphol,_deelneems_Grand_Gala_du_Disque_,_M,_Bestanddeelnr_916-9591.jpg"
+    },
+    "w": 900,
+    "h": 1364
+   }
+  },
+  {
+   "name": "Marcia Griffiths",
+   "role": "Reggae singer",
+   "years": "born 1949",
+   "text": "Born in Kingston. She began performing in 1964 and recorded at Studio One. From 1974 to 1981 she sang with the I Threes, the trio that backed Bob Marley. She is often called the “Queen of Reggae”.",
+   "img": {
+    "src": "media/jamaica/p-griffiths.webp",
+    "alt": "Marcia Griffiths performing at Ruhr Reggae Summer in Mülheim, Germany.",
+    "credit": {
+     "by": "Krd",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ruhr_Reggae_Summer_Muelheim_2016_Marcia_Griffiths_01.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Louise Bennett-Coverley",
+   "role": "Poet, folklorist and performer",
+   "years": "1919–2006",
+   "text": "People called her “Miss Lou”. She wrote and performed in Jamaican Patois and helped show that it is a real language for poems and stories. She also recorded the album Jamaican Folk Songs in 1954."
+  },
+  {
+   "name": "Count Ossie",
+   "role": "Rastafari drummer and band leader",
+   "years": "1926–1976",
+   "text": "Born Oswald Williams. He led the Mystic Revelation of Rastafari, and his drumming helped bring the Rasta hand-drumming style into Jamaican popular music."
+  },
+  {
+   "name": "Prince Buster",
+   "role": "Singer, producer and sound system owner",
+   "years": "1938–2016",
+   "text": "Born Cecil Campbell in Kingston. His sound system was called Voice of the People. His records in the 1960s helped shape ska and rocksteady.",
+   "img": {
+    "src": "media/jamaica/p-buster.webp",
+    "alt": "A singer in a black hat, sunglasses and a leather jacket sings into a microphone on a lit stage, with a guitarist and drum kit behind him. Commons labels this Prince Buster at the Cardiff Festival in 2008.",
+    "credit": {
+     "by": "Yerpo",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Prince_Buster.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Chronixx",
+   "role": "Reggae singer and songwriter",
+   "years": "born 1992",
+   "text": "Born Jamar McNaughton in Spanish Town. He is a leading voice of the “Reggae Revival”, a new wave of roots reggae. His album Chronology was nominated for a Grammy in 2017.",
+   "img": {
+    "src": "media/jamaica/p-chronixx.webp",
+    "alt": "Chronixx performing on the Pyramid Stage at Glastonbury Festival in 2015.",
+    "credit": {
+     "by": "Tomjhill",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chronixx_on_the_Pyramid_Stage_at_the_Glastonbury_Festival_of_Performing_Arts_2015.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  }
+ ],
+ "facts": [
+  "Mento is a Jamaican folk music from the 1800s. It was most popular in the 1940s and 1950s, and it is reportedly the first music recorded commercially on the island.",
+  "Ska began in Jamaica in the late 1950s. It mixed mento with American jazz and rhythm and blues, and the guitar plays on the off-beats.",
+  "Reggae began in Kingston in the late 1960s. It grew out of ska, then rocksteady, which is slower. UNESCO listed reggae music of Jamaica as cultural heritage in 2018.",
+  "Jamaican sound systems began in the 1940s with trucks that carried generators, turntables and huge speakers into the street.",
+  "In dancehall a deejay chants over a recorded riddim. King Jammy’s 1985 “Sleng Teng” riddim was built on a Casio keyboard and was reused in more than 200 songs.",
+  "Nyabinghi and Kumina drumming are religious traditions. Kumina came from Kongo traditions and is mostly found in St Thomas parish. Its drumming influenced Nyabinghi drumming and Jamaican popular music.",
+  "“Wah gwaan” is Jamaican Patois for “what’s going on”."
+ ],
+ "sources": [
+  {
+   "label": "Mento (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mento"
+  },
+  {
+   "label": "Ska (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ska"
+  },
+  {
+   "label": "Reggae (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Reggae"
+  },
+  {
+   "label": "Reggae music of Jamaica (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398"
+  },
+  {
+   "label": "Sound system (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sound_system_(Jamaican)"
+  },
+  {
+   "label": "Dancehall (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dancehall"
+  },
+  {
+   "label": "Nyabinghi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nyabinghi"
+  },
+  {
+   "label": "Kumina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kumina"
+  },
+  {
+   "label": "Marímbula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marímbula"
+  },
+  {
+   "label": "The Jolly Boys (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Jolly_Boys"
+  },
+  {
+   "label": "Sly and Robbie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sly_and_Robbie"
+  },
+  {
+   "label": "Rebel Salute (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rebel_Salute"
+  },
+  {
+   "label": "Millie Small (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Millie_Small"
+  },
+  {
+   "label": "Marcia Griffiths (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marcia_Griffiths"
+  },
+  {
+   "label": "Louise Bennett-Coverley (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Louise_Bennett-Coverley"
+  },
+  {
+   "label": "Count Ossie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Count_Ossie"
+  },
+  {
+   "label": "Prince Buster (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Prince_Buster"
+  },
+  {
+   "label": "Chronixx (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chronixx"
+  },
+  {
+   "label": "“Wah gwaan” (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/wah_gwaan"
+  }
+ ]
+}

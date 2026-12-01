@@ -1,0 +1,573 @@
+{
+ "id": "ethiopia",
+ "name": "Ethiopia",
+ "tagline": "Azmari singers, lyres and one-string fiddles, qenet scales, church chant and Ethio-jazz",
+ "region": "Africa",
+ "where": "Ethiopia in East Africa: the highlands (Amhara and Tigray), the capital Addis Ababa, Gondar and Lalibela, Oromia, and the western region of Benishangul-Gumuz",
+ "intro": "Ethiopia is a large country with more than 75 ethnic groups, and each has its own music, language and dances. This page can show only a few of them. In the highlands, travelling singers called azmari play a one-string fiddle (masenqo) or a lyre (krar) and make up verses on the spot. Their songs use qenet, five-note scales with names like tizita, bati, ambassel and anchihoye. People of many faiths live in Ethiopia, including Orthodox Christians, Muslims and Protestants, and their music is different too. The Ethiopian Orthodox church has a very old chant tradition, and in the 1960s Mulatu Astatke mixed jazz with Ethiopian scales to create Ethio-jazz.",
+ "hello": "Say hello in Amharic: \"Selam!\" (seh-LAHM) with friends, or \"Tena yistilign\" (teh-NAH yis-tee-LIN-yeh) to be polite",
+ "hero": {
+  "src": "media/ethiopia/hero.webp",
+  "alt": "A woman in a white dress with black woven trim moves to music in a crowded room, with people around her. The Commons description says it is shoulder dancing at the Balageru Cultural Centre in Bahir Dar. No musicians are in the picture.",
+  "credit": {
+   "by": "Katie Hunt",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Nightlife_at_the_Balageru_Cultural_Centre,_Bahir_Dar_(5494874936).jpg"
+  },
+  "w": 1600,
+  "h": 1064
+ },
+ "listen": [
+  {
+   "title": "An azmari sings with a krar by the fire",
+   "performer": "An azmari singer with a krar and a small audience, recorded in Ethiopia by bruno.auzet",
+   "instrument": "Voice and krar (lyre)",
+   "src": "media/ethiopia/azmari-krar-fire.mp3",
+   "listenFor": "An informal azmari show at night. A singer plays the krar, the audience answers and claps, and sometimes a woman azmari sings too. This is a real gathering, not a studio.",
+   "credit": {
+    "by": "bruno.auzet",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/bruno.auzet/sounds/527689/"
+   },
+   "img": {
+    "src": "media/ethiopia/krar-wolayta.webp",
+    "alt": "A black-and-white portrait of a krar player in Wolayta, southern Ethiopia. This is not the musician in the recording.",
+    "credit": {
+     "by": "Rod Waddington",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Krar_Player,_Wolayta,_Ethiopia_(18547771378).jpg"
+    },
+    "w": 900,
+    "h": 654
+   }
+  },
+  {
+   "title": "An azmari woman sings with no instrument",
+   "performer": "Ethenesh Wassié (the recordist’s spelling), recorded in Ethiopia in 2009",
+   "instrument": "Voice (a cappella) and audience",
+   "src": "media/ethiopia/azmari-woman.mp3",
+   "listenFor": "One voice, no instruments, late at night among friends. Listen for the clapping and shouts of the audience. They are part of the performance.",
+   "credit": {
+    "by": "bruno.auzet",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/bruno.auzet/sounds/527691/"
+   },
+   "img": {
+    "src": "media/ethiopia/etenesh-melaku-stage.webp",
+    "alt": "A woman in a white dress with dark woven trim sings with her eyes closed into a microphone on a dark stage. Beside her, a dancer in a yellow shirt holds up both hands. The Commons title names them as Eténèsh Wassié and Melaku Belay. It is a concert photo, not the late-night gathering of the recording.",
+    "credit": {
+     "by": "Jean-jacques BARBET",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Melaku_Belay,_Etenesh_Wassi%C3%A9.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A modern azmaribet in Addis Ababa",
+   "performer": "Musicians and a crowd in a modern azmaribet, Addis Ababa, recorded by bruno.auzet",
+   "instrument": "Azmari music and a lively crowd",
+   "src": "media/ethiopia/azmaribet-addis.mp3",
+   "listenFor": "A busy night in a club where azmari perform. Listen for the music, the clapping and the happy crowd. You are hearing the whole room.",
+   "credit": {
+    "by": "bruno.auzet",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/bruno.auzet/sounds/527679/"
+   },
+   "img": {
+    "src": "media/ethiopia/fendika-azmaribet.webp",
+    "alt": "Seven musicians in white robes with red, yellow and green stripes play on a small stage in front of a striped cloth backdrop, with an audience in the foreground. Several hold stringed instruments, and two sit at small drums. The Commons description says it is Fendika, a music group and venue in Addis Ababa. A different band and night from the recording.",
+    "credit": {
+     "by": "Ninara from Helsinki, Finland",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ethiopia_IMG_5782_Addis_Abeba_(25052967317).jpg"
+    },
+    "w": 1200,
+    "h": 710
+   }
+  },
+  {
+   "title": "A begena scale",
+   "performer": "The strings of a begena plucked one after another (uploaded by Temambiru, 2006)",
+   "instrument": "Begena (large lyre)",
+   "src": "media/ethiopia/begena-scale.mp3",
+   "listenFor": "The begena is a big lyre with deep, buzzing strings. This short recording plucks the strings one after another so you can hear its scale. Begena music is used for prayer and meditation, so listen quietly.",
+   "credit": {
+    "by": "Temambiru",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:BegenaScalePlucked.ogg"
+   },
+   "img": {
+    "src": "media/ethiopia/begena-lady.webp",
+    "alt": "A young woman playing the begena. This is not the player in the recording.",
+    "credit": {
+     "by": "Wedigojela",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Playing_Begena.jpg"
+    },
+    "w": 900,
+    "h": 532
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Mestawet Shumye plays Ethiopian music on the violin",
+   "src": "media/ethiopia/mestawet-violin.mp4",
+   "poster": "media/ethiopia/mestawet-violin.poster.webp",
+   "watchFor": "Mestawet Shumye is a broadcaster with the Voice of America’s Amharic Service and an actress. She says her greatest passion is playing Ethiopian music on the violin. In this interview clip she plays for the reporter.",
+   "credit": {
+    "by": "VOA Africa",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Music_Makers-_Mestawet_Shumye.webm"
+   }
+  },
+  {
+   "title": "Meskel procession in Mekelle, Tigray",
+   "src": "media/ethiopia/meskel-mekelle.mp4",
+   "poster": "media/ethiopia/meskel-mekelle.poster.webp",
+   "watchFor": "A short clip of the Meskel procession in Mekelle, in the Tigray region. Meskel is a public festival of the Ethiopian Orthodox church. Look at the crowd and listen to the sounds around it.",
+   "credit": {
+    "by": "Zena gebrehiwot hagos",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Meskel_(the_finding_of_true_cross_celebration)_at_mekelle_tigray-Ethiopia.ogv"
+   }
+  },
+  {
+   "title": "Buna qalaa: roasting coffee in the coffee ceremony",
+   "src": "media/ethiopia/coffee-ceremony.mp4",
+   "poster": "media/ethiopia/coffee-ceremony.poster.webp",
+   "watchFor": "This is not a music clip. It shows the coffee roasting step of the Ethiopian coffee ceremony, which people all over Ethiopia enjoy. The filmer says it is important especially among the Borana Oromo and stands for welcome and sharing.",
+   "credit": {
+    "by": "Keria T",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Ethiopian_Coffee_Roasting_Ceremony.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Masenqo",
+   "local": "(also spelled masinko; say \"mah-SEN-ko\")",
+   "family": "String · bowed, one string",
+   "img": {
+    "src": "media/ethiopia/masenqo-tigray.webp",
+    "alt": "A black-and-white photo of seven children standing on a rocky road in Tigray. The boy on the left holds a small homemade stringed instrument, which the Commons title calls a masinko.",
+    "caption": "Children in Tigray; the boy on the left holds a small masinko, according to the Commons title.",
+    "credit": {
+     "by": "Rod Waddington",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Masinko_Player,_Tigray,_Ethiopia_(16369056403).jpg"
+    },
+    "w": 1200,
+    "h": 1018
+   },
+   "text": "A one-string fiddle with a square or diamond-shaped body covered with skin. The string is usually horsehair, and a big tuning peg lets the player match the pitch to the singer’s voice. Azmari play it while they sing, so they accompany themselves."
+  },
+  {
+   "name": "Krar",
+   "local": "(say \"krahr\")",
+   "family": "String · lyre",
+   "img": {
+    "src": "media/ethiopia/krar-museum.webp",
+    "alt": "An Ethiopian krar made of wood and rawhide, with strings tied to a crossbar.",
+    "caption": "A krar in the Linden-Museum, Stuttgart.",
+    "credit": {
+     "by": "KarlHeinrich",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Krar_Linden-Museum_F55878.jpg"
+    },
+    "w": 1200,
+    "h": 1956
+   },
+   "text": "A bowl-shaped lyre with five or six strings, tuned to a five-note scale. It can be plucked, strummed or bowed. Azmari play it with their songs, and today some bands play it through an amplifier like an electric guitar."
+  },
+  {
+   "name": "Begena",
+   "local": "(say \"beh-GEH-nah\")",
+   "family": "String · large lyre",
+   "img": {
+    "src": "media/ethiopia/begena-alemu.webp",
+    "alt": "Alemu Aga playing the begena, a large box-shaped lyre.",
+    "caption": "Alemu Aga with a begena, according to the Commons description.",
+    "credit": {
+     "by": "Amauti12",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Alemu_Aga_playing_Begenna.jpg"
+    },
+    "w": 900,
+    "h": 1362
+   },
+   "text": "A large lyre with ten strings. Small pieces of leather make the strings buzz. It is used for prayer and meditation, especially in Lent, and it is not played in church services. The player sings along. Today both men and women play it. It is a quiet, respectful instrument."
+  },
+  {
+   "name": "Washint",
+   "local": "(say \"wah-SHINT\")",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/ethiopia/washint.webp",
+    "alt": "A young boy playing a flute on a footbridge with wire-mesh sides.",
+    "caption": "A young shepherd playing the washint, according to the Commons description.",
+    "credit": {
+     "by": "Hopemic",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:THE_MUSICIAN_SHEPHERD_(BALE_WASHENTU_).jpg"
+    },
+    "w": 463,
+    "h": 618
+   },
+   "text": "An end-blown flute, usually made of bamboo or other cane. Most have four finger holes, which give a five-note scale. Shepherds especially like it, and a player may switch between several washints for different songs."
+  },
+  {
+   "name": "Kebero",
+   "local": "(say \"KEH-beh-roh\")",
+   "family": "Percussion · double-headed drum",
+   "img": {
+    "src": "media/ethiopia/kebero-lalibela.webp",
+    "alt": "A large drum with red skin and a lacing of black cords, lying on a patterned carpet.",
+    "caption": "A large drum photographed in Lalibela, according to the Commons title.",
+    "credit": {
+     "by": "Ji-Elle",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lalibela-Drum_(1).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A cone-shaped drum with a skin on each end, played with the hands. A large kebero is used in Orthodox church music, and smaller ones are played at celebrations."
+  },
+  {
+   "name": "Toom",
+   "local": "(a Majang thumb piano)",
+   "family": "Plucked · lamellophone",
+   "img": {
+    "src": "media/ethiopia/toom.webp",
+    "alt": "A toom, a thumb piano of the Majang people: a wooden board with metal tongues, photographed beside a ruler.",
+    "caption": "A toom of the Majang people.",
+    "credit": {
+     "by": "Pete Unseth",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Toom_instrument.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Ethiopia has many instruments that are not played in the highlands. The toom belongs to the Majang people of the south-west. It is a kind of mbira (thumb piano). The photographer notes that the wood came from a machete crate and that it was made before 1992."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Azmari and the azmaribet",
+   "img": {
+    "src": "media/ethiopia/azmari-tejbeit.webp",
+    "alt": "An azmari performing in a tej bet in a town in Ethiopia.",
+    "credit": {
+     "by": "meg and rahul (Flickr)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Azmari_in_a_tejbeit.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Azmari are known in the Amhara and Tigray highlands. They sing and play the masenqo or the krar, and they are famous for making up verses. They used to make fun of people in high places. Many azmari were women. Today you can hear them at weddings, in hotels and in azmaribets, clubs that serve tej, a honey drink."
+  },
+  {
+   "name": "Eskista, the shoulder dance",
+   "img": {
+    "src": "media/ethiopia/trad-bar.webp",
+    "alt": "The outside of a brightly lit, decorated building at night. The Commons title calls it a traditional bar in Addis Ababa. No musicians are visible.",
+    "credit": {
+     "by": "Rod Waddington",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Trad_Bar,_Addis_Ababa_(6181683016).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Eskista means “dancing shoulders” in Amharic. The dancer moves the shoulders, chest, head and neck very fast to the beat. It is danced at weddings and celebrations by men, women and children. In this bar in Addis Ababa, a masinko and drums play the rhythm. Tigray has a similar dance called shimshim."
+  },
+  {
+   "name": "Timkat, a festival with priests and drums",
+   "img": {
+    "src": "media/ethiopia/timkat-dance.webp",
+    "alt": "A crowd outdoors with a row of men in white robes and turbans holding long staffs. The Commons title says priests dancing for Timkat in Addis Ababa.",
+    "credit": {
+     "by": "Jean Rebiffé",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:01_-_Priests_dancing_for_Timkat.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "Timkat is the Orthodox church’s Epiphany celebration, held in January. Priests and deacons sing, dance and walk in processions that anyone can watch. Church music uses the kebero drum and a rattle called the senasel. Church music is sacred, so we show only a public festival that anyone can watch, and no recordings of it."
+  },
+  {
+   "name": "Oromo music and dance",
+   "img": {
+    "src": "media/ethiopia/oromo-wedding.webp",
+    "alt": "An old printed picture, with a French caption, of a large crowd of people in long cloths, some holding spears, outdoors. The Commons title says Oromo people from Bure at a wedding in 1902.",
+    "credit": {
+     "by": "Frédéric de Haenen",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oromo_people_from_Bure,_Illubabor_singing_at_a_wedding.jpg"
+    },
+    "w": 900,
+    "h": 734
+   },
+   "text": "Oromia is Ethiopia’s largest region, and its dance styles are different from place to place. This old picture from 1902 has a French caption, so it shows how outsiders saw the scene at the time. Its caption says young girls of Boure, in Illubabor, are dancing at a wedding. Many Oromo families, like many others in Ethiopia, share the coffee ceremony; see the video above."
+  },
+  {
+   "name": "Berta music in the west",
+   "img": {
+    "src": "media/ethiopia/berta.webp",
+    "alt": "A line of people in white clothes playing long horns on a sandy field, in front of a green, yellow and red banner. The Commons title says Berta people of Benishangul-Gumuz.",
+    "credit": {
+     "by": "Yohannes Wondirad",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Benishangul_Gumuz_People_in_their_tradishional_dress_and_musical_instrument.JPG"
+    },
+    "w": 1200,
+    "h": 680
+   },
+   "text": "The Berta live in Benishangul-Gumuz in western Ethiopia, far from the highlands of the azmari. The photo is filed with Ethiopian musical instruments. It is a reminder that Ethiopia has many musical worlds, each with its own instruments."
+  },
+  {
+   "name": "Krar Collective",
+   "img": {
+    "src": "media/ethiopia/krar-collective.webp",
+    "alt": "A drummer in a green shirt with Ethiopian-colour trim sits at a microphone behind two drums on a stage. The Commons title says Krar Collective at the Montreal Jazz Festival; the other members are not in this photo.",
+    "credit": {
+     "by": "Jeangagnon",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Krar_Collective,_Montreal_2016-07-05_-_05.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A London band of Ethiopian musicians: a singer and dancer (Genet Assefa), a krar player with an amplifier, and a kebero drummer. They mix traditional instruments with rock-band energy. This photo is from the Montreal Jazz Festival in 2016."
+  }
+ ],
+ "people": [
+  {
+   "name": "Saint Yared",
+   "role": "Composer of church chant (zema)",
+   "years": "about 505–571",
+   "text": "Born in Axum. He is credited with creating Ethiopia’s musical notation and the zema chant, which is still sung in the Ethiopian and Eritrean Orthodox Tewahedo churches. His feast day is 19 May. This is sacred music, so we do not show it as a game."
+  },
+  {
+   "name": "Mulatu Astatke",
+   "role": "Vibraphonist and composer, “father of Ethio-jazz”",
+   "years": "born 1943",
+   "text": "Born in Jimma. He studied in Wales, London and at Berklee College of Music in Boston, where he was the first African student. He named Ethio-jazz for his mix of jazz and Ethiopian music, and his main instrument is the vibraphone. Seven of his songs were used in the 2005 film Broken Flowers.",
+   "img": {
+    "src": "media/ethiopia/p-mulatu.webp",
+    "alt": "A band on a stage in blue light, seen over the heads of the crowd: a singer at a microphone, a vibraphone, saxophone, congas and a double bass. The Commons description says Mulatu Astatke and his band at the UC Theatre in Berkeley, June 2024.",
+    "credit": {
+     "by": "TurquoiseGoose",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mulatu_Astatke_Berkeley_2024.jpg"
+    },
+    "w": 900,
+    "h": 678
+   }
+  },
+  {
+   "name": "Eténèsh Wassié",
+   "role": "Azmari singer",
+   "years": "born 1971",
+   "text": "Born in Gondar. In the 1990s she began performing in Addis Ababa in azmaribets, mixing cabaret with the azmari tradition. She sings in Amharic, and since 2007 she has worked with the guitarist Mathieu Sourisseau.",
+   "img": {
+    "src": "media/ethiopia/p-etenesh.webp",
+    "alt": "Eténèsh Wassié in a concert photo from December 2009.",
+    "credit": {
+     "by": "Jean-jacques BARBET",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Etenesh_Wassié.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Aster Aweke",
+   "role": "Singer",
+   "years": "born 1959",
+   "text": "Born in Gondar. She began her solo career in 1977 and moved to the United States in 1981. She is known as the “Queen of Ethiopian Pop Music”.",
+   "img": {
+    "src": "media/ethiopia/p-aster.webp",
+    "alt": "Aster Aweke performing on stage in Melbourne, Australia, in 2012.",
+    "credit": {
+     "by": "Bef 2011",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aster_Aweke.jpeg"
+    },
+    "w": 372,
+    "h": 388
+   }
+  },
+  {
+   "name": "Getatchew Mekuria",
+   "role": "Saxophonist",
+   "years": "1935–2016",
+   "text": "Born in Yifat. As a child he played the washint, krar and masenqo, and later he became a jazz saxophonist. He was one of the first to record an instrumental version of shellela, an Amhara warrior chant, and he toured with the Dutch band The Ex.",
+   "img": {
+    "src": "media/ethiopia/p-getatchew.webp",
+    "alt": "A portrait of Getatchew Mekuria.",
+    "credit": {
+     "by": "Tom Beetz",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Getatchew_Mekuria.jpg"
+    },
+    "w": 800,
+    "h": 534
+   }
+  },
+  {
+   "name": "Hirut Bekele",
+   "role": "Singer with the Police Orchestra",
+   "years": "1942–2023",
+   "text": "Born in Addis Ababa. She sang from the late 1950s to 1994, first with the Army Force Orchestra and then as one of the leading singers of the Police Orchestra. She recorded more than 200 songs.",
+   "img": {
+    "src": "media/ethiopia/p-hirut.webp",
+    "alt": "Hirut Bekele performing with the Police Orchestra.",
+    "credit": {
+     "by": "Benyamg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hirut_Bekele_Performance.jpg"
+    },
+    "w": 900,
+    "h": 1308
+   }
+  },
+  {
+   "name": "Meklit Hadero",
+   "role": "Singer-songwriter",
+   "years": "born in Addis Ababa",
+   "text": "Born in Addis Ababa and now based in San Francisco. She blends jazz, folk and East African music, sings in Amharic and English, and co-founded the Nile Project, which brings musicians from the countries along the Nile together.",
+   "img": {
+    "src": "media/ethiopia/p-meklit.webp",
+    "alt": "Meklit Hadero in 2014, cropped from a photo with Susie Ibarra.",
+    "credit": {
+     "by": "afromusing",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Meklit_Hadero_and_Susie_Ibarra_(15276289548)_(cropped).jpg"
+    },
+    "w": 536,
+    "h": 924
+   }
+  }
+ ],
+ "facts": [
+  "Ethiopia has more than 75 ethnic groups, and each has its own traditional music and sounds. Oromia is the largest region.",
+  "The highland modes are called qenet. The four main ones are tizita, bati, ambassel and anchihoye, and they are pentatonic, which means five notes.",
+  "Tizita is an Amharic word for memory, with a feeling of longing. Songs in the tizita mode are often compared with the blues.",
+  "Azmari are travelling singers who make up verses and play the masenqo or krar. The earliest written mention is from the middle of the 1400s.",
+  "The masenqo has just one string, usually made of horsehair, and a big tuning peg lets the player match the singer’s voice.",
+  "The begena is a ten-string lyre for prayer and meditation, especially in Lent. It is not played in church services.",
+  "The krar is a five- or six-string lyre tuned to a pentatonic scale. It can be plucked, strummed or bowed.",
+  "Saint Yared (505–571) is credited with creating Ethiopia’s musical notation and the zema chant of the Orthodox Tewahedo churches.",
+  "Eskista means “dancing shoulders” in Amharic.",
+  "Most washint flutes have four finger holes, which give a pentatonic scale."
+ ],
+ "sources": [
+  {
+   "label": "Religion in Ethiopia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Ethiopia"
+  },
+  {
+   "label": "Music of Ethiopia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Ethiopia"
+  },
+  {
+   "label": "Tizita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tizita"
+  },
+  {
+   "label": "Azmari (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Azmari"
+  },
+  {
+   "label": "Masenqo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Masenqo"
+  },
+  {
+   "label": "Krar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krar"
+  },
+  {
+   "label": "Begena (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Begena"
+  },
+  {
+   "label": "Washint (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Washint"
+  },
+  {
+   "label": "Eskista (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eskista"
+  },
+  {
+   "label": "Yared (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yared"
+  },
+  {
+   "label": "Mulatu Astatke (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mulatu_Astatke"
+  },
+  {
+   "label": "Eténèsh Wassié (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Et%C3%A9n%C3%A8sh_Wassi%C3%A9"
+  },
+  {
+   "label": "Aster Aweke (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aster_Aweke"
+  },
+  {
+   "label": "Getatchew Mekuria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Getatchew_Mekuria"
+  },
+  {
+   "label": "Hirut Bekele (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hirut_Bekele"
+  },
+  {
+   "label": "Meklit Hadero (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Meklit_Hadero"
+  },
+  {
+   "label": "The Krar Collective (Louder Than War)",
+   "url": "https://louderthanwar.com/new-band-of-the-day-the-krar-collective/"
+  }
+ ]
+}

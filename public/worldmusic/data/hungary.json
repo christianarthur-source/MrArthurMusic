@@ -1,0 +1,773 @@
+{
+ "id": "hungary",
+ "name": "Hungary",
+ "tagline": "Táncház dance houses, fiddles and cimbaloms, Roma bands, and Kodály’s singing classroom",
+ "region": "Europe",
+ "where": "Hungary in central Europe, with its capital Budapest, and the Hungarian-speaking regions in nearby countries: Transylvania in Romania (Kalotaszeg and Szék), and parts of Slovakia",
+ "intro": "Hungarian folk music is full of fast dances, slow songs and rich ornaments. In the early 1970s young people in Budapest started the táncház, or dance house. Musicians and dancers learned tunes and steps from village masters, especially from Transylvania, which is part of Romania today. A band of fiddle, three-string viola and double bass plays, and everyone dances, whatever their age. UNESCO has recognised this way of learning. Roma musicians have played a big part in Hungarian music, from the verbunkos of the 1700s to bands such as Parno Graszt. Two Hungarians, Béla Bartók and Zoltán Kodály, travelled to villages to collect folk songs, and Kodály turned them into a way of teaching children to sing that music teachers use around the world.",
+ "hello": "Say hello in Hungarian: \"Szia!\" (SEE-ah) with friends, or \"Jó napot!\" (yoh NAH-pot) to be polite",
+ "hero": {
+  "src": "media/hungary/hero.webp",
+  "alt": "The Roma band Parno Graszt on stage at the Rudolstadt festival in Germany in 2014: nine people with double bass, guitars, accordion and voices. The band is from Hungary; this stage is in Germany.",
+  "wide": true,
+  "credit": {
+   "by": "Carstor",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:20140706-TFF-Rudolstadt-Parno-Graszt-6356.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "A Frail Little Bird (Egy gyönge kismadár)",
+   "performer": "Dorottya Iszak (actress), recorded by the composer Attila Szervác",
+   "instrument": "Voice, Hungarian folk song",
+   "src": "media/hungary/kismad.mp3",
+   "listenFor": "One voice singing a Hungarian folk song, with no band. It was recorded for a theatre project, so the tune may be the composer’s own setting. Listen for the way the melody rises and falls.",
+   "credit": {
+    "by": "Attila Szervác",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kismad.ogg"
+   },
+   "img": {
+    "src": "media/hungary/palya-bea.webp",
+    "alt": "A woman singing into a microphone on a dark stage, her eyes closed and one hand raised. Commons files the photo under the singer Bea Palya, who sang at a reception in Budapest in 2011. She is not the singer on this recording.",
+    "credit": {
+     "by": "Európa Pont (photo: European Commission / Végel Dániel)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bea_Palya_Millen%C3%A1ris_Fogad%C3%B3ban.jpg"
+    },
+    "w": 1000,
+    "h": 662
+   }
+  },
+  {
+   "title": "Children sing a Hungarian folk song in France",
+   "performer": "Choir pupils aged 9 to 12 at the Conservatoire de Nanterre, France, recorded in June 2024",
+   "instrument": "Children’s voices with piano",
+   "src": "media/hungary/children-chant.mp3",
+   "listenFor": "This is a French music school and the children sing in French, but the tune is a traditional Hungarian song (Tábortűznél, called Chant du soir here). It shows how Hungarian songs travel into classrooms. You can hear the audience, too.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/744590/"
+   },
+   "img": {
+    "src": "media/hungary/children-choir-fr.webp",
+    "alt": "Children of the Chœur d’Enfants Sotto Voce, a children’s choir in France, in flat caps, white shirts and braces, posing in rows on the stage of the Théâtre impérial de Compiègne with the theatre’s balconies behind them. This is a different choir from the Nanterre pupils in the recording.",
+    "credit": {
+     "by": "Vaddai",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ch%C5%93ur_d%27Enfants_Sotto_Voce.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Bartók: Romanian Folk Dances",
+   "performer": "The Advent Chamber Orchestra, conducted by Roxanna Pavel Goldstein",
+   "instrument": "Chamber orchestra",
+   "src": "media/hungary/bartok-romanian.mp3",
+   "listenFor": "Béla Bartók, a Hungarian, wrote these short dances in 1915 from Romanian folk tunes, so they are Romanian music, not Hungarian. He spent years collecting folk songs in villages and let their sounds shape his own music.",
+   "credit": {
+    "by": "Advent Chamber Orchestra",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bartok_-_Romanian_Folk_Dances.ogg"
+   },
+   "img": {
+    "src": "media/hungary/bartok-phonograph.webp",
+    "alt": "An old black-and-white photo from 1908: a woman in village dress sings toward the horn of a phonograph while villagers in traditional clothes stand in a yard. The Commons description says Bartók is recording folk songs sung by Slovak villagers. This is his folk-song collecting, not the orchestra in the recording.",
+    "credit": {
+     "by": "Unknown author (1908 photograph)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bartok_recording_folk_music.jpg"
+    },
+    "w": 1200,
+    "h": 916
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "A hurdy-gurdy player by the road, Bugac",
+   "src": "media/hungary/bugac-hurdygurdy.mp4",
+   "poster": "media/hungary/bugac-hurdygurdy.poster.webp",
+   "watchFor": "A short clip filmed in 2018 on the road to the Kurultáj festival at Bugac. The filmer calls him a lírnyk, a player of the hurdy-gurdy (a wheel fiddle). Look for the crank and the keys.",
+   "credit": {
+    "by": "Goga504",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Folk_music_Bugac.webm"
+   }
+  },
+  {
+   "title": "Flute players at a folk festival in Kecskemét",
+   "src": "media/hungary/kecskemet-flutes.mp4",
+   "poster": "media/hungary/kecskemet-flutes.poster.webp",
+   "watchFor": "Musicians playing flutes during folk festivities in the town of Kecskemét in 2018, as described by the filmer. Listen to how the players stay together.",
+   "credit": {
+    "by": "Goga504",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kecskemet_folk_music.webm"
+   }
+  },
+  {
+   "title": "Folk dancing at a fair in Kecskemét",
+   "src": "media/hungary/kecskemet-dance.mp4",
+   "poster": "media/hungary/kecskemet-dance.poster.webp",
+   "watchFor": "Folk dances at a fair in Kecskemét in 2019. Look at the costumes and at how the dancers move as a group.",
+   "credit": {
+    "by": "Goga504",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kecskemet_folk_dance.webm"
+   }
+  },
+  {
+   "title": "Folk music at the Kurultáj festival",
+   "src": "media/hungary/kurultaj-music.mp4",
+   "poster": "media/hungary/kurultaj-music.poster.webp",
+   "watchFor": "Musicians playing folk music at the Kurultáj, a festival held in 2018 at Bugac, Hungary. It is a public performance outdoors. Watch the instruments and the crowd.",
+   "credit": {
+    "by": "Goga504",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurultay_folk_music.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Hegedű",
+   "local": "(fiddle; say \"HEH-geh-doo\")",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/hungary/violin.webp",
+    "alt": "Csongor Turáni, a Hungarian folk violinist, with his violin.",
+    "caption": "Csongor Turáni, a Hungarian folk violinist.",
+    "credit": {
+     "by": "Livvyfan",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Turáni_Csongor.JPG"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The hegedű is a violin played in a folk style. In a táncház band it is the voice of the tune. A brácsa, a viola with three strings, and a bőgő, a double bass, play the rhythm and chords underneath (Commons has a drawing of a \"3-stringed viola\")."
+  },
+  {
+   "name": "Cimbalom",
+   "local": "(say \"TSIM-bah-lom\")",
+   "family": "String · struck (hammered dulcimer)",
+   "img": {
+    "src": "media/hungary/cimbalom.webp",
+    "alt": "A cimbalom, a large flat box with many metal strings, played with two light mallets by a man in the front, with two violinists in embroidered vests behind it. Photographed in Hungary in 2012.",
+    "caption": "A cimbalom with two violinists, photographed in Hungary in 2012.",
+    "credit": {
+     "by": "Dennis G. Jarvis",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hungary-0223_-_Cimbalom_(7338659240).jpg"
+    },
+    "w": 1200,
+    "h": 1806
+   },
+   "text": "A large trapezoid box on legs with metal strings, played by hitting the strings with two sticks, and with a pedal to stop the sound. The concert cimbalom was designed by József Schunda in Budapest in 1874, building on older hammered dulcimers. It is played in Hungary and in several nearby countries."
+  },
+  {
+   "name": "Tárogató",
+   "local": "(say \"TAH-ro-gah-toh\")",
+   "family": "Wind · woodwind",
+   "img": {
+    "src": "media/hungary/tarogato.webp",
+    "alt": "A tárogató in B, a long wooden wind instrument with keys, in a museum in Berlin.",
+    "caption": "A tárogató in the Musikinstrumenten-Museum, Berlin.",
+    "credit": {
+     "by": "Jan Pauls",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musikinstrumenten-Museum_Berlin_-_Tárogató_in_B_-_1108167.jpg"
+    },
+    "w": 900,
+    "h": 1332
+   },
+   "text": "A wooden woodwind commonly used in Hungarian folk music. The modern tárogató was made to recreate an older instrument that was called the töröksíp (Turkish pipe), a kind of zurna. Today they count as two different instruments."
+  },
+  {
+   "name": "Citera",
+   "local": "(a Hungarian folk zither; say \"TSEE-teh-rah\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/hungary/citera.webp",
+    "alt": "Bolya Mátyás with a citera, a flat wooden zither.",
+    "caption": "Bolya Mátyás with a citera.",
+    "credit": {
+     "by": "Szelenyin",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:BM_citera.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The citera is a flat zither with some strings that play a drone. Commons lists it as a Hungarian folk instrument and the photo shows the player Bolya Mátyás. Hungarian folk music also uses the doromb (a jaw harp), kaval and other instruments we have no good photo for."
+  },
+  {
+   "name": "Tekerőlant",
+   "local": "(hurdy-gurdy; say \"TEH-keh-ruh-lont\")",
+   "family": "String · wheel fiddle",
+   "img": {
+    "src": "media/hungary/sebo-hurdygurdy.webp",
+    "alt": "The Sebő Ensemble in 1976: Halmos Béla, Sebestyén Márta and Sebő Ferenc, who holds a tekerőlant.",
+    "caption": "Sebő Ferenc with a tekerőlant (1976), with Halmos Béla and Márta Sebestyén.",
+    "credit": {
+     "by": "Tamás Urbán (Fortepan 88936)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sebő_együttes-_Halmos_Béla,_Sebestyén_Márta,_a_tekerőlanttal_Sebő_Ferenc._Fortepan_88936.jpg"
+    },
+    "w": 1200,
+    "h": 792
+   },
+   "text": "A hand-cranked wheel rubs the strings like a bow. The player presses keys to change the notes, and drone strings add a constant sound like a bagpipe. It is used in Hungarian folk music, where it is called tekerő or tekerőlant."
+  },
+  {
+   "name": "Duda",
+   "local": "(bagpipe; say \"DOO-dah\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/hungary/duda.webp",
+    "alt": "An old picture of a bagpiper of the 32nd Esterházy hussar regiment, shown as a verbunkos bagpiper.",
+    "caption": "An old picture of a verbunkos bagpiper.",
+    "credit": {
+     "by": "József Bikkessy Heinbucher",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bikkessy_Heinbucher_Verbunkos_dudás.jpg"
+    },
+    "w": 900,
+    "h": 1144
+   },
+   "text": "The duda is the Hungarian bagpipe and one of the instruments of Hungarian folk music. This old picture shows a bagpiper of a hussar regiment: the verbunkos was a dance and music played when soldiers were recruited."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Táncház, the dance house",
+   "img": {
+    "src": "media/hungary/plaque.webp",
+    "alt": "A bronze plaque showing dancers, on the wall of the Writers’ Store in Budapest, where the first táncház was launched in 1972.",
+    "credit": {
+     "by": "Fekist",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:First_Dance-House_plaque_Bp06_Liszt_Ferenc1.jpg"
+    },
+    "w": 900,
+    "h": 1182
+   },
+   "text": "A táncház is a casual folk dance evening, not a stage show. It grew out of the roots revival of the early 1970s and uses mainly Transylvanian music and dance. The first one in Budapest began on 6 May 1972 at the Writers’ Store, where a plaque now marks it. Musicians play, and anyone can join the dance. UNESCO recognised the táncház method in 2011."
+  },
+  {
+   "name": "A táncház band, 1978",
+   "img": {
+    "src": "media/hungary/tanchaz-play.webp",
+    "alt": "A band of three players (double bass and two violins) on a low stage at a táncház in Budapest in 1978, with dancers in the front. The Commons description names Hamar Dániel, ifj. Csoóri Sándor and Sipos Mihály of Muzsikás.",
+    "credit": {
+     "by": "Tamás Urbán (Fortepan 89430)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Muzsikás_együttes,_Hamar_Dániel,_ifj._Csooóri_Sándor,_Sipos_Mihály._Fortepan_89430.jpg"
+    },
+    "w": 1600,
+    "h": 958
+   },
+   "text": "At a táncház the band sits on a low stage or in the corner and the dancers fill the room. This 1978 photo shows the Muzsikás band playing while people dance in front of them."
+  },
+  {
+   "name": "Dancing at a táncház, 1978",
+   "img": {
+    "src": "media/hungary/tanchaz-dance.webp",
+    "alt": "A táncház in the Belvárosi Ifjúsági Ház in Budapest in 1978, led by the Muzsikás band, with people dancing.",
+    "credit": {
+     "by": "Tamás Urbán (Fortepan 89428)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dance_house,_dance,_flared_trousers_Fortepan_89428.jpg"
+    },
+    "w": 1200,
+    "h": 750
+   },
+   "text": "A táncház is for dancing, not just watching: the band plays and people dance. This photo from 1978 was taken at a táncház led by the Muzsikás band. The Commons tags for it include dance and flared trousers, which shows the fashion of the time."
+  },
+  {
+   "name": "Muzsikás",
+   "img": {
+    "src": "media/hungary/tanchaz-band.webp",
+    "alt": "The Muzsikás band at a táncház in the Belvárosi Ifjúsági Ház in Budapest in 1978.",
+    "credit": {
+     "by": "Tamás Urbán (Fortepan 89431)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musical_instrument,_violin,_microphone_Fortepan_89431.jpg"
+    },
+    "w": 1200,
+    "h": 744
+   },
+   "text": "Muzsikás was founded in 1973 and plays folk music of Hungary and its neighbours, and also music by Bartók. It has toured the world since 1978. Their song “Szerelem, szerelem”, sung with Márta Sebestyén, was heard in the film The English Patient. This photo shows them leading a táncház in 1978."
+  },
+  {
+   "name": "The Sebő Ensemble",
+   "img": {
+    "src": "media/hungary/sebo-ensemble.webp",
+    "alt": "Five members of the Sebő Ensemble. Commons names Perger László, Sebő Ferenc, Barvich Iván, Tímár Sára and Soós Réka.",
+    "credit": {
+     "by": "Gáspár Stekovics",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sebő_együttes.JPG"
+    },
+    "w": 1200,
+    "h": 842
+   },
+   "text": "Ferenc Sebő’s ensemble was one of the best-known groups of the Hungarian roots revival in the 1970s and gave the world singers such as Márta Sebestyén. The photo lists Tímár Sára and Soós Réka among its members. The Fortepan photo of the hurdy-gurdy above is from the same ensemble in 1976."
+  },
+  {
+   "name": "Kalotaszeg and Szék in Transylvania (Romania)",
+   "img": {
+    "src": "media/hungary/kalotaszeg-balli.webp",
+    "alt": "Dancers in traditional clothing at a ball in Kalotaszeg, in Transylvania, Romania. The photo is blurred on purpose to show movement.",
+    "credit": {
+     "by": "Acquario51",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kalotaszeg_balli.jpg"
+    },
+    "w": 1200,
+    "h": 818
+   },
+   "text": "Transylvania is part of Romania today, and many Hungarians live there. Kalotaszeg (in Romanian, Țara Călatei) is a region that keeps old Hungarian folk traditions. In the village of Szék (Sic), each of three streets had its own táncház. Táncház musicians went to places like these to learn the music and dances from the people who knew them."
+  },
+  {
+   "name": "Legényes, the men’s dance",
+   "img": {
+    "src": "media/hungary/kalotaszeg-dancers.webp",
+    "alt": "Dancers in traditional clothing in Kalotaszeg, Romania.",
+    "credit": {
+     "by": "Acquario51",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kalotaszeg_Dancers.jpg"
+    },
+    "w": 1200,
+    "h": 926
+   },
+   "text": "The legényes is a solo dance for men in Kalotaszeg, Szilágyság and Mezőség in Transylvania. One dancer at a time dances in front of the band, making up his own phrases, while the women stand at the side and sing or shout verses. This photo is of dancers in Kalotaszeg; it does not show the legényes itself."
+  },
+  {
+   "name": "Verbunkos and the Roma musicians",
+   "img": {
+    "src": "media/hungary/cimbalom-stock.webp",
+    "alt": "An old print of a cimbalom player by Johann Martin Stock. Commons titles it a Gypsy cimbalom player.",
+    "credit": {
+     "by": "Johann Martin Stock",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gypsy_cimbalom_player.jpg"
+    },
+    "w": 900,
+    "h": 1144
+   },
+   "text": "The verbunkos was played when soldiers were recruited. It has a slow part, the lassú, and a fast part, the friss. Its tunes come from Hungarian folk and popular music, and the accompaniment was usually played by Roma musicians. János Bihari, a Roma violinist and composer, is its best-known composer. Roma musicians have played a big part in Hungarian music ever since."
+  },
+  {
+   "name": "Parno Graszt",
+   "img": {
+    "src": "media/hungary/parno.webp",
+    "alt": "The Roma band Parno Graszt on stage at the Rudolstadt festival in Germany in 2014.",
+    "credit": {
+     "by": "Carstor",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:20140706-TFF-Rudolstadt-Parno-Graszt-6356.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Parno Graszt is a Roma ensemble from Paszab, in Hungary, founded in 1987. The name means “white horse” in Romani. In Roma culture, white stands for purity and horses stand for freedom. Their first album reached number 7 on the World Music Chart Europe in 2002."
+  },
+  {
+   "name": "Besh o droM",
+   "img": {
+    "src": "media/hungary/besh.webp",
+    "alt": "The band Besh o droM at an open-air concert at Millenáris in Budapest.",
+    "credit": {
+     "by": "Áron Mailáth",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Besh_o_droM.jpg"
+    },
+    "w": 1200,
+    "h": 630
+   },
+   "text": "Besh o droM is a band formed in Budapest in 1999. It mixes folk and modern instruments, including the cimbalom, and styles from Transylvania, the Balkans and the Middle East. The name is in Romani (Lovari) and means “follow your path”. The singer Ági Szalóki has performed with them."
+  },
+  {
+   "name": "Cimbalom bands",
+   "img": {
+    "src": "media/hungary/cimbalom-duo.webp",
+    "alt": "The Balogh Kálmán and Lukács Miklós Gipsy Cimbalom Duo on a stage at the Várkert Bazár in Budapest in 2017, with other musicians.",
+    "credit": {
+     "by": "Elekes Andor",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Balogh_Kálmán,_Lukács_Miklós_Gipsy_Cimbalom_Duo.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The cimbalom shines in the band of Kálmán Balogh and Miklós Lukács. They call their group the Gipsy Cimbalom Duo, using the older word, and play with other musicians. This photo was taken at the Várkert Bazár in Budapest in 2017."
+  },
+  {
+   "name": "Folk bands in the streets and on stage today",
+   "img": {
+    "src": "media/hungary/cimbaliband.webp",
+    "alt": "The band Cimbaliband performing on Buda hill in Budapest.",
+    "credit": {
+     "by": "Bjoertvedt",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cimbaliband_IMG_9943.JPG"
+    },
+    "w": 1200,
+    "h": 694
+   },
+   "text": "Bands play in parks, at festivals and in concert halls. This is Cimbaliband, playing on Buda hill in Budapest."
+  },
+  {
+   "name": "Dűvő",
+   "img": {
+    "src": "media/hungary/duvo.webp",
+    "alt": "The band Dűvő at the Várkert Bazár in Budapest in 2017.",
+    "credit": {
+     "by": "Elekes Andor",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dűvő_zenekar.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Dűvő is a Hungarian folk band. The Commons photo, taken at the Várkert Bazár in Budapest in 2017, names Kubinyi Júlia, Hrúz Dénes, Hrúz Szabolcs, Mohácsy Albert and Nagy Zsolt. Women and men play side by side in today’s folk bands."
+  },
+  {
+   "name": "Vizeli Balázs and his band",
+   "img": {
+    "src": "media/hungary/vizeli.webp",
+    "alt": "Vizeli Balázs and his band at the Pont Festival at the Várkert Bazár in Budapest in 2017, with Navratil Andrea and Demeter László.",
+    "credit": {
+     "by": "Elekes Andor",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vizeli_Balázs_és_zenekara.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Young bands still play for táncház dancing. Vizeli Balázs and his band appeared at the Pont Festival in Budapest in 2017, with Navratil Andrea and Demeter László joining in."
+  },
+  {
+   "name": "Ghymes: Hungarian music from Slovakia",
+   "img": {
+    "src": "media/hungary/ghymes.webp",
+    "alt": "The band Ghymes in Pilisszentiván in 2016.",
+    "credit": {
+     "by": "Solymári",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ghymes_Pilisszentiván_2016.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Many Hungarians live outside Hungary. Ghymes is a band of Hungarian musicians from Slovakia, founded in Nitra in 1984. Its sound grew from classical, rock and Renaissance music into folk music with its own ideas. In 2018 it played a Christmas concert with the Hungarian Radio’s children’s choir."
+  },
+  {
+   "name": "Hungarian music abroad",
+   "img": {
+    "src": "media/hungary/roving-band.webp",
+    "alt": "A roving band of Hungarian musicians and dancers near Peacock Tower at the Smithsonian Folklife Festival in Washington, DC, in 2013.",
+    "credit": {
+     "by": "Elvert Barnes",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:01.HungarianRovingBand.SFF.WDC.29June2013_(9214748493).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Hungarian communities carry their music around the world. In 2013 a roving band of Hungarian musicians and dancers walked the National Mall in Washington, DC, at the Smithsonian Folklife Festival. Hungarian folk-dance groups and táncház bands also exist in the United States and Canada."
+  },
+  {
+   "name": "Kodály and singing in school",
+   "img": {
+    "src": "media/hungary/kodaly-choir.webp",
+    "alt": "Children of the Marosszék Kodály Zoltán children’s choir in red, black and white folk dress, standing in rows in a hall in Budapest in December 2013, with their conductor facing them and an audience in front. The choir is named after Kodály; the photo shows singing, not a Kodály class.",
+    "credit": {
+     "by": "Thaler Tamas",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MarosszekBud%C3%A1nFotoThalertamas.JPG"
+    },
+    "w": 1200,
+    "h": 716
+   },
+   "text": "Kodály wanted every child to read and sing music, using real folk songs. In 1925 he was shocked by how badly children sang at school and began working to change it. In the Kodály method children sing, use movable-do solfège and rhythm syllables (ta, ti-ti), and start with pentatonic tunes. UNESCO listed the method in 2016. Many teachers use it today."
+  }
+ ],
+ "people": [
+  {
+   "name": "Márta Sebestyén",
+   "role": "Folk singer",
+   "years": "born 1957",
+   "text": "Born on 19 August 1957. She is a Hungarian folk singer, composer and actress. Her records with Muzsikás include “Szerelem, szerelem”, which was heard in the 1996 film The English Patient.",
+   "img": {
+    "src": "media/hungary/p-sebestyen.webp",
+    "alt": "Márta Sebestyén on a stage in 2013.",
+    "credit": {
+     "by": "Európa Pont",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sebestyén_Márta.jpg"
+    },
+    "w": 900,
+    "h": 1304
+   }
+  },
+  {
+   "name": "Ági Szalóki",
+   "role": "Folk singer",
+   "years": "born 1978",
+   "text": "Born on 17 October 1978. She is a Hungarian folk singer who has performed around the world with world-music and folk-revival bands, including Besh o droM and Ökrös.",
+   "img": {
+    "src": "media/hungary/p-szaloki.webp",
+    "alt": "Ági Szalóki singing with a band at a concert.",
+    "credit": {
+     "by": "Európa Pont",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ági_Szalóki_Szezonzáró_Buli_Koncert_4.jpg"
+    },
+    "w": 900,
+    "h": 590
+   }
+  },
+  {
+   "name": "Béla Bartók",
+   "role": "Composer, pianist and folk music collector",
+   "years": "1881–1945",
+   "text": "A Hungarian composer, pianist and ethnomusicologist. He began collecting folk songs in 1904. His collecting and study of folk music helped found ethnomusicology.",
+   "img": {
+    "src": "media/hungary/p-bartok.webp",
+    "alt": "A signed portrait photograph of Béla Bartók.",
+    "credit": {
+     "by": "World Digital Library",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Béla_Bartók_WDL11594.png"
+    },
+    "w": 900,
+    "h": 1216
+   }
+  },
+  {
+   "name": "Zoltán Kodály",
+   "role": "Composer, folk music collector and music teacher",
+   "years": "1882–1967",
+   "text": "A Hungarian composer, ethnomusicologist and music teacher. He is known around the world as the creator of the Kodály method of music education.",
+   "img": {
+    "src": "media/hungary/p-kodaly.webp",
+    "alt": "Zoltán Kodály signing a memory book in 1964.",
+    "credit": {
+     "by": "Tamás Urbán",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kodály_Zoltán_1964.jpg"
+    },
+    "w": 900,
+    "h": 1452
+   }
+  },
+  {
+   "name": "Ferenc Sebő",
+   "role": "Folklorist, singer and bandleader",
+   "years": "1947–2026",
+   "text": "A Hungarian folklorist and musician. He led the Sebő Ensemble, one of the best-known groups of the roots revival of the 1970s. It started the careers of singers such as Márta Sebestyén.",
+   "img": {
+    "src": "media/hungary/p-sebo.webp",
+    "alt": "Ferenc Sebő playing an acoustic guitar beside a microphone, with his mouth open, in a church in Sopron, Hungary, in 2004.",
+    "credit": {
+     "by": "Pellinger Attila",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Seb%C5%91_Ferenc_(2004).jpg"
+    },
+    "w": 799,
+    "h": 1000
+   }
+  },
+  {
+   "name": "János Bihari",
+   "role": "Roma violinist and composer",
+   "years": "1764–1827",
+   "text": "A Roma composer and violinist, and the best-known composer and performer of verbunkos music.",
+   "img": {
+    "src": "media/hungary/p-bihari.webp",
+    "alt": "An oil portrait of János Bihari, painted by János Donát in 1820: a man with a moustache in a gold-braided jacket with a fur-trimmed cloak, and a violin painted behind his shoulder. The inscription calls him the Orpheus of the Hungarian Gypsies.",
+    "credit": {
+     "by": "János Donát",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:J%C3%A1nos_Don%C3%A1t_-_Portrait_of_J%C3%A1nos_Bihari,_Composer_and_Gipsy_Virtuoso_-_WGA06440.jpg"
+    },
+    "w": 684,
+    "h": 848
+   }
+  },
+  {
+   "name": "Franz Liszt",
+   "role": "Composer and pianist",
+   "years": "1811–1886",
+   "text": "A Hungarian composer, brilliant pianist, conductor and teacher. He became a star all over Europe in the 1830s and 1840s.",
+   "img": {
+    "src": "media/hungary/p-liszt.webp",
+    "alt": "Franz Liszt, photographed by Nadar in March 1886.",
+    "credit": {
+     "by": "Nadar",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Nadar,_March_1886.png"
+    },
+    "w": 900,
+    "h": 1210
+   }
+  }
+ ],
+ "facts": [
+  "A táncház (dance house) is a casual folk dance event, not a stage show. It grew from the roots revival that began in the early 1970s.",
+  "The first Budapest táncház was launched on 6 May 1972 at the Writers’ Store, at Liszt Ferenc tér 1.",
+  "UNESCO recognised the táncház method in 2011 for its work in teaching traditional dance.",
+  "The concert cimbalom is a large trapezoid box with metal strings, played with two sticks. József Schunda designed it in Budapest in 1874.",
+  "The Kodály method uses movable-do solfège, rhythm syllables and pentatonic tunes. Kodály became interested in children’s music education in 1925, and UNESCO listed the method in 2016.",
+  "Béla Bartók began collecting folk songs in 1904.",
+  "The verbunkos has a slow part (lassú) and a fast part (friss). It was played at military recruiting.",
+  "The legényes is a men’s solo dance of Transylvanian Hungarians in Kalotaszeg, Szilágyság and Mezőség.",
+  "Hungarian folk music uses the citera, cimbalom, doromb (jaw harp), duda (bagpipe), tárogató and tekerő (hurdy-gurdy), among others.",
+  "Parno Graszt is a Roma ensemble from Paszab, Hungary. The name means “white horse” in Romani."
+ ],
+ "sources": [
+  {
+   "label": "Táncház (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/T%C3%A1ncház"
+  },
+  {
+   "label": "Hungarian folk music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hungarian_folk_music"
+  },
+  {
+   "label": "Cimbalom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cimbalom"
+  },
+  {
+   "label": "Tárogató (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/T%C3%A1rogat%C3%B3"
+  },
+  {
+   "label": "Hurdy-gurdy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hurdy-gurdy"
+  },
+  {
+   "label": "Verbunkos (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Verbunkos"
+  },
+  {
+   "label": "Csárdás (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cs%C3%A1rd%C3%A1s"
+  },
+  {
+   "label": "Legényes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Leg%C3%A9nyes"
+  },
+  {
+   "label": "Țara Călatei / Kalotaszeg (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C8%9Aara_C%C4%83latei"
+  },
+  {
+   "label": "Sic / Szék (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sic,_Cluj"
+  },
+  {
+   "label": "Kodály method (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kod%C3%A1ly_method"
+  },
+  {
+   "label": "Zoltán Kodály (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zolt%C3%A1n_Kod%C3%A1ly"
+  },
+  {
+   "label": "Béla Bartók (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k"
+  },
+  {
+   "label": "Franz Liszt (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Franz_Liszt"
+  },
+  {
+   "label": "Muzsikás (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muzsik%C3%A1s"
+  },
+  {
+   "label": "Márta Sebestyén (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C3%A1rta_Sebesty%C3%A9n"
+  },
+  {
+   "label": "Ági Szalóki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C3%81gi_Szal%C3%B3ki"
+  },
+  {
+   "label": "Ferenc Sebő (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ferenc_Seb%C5%91"
+  },
+  {
+   "label": "Ghymes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ghymes"
+  },
+  {
+   "label": "Parno Graszt (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Parno_Graszt"
+  },
+  {
+   "label": "Besh o droM (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Besh_o_droM"
+  },
+  {
+   "label": "The first táncház plaque (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:First_Dance-House_plaque_Bp06_Liszt_Ferenc1.jpg"
+  },
+  {
+   "label": "Bartók portrait and biography (World Digital Library via Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:B%C3%A9la_Bart%C3%B3k_WDL11594.png"
+  }
+ ]
+}

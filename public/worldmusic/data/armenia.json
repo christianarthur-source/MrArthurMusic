@@ -1,0 +1,804 @@
+{
+ "id": "armenia",
+ "name": "Armenia",
+ "tagline": "The apricot-wood duduk, dhol and zurna, the kanun, sharakan chant, Komitas, and the circle dance kochari",
+ "region": "Middle East",
+ "where": "Armenia, a mountain country in the South Caucasus. The capital is Yerevan. Armenian musicians also live around the world",
+ "intro": "Armenia is a country of mountains, stone churches and very old songs. Its best-known instrument is the duduk, a double-reed pipe made of apricot wood, whose soft, breathy voice has been recognized by UNESCO. Armenian folk music uses the duduk together with the dhol (a double-headed drum), the zurna (a loud reed pipe), the shvi (a whistle flute), the kanun (a zither) and bowed strings such as the kamancha. Armenians also have their own alphabet from the year 405, a church chant called sharakan, wandering bards called ashughs, and group dances like the kochari. Around 1900 the priest and musician Komitas began writing down thousands of folk songs, so that they would not be lost.",
+ "hello": "Say hello in Armenian: \"Barev!\" (bah-REV)",
+ "hero": {
+  "src": "media/armenia/hero.webp",
+  "alt": "A black-and-white photo of a folk ensemble on stage in matching embroidered outfits: three women at kanuns, men with drums, a violin and wind instruments, and a woman conducting with her back to us. The Commons file names the Horovel Song and Dance Ensemble of Vanadzor, Armenia.",
+  "credit": {
+   "by": "Volare42",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:05_Rehearsal_with_folk_music_in_Horovel_ensemble,_Yerevan,_Armenia.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Kanun and singing at a party in Yerevan",
+   "performer": "A kanun player and a singer at the 5th birthday of Wikimedia Armenia, Yerevan, 13 May 2018, recorded by Benoît Prieur (the musicians are not named)",
+   "instrument": "Kanun (zither) and voice",
+   "src": "media/armenia/kanun-singing.mp3",
+   "listenFor": "The kanun is a large flat zither that lies on the lap. The player plucks with both hands, so listen for the fast runs up and down. A singer joins in. This is a live party, not a studio.",
+   "credit": {
+    "by": "Benoît Prieur",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanun_music_and_singing_during_the_5th_anniversary_of_Wikimedia_Armenia.ogg"
+   },
+   "img": {
+    "src": "media/armenia/kanun-yerevan.webp",
+    "alt": "A kanun being played at the same party in Yerevan, May 2018.",
+    "credit": {
+     "by": "Benoît Prieur",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:5e_anniversaire_de_Wikim%C3%A9dia_Arm%C3%A9nie_-_11.JPG"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "title": "A C duduk",
+   "performer": "Steen (first name only, as given by the uploader juskiddink), recorded in 2013",
+   "instrument": "Duduk (C duduk)",
+   "src": "media/armenia/duduk-c.mp3",
+   "listenFor": "Duduks come in different sizes, and this one is a C duduk. Listen for the soft, breathy tone, the long held notes and the little bends between them.",
+   "credit": {
+    "by": "juskiddink",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/juskiddink/sounds/180004/"
+   },
+   "img": {
+    "src": "media/armenia/duduk-vamelo.webp",
+    "alt": "A duduk by the maker Vamelo with its case. This is a different duduk, not the one in the recording.",
+    "credit": {
+     "by": "Vamelo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Armenian_duduk_vamelo_areg.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "An A duduk",
+   "performer": "Steen (first name only), recorded in 2013 and uploaded by juskiddink",
+   "instrument": "Duduk (A duduk)",
+   "src": "media/armenia/duduk-a.mp3",
+   "listenFor": "Compare this one with the C duduk. A different size gives a different pitch, but you can hear the same singing tone.",
+   "credit": {
+    "by": "juskiddink",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/juskiddink/sounds/183454/"
+   },
+   "img": {
+    "src": "media/armenia/duduk-view.webp",
+    "alt": "A single wooden duduk lying on a white surface: a dark pipe with a row of finger holes and a pale cane double reed at one end. This is an instrument photo, not the one in the recording.",
+    "credit": {
+     "by": "DudukFromJapan",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Duduk-view.jpg"
+    },
+    "w": 1200,
+    "h": 532
+   }
+  },
+  {
+   "title": "A folk tune on the duduk",
+   "performer": "I. Mazia (a Commons user), played and recorded by the same person, 2018",
+   "instrument": "Duduk",
+   "src": "media/armenia/duduk-mazia.mp3",
+   "listenFor": "A folk tune played slowly. Listen for the small ornaments between the long notes. This is how a duduk \"sings\".",
+   "credit": {
+    "by": "I. Mazia",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_of_Armenian_Duduk.ogg"
+   },
+   "img": {
+    "src": "media/armenia/duduk-garni.webp",
+    "alt": "Voskan Vardanyan playing the duduk at the temple at Garni, in 2010. He is not the player in the recording.",
+    "credit": {
+     "by": "Shaun Dunphy",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Duduk_player_Garni_(5211685832).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "title": "An Armenian theme, recorded in a studio",
+   "performer": "A duduk player (not named), recorded in a studio at NICS, UNICAMP in Brazil and uploaded by arakedikian in 2017",
+   "instrument": "Duduk",
+   "src": "media/armenia/duduk-theme.mp3",
+   "listenFor": "This is a close, clean recording with no crowd noise. You can hear the breath and the reed. The studio is in Brazil, but the uploader calls it an Armenian theme.",
+   "credit": {
+    "by": "arakedikian",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/arakedikian/sounds/380476/"
+   },
+   "img": {
+    "src": "media/armenia/duduk-begot.webp",
+    "alt": "A man in a grey jacket playing a duduk on a dark stage, eyes closed, with microphones on stands and a drum kit behind him. The Commons file is titled Chris Bégot at the international duduk festival in Valence, France. A different player and a live stage, not the studio in Brazil.",
+    "credit": {
+     "by": "Culture Duduk",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chris_B%C3%A9got_festival_international_du_Duduk.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "A bass duduk",
+   "performer": "The uploader rivv3t, playing his first bass duduk, 2011",
+   "instrument": "Bass duduk",
+   "src": "media/armenia/duduk-bass.mp3",
+   "listenFor": "A bass duduk is a bigger duduk with a lower voice. The player says the reed was only just beginning to open, so he was still learning. Listen for how dark and deep the tone is.",
+   "credit": {
+    "by": "rivv3t",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/rivv3t/sounds/112774/"
+   },
+   "img": {
+    "src": "media/armenia/duduk-stall.webp",
+    "alt": "A market stall in the Vernissage in Yerevan, 2018, with rows of wooden duduks standing in racks, some plain and some painted, under a sign that reads DUDUK. The duduks come in different lengths. Not the bass duduk in the recording.",
+    "credit": {
+     "by": "Benoît Prieur",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vernissage,_Erevan,_Arm%C3%A9nie_-_duduk.JPG"
+    },
+    "w": 1200,
+    "h": 1062
+   }
+  },
+  {
+   "title": "A professional duduk player",
+   "performer": "A professional duduk player (not named), recorded in 2016 to show the duduk tone on the website ethnictune.com",
+   "instrument": "Duduk",
+   "src": "media/armenia/duduk-pro.mp3",
+   "listenFor": "A long demonstration of the duduk sound. Notice how the notes can swell, shrink and shake a little.",
+   "credit": {
+    "by": "ethnictune",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/ethnictune/sounds/352572/"
+   },
+   "img": {
+    "src": "media/armenia/duduk-gyumri.webp",
+    "alt": "An audience seated in a gallery room of the History Museum of Gyumri, Armenia, at a concert with a duduk in 2021. The performer is only a tiny figure far at the back. Different musicians from the recording.",
+    "credit": {
+     "by": "RG72",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Koncerto_en_la_Historia_Muzeo_de_Gjumri_02.jpg"
+    },
+    "w": 600,
+    "h": 338
+   }
+  },
+  {
+   "title": "Khumar, a song by Komitas",
+   "performer": "The singers are not named in the file. Uploaded by Ararat Trvants, 2025",
+   "instrument": "Voice (a song by Komitas)",
+   "src": "media/armenia/khumar.mp3",
+   "listenFor": "The file says \"Armenian song KHUMAR, Author Komitas\". Komitas wrote down and arranged songs from the Armenian countryside. Listen to the shape of the tune, even if you do not know the words.",
+   "credit": {
+    "by": "Ararat Trvants",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_song_KHUMAR.wav"
+   },
+   "img": {
+    "src": "media/armenia/komitas-statue.webp",
+    "alt": "A white abstract stone sculpture in a park, with rounded openings. The Commons file calls it a Komitas sculpture in Komitas Park, Yerevan; no singers or musicians are shown.",
+    "credit": {
+     "by": "Armineaghayan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Komitas_sculpture_in_Komitas_park,_Yerevan_(1).jpg"
+    },
+    "w": 600,
+    "h": 328
+   }
+  },
+  {
+   "title": "The Armenian alphabet read aloud",
+   "performer": "Vahagn Petrosyan, a native speaker of Armenian, 2009",
+   "instrument": "Voice (speech, not music)",
+   "src": "media/armenia/alphabet-read.mp3",
+   "listenFor": "This is speech. The speaker says each letter of the Eastern Armenian alphabet in order. Say them along with him.",
+   "credit": {
+    "by": "Vahagn Petrosyan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_alphabet_(Eastern_Armenian).ogg"
+   },
+   "img": {
+    "src": "media/armenia/mashtots.webp",
+    "alt": "A grey stone statue of a bearded man in a long robe with his arms held out, and a young pupil kneeling in front of him, against a stone wall with Armenian letters carved on a tablet. Commons files it as the Mashtots statue at the Matenadaran in Yerevan. Mesrop Mashtots is the man who created the Armenian alphabet; the statue is not the speaker in the recording.",
+    "credit": {
+     "by": "Marcin Konsek",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2014_Erywa%C5%84,_Matenadaran_(16).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Music performed on the Armenian duduk",
+   "src": "media/armenia/duduk-video.mp4",
+   "poster": "media/armenia/duduk-video.poster.webp",
+   "watchFor": "A duduk player shown in a square video (the player is not named). Watch the fingers cover and lift on the holes, and listen to the soft, warm sound.",
+   "credit": {
+    "by": "Ararat Trvants",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Music_performed_on_the_Armenian_duduk.webm"
+   }
+  },
+  {
+   "title": "Mihran Badoyan plays the Armenian dhol",
+   "src": "media/armenia/dhol-video.mp4",
+   "poster": "media/armenia/dhol-video.poster.webp",
+   "watchFor": "The dhol is a drum with a skin on each end. Mihran Badoyan plays a piece the Commons description calls the Sardarapat music. This is a tall phone-style video. Watch his hands and listen for the strong, steady beat that dancers follow.",
+   "credit": {
+    "by": "Ararat Trvants",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Performance_with_the_Armenian_dhol.webm"
+   }
+  },
+  {
+   "title": "Kanun music in Yerevan",
+   "src": "media/armenia/kanun-video.mp4",
+   "poster": "media/armenia/kanun-video.poster.webp",
+   "watchFor": "The same party as the kanun recording above. Look at how the kanun lies flat on the player’s lap and how both hands reach across the many strings.",
+   "credit": {
+    "by": "Benoît Prieur",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanun_music_during_the_5th_anniversary_of_Wikimedia_Armenia.webm"
+   }
+  },
+  {
+   "title": "Dancing on Tamanyan Street, Yerevan",
+   "src": "media/armenia/kochari-video.mp4",
+   "poster": "media/armenia/kochari-video.poster.webp",
+   "watchFor": "A street dance in Yerevan in July 2017. The file is filed with the Kochari dance, but the filmer calls it only \"Armenian dance\". Look at how the dancers move together.",
+   "credit": {
+    "by": "Benoît Prieur",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Danse_arm%C3%A9nienne_-_rue_Tamanian_%C3%A0_Erevan_(Arm%C3%A9nie)_en_juillet_2017.webm"
+   }
+  },
+  {
+   "title": "An Armenian folk song sung by Yan Sargsyan",
+   "src": "media/armenia/folk-song.mp4",
+   "poster": "media/armenia/folk-song.poster.webp",
+   "watchFor": "A folk song with no known author, passed down by ear for generations, sung by Yan Sargsyan. It is a tall phone-style video. Listen to the voice and the way the tune rises and falls.",
+   "credit": {
+    "by": "Ararat Trvants",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_folk_song.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Duduk",
+   "local": "(say \"doo-DOOK\"; in Armenian also tsiranapogh, \"apricot-made wind instrument\")",
+   "family": "Wind · double reed",
+   "img": {
+    "src": "media/armenia/duduk-kids.webp",
+    "alt": "Children from Armenian villages playing the duduk.",
+    "caption": "Children from Armenian villages playing the duduk.",
+    "credit": {
+     "by": "Andznakan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kids_Playing_duduk.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A pipe made of apricot wood with a big double reed, so the sound is warm and breathy, a little like an English horn. It is usually played in pairs: one player plays the tune and a second holds a steady drone called dum. UNESCO proclaimed the duduk and its music a Masterpiece of the Intangible Heritage of Humanity in 2005."
+  },
+  {
+   "name": "Shvi",
+   "local": "(say \"shvee\"; the word means \"whistle\"; also spelled blul)",
+   "family": "Wind · fipple flute",
+   "img": {
+    "src": "media/armenia/shvi.webp",
+    "alt": "A shvi, the Armenian flute, photographed in Yerevan.",
+    "caption": "A shvi in Yerevan.",
+    "credit": {
+     "by": "Bertramz",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Blul-Yerevan1.jpg"
+    },
+    "w": 900,
+    "h": 1422
+   },
+   "text": "A whistle-style flute with a mouthpiece like a recorder, made of wood such as apricot or of bamboo. Most have eight holes and cover about an octave and a half when the player blows harder for the upper notes. Players of the duduk or zurna often learn the shvi first."
+  },
+  {
+   "name": "Zurna",
+   "local": "(say \"ZOOR-nah\")",
+   "family": "Wind · double-reed shawm",
+   "img": {
+    "src": "media/armenia/zurna-stamp.webp",
+    "alt": "An Armenian postage stamp from 2014 showing a zurna.",
+    "caption": "A zurna on an Armenian stamp (2014).",
+    "credit": {
+     "by": "Post of Armenia",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Armenia_-_2014_-_Colnect_506913_-_Zurna.jpeg"
+    },
+    "w": 488,
+    "h": 370
+   },
+   "text": "A loud double-reed pipe, a kind of shawm. Armenian players of the duduk or the zurna often learn the shvi first. We could not find an open recording or a good photo of an Armenian zurna, so the picture here is a postage stamp."
+  },
+  {
+   "name": "Dhol",
+   "local": "(say \"dohl\")",
+   "family": "Percussion · double-headed drum",
+   "img": {
+    "src": "media/armenia/dhol-badoyan.webp",
+    "alt": "A boy beside a Christmas tree holding a large double-headed drum, the dhol. The Commons file title names Mihran Badoyan.",
+    "caption": "A young player with an Armenian dhol.",
+    "credit": {
+     "by": "Ararat Trvants",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Armenian_dhol.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A wooden drum with a skin on each end. A Commons description says it is made of walnut wood and played with the hands, and calls it one of the most popular and oldest instruments in Armenia. It keeps the beat for folk dances and weddings."
+  },
+  {
+   "name": "Kanun",
+   "local": "(also spelled qanun; Armenian: քանոն; say \"kah-NOON\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/armenia/kanun.webp",
+    "alt": "An Armenian qanun, a flat trapezoid-shaped zither.",
+    "caption": "An Armenian kanun.",
+    "credit": {
+     "by": "Astghik Makhsudyan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D5%94%D5%A1%D5%B6%D5%B8%D5%B6.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A large flat zither with a thin trapezoid-shaped soundboard. The player sits with it on the lap and plucks the strings with picks or fingernails. The name comes from an old Greek word meaning \"rule\". It is played from Armenia to North Africa. In Armenia you can see it in folk-music ensembles."
+  },
+  {
+   "name": "Kamancha",
+   "local": "(say \"kah-mahn-CHAH\"; also kamancheh)",
+   "family": "String · bowed spike fiddle",
+   "img": {
+    "src": "media/armenia/kamancha.webp",
+    "alt": "A kamancha player in Yerevan.",
+    "caption": "A kamancha player in Yerevan, 2011.",
+    "credit": {
+     "by": "Nicholas Babaian",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kamancha_in_Yerevan.jpg"
+    },
+    "w": 600,
+    "h": 600
+   },
+   "text": "A bowed string instrument related to the older rebab. It is played with a bow whose tension the player can change, and it is used in Armenian, Persian, Azerbaijani, Kurdish and other music. The great bard Sayat-Nova played a kamancheh. We could not find an open recording of an Armenian kamancha."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Kochari, the circle dance",
+   "img": {
+    "src": "media/armenia/kochari.webp",
+    "alt": "Dancers performing the kochari in Yerevan.",
+    "credit": {
+     "by": "Hayordi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kochari_-_Armenian_folk_dance.png"
+    },
+    "w": 1200,
+    "h": 810
+   },
+   "text": "Kochari is a circle folk dance from the Armenian Highlands. Each region had its own version, with its own steps and music. UNESCO put it on its list of the Intangible Cultural Heritage of Humanity in 2017. Armenia also has the men’s clap dance Yarkhushta, from the Sasun highlands, and the fast Caucasus dance Shalakho (see the old music score below). Variants are also danced by Assyrians, Azerbaijanis and Pontic Greeks."
+  },
+  {
+   "name": "Shalakho, a dance on paper",
+   "img": {
+    "src": "media/armenia/shalakho.webp",
+    "alt": "A printed music score titled Shalakho from a book of Armenian folk songs and dances published in Yerevan in 1958.",
+    "credit": {
+     "by": "folk arts (score in a 1958 book)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D0%BB%D0%B0%D1%85%D0%BE_-_%D0%B0%D1%80%D0%BC%D1%8F%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%82%D0%B0%D0%BD%D0%B5%D1%86.jpg"
+    },
+    "w": 900,
+    "h": 1274
+   },
+   "text": "Shalakho is a folk dance of the Caucasus in a fast 6/8 time. This is its music written down in a book of Armenian folk songs and dances compiled by Tatul Altunyan and printed in Yerevan in 1958. Folk music was often kept in memory and then written down by collectors like Komitas."
+  },
+  {
+   "name": "The Armenian alphabet",
+   "img": {
+    "src": "media/armenia/alphabet.webp",
+    "alt": "Part of the Armenian Alphabet Monument in Artashavan, Aragatsotn Province, near Mount Aragats.",
+    "credit": {
+     "by": "Edgar Keshishian",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Armenian_Alphabet_Monument.JPG"
+    },
+    "w": 1200,
+    "h": 896
+   },
+   "text": "Mesrop Mashtots developed the Armenian alphabet around the year 405. It had 36 letters at first and has 39 today. This monument in Artashavan, near Mount Aragats, was made in 2005, for the 1600th anniversary, by the architect Jim Torosyan. Hear the letters in the recording above."
+  },
+  {
+   "name": "Sharakan and the choir at Etchmiadzin",
+   "img": {
+    "src": "media/armenia/echmiadzin.webp",
+    "alt": "The choir at Echmiadzin Cathedral, Armenia, in 2010.",
+    "credit": {
+     "by": "Shaun Dunphy",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Choir_at_Echmiadzin_Cathedral,_Armenia_(5047091658).jpg"
+    },
+    "w": 1200,
+    "h": 858
+   },
+   "text": "Sharakan is the chant of the Armenian Apostolic Church. It is sung as one melody line, with no harmony, and it is grouped into eight modes. This is sacred music, so we show only a public photo of a church choir and no recording. The singer Lusine Zakaryan, whom you can meet below, sang in the choir of the church’s centre at Etchmiadzin."
+  },
+  {
+   "name": "Ashughs, the bards",
+   "img": {
+    "src": "media/armenia/jivani.webp",
+    "alt": "The ashugh Jivani, in the centre playing the kamani, with other instrumentalists, in 1897.",
+    "credit": {
+     "by": "Grigoriy Ter-Ghevondyan",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jivani2.jpg"
+    },
+    "w": 1200,
+    "h": 966
+   },
+   "text": "An ashugh is a bard who sings and plays his own poems. Sayat-Nova (1712–1795) is the best known in Armenia. This old photograph from 1897 shows the ashugh Jivani (1846–1909) in the centre playing a kamani, with two instrumentalists who may be Jemali on the kanun and Sheram on the tar."
+  },
+  {
+   "name": "Yerevan and its Opera",
+   "img": {
+    "src": "media/armenia/opera.webp",
+    "alt": "The outside of the Opera house of Yerevan, photographed in May 2019.",
+    "credit": {
+     "by": "Armenak Margarian",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Opera_house_of_Yerevan_2019-05-16.jpg"
+    },
+    "w": 1200,
+    "h": 740
+   },
+   "text": "Yerevan is the capital and has concert halls, music schools, folk ensembles and street musicians. The Alexander Spendiaryan National Opera and Ballet Theatre, known as \"the Opera\", opened in January 1933 and was designed by the architect Alexander Tamanian. It holds two halls, including the Aram Khachaturian Concert Hall."
+  },
+  {
+   "name": "Dhol at a wedding",
+   "img": {
+    "src": "media/armenia/dhol-wedding.webp",
+    "alt": "Armenian dhol players, drummers at a typical Armenian wedding, in 2009.",
+    "credit": {
+     "by": "Narek75",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dhol_players_at_an_Armenian_Wedding.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "At a typical Armenian wedding, the dhol players provide the beat for dancing. The photograph was taken in 2009. In village bands the dhol often plays with a duduk or zurna."
+  },
+  {
+   "name": "Armenian music around the world",
+   "img": {
+    "src": "media/armenia/diaspora-ny.webp",
+    "alt": "Armenian-American dancers of the Nayiri Western Armenian Folk Dance Ensemble of New York performing at Rockefeller Center in 1976.",
+    "credit": {
+     "by": "Nick DeWolf",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Armenian_dancers_in_downtown_Manhattan,_1976.jpg"
+    },
+    "w": 1100,
+    "h": 744
+   },
+   "text": "Armenians have lived in many countries for a long time, and they brought their dances with them. This 1976 photo shows young Armenian-American dancers in New York City. Two famous performers with Armenian family roots are the French singer-songwriter Charles Aznavour and the American singer Cher, whose father John Sarkisian was Armenian-American. We have no open recordings of them, so they appear here as short notes only."
+  }
+ ],
+ "people": [
+  {
+   "name": "Komitas",
+   "role": "Priest, composer, choirmaster and collector of folk songs",
+   "years": "1869–1935",
+   "text": "Born Soghomon Soghomonian. He is called the founder of the Armenian national school of music and one of the first ethnomusicologists. He collected and wrote down over 3,000 pieces of Armenian folk music, and about 1,200 survive. In 1915 he was arrested with other Armenian intellectuals and deported. He spent his last years in hospitals in Paris.",
+   "img": {
+    "src": "media/armenia/p-komitas.webp",
+    "alt": "A painting titled Komitas by the artist Yeghishe Tadevosyan, 1936.",
+    "credit": {
+     "by": "Yeghishe Tadevosyan",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Komitas,_1936.jpg"
+    },
+    "w": 300,
+    "h": 436
+   }
+  },
+  {
+   "name": "Sayat-Nova",
+   "role": "Poet, singer and ashugh (bard)",
+   "years": "1712–1795",
+   "text": "Born Harutyun Sayatyan in Tiflis (now Tbilisi). He played the kamancheh, the chonguri and the tambur and wrote songs in several languages. About 220 songs are attributed to him. In Armenia he is considered a great poet and a major musical voice of his century.",
+   "img": {
+    "src": "media/armenia/p-sayatnova.webp",
+    "alt": "A statue of Sayat-Nova in Gyumri, Armenia.",
+    "credit": {
+     "by": "Armenak Margarian",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sayat_Nova_statue.jpg"
+    },
+    "w": 900,
+    "h": 622
+   }
+  },
+  {
+   "name": "Djivan Gasparyan",
+   "role": "Duduk master and composer",
+   "years": "1928–2021",
+   "text": "Known as the Master of the duduk. He was named People’s Artist of the Armenian SSR in 1978, and in 2006 he was nominated for a Grammy Award for Best Traditional World Music Album. His playing helped bring the duduk to listeners all over the world.",
+   "img": {
+    "src": "media/armenia/p-gasparyan.webp",
+    "alt": "Djivan Gasparyan at a concert in October 2009.",
+    "credit": {
+     "by": "Sebmarouani",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Djivan_Gasparyan_2009.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Lusine Zakaryan",
+   "role": "Soprano and church singer",
+   "years": "1937–1992",
+   "text": "Born in Akhaltsikhe and moved to Yerevan in 1952. She studied at the Yerevan conservatory and sang with the choir of the Holy See at Etchmiadzin. She is best remembered for her singing of centuries-old Armenian sacred hymns, and she sang opera as well as traditional songs.",
+   "img": {
+    "src": "media/armenia/p-lusine.webp",
+    "alt": "An Armenian stamp made in 2012 for the 75th anniversary of the birth of Lusine Zakaryan.",
+    "credit": {
+     "by": "Haypost",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lusine_Zakaryan.jpg"
+    },
+    "w": 300,
+    "h": 222
+   }
+  },
+  {
+   "name": "Gohar Gasparyan",
+   "role": "Opera singer, called the “Armenian nightingale”",
+   "years": "1924–2007",
+   "text": "Born Gohar Khachaturian, she was an Armenian opera singer and was known as the “Armenian nightingale”.",
+   "img": {
+    "src": "media/armenia/p-gohar.webp",
+    "alt": "Gohar Gasparyan at the JESC 2011 conference.",
+    "credit": {
+     "by": "Okras",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:GasparyanGohar.jpg"
+    },
+    "w": 900,
+    "h": 1138
+   }
+  },
+  {
+   "name": "Isabel Bayrakdarian",
+   "role": "Soprano",
+   "years": "born 1974",
+   "text": "A Lebanese-born Canadian opera singer (a soprano) of Armenian descent. She was born on 19 May 1974 and now lives and works in the United States.",
+   "img": {
+    "src": "media/armenia/p-isabel.webp",
+    "alt": "Isabel Bayrakdarian at Zvartnots Temple, Armenia, in 2005.",
+    "credit": {
+     "by": "ArmenianEmbassy",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:CT7Q0680.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Tigrane Kazazian",
+   "role": "Oud player and composer",
+   "years": "born 1987",
+   "text": "A French-Armenian composer, oud player and multi-instrumentalist. He writes avant-garde, folk and world-music-inspired pieces.",
+   "img": {
+    "src": "media/armenia/p-tigrane.webp",
+    "alt": "Tigrane Kazazian, photographed in August 2019.",
+    "credit": {
+     "by": "Artsan Kezerian",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tigrane_Kazazian_1.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Charles Aznavour",
+   "role": "Singer-songwriter and actor",
+   "years": "1924–2018",
+   "text": "A French and Armenian singer-songwriter, actor and diplomat who recorded more than 1,200 songs. There is a monument and a square named for him in Yerevan.",
+   "img": {
+    "src": "media/armenia/p-aznavour.webp",
+    "alt": "The Charles Aznavour monument in Yerevan, photographed in 2025.",
+    "credit": {
+     "by": "GeoO",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Charles_Aznavour_monument,_Yerevan,_Armenia_01.jpg"
+    },
+    "w": 900,
+    "h": 1600
+   }
+  }
+ ],
+ "facts": [
+  "The duduk is made of apricot wood. Its Armenian name, tsiranapogh, means “apricot-made wind instrument”.",
+  "A duduk is usually played in pairs: one player plays the melody and the second holds a steady drone called dum.",
+  "UNESCO proclaimed the Armenian duduk and its music a Masterpiece of the Intangible Heritage of Humanity in 2005 and inscribed it on its Representative List in 2008.",
+  "Kochari, an Armenian circle folk dance, was inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity in 2017.",
+  "The Armenian alphabet was developed around the year 405 by Mesrop Mashtots. It had 36 letters at first and has 39 today.",
+  "Komitas collected and wrote down over 3,000 pieces of Armenian folk music, and about 1,200 of them survive.",
+  "Sharakan, the chant of the Armenian Apostolic Church, is sung in single melody lines and grouped in a system of eight modes.",
+  "The word shvi means “whistle” in Armenian. The shvi is a fipple flute made of wood such as apricot, boxwood or ebony, or of bamboo.",
+  "The kanun (qanun) is a big zither with a flat trapezoid soundboard. It is played on the lap with picks or fingernails.",
+  "Yarkhushta is an Armenian folk and martial dance from the Sasun highlands, danced by men in pairs who clap each other’s palms."
+ ],
+ "sources": [
+  {
+   "label": "Duduk (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Duduk"
+  },
+  {
+   "label": "Duduk and its music (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/duduk-and-its-music-00092"
+  },
+  {
+   "label": "Kochari, traditional group dance (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/kochari-traditional-group-dance-01295"
+  },
+  {
+   "label": "Kochari (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kochari"
+  },
+  {
+   "label": "Armenian alphabet (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Armenian_alphabet"
+  },
+  {
+   "label": "Armenian chant (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Armenian_chant"
+  },
+  {
+   "label": "Shvi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shvi"
+  },
+  {
+   "label": "Qanun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Qanun_(instrument)"
+  },
+  {
+   "label": "Yarkhushta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yarkhushta"
+  },
+  {
+   "label": "Shalakho (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shalakho"
+  },
+  {
+   "label": "Yerevan Opera Theatre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yerevan_Opera_Theatre"
+  },
+  {
+   "label": "Komitas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Komitas"
+  },
+  {
+   "label": "Sayat-Nova (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sayat-Nova"
+  },
+  {
+   "label": "Jivani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jivani"
+  },
+  {
+   "label": "Djivan Gasparyan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Djivan_Gasparyan"
+  },
+  {
+   "label": "Lusine Zakaryan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lusine_Zakaryan"
+  },
+  {
+   "label": "Gohar Gasparyan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gohar_Gasparyan"
+  },
+  {
+   "label": "Isabel Bayrakdarian (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Isabel_Bayrakdarian"
+  },
+  {
+   "label": "Tigrane Kazazian (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tigrane_Kazazian"
+  },
+  {
+   "label": "Charles Aznavour (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charles_Aznavour"
+  },
+  {
+   "label": "Cher (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cher"
+  },
+  {
+   "label": "Kamancheh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kamancheh"
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "id": "madagascar",
+ "name": "Madagascar",
+ "tagline": "The valiha bamboo zither, hira gasy theatre of song, sodina flutes, salegy and tsapiky dance music",
+ "region": "Africa",
+ "where": "Madagascar, a very large island in the Indian Ocean off the south-east coast of Africa: the Highlands around the capital Antananarivo, the east coast (Toamasina), the north-west, the south-west (Toliara) and the far south",
+ "intro": "Madagascar is an island with many peoples, such as the Merina, Betsileo, Sakalava and Antandroy, and each region has its own music. The first settlers came from Indonesia more than 1,500 years ago, and later people came from Africa and Arabia. The result is music that sounds like nowhere else. Most of the main instruments are strings: the valiha, a bamboo tube zither and the national instrument, the marovany box zither, and the kabosy, a small guitar. In the Highlands, hira gasy troupes mix violins, drums, dance and speeches. On the coasts, fast dance styles called salegy and tsapiky fill the night.",
+ "hello": "Say hello in Malagasy: \"Manao ahoana!\" (mah-NOW ah-HOO-ah-nah)",
+ "hero": {
+  "src": "media/madagascar/hero.webp",
+  "alt": "A hira gasy troupe in red coats and straw hats playing violins and drums outdoors on red soil, with an audience around them.",
+  "credit": {
+   "by": "Rakotovaogael",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Hira_Gasy_musicians_playing_drums_and_violins_in_Madagascar.jpg"
+  },
+  "w": 1600,
+  "h": 1164
+ },
+ "listen": [
+  {
+   "title": "Iny Hono Izy Ravorona: a lullaby on the bamboo valiha",
+   "performer": "A valiha player (not named), recorded and uploaded to Wikimedia Commons by Kaluvau",
+   "instrument": "Bamboo valiha",
+   "src": "media/madagascar/valiha-lullaby.mp3",
+   "listenFor": "A very old Malagasy lullaby with the title \"Take him with you, bird\". The strings of this valiha are cut from the bamboo itself, so the sound is soft and woody. Listen for the notes ringing into each other.",
+   "credit": {
+    "by": "Kaluvau",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Lullaby_-_Iny_Hono_Izy_Ravorona_-_Take_Him-Her_With_You_O_Bird_(Bamboo_Valiha).ogg"
+   },
+   "img": {
+    "src": "media/madagascar/rec-lullaby.webp",
+    "alt": "A valiha player in a straw hat at a concert in Reims, France. This is a different player from the recording.",
+    "credit": {
+     "by": "G.Garitan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Valiha_40507_Sorajavona_(Reims).jpg"
+    },
+    "w": 600,
+    "h": 1014
+   }
+  },
+  {
+   "title": "Diavolana, a song about the moon",
+   "performer": "A valiha player (not named), recorded and uploaded to Wikimedia Commons by Kaluvau",
+   "instrument": "Steel-string valiha",
+   "src": "media/madagascar/valiha-diavolana.mp3",
+   "listenFor": "Diavolana means \"moon\". It is a very old song about a moon that is always in a good mood. This valiha has metal strings, so it sounds brighter and rings longer than the bamboo one.",
+   "credit": {
+    "by": "Kaluvau",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OldMalagasyFolkSongDiavolanaSteelStringValiha.ogg"
+   },
+   "img": {
+    "src": "media/madagascar/rec-diavolana.webp",
+    "alt": "A valiha player at a concert in Reims, France. This is not the player in the recording.",
+    "credit": {
+     "by": "G.Garitan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Valiha_40530_Sorajavona_(Reims).jpg"
+    },
+    "w": 600,
+    "h": 620
+   }
+  },
+  {
+   "title": "Somambisamby, an evening song for valiha and guitar",
+   "performer": "The Randafison Brothers, according to the Commons description",
+   "instrument": "Valiha and guitar",
+   "src": "media/madagascar/valiha-guitar-evening.mp3",
+   "listenFor": "The title means \"Chiaroscuro\", the play of light and shadow. The song is about the calm, sweet evening in Imerina, the Highlands around Antananarivo. Hear how the guitar and the valiha share the tune.",
+   "credit": {
+    "by": "Kaluvau",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:NyAntsalySombambisambySodina.ogg"
+   },
+   "img": {
+    "src": "media/madagascar/rec-evening.webp",
+    "alt": "Two musicians from Madagascar playing valiha and guitar. This photo is not of the Randafison Brothers or this recording.",
+    "credit": {
+     "by": "Lemurbaby at en.wikipedia",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bagasy_musicians_madagascar_valiha_guitar.jpg"
+    },
+    "w": 600,
+    "h": 474
+   }
+  },
+  {
+   "title": "Mandihiza Rahitsikitsika, \"Dance, Sparrowhawk\"",
+   "performer": "A valiha player (not named), recorded and uploaded to Wikimedia Commons by Kaluvau",
+   "instrument": "Steel-string valiha",
+   "src": "media/madagascar/valiha-sparrowhawk.mp3",
+   "listenFor": "A very old folk song and dance about the joy of freedom that comes from watching a sparrowhawk fly. Listen for the quick, bouncing rhythm.",
+   "credit": {
+    "by": "Kaluvau",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OldMalagasyFolkSongMandihizaRahitsikitsikaSteelStringValiha.ogg"
+   },
+   "img": {
+    "src": "media/madagascar/rec-sparrowhawk.webp",
+    "alt": "A double valiha played at a concert in Reims, France. Not the instrument in the recording.",
+    "credit": {
+     "by": "G.Garitan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Valiha_double_40451_Sorajavona_(Reims).jpg"
+    },
+    "w": 600,
+    "h": 1080
+   }
+  },
+  {
+   "title": "Hafatra, a piece by King Radama II",
+   "performer": "A valiha player (not named), recorded and uploaded to Wikimedia Commons by Kaluvau",
+   "instrument": "Steel-string valiha",
+   "src": "media/madagascar/valiha-hafatra.mp3",
+   "listenFor": "Hafatra means \"testament\" or \"message\". King Radama II, who ruled from 1861 to 1863, wrote it for the piano in a style called the Malagasy Quadrille. Here it is played on the valiha, because piano music in Madagascar grew out of valiha playing.",
+   "credit": {
+    "by": "Kaluvau",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:KingRadamaIIHafatraSteelStringValiha.ogg"
+   },
+   "img": {
+    "src": "media/madagascar/valiha-mpmf24.webp",
+    "alt": "A man in a black, white and red striped Malagasy shirt plays a valiha, a long tube zither, on an outdoor festival stage, with other performers behind him. The photo is tilted. He is a different player from the recording.",
+    "credit": {
+     "by": "MPMF24",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musicien_Malgache_MPMF24.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Valiha",
+   "local": "(say \"vah-LEE-hah\")",
+   "family": "String · bamboo tube zither",
+   "img": {
+    "src": "media/madagascar/valiha-ambohimahasoa.webp",
+    "alt": "A man seated outdoors holding a valiha upright. He is a valiha player in Ambohimahasoa.",
+    "caption": "A valiha player in Ambohimahasoa.",
+    "credit": {
+     "by": "Rob Hooft",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Valiha_player_in_Ambohimahasoa.jpg"
+    },
+    "w": 900,
+    "h": 1356
+   },
+   "text": "A tube of bamboo with about 21 to 24 strings, and the national instrument of Madagascar. The old strings are cut from the bamboo itself and lifted on small bridges. Many players today use bicycle brake cable instead. The player plucks with the fingers, and long fingernails help."
+  },
+  {
+   "name": "Marovany",
+   "local": "(say \"mah-roo-VAHN\")",
+   "family": "String · box zither",
+   "img": {
+    "src": "media/madagascar/marovany.webp",
+    "alt": "Musicians on a stage playing a box-shaped zither and a violin, in a photo titled Marovany Trio.",
+    "caption": "A marovany trio (the Commons title).",
+    "credit": {
+     "by": "salymfayad",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Marovany_(4169351628).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A zither shaped like a suitcase, made of wood or sheet metal and strung with metal strings on both sides. The player plucks with both hands, often very fast, and it is tuned in thirds. It is a cousin of the valiha, and the box shape is a Malagasy idea."
+  },
+  {
+   "name": "Kabosy",
+   "local": "(also spelled kabosa; the simplest kind is the mandoliny)",
+   "family": "String · box guitar",
+   "img": {
+    "src": "media/madagascar/kabosy.webp",
+    "alt": "Two kabosy, small box-shaped guitars standing side by side.",
+    "caption": "Two kabosy.",
+    "credit": {
+     "by": "Crisufix",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:KABOSY.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A small wooden guitar with four to six strings. The frets are staggered, and it is usually tuned to an open chord. Many are handmade from whatever the builder can find, such as fishing line or scrap wire for strings. It is played in the Highlands and on the east coast."
+  },
+  {
+   "name": "Sodina",
+   "local": "(say \"soo-DEE-nah\")",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/madagascar/sodina.webp",
+    "alt": "A black and white photograph of a man in a hat playing a sodina.",
+    "caption": "A man playing a sodina.",
+    "credit": {
+     "by": "Lemurbaby at English Wikipedia",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sodina_Flute_of_Madagascar.jpg"
+    },
+    "w": 482,
+    "h": 514
+   },
+   "text": "An end-blown flute made of bamboo, reed or other light material, with three to six finger holes. Many people think it is one of the oldest instruments on the island. It can be played alone or with other flutes and a big drum. Rakoto Frah, the greatest sodina player of the 1900s, was shown on a banknote."
+  },
+  {
+   "name": "Accordion",
+   "local": "(called gorodo in Madagascar)",
+   "family": "Wind · free-reed",
+   "img": {
+    "src": "media/madagascar/accordion.webp",
+    "alt": "A Malagasy musician holding an accordion. The photographer filed it as music equipment for the vakodrazana.",
+    "caption": "An accordion at a Malagasy event.",
+    "credit": {
+     "by": "MPMF24",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Musician_MPMF24.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A two-octave accordion, probably brought by the French after 1896. It is now popular across the island, and its style shaped the sound of salegy and tsapiky guitars. Rossy began as an accordion player in a hira gasy troupe. Today synthesizers often copy its sound."
+  },
+  {
+   "name": "Drums",
+   "local": "(amponga is the Malagasy word for drum)",
+   "family": "Percussion · membranophone",
+   "img": {
+    "src": "media/madagascar/drum.webp",
+    "alt": "A conical drum with two laced skins and wooden tuning pegs, standing in a museum. This is a Malagasy drum from the 1900s.",
+    "caption": "A conical two-skin drum in the Musée d'Aquitaine, Bordeaux.",
+    "credit": {
+     "by": "Ji-Elle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tambour_conique_de_Madagascar-Musée_d'Aquitaine.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "Madagascar has many drums. In the Highlands, hira gasy troupes use snare drums and bass drums that came from Europe in the 1800s, and only men play the big bass drum. The drum shown here is a conical drum with two skins, held in a museum in France. Its exact use is not stated in the museum description."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Hira gasy, the theatre of song",
+   "img": {
+    "src": "media/madagascar/hiragasy-singer.webp",
+    "alt": "A female hira gasy singer in a pink satin dress, with male troupe members in red coats dancing behind her in an open-air arena.",
+    "credit": {
+     "by": "Rakotovaogael",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Female_Hira_Gasy_singer_performing_in_Antananarivo,_Madagascar.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Hira gasy means \"Malagasy song\". A family troupe spends a whole day performing in the open air, mixing singing, dancing, music and kabary, a formal kind of speech full of proverbs. Men wear red coats and straw hats, women wear matching dresses, and the audience cheers or groans. It began in the late 1700s and is strongest among the Merina in the Highlands."
+  },
+  {
+   "name": "Vakodrazana, the finale",
+   "img": {
+    "src": "media/madagascar/vakodrazana.webp",
+    "alt": "Dancers in red and blue on a stage with musicians, filed under vako-drazana and hiragasy.",
+    "credit": {
+     "by": "Tolojanahary R",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vako-drazana.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "At the end of a hira gasy show comes a short finale called the zanakira or vakodrazana, about 20 minutes long. In this photo, a vako-drazana is performed on a stage. The same word appears in other places too: Ninie Doniah's grandmother sang jijy vako-drazana antakarana, a style from the north."
+  },
+  {
+   "name": "Salegy and tsapiky",
+   "img": {
+    "src": "media/madagascar/salegy-dance.webp",
+    "alt": "A woman dancing the salegy on a stage lit in red.",
+    "credit": {
+     "by": "Angelin dalhio R.",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Eusebia_Jaojoby_.jpg"
+    },
+    "w": 1024,
+    "h": 576
+   },
+   "text": "Salegy comes from the north-west. It is fast dance music with ringing guitars, accordion, bass and drums, and call-and-response singing. Tsapiky comes from the south-west around Toliara and is even faster, often with a choir of women. Both grew from older songs and were electrified in the 1900s. You can hear them at parties, sports matches and celebrations."
+  },
+  {
+   "name": "Antandroy dance",
+   "img": {
+    "src": "media/madagascar/antandroy-dance.webp",
+    "alt": "Antandroy traditional dancing: a man performs in front of a seated crowd.",
+    "credit": {
+     "by": "Woodlouse from Brighton, UK",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Antandroy_traditional_dancing.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The Antandroy live in the dry far south. They have their own songs and dances. The southern guitar-like instrument is called mandolina or gitara in the Antandroy language, and it is a cousin of the kabosy. The singer Mama Sana was a Tandroy valiha player."
+  },
+  {
+   "name": "Kilalaky",
+   "img": {
+    "src": "media/madagascar/kilalaky.webp",
+    "alt": "A few young people on sandy ground beside a huge baobab trunk: some stand, two sit on the ground, and one at the right edge steps forward. The Commons description says the kilalaky rhythm is from the Menabe region.",
+    "credit": {
+     "by": "Lalinah",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danse_du_Kilalaky_01.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "Kilalaky is a dance style from the Morondava area on the west coast. The photographer describes the rhythm as coming from the Menabe region. It is one of many coastal styles, each with its own steps and rhythm."
+  },
+  {
+   "name": "The valiha long ago",
+   "img": {
+    "src": "media/madagascar/valiha-sibree.webp",
+    "alt": "An old photograph of a Sihanaka woman in Antananarivo holding a valiha, taken before 1912.",
+    "credit": {
+     "by": "James Sibree (1836-1929)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sihanaka_woman_in_Antananariv,_Madagascar_playing_a_Valiha,_pre_1912_A.D.jpg"
+    },
+    "w": 1117,
+    "h": 722
+   },
+   "text": "This photograph by the missionary James Sibree, taken before 1912, shows a Sihanaka woman with a valiha. In the 1800s the Merina nobility valued the valiha so much that long fingernails became a sign of high rank. When the piano arrived at the royal court, Malagasy musicians began writing piano music in valiha style."
+  },
+  {
+   "name": "Old and new on one stage",
+   "img": {
+    "src": "media/madagascar/rajery-group.webp",
+    "alt": "A band on a stage with drums, a bass guitar and a valiha. The group Rajery performing at Jazz Tohatohabato in Antananarivo, August 2023.",
+    "credit": {
+     "by": "Lemah251",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_groupe_Rajery.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "At the Jazz Tohatohabato festival in Antananarivo in August 2023, bands played side by side. This is the group of Rajery, who plays the valiha. The photographer also shot the drum group Tambours Gasy and the group Vilon'Androy, who play music and dances from the Androy region."
+  }
+ ],
+ "people": [
+  {
+   "name": "Rakoto Frah",
+   "role": "Sodina flute master",
+   "years": "1923–2001",
+   "text": "Born near Antananarivo to a poor family. He began on the sodina at age seven and became the most famous sodina player of the 1900s. He played for the French president Charles de Gaulle in 1958, and he is the only artist shown on a Malagasy banknote. His death in 2001 brought national mourning."
+  },
+  {
+   "name": "Mama Sana",
+   "role": "Tandroy singer and valiha player",
+   "years": "1900–1997",
+   "text": "A Tandroy singer who played the valiha with her own new technique, blending Tandroy and Sakalava music. After she died, her house became a museum and a group was founded to keep the traditional music of the Sakalava and Tandroy alive."
+  },
+  {
+   "name": "Rajery",
+   "role": "Valiha player",
+   "years": "born 1965",
+   "text": "Born Germain Randrianrisoa in the north of Madagascar. He lost the fingers of one hand as a baby, taught himself the valiha anyway and developed his own style. He wrote a book with a notation system, The Secret of the Valiha, and founded the modern valiha orchestra.",
+   "img": {
+    "src": "media/madagascar/p-rajery.webp",
+    "alt": "A man in a dark cap with an instrument strap over a grey shirt, looking at the camera, named by the Commons file as the musician Rajery.",
+    "credit": {
+     "by": "Lemah251",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rajery.jpg"
+    },
+    "w": 860,
+    "h": 1248
+   }
+  },
+  {
+   "name": "Eusèbe Jaojoby",
+   "role": "Salegy singer, \"King of Salegy\"",
+   "years": "born 1955",
+   "text": "Born in Anboahangibe, in the north-east. He helped make modern salegy popular all over Madagascar and the Indian Ocean islands, and he was Artist of the Year in Madagascar in 1998 and 1999. His wife and grown children perform in his band.",
+   "img": {
+    "src": "media/madagascar/p-jaojoby.webp",
+    "alt": "A concert stage: a man in an orange wrap and a woman in a yellow-and-red dress stand at the front with a man holding a microphone, with a band in red tops behind. The Commons file names Eusèbe Jaojoby at the Olympia in Paris; it does not show which person he is.",
+    "credit": {
+     "by": "Lemurbaby",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jaojoby_concert.jpg"
+    },
+    "w": 758,
+    "h": 614
+   }
+  },
+  {
+   "name": "Ninie Doniah",
+   "role": "Salegy singer, \"Queen of Salegy\"",
+   "years": "1966/67–2023",
+   "text": "Born on the island of Nosy Be, and her grandmother was a famous singer too. She was one of the best women performers in a style led by men, and she took salegy to audiences abroad. She made more than six albums."
+  },
+  {
+   "name": "Vaiavy Chila",
+   "role": "Salegy singer and composer",
+   "years": "born in the north",
+   "text": "Called the \"Princess of Salegy\". She began as a dancer, started her solo career in 2004 and performs with over twenty musicians and dancers. She calls her style salegy mahangoma."
+  },
+  {
+   "name": "Mahaleo",
+   "role": "Folk-pop band",
+   "years": "founded 1972",
+   "text": "Seven classmates formed this band in 1972 during student protests. Most Malagasy people see them as the most popular group of all time. They sing about everyday life and justice, with acoustic guitars, kabosy and sodina.",
+   "img": {
+    "src": "media/madagascar/p-mahaleo.webp",
+    "alt": "Bekoto and Dama of the group Mahaleo in concert in Toamasina in December 2021.",
+    "credit": {
+     "by": "Aina2008",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mahaleo_en_concert_à_Toamasina.jpg"
+    },
+    "w": 1200,
+    "h": 600
+   }
+  },
+  {
+   "name": "Erick Manana",
+   "role": "Guitarist and singer-songwriter",
+   "years": "",
+   "text": "He learned the ba-gasy guitar style from his grandfather at age five. He lives in Bordeaux, France, but sings in Malagasy. He was a member of Feo-Gasy with Rakoto Frah, and in 2013 he was named Commandeur of the Order of Arts and Letters.",
+   "img": {
+    "src": "media/madagascar/p-manana.webp",
+    "alt": "Erick Manana singing into a microphone.",
+    "credit": {
+     "by": "Domoina RATSARA",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Erick_Manana.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  }
+ ],
+ "facts": [
+  "The valiha is a tube zither made of bamboo, and it is the national instrument of Madagascar.",
+  "The first settlers came from Indonesia more than 1,500 years ago and brought the valiha. Later it changed into the box-shaped marovany.",
+  "The old valiha strings are cut from the bamboo itself. Many modern valihas use bicycle brake cable.",
+  "Malagasy music uses string instruments more than most music from mainland Africa, where drums are often the main sound.",
+  "Hira gasy is a day-long show of songs, dances and kabary speeches by a family troupe. It began in the late 1700s.",
+  "Hira gasy troupes wear red coats and straw hats and usually play violins, trumpets, and snare and bass drums.",
+  "Salegy is fast dance music from the north-west. Jaojoby is its \"King\" and Ninie Doniah was its \"Queen\".",
+  "Tsapiky is fast dance music from the south-west, near the city of Toliara.",
+  "The sodina is an end-blown flute and one of the oldest instruments on the island.",
+  "The kabosy is a box-shaped guitar with four to six strings, often handmade from scrap."
+ ],
+ "sources": [
+  {
+   "label": "Music of Madagascar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Madagascar"
+  },
+  {
+   "label": "Valiha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Valiha"
+  },
+  {
+   "label": "Marovany (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marovany"
+  },
+  {
+   "label": "Kabosy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kabosy"
+  },
+  {
+   "label": "Sodina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sodina"
+  },
+  {
+   "label": "Hiragasy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hiragasy"
+  },
+  {
+   "label": "Salegy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Salegy"
+  },
+  {
+   "label": "Tsapiky (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tsapiky"
+  },
+  {
+   "label": "Rakoto Frah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rakoto_Frah"
+  },
+  {
+   "label": "Mama Sana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mama_Sana"
+  },
+  {
+   "label": "Rajery (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rajery"
+  },
+  {
+   "label": "Eusèbe Jaojoby (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eus%C3%A8be_Jaojoby"
+  },
+  {
+   "label": "Ninie Doniah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ninie_Doniah"
+  },
+  {
+   "label": "Vaiavy Chila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vaiavy_Chila"
+  },
+  {
+   "label": "Mahaleo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahaleo"
+  },
+  {
+   "label": "Erick Manana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Erick_Manana"
+  }
+ ]
+}

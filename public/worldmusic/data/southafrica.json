@@ -1,0 +1,492 @@
+{
+ "id": "southafrica",
+ "name": "South Africa",
+ "tagline": "Choirs, gumboots and township sounds",
+ "region": "Africa",
+ "where": "South Africa, at the southern tip of Africa",
+ "intro": "South Africa’s music is full of voices. Choirs sing in rich harmony, and Zulu male choirs such as Ladysmith Black Mambazo sing a style called isicathamiya, with no instruments at all. Dancers stamp in rubber boots in the gumboot dance, which grew out of life in the mines. Cities and townships gave the world marabi, mbaqanga, kwaito, pantsula dance and amapiano. And the hymn “Nkosi Sikelel’ iAfrika” became part of the national anthem.",
+ "hello": "Say hello in isiZulu: “Sawubona!” (sah-woo-BOH-nah), to one person. In isiXhosa: “Molo!” (MOH-loh).",
+ "hero": {
+  "src": "media/southafrica/hero-lbm.webp",
+  "alt": "The choir Ladysmith Black Mambazo in 2018.",
+  "credit": {
+   "by": "Raph_PH",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Ladysmith_Black_Mambazo_in_2018.jpg"
+  },
+  "w": 1600,
+  "h": 900
+ },
+ "listen": [
+  {
+   "title": "Zulu women sing a song",
+   "performer": "Zulu women singers, Dumazulu village, Hluhluwe, KwaZulu-Natal, 2023",
+   "instrument": "Voices",
+   "src": "media/southafrica/zulu-women.mp3",
+   "listenFor": "Voices singing together. Do you hear one leader, or does everybody sing at once? Try to hum the lowest part you can hear.",
+   "credit": {
+    "by": "geoffvt",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/geoffvt/sounds/704863/"
+   },
+   "img": {
+    "src": "media/southafrica/zulu-women-dance.webp",
+    "alt": "A group of women in blue and red beaded tops and skirts, with beaded bands on their ankles and wrists, dance outdoors on grass with their arms raised, with trees behind them. The Commons title says Zulu wedding dancers. They are not the village singers in the recording.",
+    "credit": {
+     "by": "MissMakhanya89",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Virgin_Dancers_at_Zulu_Wedding_dancing.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A Zulu men’s song",
+   "performer": "Zulu singers, Dumazulu village, Hluhluwe, KwaZulu-Natal, 2023",
+   "instrument": "Voices",
+   "src": "media/southafrica/zulu-men.mp3",
+   "listenFor": "Strong, low voices. Tap a steady beat and see if the singers stay right with it.",
+   "credit": {
+    "by": "geoffvt",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/geoffvt/sounds/704915/"
+   },
+   "img": {
+    "src": "media/southafrica/zulu-parade.poster.webp",
+    "alt": "Men in animal-skin and feather costumes walk with women in beaded dress in a crowded street parade in Durban. A sign reads KWA-ZULU NATAL. A picture of Zulu dancers, not the singers in the recording.",
+    "credit": {
+     "by": "Sizwe Cedric Sibiya",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Traditional_Zulu_Dancers_in_Miss_Indoni_2018_Parade_in_Durban%27s_busiest_Street,_Dr_Pixley_ka_Seme_(Old_West)_Street._by_Sizwe_Sibiya.webm"
+    },
+    "w": 1280,
+    "h": 720
+   }
+  },
+  {
+   "title": "Drums for a Zulu dance",
+   "performer": "Zulu drummers, Dumazulu village, Hluhluwe, 2023",
+   "instrument": "Drums",
+   "src": "media/southafrica/zulu-drums.mp3",
+   "listenFor": "These drums are played while people dance. Can you find a steady beat to clap or stamp along with?",
+   "credit": {
+    "by": "geoffvt",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/geoffvt/sounds/704917/"
+   },
+   "img": {
+    "src": "media/southafrica/zulu-drummers.webp",
+    "alt": "Two women in orange beaded skirts kick their legs high as they dance on a dirt yard, while two men beat large drums on the ground and others in skins, fur bands and shields stand behind them, in front of a fence of woven branches. The Commons description says a traditional Zulu performance at Mfuli Game Ranch in KwaZulu-Natal. These are not the drummers in the recording.",
+    "credit": {
+     "by": "Anagoria",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2014-11-26_traditional_Zulu_performance_01_anagoria.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "“Nkosi Sikelel’ iAfrika”",
+   "performer": "Recorded at the White House, October 1994 (performers not named)",
+   "instrument": "National anthem tune",
+   "src": "media/southafrica/nkosi-1994.mp3",
+   "listenFor": "This is the tune of the hymn that became part of South Africa’s national anthem in 1994. Is it sung, or played on instruments? What does the tune make you feel?",
+   "credit": {
+    "by": "Performers not named on Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Nkosi_Sikelel%27_iAfrika%22_performed_at_the_White_House_in_1994.oga"
+   },
+   "img": {
+    "src": "media/southafrica/sontonga-memorial.webp",
+    "alt": "A black stone block with a metal plaque stands on a square paved base in the middle of a green lawn, with tall trees and old gravestones behind it. The Commons description says it is the gravesite of Enoch Sontonga, who wrote the hymn, in Braamfontein Cemetery, Johannesburg. It is not a photo of the 1994 performers.",
+    "credit": {
+     "by": "Steamhunter",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Enoch_Sontonga_Braamfontein.jpg"
+    },
+    "w": 1200,
+    "h": 884
+   }
+  },
+  {
+   "title": "Vuvuzelas at the 2010 World Cup",
+   "performer": "Football fans in South Africa, 2010",
+   "instrument": "Vuvuzelas",
+   "src": "media/southafrica/vuvuzelas.mp3",
+   "listenFor": "Each vuvuzela plays just one buzzing note. When thousands blow together, the crowd makes one giant drone.",
+   "credit": {
+    "by": "juskiddink",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/juskiddink/sounds/100013/"
+   },
+   "img": {
+    "src": "media/southafrica/vuvuzelas-fans.webp",
+    "alt": "A group of fans, most in orange jackets and hats, blow orange vuvuzelas in a car park, with a large round stadium behind them under a blue sky. The Commons description says fans before a World Cup match at Soccer City Stadium in Johannesburg in June 2010, a different group from the recording.",
+    "credit": {
+     "by": "U.S. Department of State",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dutch_Fans_Play_Their_Vuvuzelas_(4706246820).jpg"
+    },
+    "w": 1200,
+    "h": 804
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Zulu dancers at the Miss Indoni parade, Durban",
+   "src": "media/southafrica/zulu-parade.mp4",
+   "poster": "media/southafrica/zulu-parade.poster.webp",
+   "watchFor": "Watch how the dancers move together as one group down a city street. Look at the feet. Miss Indoni is a yearly event in Durban.",
+   "credit": {
+    "by": "Sizwe Cedric Sibiya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Traditional_Zulu_Dancers_in_Miss_Indoni_2018_Parade_in_Durban%27s_busiest_Street,_Dr_Pixley_ka_Seme_(Old_West)_Street._by_Sizwe_Sibiya.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Musical bow",
+   "local": "(the uhadi, in isiXhosa)",
+   "family": "String · bow",
+   "img": {
+    "src": "media/southafrica/musical-bow-met.webp",
+    "alt": "A thin, curved musical bow with a string, shown next to two straight rods.",
+    "caption": "A bamboo musical bow from South Africa, made in the late 1800s. It is in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501165"
+    },
+    "fit": "contain",
+    "w": 214,
+    "h": 406
+   },
+   "text": "A musical bow is a bendy stick with one string, played by hitting or plucking the string. The Xhosa uhadi is a large bow with a gourd (a dried fruit shell) that makes the sound louder. Players hit the string with a thin beater, and it was traditionally played mainly by married women. The bow in this photo is made of bamboo and is not described as an uhadi."
+  },
+  {
+   "name": "Timbila",
+   "local": "(wooden xylophones)",
+   "family": "Percussion · xylophone",
+   "img": {
+    "src": "media/southafrica/timbila.webp",
+    "alt": "A timbila, a wooden xylophone from Mozambique, on display at the Venice Biennale.",
+    "caption": "A timbila from Mozambique, shown at the Venice Biennale in 2015.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_Timbila,_xylophone_du_Mozambique_(Biennale_de_Venise_2015)_(20192901852).jpg"
+    },
+    "w": 1200,
+    "h": 764
+   },
+   "text": "Timbila are played in big orchestras by the Chopi people of southern Mozambique, South Africa’s neighbour. UNESCO lists Chopi timbila as important world heritage. In Play it! you can try a marimba, a cousin of the timbila. It is a concert marimba, not a timbila, so the sound and tuning are different.",
+   "play": "marimbaza"
+  },
+  {
+   "name": "Vuvuzela",
+   "family": "Wind · plastic horn",
+   "img": {
+    "src": "media/southafrica/vuvuzela.webp",
+    "alt": "A South African football fan blows a vuvuzela at a World Cup match in Pretoria.",
+    "credit": {
+     "by": "U.S. Department of State",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_South_African_Fan_Plays_His_Vuvuzela.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "A modern plastic horn, about 65 cm long, that plays one loud note. It is blown by fans at football matches in South Africa and became famous around the world at the 2010 World Cup. It is very loud, so fans and players should protect their ears."
+  },
+  {
+   "name": "Drum",
+   "family": "Percussion · drum",
+   "img": {
+    "src": "media/southafrica/drum-met.webp",
+    "alt": "A tall, narrow drum made of wood with a hide head.",
+    "caption": "A South African drum from the 1800s, about 114 cm long, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501153"
+    },
+    "fit": "contain",
+    "w": 818,
+    "h": 1844
+   },
+   "text": "A tall single-headed drum made of wood and animal hide. Drums are part of many South African dances, and in the recordings above you can hear Zulu drums played for dancing."
+  },
+  {
+   "name": "Horn",
+   "family": "Wind · animal horn",
+   "img": {
+    "src": "media/southafrica/horn-met.webp",
+    "alt": "A long, curved animal horn.",
+    "caption": "A Xhosa horn from the late 1800s, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501085"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 406
+   },
+   "text": "This horn, made by Xhosa people in the late 1800s, is listed by The Met as a lip-vibrated horn. That means the player buzzes their lips against the end, like a trumpet player does."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Isicathamiya",
+   "img": {
+    "src": "media/southafrica/lbm-2008.webp",
+    "alt": "Ladysmith Black Mambazo in Innsbruck, Austria, in 2008.",
+    "credit": {
+     "by": "Svickova",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ladysmith_Black_Mambazo_2008.JPG"
+    },
+    "w": 1200,
+    "h": 686
+   },
+   "text": "Isicathamiya is Zulu singing without instruments. The name comes from a Zulu word meaning “walking softly”, and singers also move in neat, soft dance steps. Ladysmith Black Mambazo, led for many years by Joseph Shabalala, are the most famous isicathamiya choir."
+  },
+  {
+   "name": "Gumboot dance",
+   "img": {
+    "src": "media/southafrica/gumboot.webp",
+    "alt": "Four men dance the gumboot dance in Durban, South Africa.",
+    "credit": {
+     "by": "Grace Flora",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gum_Boot_Dance_(South_Africa).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Gumboot dancers wear Wellington boots and make rhythms by stamping and moving together. The dance grew out of the mines, where talking was not allowed and the noise was loud, so stamping and the ringing of boot bells could carry a message."
+  },
+  {
+   "name": "Zulu dance",
+   "img": {
+    "src": "media/southafrica/indlamu.webp",
+    "alt": "People performing the traditional Zulu dance called indlamu.",
+    "credit": {
+     "by": "Dexs1991",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%27indlamu%27_traditional_dance.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Zulu dances are often called ingoma. This photo is titled “indlamu”, a traditional Zulu dance. In Zulu dances, drums and singing give dancers their beat. Today people also dance pantsula, a fast township dance that started in the apartheid years."
+  },
+  {
+   "name": "“Nkosi Sikelel’ iAfrika”",
+   "img": {
+    "src": "media/southafrica/sontonga.webp",
+    "alt": "An old portrait of Enoch Sontonga.",
+    "caption": "Enoch Sontonga (1873–1905).",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:EnochSontonga.jpg"
+    },
+    "w": 248,
+    "h": 402
+   },
+   "text": "Enoch Sontonga, a teacher at a Methodist mission school, wrote this hymn in 1897. Its name means “Lord Bless Africa”. The first half of South Africa’s national anthem uses it, and Tanzania and Zambia use its tune for their anthems too."
+  }
+ ],
+ "people": [
+  {
+   "name": "Miriam Makeba",
+   "role": "Singer, “Mama Africa”",
+   "years": "1932–2008",
+   "text": "A singer and activist who sang jazz, Afropop and traditional African melodies. She spoke out against apartheid and lived in exile for many years.",
+   "img": {
+    "src": "media/southafrica/p-makeba.webp",
+    "alt": "Miriam Makeba.",
+    "credit": {
+     "by": "Paul Weinberg",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Miriam_makeba_01.jpg"
+    },
+    "w": 523,
+    "h": 634
+   }
+  },
+  {
+   "name": "Joseph Shabalala",
+   "role": "Founder of Ladysmith Black Mambazo",
+   "years": "1940–2020",
+   "text": "He started the choir Ladysmith Black Mambazo in 1960 and was its musical director. The group won five Grammy Awards."
+  },
+  {
+   "name": "Hugh Masekela",
+   "role": "Trumpeter and composer",
+   "years": "1939–2018",
+   "text": "Called “the father of South African jazz”. He wrote songs such as “Soweto Blues” and “Bring Him Back Home” against apartheid.",
+   "img": {
+    "src": "media/southafrica/p-masekela.webp",
+    "alt": "Hugh Masekela.",
+    "credit": {
+     "by": "WOMEX (photo by Jacob Crawfurd)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Womex2011_-_Crawfurd6468_(6299756789).jpg"
+    },
+    "w": 775,
+    "h": 664
+   }
+  },
+  {
+   "name": "Sibongile Khumalo",
+   "role": "Singer of classical, jazz and traditional music",
+   "years": "1957–2021",
+   "text": "She sang opera, jazz and traditional songs, and she sang at Nelson Mandela’s inauguration in 1994.",
+   "img": {
+    "src": "media/southafrica/p-khumalo.webp",
+    "alt": "Sibongile Khumalo.",
+    "credit": {
+     "by": "Svickova",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sibongile_Khumalo_2008.JPG"
+    },
+    "w": 900,
+    "h": 1080
+   }
+  },
+  {
+   "name": "Brenda Fassie",
+   "role": "Pop singer, “Queen of African Pop”",
+   "years": "1964–2004",
+   "text": "A huge star of township pop who helped shape kwaito. Her first name Nokuzola means “quiet” or “peace”."
+  },
+  {
+   "name": "Madosini",
+   "role": "Uhadi and umrhubhe player and singer",
+   "years": "1943–2022",
+   "text": "A Xhosa musician who played the uhadi (gourd bow), the umrhubhe (mouth bow) and the isitolotolo. She is remembered as a national treasure who kept Xhosa music alive.",
+   "img": {
+    "src": "media/southafrica/p-madosini.webp",
+    "alt": "Madosini and Mfinyongo at the Artscape theatre in 2022.",
+    "credit": {
+     "by": "Viljowf",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Madosini_Mfinyongo.jpg"
+    },
+    "w": 900,
+    "h": 568
+   }
+  }
+ ],
+ "facts": [
+  "Isicathamiya is Zulu a cappella singing (the c is a click sound). The name comes from a Zulu verb meaning “walking softly”. Mbube, an older name, means “lion” and is louder and more powerful.",
+  "Ladysmith Black Mambazo was formed by Joseph Shabalala in 1960. They became famous worldwide singing on Paul Simon’s 1986 album Graceland and have won five Grammy Awards.",
+  "In gumboot dance, dancers wear Wellington boots, which South Africans call gumboots. In the noisy mines, where workers were not allowed to talk, stamping could be a code to send messages.",
+  "“Nkosi Sikelel’ iAfrika” was composed in 1897 by Enoch Sontonga. It became part of the national anthem of South Africa, and its tune is used by Tanzania and Zambia too.",
+  "Apartheid was a system led by South Africa’s white-minority government that kept people apart by race. Many musicians spoke against it in song, and the dance pantsula began in the townships in those years.",
+  "Timbila are wooden xylophones played in big orchestras by the Chopi people of southern Mozambique. UNESCO added Chopi timbila to its Intangible Cultural Heritage list in 2008.",
+  "The vuvuzela is a plastic horn that plays one loud note, around B-flat below middle C.",
+  "Each decade had its own sound: mbaqanga in the 1960s, kwaito from Soweto in the late 1980s and 1990s, and amapiano (from the isiZulu word for pianos) in the early 2020s."
+ ],
+ "sources": [
+  {
+   "label": "Isicathamiya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Isicathamiya"
+  },
+  {
+   "label": "Ladysmith Black Mambazo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ladysmith_Black_Mambazo"
+  },
+  {
+   "label": "Gumboot dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gumboot_dance"
+  },
+  {
+   "label": "Nkosi Sikelel’ iAfrika (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nkosi_Sikelel%27_iAfrika"
+  },
+  {
+   "label": "Enoch Sontonga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Enoch_Sontonga"
+  },
+  {
+   "label": "Miriam Makeba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Miriam_Makeba"
+  },
+  {
+   "label": "Hugh Masekela (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hugh_Masekela"
+  },
+  {
+   "label": "Sibongile Khumalo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sibongile_Khumalo"
+  },
+  {
+   "label": "Brenda Fassie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Brenda_Fassie"
+  },
+  {
+   "label": "Madosini (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Madosini"
+  },
+  {
+   "label": "Joseph Shabalala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Shabalala"
+  },
+  {
+   "label": "Uhadi musical bow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Uhadi_musical_bow"
+  },
+  {
+   "label": "Pantsula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pantsula"
+  },
+  {
+   "label": "Chopi Timbila (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/chopi-timbila-00133"
+  },
+  {
+   "label": "Vuvuzela (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vuvuzela"
+  },
+  {
+   "label": "Mbaqanga, Kwaito and Amapiano (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Amapiano"
+  },
+  {
+   "label": "Sawubona (Dictionary of South African English)",
+   "url": "https://dsae.co.za/entry/sawubona/e06271"
+  }
+ ]
+}

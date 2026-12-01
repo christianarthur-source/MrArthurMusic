@@ -1,0 +1,550 @@
+{
+ "id": "mexico",
+ "name": "Mexico",
+ "tagline": "Mariachi, son jarocho, marimba and ancient drums",
+ "region": "North America",
+ "where": "Mexico, from Jalisco in the west to Veracruz on the Gulf coast and Chiapas in the far south",
+ "intro": "Mexico has many kinds of music. Mariachi bands, with violins, trumpets and a big bass guitar, grew up in western Mexico and are now a symbol of the country. Son jarocho from Veracruz is played on small guitars and a harp while people dance on a wooden platform. In Chiapas, players gather around the marimba. And long before any of them, the Aztecs played drums such as the huehuetl and the teponaztli.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-lah)",
+ "hero": {
+  "src": "media/mexico/hero.webp",
+  "alt": "A photo of mariachi music in Guadalajara, Jalisco.",
+  "credit": {
+   "by": "Diego H León",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Música_de_Mariachi.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Jarabe Tapatío",
+   "performer": "A mariachi group playing on the street (recorded in Oakland, California, 2011)",
+   "instrument": "Mariachi",
+   "src": "media/mexico/jarabe-tapatio.mp3",
+   "listenFor": "Violins and trumpets share the tune. Jarabe Tapatío is a favourite dance tune, often called the \"Mexican Hat Dance\". The end of the piece is often played as a trumpet fanfare called a \"diana\".",
+   "credit": {
+    "by": "Lenguaverde",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Lenguaverde/sounds/177304/"
+   },
+   "img": {
+    "src": "media/mexico/mariachi-street-pamplona.webp",
+    "alt": "A mariachi group in charro suits and wide sombreros plays on a street in Pamplona, Spain: four players with guitars and a big guitarrón, and two trumpeters. It is a different group from the recording.",
+    "credit": {
+     "by": "Abir Anwar from Sydney, Australia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sanfermines-2009-abir82-04.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "La Guacamaya",
+   "performer": "Soneros del Tesechoacán, from Veracruz",
+   "instrument": "Jaranas and requinto",
+   "src": "media/mexico/guacamaya.mp3",
+   "listenFor": "Several jaranas (small guitars) strum a lively pattern together while the requinto plays the tune on top. La Guacamaya means \"The Macaw\" and is one of the best-known sones jarochos.",
+   "credit": {
+    "by": "Lenguaverde",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Lenguaverde/sounds/177562/"
+   },
+   "img": {
+    "src": "media/mexico/requinto.webp",
+    "alt": "Octavio Vega of the group Mono Blanco playing the requinto, the guitar that plays the tune in son jarocho. He is not on the recording.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Octavio_Vega_tocando_el_requinto_o_guitarra_de_son.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Pajarito",
+   "performer": "A son jarocho jam in Tuxtepec, Oaxaca, 2013",
+   "instrument": "Jaranas and requinto",
+   "src": "media/mexico/pajarito.mp3",
+   "listenFor": "Three jaranas and a requinto playing together at a relaxed jam. You may hear children laughing too. Pajarito means \"little bird\".",
+   "credit": {
+    "by": "Lenguaverde",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Lenguaverde/sounds/421200/"
+   },
+   "img": {
+    "src": "media/mexico/fandango-tuxtla.webp",
+    "alt": "People crowd together outdoors under a shade cloth at a fandango in Santiago Tuxtla, Veracruz. Many hold jaranas and requintos and paper decorations hang behind them. It is a different gathering from the recording.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fandango_Santiago_Tuxtla.jpg"
+    },
+    "w": 1200,
+    "h": 678
+   }
+  },
+  {
+   "title": "La Bamba",
+   "performer": "Laura Cambrón with jarana, cajón and flute players (San Francisco, 2011)",
+   "instrument": "Voice and son jarocho band",
+   "src": "media/mexico/la-bamba.mp3",
+   "listenFor": "The song \"La Bamba\" comes from Veracruz. Listen for the voice over the jaranas and the cajón (a box drum). This singer wrote new words for it.",
+   "credit": {
+    "by": "Lenguaverde",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Lenguaverde/sounds/177305/"
+   },
+   "img": {
+    "src": "media/mexico/jarana-hidalgo.webp",
+    "alt": "A man in a cap and glasses plays a jarana, the small son jarocho guitar, in front of microphones. A woman sits on a cajón, the box drum, and another woman stands beside him. It is Patricio Hidalgo in concert in Xalapa, Veracruz, not the group in the recording.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Patricio_hidalgo_tocando_la_jarana.jpg"
+    },
+    "w": 1200,
+    "h": 750
+   }
+  },
+  {
+   "title": "Las Chiapanecas",
+   "performer": "Alejandro Nuricumbo",
+   "instrument": "Marimba",
+   "src": "media/mexico/chiapanecas.mp3",
+   "listenFor": "A famous song of Chiapas on the marimba. Each wooden bar gives a short, bright note, so the player repeats notes very fast to make them last.",
+   "credit": {
+    "by": "Alejandro Nuricumbo",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiapanecas_marimba.ogg"
+   },
+   "img": {
+    "src": "media/mexico/marimba-sancristobal.webp",
+    "alt": "Three men stand at one long marimba on an outdoor stage in San Cristóbal de las Casas, Chiapas, with a saxophone player, a drummer and an electric guitarist beside them. It is a band, not the player on the recording.",
+    "credit": {
+     "by": "AlejandroLinaresGarcia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MarimbaMuniPalaceSanCris.JPG"
+    },
+    "w": 1200,
+    "h": 804
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Mariachis at Plaza Garibaldi",
+   "src": "media/mexico/garibaldi.mp4",
+   "poster": "media/mexico/garibaldi.poster.webp",
+   "watchFor": "Mariachi bands play for the people in front of them in Plaza Garibaldi, Mexico City. Can you spot the violins, the trumpets and the guitars? This film was made in 2007.",
+   "credit": {
+    "by": "Uwebart",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mariachis_at_Plaza_Garibaldi,_Mexico.ogv"
+   }
+  },
+  {
+   "title": "Pájaro carpintero (Woodpecker)",
+   "src": "media/mexico/pajaro-carpintero.mp4",
+   "poster": "media/mexico/pajaro-carpintero.poster.webp",
+   "watchFor": "The group Mono Blanco plays this son in Xalapa, Veracruz. Watch the players’ hands: the jaranas, the requinto and the harp all play at the same time.",
+   "credit": {
+    "by": "Koffermejia",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pajaro_carpintero,_Son_Jarocho.ogv"
+   }
+  },
+  {
+   "title": "Dancing at the Candelaria fiesta",
+   "src": "media/mexico/son-morena-dance.mp4",
+   "poster": "media/mexico/son-morena-dance.poster.webp",
+   "watchFor": "People dance a son jarocho called \"El Son de la Morena\" at the Candelaria fiesta in Tlacotalpan, Veracruz.",
+   "credit": {
+    "by": "Koffermejia",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bailando_el_son_de_la_morena.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Guitarrón",
+   "local": "(say \"gee-tah-ROHN\")",
+   "family": "String · plucked bass",
+   "img": {
+    "src": "media/mexico/mariachi-instruments.webp",
+    "alt": "Mariachi instruments, including trumpets and a guitarrón.",
+    "caption": "Mariachi instruments (Texas, USA).",
+    "credit": {
+     "by": "Andreas Praefcke",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mariachi_instruments.jpg"
+    },
+    "w": 1200,
+    "h": 968
+   },
+   "text": "The guitarrón means \"big guitar\". It is a very large six-string bass played in mariachi bands. It has no frets and it is loud enough that it needs no amplifier. A mariachi band also has violins, trumpets, guitars and the small, five-string vihuela."
+  },
+  {
+   "name": "Jarana jarocha",
+   "local": "(say \"ha-RAH-nah ha-ROH-cha\")",
+   "family": "String · strummed",
+   "img": {
+    "src": "media/mexico/jarana.webp",
+    "alt": "The head of a jarana jarocha with its tuning pegs.",
+    "caption": "The head of a jarana primera.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cabeza_de_una_jarana_primera.jpg"
+    },
+    "w": 900,
+    "h": 1214
+   },
+   "text": "A small guitar-shaped instrument from southern Veracruz. It has 8 strings in 5 courses and comes in at least five sizes, so a group plays jaranas of different sizes together. It is sometimes mistaken for a ukulele, but it is a different instrument."
+  },
+  {
+   "name": "Arpa jarocha",
+   "local": "(the harp of Veracruz)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/mexico/arpa-jarocha.webp",
+    "alt": "Octavio Vega of the group Mono Blanco playing the arpa jarocha.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Octavio_Vega_tocando_el_Arpa.JPG"
+    },
+    "w": 1200,
+    "h": 902
+   },
+   "text": "A large wooden harp that is usually played standing up. In son jarocho the harp often plays the main melodies, while the jaranas and the requinto play rhythms and answering tunes. Both men and women play it."
+  },
+  {
+   "name": "Marimba",
+   "local": "(Chiapas)",
+   "family": "Percussion · wooden bars",
+   "img": {
+    "src": "media/mexico/marimba-chiapas.webp",
+    "alt": "Close-up of mallets striking the wooden keys of a marimba (a public marimba in Chiapa de Corzo, Chiapas).",
+    "caption": "Marimba in Chiapa de Corzo, Chiapas.",
+    "credit": {
+     "by": "JOSE ANGEL VIDAL MENA",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Marimba_pública.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "The marimba has wooden bars that you hit with mallets, and a pipe under each bar makes the sound louder. People in Chiapas call it their traditional wooden music. The one you can play here is a different kind, a concert marimba.",
+   "play": "marimbamx"
+  },
+  {
+   "name": "Teponaztli",
+   "local": "(say \"teh-poh-NAHS-tlee\")",
+   "family": "Percussion · slit drum",
+   "img": {
+    "src": "media/mexico/teponaztli-met.webp",
+    "alt": "A heavy, hollowed log drum with carved patterns on its side, seen end-on in a museum. The slit on top is not visible in this view.",
+    "caption": "A Mexica (Aztec) teponaztli, 15th–16th century, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drum_(Teponaztli)_MET_1979.206.361_b.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A teponaztli is a wooden drum made from a hollow log with a slit cut in the top. It was used in central Mexico by the Aztecs and related cultures. Hitting the two tongues beside the slit gives two different notes."
+  },
+  {
+   "name": "Huehuetl",
+   "local": "(say \"weh-WEH-tl\")",
+   "family": "Percussion · upright drum",
+   "img": {
+    "src": "media/mexico/huehuetl.webp",
+    "alt": "A tall carved wooden Aztec drum standing in a museum.",
+    "caption": "An Aztec (Mexica) tlapanhuehuetl, 88 cm tall, in the National Museum of Anthropology.",
+    "credit": {
+     "by": "Gary Todd",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aztec_Tlapanhuehuetl_(Vertical_Drum)_with_Symbols_of_War_(9755202195).jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "The huehuetl is an upright drum with a skin stretched over the top, standing on three legs cut from the wood. It can be played with the hands or with a mallet. Drummers still play it in dances today."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The fandango",
+   "img": {
+    "src": "media/mexico/fandango.webp",
+    "alt": "People at a fandango in Veracruz City.",
+    "credit": {
+     "by": "Koffermejia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fandango_en_el_CaSon.jpg"
+    },
+    "w": 1600,
+    "h": 904
+   },
+   "text": "In Veracruz a fandango is a party where everyone makes music and dances together. Players sit around, and dancers tap their heels on a wooden platform called a tarima, so the dancers are also drummers. This fandango is held on the last Saturday of each month."
+  },
+  {
+   "name": "Danza de los Viejitos",
+   "img": {
+    "src": "media/mexico/viejitos.webp",
+    "alt": "Dancers perform the Danza de los Viejitos in Morelia, Michoacán.",
+    "credit": {
+     "by": "Pedro P. R.C",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danza_de_los_Viejitos_Michoacán_01.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "The Danza de los Viejitos (Dance of the Little Old Men) comes from Michoacán. The dancers wear masks of old men. This one was photographed in Morelia in 2022."
+  },
+  {
+   "name": "Ballet Folklórico",
+   "img": {
+    "src": "media/mexico/folklorico.webp",
+    "alt": "Ballet Folklórico dancers at the Texas Folklife Festival in San Antonio.",
+    "caption": "Ballet Folklórico at the Texas Folklife Festival, USA.",
+    "credit": {
+     "by": "Larry D. Moore",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Texas_folklife_festival_folklorico_2013.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Ballet Folklórico groups perform dances from many parts of Mexico in colourful dresses and costumes. Mexican communities in the United States keep the tradition alive too."
+  },
+  {
+   "name": "Mariachi on Day of the Dead",
+   "img": {
+    "src": "media/mexico/mariachi-muertos.webp",
+    "alt": "A mariachi playing in the cemetery of Orizaba on Day of the Dead.",
+    "credit": {
+     "by": "Isaacvp",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mariachi_in_the_Day_of_the_Dead_in_Orizaba.jpg"
+    },
+    "w": 1600,
+    "h": 1200
+   },
+   "text": "On the Day of the Dead families visit cemeteries to remember people who have died. Some families bring a mariachi to play the songs their loved ones liked. This was in the city cemetery of Orizaba in 2017."
+  }
+ ],
+ "people": [
+  {
+   "name": "Aida Cuevas",
+   "role": "Mariachi and ranchera singer",
+   "years": "born 1963",
+   "text": "Called \"The Queen of Ranchera Music\". She has recorded 40 albums and has won a Grammy and a Latin Grammy.",
+   "img": {
+    "src": "media/mexico/p-cuevas.webp",
+    "alt": "Aida Cuevas.",
+    "credit": {
+     "by": "Gigocuevas",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aida_Cuevas_Mariachi_Mexican_Singer.jpg"
+    },
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "name": "Lola Beltrán",
+   "role": "Ranchera singer and actress",
+   "years": "1932–1996",
+   "text": "Nicknamed \"Lola la Grande\". She sang rancheras and huapangos and was famous for \"Cucurrucucú paloma\" and \"Paloma negra\".",
+   "img": {
+    "src": "media/mexico/p-beltran.webp",
+    "alt": "Lola Beltrán at the Olympia theatre in Paris, 1979.",
+    "credit": {
+     "by": "Ernestsrva",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lola_Beltrán_.jpg"
+    },
+    "w": 900,
+    "h": 578
+   }
+  },
+  {
+   "name": "Vicente Fernández",
+   "role": "Mariachi singer and actor",
+   "years": "1940–2021",
+   "text": "Known as \"El Rey de la Música Ranchera\", the King of Ranchera Music. He began as a street singer and recorded more than 100 albums.",
+   "img": {
+    "src": "media/mexico/p-fernandez.webp",
+    "alt": "Vicente Fernández in concert in 2011.",
+    "credit": {
+     "by": "Julio Enriquez from Denver,CO, USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vicente_Fernández_-_Pepsi_Center_-_06.11.11.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Chavela Vargas",
+   "role": "Singer of rancheras",
+   "years": "1919–2012",
+   "text": "Born in Costa Rica and later a Mexican citizen. Her rough, powerful voice earned her the nickname \"the rough voice of tenderness\".",
+   "img": {
+    "src": "media/mexico/p-vargas.webp",
+    "alt": "Chavela Vargas in concert in Madrid, 2006.",
+    "credit": {
+     "by": "StripTM (User:StripTM)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chavela_Vargas_060701.jpg"
+    },
+    "w": 638,
+    "h": 480
+   }
+  },
+  {
+   "name": "Lila Downs",
+   "role": "Singer-songwriter and anthropologist",
+   "years": "born 1968",
+   "text": "From Oaxaca. She sings in Spanish and also in Indigenous languages including Mixtec, Zapotec, Nahuatl and Purépecha.",
+   "img": {
+    "src": "media/mexico/p-downs.webp",
+    "alt": "Lila Downs singing in Toronto, 2007.",
+    "credit": {
+     "by": "Ivan Hernández from Toronto, Canada",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lila_Downs.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Silvestre Revueltas",
+   "role": "Composer, violinist and conductor",
+   "years": "1899–1940",
+   "text": "A Mexican composer of concert music, who was also a violinist and a conductor.",
+   "img": {
+    "src": "media/mexico/p-revueltas.webp",
+    "alt": "Silvestre Revueltas conducting in an old black-and-white photo, holding a baton in his right hand and raising his left hand. A small blurred figure is in the corner behind him.",
+    "credit": {
+     "by": "AnonymousUnknown author",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Silvestre_Revueltas.JPG"
+    },
+    "w": 900,
+    "h": 846
+   }
+  }
+ ],
+ "facts": [
+  "Mariachi music dates back to at least the 18th century and grew up in the countryside of western Mexico. In 2011 UNESCO recognized it as Intangible Cultural Heritage.",
+  "A mariachi group usually has violins, trumpets, guitars, a small vihuela and a big bass guitar called the guitarrón. All the players take turns singing.",
+  "Guitarrón means \"big guitar\" in Spanish. The ending -ón makes a word bigger.",
+  "Son jarocho comes from Veracruz. \"Jarocho\" is a word for people or things from the port city of Veracruz. It blends Indigenous, Spanish and West African music.",
+  "In son jarocho, dancers tap their heels on a wooden platform called a tarima, and the sound is part of the music.",
+  "The huehuetl and the teponaztli are Aztec drums. Their names are Nahuatl words."
+ ],
+ "sources": [
+  {
+   "label": "Mariachi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mariachi"
+  },
+  {
+   "label": "Guitarrón mexicano (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guitarr%C3%B3n_mexicano"
+  },
+  {
+   "label": "Son jarocho (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Son_jarocho"
+  },
+  {
+   "label": "Jarana jarocha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jarana_jarocha"
+  },
+  {
+   "label": "Arpa jarocha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arpa_jarocha"
+  },
+  {
+   "label": "Marimba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marimba"
+  },
+  {
+   "label": "Huehuetl (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Huehuetl"
+  },
+  {
+   "label": "Teponaztli (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Teponaztli"
+  },
+  {
+   "label": "Teponaztli (The Met)",
+   "url": "https://www.metmuseum.org/art/collection/search/312583"
+  },
+  {
+   "label": "Aida Cuevas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aida_Cuevas"
+  },
+  {
+   "label": "Lola Beltrán (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lola_Beltr%C3%A1n"
+  },
+  {
+   "label": "Vicente Fernández (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez"
+  },
+  {
+   "label": "Chavela Vargas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chavela_Vargas"
+  },
+  {
+   "label": "Lila Downs (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lila_Downs"
+  },
+  {
+   "label": "Silvestre Revueltas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Silvestre_Revueltas"
+  }
+ ]
+}

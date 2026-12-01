@@ -1,0 +1,382 @@
+{
+ "id": "samoa",
+ "name": "Samoa",
+ "tagline": "Siva, slit drums and song",
+ "region": "Oceania",
+ "where": "Two main islands, Upolu and Savaiʻi, in the South Pacific Ocean (the capital is Apia). American Samoa lies 64 km to the east. Many Samoan families also live in New Zealand, Australia and the United States.",
+ "intro": "Samoan music is song, dance and drums together. In a siva, the dancer’s hands and body tell a story. In a sasa, a seated group claps and sings in perfect time. In the faʻataupati, a group of men makes music with only their own bodies, slapping their chests, arms and legs and stamping their feet. Wooden slit drums called pate and lali give the beat and call people together. Church choirs, guitars, ʻukulele and brass bands joined the old traditions after Christianity arrived in the 1800s. All of this belongs to faʻa Sāmoa, “the Samoan way”, a way of life built on family, respect and community. Some customs are private or sacred, so this page shows only what Samoan people share in public, such as at school and community festivals.",
+ "hello": "Say hello in Samoan: “Talofa!” (tah-LOH-fah). Goodbye is “Tofa!” (TOH-fah).",
+ "hero": {
+  "src": "media/samoa/hero-fataupati.webp",
+  "alt": "A line of men in tan wraps with necklaces and flowers in their hair dance together on a stage at the ASB Polyfest in Auckland, one knee lifted, in the style of the faʻataupati slap dance. They are students performing on a festival stage.",
+  "credit": {
+   "by": "Smita Biswas",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Wesley_College,_ASB_Polyfest._(POLY-D-2015-060).jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "“The Banner of Freedom”, the national anthem of Samoa",
+   "performer": "Samoa Police Service Band (an older recording; the date is not given)",
+   "instrument": "Brass band",
+   "src": "media/samoa/anthem-police-band.mp3",
+   "listenFor": "A brass band plays the national tune with a steady, marching beat. Can you hear the main melody on the horns and the beat underneath? Samoa’s anthem has been official since 1962, and a police band marches through Apia every weekday morning for the flag raising.",
+   "credit": {
+    "by": "Samoa Police Service Band",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SamoaAnthem.ogg"
+   },
+   "img": {
+    "src": "media/samoa/colors-apia.webp",
+    "alt": "Members of the Royal Samoa Police Band in light blue shirts and dark blue wraps stand with snare drums, a bass drum and trombones on the grass at the morning flag raising in Apia, in 2023. The drum major and a visiting US Navy musician in white salute. It is the same band as the recording, but not this recording.",
+    "credit": {
+     "by": "U.S. Navy photo by Petty Officer 2nd Class Deirdre Marsac",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pacific_Partnership_2023_Wind_Quintet_Marches_with_Royal_Samoa_Police_Band_(8021800).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "“Samoa Tulaʻi”, the anthem again",
+   "performer": "Performers are not named (the composer is Sauni Iiga Kuresa)",
+   "instrument": "Anthem arrangement",
+   "src": "media/samoa/anthem-tulai.mp3",
+   "listenFor": "This is the same national anthem, in a different recording. Compare it with the police band: is it faster or slower? Which instruments or voices do you hear? Our source does not say who played it, so we cannot tell you that these are Samoan musicians.",
+   "credit": {
+    "by": "Sauni Iiga Kuresa (composer; performers not named)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Samoa_Tulaʻi.ogg"
+   },
+   "img": {
+    "src": "media/samoa/siva-pasifika.webp",
+    "alt": "A line of Samoan dancers in purple patterned dresses with flowers in their hair dance with their hands raised at the Pasifika Festival in Auckland. This photo is not from the recording.",
+    "credit": {
+     "by": "Adana Dobranis",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoan_Village_at_Pasifika_Festival,_2016._(PASF-D-2016-147).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Pate",
+   "local": "(say “PAH-teh”)",
+   "family": "Percussion · slit drum",
+   "img": {
+    "src": "media/samoa/pate.webp",
+    "alt": "A carved wooden pate, a long hollow log with a narrow slit along the top, lying on a blue cloth with two drum sticks beside it.",
+    "caption": "A pate made in Samoa from ifilele (Samoan ironwood), with its two sticks.",
+    "credit": {
+     "by": "Koffeinoverdos",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pate_Drum.JPG"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "A hollow log with a narrow slit along the top, played with sticks. A pate gives the beat for songs and for dances such as the siva and the sasa. It was brought from Tahiti in the 1800s, and Samoan musicians made it their own. Another old beating instrument is the fala, a rolled-up mat hit with sticks to go with singing. We do not have real recordings of either, so there is no Play it! here."
+  },
+  {
+   "name": "Lali",
+   "local": "(say “LAH-lee”)",
+   "family": "Percussion · large slit drums",
+   "img": {
+    "src": "media/samoa/lali.webp",
+    "alt": "Two big wooden slit drums, the lali, rest side by side under a roof with wooden posts at Piula Theological College in Samoa. Each is a hollowed log with a long opening on top.",
+    "caption": "Two lali at Piula Theological College, Samoa.",
+    "credit": {
+     "by": "Teinesavaii",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoan_lali_log_drums_at_Piula_Theological_College.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Big wooden log drums, always played as a pair by two drummers with sticks. One drummer beats the larger drum and the other plays a rhythm on the smaller one. In the past the lali called people together and sent signals. Today they are used mostly at chiefly ceremonies and church events."
+  },
+  {
+   "name": "Brass band",
+   "local": "(Samoan police band)",
+   "family": "Brass and drums",
+   "img": {
+    "src": "media/samoa/police-band.webp",
+    "alt": "Members of the Samoa police brass band march along a street in Apia with a sousaphone and a bass drum, in front of a white church.",
+    "caption": "The Samoa police brass band marches in Apia every weekday morning to the flag raising.",
+    "credit": {
+     "by": "Sarah Kelemen",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoa_police_brass_band.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "European-style brass bands began in Samoa’s main towns by the end of the 1800s. The police band in the picture marches in wraps (lavalava). You can hear the police band in the Listen section."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Faʻataupati, the slap dance",
+   "img": {
+    "src": "media/samoa/fataupati-2.webp",
+    "alt": "A group of men in tan wraps with necklaces step together with raised knees on a stage at the ASB Polyfest in Auckland.",
+    "caption": "Students dance in the faʻataupati style at Polyfest, Auckland, 2015.",
+    "credit": {
+     "by": "Smita Biswas",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wesley_College,_ASB_Polyfest._(POLY-D-2015-059).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A group of men slap their bodies, clap their hands and stamp their feet, all in perfect time. They need no instrument because the bodies are the instruments. Samoans say the dance grew from slapping at mosquitoes. It takes strength and teamwork, and a lot of coconut oil on the skin."
+  },
+  {
+   "name": "Sasa, the seated group dance",
+   "img": {
+    "src": "media/samoa/sasa-waitakere.webp",
+    "alt": "A row of young women in red and blue patterned dresses sit and sing with their hands pressed together in front of them, at the Samoan stage at Polyfest.",
+    "caption": "A Samoan school group sings and claps a sasa at Polyfest, 2015.",
+    "credit": {
+     "by": "Smita Biswas",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Waitakere_College_students_at_ASB_Polyfest._(POLY-D-2015-323).jpg"
+    },
+    "w": 1200,
+    "h": 752
+   },
+   "text": "Sasa means “to strike”. A big group, mostly seated, claps and moves its hands in exact time, while voices call out. The hand movements show everyday life: cooking, paddling a canoe, cleaning the house. A sasa begins with “Talofa!” and ends with “Tofa!”. Every group’s sasa is a little different."
+  },
+  {
+   "name": "Siva and taualuga",
+   "img": {
+    "src": "media/samoa/taualuga.webp",
+    "alt": "A dancer in a woven mat dress with tapa trim and a tall red feathered headpiece raises one arm while holding a long blade with a wrapped handle. A group of singers in yellow sits behind her.",
+    "caption": "A school group’s taualuga at Polyfest, 2015. The Commons description calls the dancer the taupou. She wears a fine mat, tapa cloth and a tuiga headpiece.",
+    "credit": {
+     "by": "Smita Biswas",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Taualuga_dance,_ASB_Polyfest._(POLY-D-2015-170).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Siva is the Samoan word for dance. A siva asks for grace: the arm and hand movements are slow and delicate, and they tell the story. The taualuga is the last dance of an evening or a wedding party. The word means the last stage of building a house, when the top rafter is fixed in place. By tradition it is danced by a person of rank: the taupou, a village’s ceremonial young woman and usually a chief’s daughter, or the manaia, a chief’s son. Today it is also danced at weddings and parties by family members to honour their guests and relatives. The dancer wears a fine woven mat and a tuiga (headdress)."
+  },
+  {
+   "name": "Siva afi, the fire knife dance",
+   "img": {
+    "src": "media/samoa/siva-afi.webp",
+    "alt": "A woman in a blue patterned dress spins two burning fire knives at an outdoor stage in Māngere, Auckland.",
+    "caption": "A performer at the Siva Afi (Fireknife) Festival in Māngere, New Zealand, 2024.",
+    "credit": {
+     "by": "US Embassy New Zealand",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoan_Siva_Afi_(Fireknife)_Festival,_at_Mangere_Arts_Centre_(Nga_Tohu_o_Uenuku),_Māngere,_New_Zealand_on_March_8,_2024_-_7.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Siva afi means “fire dance”. A dancer spins and tosses a long knife with burning ends, to drum beats. It is one of the best-known Samoan dances. Dancers learn it with careful training."
+  },
+  {
+   "name": "Church singing and faʻa Sāmoa",
+   "img": {
+    "src": "media/samoa/church.webp",
+    "alt": "A white church building with a sign reading Calvary Temple, Assembly of God, with a few people standing outside in front of a low stone wall.",
+    "caption": "One of the many churches in Samoa.",
+    "credit": {
+     "by": "Robert Schediwy",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoan_church_4.JPG"
+    },
+    "w": 1200,
+    "h": 890
+   },
+   "text": "Missionaries arrived in 1830. After that, church choirs with organs, and later guitars and ʻukulele, became a big part of Samoan music. Old songs once accompanied by sticks beating on a rolled mat now share the stage with hymns. In faʻa Sāmoa each extended family (ʻaiga) has a chief, called a matai, who speaks for the family and looks after it. Faʻa Sāmoa also includes polite habits: people say “tulou” (excuse me) when they walk in front of someone who is seated."
+  },
+  {
+   "name": "The ʻava bowl",
+   "img": {
+    "src": "media/samoa/ava-bowl.webp",
+    "alt": "An old photograph of men and a woman seated around a round wooden bowl on legs, and a man standing.",
+    "caption": "A historic photograph (about 1900–1930) with the tanoa bowl. The people in it lived long ago.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samoan_'ava_ceremony,_c._1900-1930_unknown_photographer.jpg"
+    },
+    "w": 896,
+    "h": 624
+   },
+   "text": "ʻAva (also called kava) is a drink served from a round wooden bowl, the tanoa. The ʻava ceremony is an important Samoan custom with its own rules and words, and it belongs to the people who do it. We do not describe it here. If you ever take part, ask your hosts how to behave."
+  }
+ ],
+ "people": [
+  {
+   "name": "Pene Pati",
+   "role": "Opera tenor",
+   "years": "born 1987",
+   "text": "A tenor who was born in Samoa and grew up in New Zealand. He has sung on stages around the world since 2017. His first album came out in 2022.",
+   "img": {
+    "src": "media/samoa/p-pati.webp",
+    "alt": "A man in a white shirt standing at a microphone in front of a red curtain, named by the Commons file as Pene Pati, in Nelson, New Zealand.",
+    "credit": {
+     "by": "Egghead06",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pene_Pati_cropped.jpg"
+    },
+    "w": 900,
+    "h": 1266
+   }
+  },
+  {
+   "name": "Ladi6",
+   "role": "Singer and songwriter",
+   "years": "born 1982",
+   "text": "A New Zealand artist of Samoan descent, born Karoline Park-Tamati. Her song “Like Water” went platinum in 2011, and the same year she won the Taite Music Prize.",
+   "img": {
+    "src": "media/samoa/p-ladi6.webp",
+    "alt": "A close-up of a smiling woman with large silver hoop earrings and a blue knitted top against a dark background. The Commons file names her as Ladi6 at a music festival in 2007.",
+    "credit": {
+     "by": "Trey Guinn",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ladi_6tc.jpg"
+    },
+    "w": 900,
+    "h": 1012
+   }
+  },
+  {
+   "name": "The Yandall Sisters",
+   "role": "Singing group",
+   "years": "1960s–1970s",
+   "text": "Caroline, Mary and Adele Yandall, and later Pauline, were a Samoan family singing group in New Zealand. They began in church and Sunday school. Their 1974 song “Sweet Inspiration” was a hit, and they sang backing vocals for hundreds of other musicians. In 2007 they won a Lifetime Achievement award for Pacific music."
+  },
+  {
+   "name": "Bobby Alu",
+   "role": "Singer, drummer and ʻukulele player",
+   "years": "living",
+   "text": "A Samoan-Australian musician who mixes island folk, roots, reggae and Polynesian rhythm. He has toured the world as a singer and as a percussionist.",
+   "img": {
+    "src": "media/samoa/p-alu.webp",
+    "alt": "A man with dark curly hair and a blue shirt stands at a microphone behind a wooden drum on a stage, while a hand with a drumstick reaches in from the left. The Commons file names him as Bobby Alu at the Soundsplash festival in 2016.",
+    "credit": {
+     "by": "Wiremu Stadtwald Demchick",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bobby_Alu_at_Soundsplash_04.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Sauni Iiga Kuresa",
+   "role": "Composer of the national anthem",
+   "years": "dates not found",
+   "text": "He wrote the music for “The Banner of Freedom”, which honours the flag of Samoa and has been the national anthem since 1962."
+  },
+  {
+   "name": "Napoleon Tuiteleleapaga",
+   "role": "Composer, lawyer and poet",
+   "years": "1904–1988",
+   "text": "From Leone, on Tutuila in American Samoa. He wrote the music for “Amerika Samoa”, the anthem of American Samoa."
+  }
+ ],
+ "facts": [
+  "Big Samoan slit drums, the lali, have been used for a very long time, to call village meetings and to go with songs, chants and dance.",
+  "The two lali drums are always played together, by two drummers: one on the large drum and one on the smaller one.",
+  "The pate drum was brought from Tahiti in the 1800s. Today it gives the beat for many Samoan songs and dances.",
+  "Faʻataupati is a dance for a group of men with no instrument at all: the claps, slaps and stamps are the music.",
+  "Sasa means “to strike”. The dance begins with “Talofa!” (hello) and ends with “Tofa!” (goodbye).",
+  "The taualuga is the last dance of the evening. The word means the last stage of building a Samoan house, when the top rafter is fixed.",
+  "Polyfest, a big school festival of Polynesian culture, started in Ōtara, Auckland, in 1976. Samoan groups have their own stage there.",
+  "Tatau is the Samoan tattoo tradition: the peʻa for men and the malu for women. It is deeply respected and belongs to the families who keep it, so we say only this short fact."
+ ],
+ "more": [
+  {
+   "label": "ASB Polyfest (Auckland, New Zealand)",
+   "url": "https://www.asbpolyfest.org.nz/",
+   "note": "The yearly school festival where Samoan groups perform."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Music of Samoa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Samoa"
+  },
+  {
+   "label": "Siva Samoa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siva_Samoa"
+  },
+  {
+   "label": "Faʻataupati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fa%27ataupati"
+  },
+  {
+   "label": "Sasa (dance) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sasa_(dance)"
+  },
+  {
+   "label": "Taualuga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taualuga"
+  },
+  {
+   "label": "Faʻa Sāmoa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fa%27a_Samoa"
+  },
+  {
+   "label": "Polyfest (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Polyfest"
+  },
+  {
+   "label": "Peʻa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pe%CA%BBa"
+  },
+  {
+   "label": "Pene Pati (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pene_Pati"
+  },
+  {
+   "label": "Ladi6 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ladi6"
+  },
+  {
+   "label": "The Yandall Sisters (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Yandall_Sisters"
+  },
+  {
+   "label": "Bobby Alu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bobby_Alu"
+  },
+  {
+   "label": "Napoleon Andrew Tuiteleleapaga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_Andrew_Tuiteleleapaga"
+  }
+ ]
+}

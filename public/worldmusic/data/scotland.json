@@ -1,0 +1,524 @@
+{
+ "id": "scotland",
+ "name": "Scotland",
+ "tagline": "Pipes, fiddles, Gaelic song and Highland dance",
+ "region": "Europe",
+ "where": "Scotland, in the north of the United Kingdom, including the Highlands, the Hebrides and Shetland",
+ "intro": "Scotland’s best-known sound is the Great Highland bagpipe, played alone, in pipe bands and at the Highland games. But there is much more: fast fiddle tunes for dancing, accordion bands at a ceilidh, the old wire-strung harp called the clàrsach, and songs in Scottish Gaelic. Gaelic is spoken today mostly in the Outer Hebrides and on Skye. Many of these traditions are shared in community events like Highland gatherings, Burns Night and Hogmanay (New Year’s Eve).",
+ "hello": "Say good morning in Scottish Gaelic: \"Madainn mhath!\" (MAT-in va)",
+ "hero": {
+  "src": "media/scotland/nairn-pipes.webp",
+  "alt": "Pipe majors lead a large group of pipers and drummers at the Nairn Highland Games.",
+  "credit": {
+   "by": "Dave Conner from Inverness, Scotland",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Northern_Constabulary_Pipe_Band_at_Nairn_Highland_Games_Nairn_Scotland_(29137777725).jpg"
+  },
+  "w": 1600,
+  "h": 1250
+ },
+ "listen": [
+  {
+   "title": "A pipe band at Pitlochry",
+   "performer": "Two members of the Vale of Atholl Junior Pipeband, 2008",
+   "instrument": "Bagpipe and drum",
+   "src": "media/scotland/atholl-pipeband.mp3",
+   "listenFor": "The chanter plays the tune while the drones hum one steady note. The drum keeps a tight, rattling beat underneath.",
+   "credit": {
+    "by": "inchadney",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/inchadney/sounds/61604/"
+   },
+   "img": {
+    "src": "media/scotland/dunnottar-pipeband.webp",
+    "alt": "A pipe band in green tartan kilts plays in a circle at an outdoor fair, with a bass drum in the middle. This is a different band (Dunnottar Pipes and Drums) than the young players on the recording.",
+    "credit": {
+     "by": "Aibo22",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dunnottar_Pipes_and_Drums.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "The drones on their own",
+   "performer": "A Highland piper, 2023",
+   "instrument": "Bagpipe drones",
+   "src": "media/scotland/drones.mp3",
+   "listenFor": "Three steady notes that never change, and no tune at all. This is what makes a bagpipe sound like a bagpipe. Notice they are pitched a bit higher than a piano’s A.",
+   "credit": {
+    "by": "iainmccurdy",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/iainmccurdy/sounds/697813/"
+   },
+   "img": {
+    "src": "media/scotland/millin-pipes.webp",
+    "alt": "A set of bagpipes in a museum display case, with a tartan-covered bag, a blowpipe, a chanter and three long drones. These are the pipes of the piper Bill Millin, a different set than on the recording.",
+    "credit": {
+     "by": "Patrbe",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Memorial_Pegasus_-_Cornemuse_de_Bill_Millin.jpg"
+    },
+    "w": 1200,
+    "h": 2134
+   }
+  },
+  {
+   "title": "A piper on the Royal Mile",
+   "performer": "A street piper in Edinburgh, 2024",
+   "instrument": "Great Highland bagpipe",
+   "src": "media/scotland/royal-mile-piper.mp3",
+   "listenFor": "Quick little decorations around the main notes, called gracenotes. They also separate the notes, because a bagpipe never stops blowing air.",
+   "credit": {
+    "by": "loup_sakurafu",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/loup_sakurafu/sounds/750543/"
+   },
+   "img": {
+    "src": "media/scotland/piper-canongate.webp",
+    "alt": "Two boys in kilts and blue jackets play bagpipes and a snare drum on the Royal Mile in Edinburgh. They are different players than on the recording.",
+    "credit": {
+     "by": "Enric",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:736_Tocant_la_gaita_davant_el_Museum_of_Edinburgh,_Canongate_(Royal_Mile).jpg"
+    },
+    "w": 1200,
+    "h": 836
+   }
+  },
+  {
+   "title": "Miss Shepherd, on solo fiddle",
+   "performer": "A fiddler playing a tune by J. Scott Skinner",
+   "instrument": "Fiddle",
+   "src": "media/scotland/fiddle-miss-shepherd.mp3",
+   "listenFor": "A long, singing melody. J. Scott Skinner (1843–1927) was a famous Scottish fiddler who wrote many tunes. The player added a bit of echo afterwards.",
+   "credit": {
+    "by": "elp43",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/elp43/sounds/473977/"
+   },
+   "img": {
+    "src": "media/scotland/fiddler-bain-stage.webp",
+    "alt": "The Shetland fiddler Aly Bain plays the fiddle on stage next to an accordion player at the Cambridge Folk Festival. A different player than on the recording.",
+    "credit": {
+     "by": "Bryan Ledgard",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ali_Bain_and_Phil_Cunningham_(14645134417).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "Scotland the Brave, by a pipe band",
+   "performer": "United States Air Force Reserve Pipe Band (an American band playing a Scottish tune)",
+   "instrument": "Pipes and drums",
+   "src": "media/scotland/scotland-the-brave.mp3",
+   "listenFor": "Many pipers play the same tune together while the snare, tenor and bass drums keep a steady march beat.",
+   "credit": {
+    "by": "United States Air Force Reserve Pipe Band (US government work)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Scotland_the_Brave_(1995)_-_Pipe_Band_-_United_States_Air_Force_Reserve_Band.mp3"
+   },
+   "img": {
+    "src": "media/scotland/pipeband-canongate.webp",
+    "alt": "A large pipe band in kilts and tall black feather bonnets marches down a street in Edinburgh behind two drum majors. This is the Lonach Pipe Band, a different band than the American one on the recording.",
+    "credit": {
+     "by": "Kim Traynor",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pipe_band_in_the_Canongate,_Edinburgh.jpg"
+    },
+    "w": 1200,
+    "h": 924
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Scottish smallpipes",
+   "src": "media/scotland/smallpipes.mp4",
+   "poster": "media/scotland/smallpipes.poster.webp",
+   "watchFor": "Fin Moore plays a set of smallpipes made around 1800 at St Cecilia’s Hall in Edinburgh. Smallpipes are quieter and sweeter than the Highland pipes, so you can hear them indoors.",
+   "credit": {
+    "by": "St Cecilia's Hall: all things musical instruments",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Scottish_smallpipes_discussion.webm"
+   }
+  },
+  {
+   "title": "Scotland the Brave on the pipes",
+   "src": "media/scotland/scotland-the-brave.mp4",
+   "poster": "media/scotland/scotland-the-brave.poster.webp",
+   "watchFor": "Watch the piper’s arm squeeze the bag to keep the air steady, while the fingers cover and uncover the holes on the chanter. This video was made by the folk band Rapalje.",
+   "credit": {
+    "by": "RAPALJE Celtic Folk Music",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:David_(Scotland)_the_Brave_on_Scottish_Bagpipes.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Great Highland bagpipe",
+   "local": "(piob mhòr)",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/scotland/bagpipe.webp",
+    "alt": "A Great Highland bagpipe with a tartan cover on the bag, a blowpipe, a chanter and three drones.",
+    "caption": "A Great Highland bagpipe with an Ayrshire tartan bag cover.",
+    "credit": {
+     "by": "Christiane Menger (Mushummel)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Great_Highlands_Bagpipe.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The piper blows into the bag through a blowpipe and squeezes it with an arm, so the air never stops. The melody pipe is called the chanter and has nine notes. Three drones, one bass and two tenor, each play one steady note. Piping has two sides: dance tunes and marches, and pibroch (piobaireachd), the slow “great music” with a theme and variations. Scotland also has smallpipes, which are quieter and use a bellows under the arm.",
+   "play": "chanter"
+  },
+  {
+   "name": "Pipe band drums",
+   "family": "Percussion · snare, tenor and bass drums",
+   "img": {
+    "src": "media/scotland/pipe-band.webp",
+    "alt": "A pipe band in kilts waits to march to the competition circle at Pitlochry Highland Games.",
+    "caption": "Strathclyde Police Pipe Band at Pitlochry Highland Games, 2007.",
+    "credit": {
+     "by": "Dave Conner from Inverness, Scotland",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Strathclyde_Police_Pipe_Band_-_at_Pitlochry_(2446634317).jpg"
+    },
+    "w": 1098,
+    "h": 1104
+   },
+   "text": "A pipe band has pipers plus snare (side) drummers, tenor drummers and usually one bass drummer. Bands can have 6 to 25 pipers. The best bands compete at the World Pipe Band Championships in Glasgow each August.",
+   "play": "pipedrums"
+  },
+  {
+   "name": "Clàrsach",
+   "local": "(say \"KLAR-sakh\")",
+   "family": "String · plucked (harp)",
+   "img": {
+    "src": "media/scotland/clarsach-lamont.webp",
+    "alt": "A small old wooden harp in a museum.",
+    "caption": "The Lamont harp, a clàrsach from the 1400s.",
+    "credit": {
+     "by": "Goldbunny 88",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Lamont_Clarsach.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The clàrsach is the old Scottish Gaelic harp. In the past it was strung with metal wire and played with the fingernails. The Lamont harp and the Queen Mary harp are two small clàrsachs from about the 1400s, now in the National Museum of Scotland in Edinburgh."
+  },
+  {
+   "name": "Fiddle",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/scotland/shetland-fiddlers.webp",
+    "alt": "A group of young Shetland fiddlers.",
+    "caption": "Young Shetland fiddlers, Lerwick, 2004.",
+    "credit": {
+     "by": "SylviaStanley",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Shetland_teenage_fiddlers_2004.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The fiddle is the same instrument as a violin, played for dancing. Scottish fiddlers play fast reels, jigs and strathspeys. Shetland has its own lively fiddle tradition, and many children there still learn it today."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Highland dancing",
+   "img": {
+    "src": "media/scotland/highland-dance.webp",
+    "alt": "Girls in Highland dance outfits dance at a competition.",
+    "credit": {
+     "by": "John Haslam from Dornoch, Scotland",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Highland_Dancing_Competition_-_Dornoch_Highland_Gathering_2007.jpg"
+    },
+    "w": 1200,
+    "h": 1082
+   },
+   "text": "Highland dancing is a solo competition dance that grew up at the Highland games. Famous dances are the Highland Fling and the Sword Dance (Gillie Callum), where the dancer steps between crossed swords. Many stories about them being old war dances are only legends. Dancers keep their feet precise and are judged on points."
+  },
+  {
+   "name": "Highland games",
+   "img": {
+    "src": "media/scotland/caber-toss.webp",
+    "alt": "A competitor tosses a long pole called a caber at a Highland games.",
+    "credit": {
+     "by": "AlasdairW",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:DSCN3696_Caber_tossing_at_Helensburgh_Highland_Games_2019.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "At a Highland games there is a lot going on at once: athletics, tossing the caber (a long tree trunk), piping and drumming contests, and dancing. Massed bands of pipers and drummers often play together at the opening and the end."
+  },
+  {
+   "name": "The Edinburgh Tattoo",
+   "img": {
+    "src": "media/scotland/tattoo.webp",
+    "alt": "The Edinburgh Military Tattoo in 2010.",
+    "credit": {
+     "by": "xlibber",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Tattoo_2010_(4946272332).jpg"
+    },
+    "w": 1600,
+    "h": 1054
+   },
+   "text": "The Royal Edinburgh Military Tattoo has been held since 1950 on the Esplanade of Edinburgh Castle every August. Massed pipes and drums march through the castle gatehouse, and bands from many countries take part. “Tattoo” comes from an old Dutch phrase, “doe den tap toe”, meaning “turn off the tap”."
+  },
+  {
+   "name": "Burns Night",
+   "img": {
+    "src": "media/scotland/burns-supper.webp",
+    "alt": "A haggis is carried in at a Burns supper in Dundee.",
+    "caption": "A haggis brought in at a Burns supper in Dundee, 2020.",
+    "credit": {
+     "by": "Connor Beaton",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bringing_in_the_haggis.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "On 25 January, people hold Burns suppers to remember the poet Robert Burns. There are poems, songs and often a piper. At midnight on Hogmanay, people sing Burns’s “Auld Lang Syne” in a circle."
+  }
+ ],
+ "people": [
+  {
+   "name": "Robert Burns",
+   "role": "Poet and song collector",
+   "years": "1759–1796",
+   "text": "Scotland’s national poet. He wrote in Scots, collected and reworked folk songs, and wrote the words of “Auld Lang Syne” in 1788.",
+   "img": {
+    "src": "media/scotland/p-burns.webp",
+    "alt": "An old engraved portrait of Robert Burns.",
+    "credit": {
+     "by": "Portrait: John Beugo after Alexander Nasmyth (1794)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:1794_Robert_Burns_portrait_after_A._Nasmyth_by_J._Beugo.jpg"
+    },
+    "w": 900,
+    "h": 1388
+   }
+  },
+  {
+   "name": "Niel Gow",
+   "role": "Fiddler and composer",
+   "years": "1727–1807",
+   "text": "A fiddler from Perthshire who was hired by the Duke of Atholl to play at balls and dances. He is credited with 87 dance tunes.",
+   "img": {
+    "src": "media/scotland/p-gow.webp",
+    "alt": "An old painted portrait of the fiddler Niel Gow.",
+    "credit": {
+     "by": "Painting: Henry Raeburn (1787)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Niel_Gow,_1727_-_1807._Violinist_and_composer_-_Google_Art_Project.jpg"
+    },
+    "w": 900,
+    "h": 1140
+   }
+  },
+  {
+   "name": "Jimmy Shand",
+   "role": "Accordion player and bandleader",
+   "years": "1908–2000",
+   "text": "He played the button accordion and led “Jimmy Shand and his Band”, the biggest name in Scottish country dance music. He was knighted in 1999.",
+   "img": {
+    "src": "media/scotland/p-shand.webp",
+    "alt": "A statue of Sir Jimmy Shand in the town of Auchtermuchty.",
+    "credit": {
+     "by": "Arcaist",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jimmy_Shand_statue_Auchtermuchty.jpg"
+    },
+    "w": 900,
+    "h": 1600
+   }
+  },
+  {
+   "name": "Aly Bain",
+   "role": "Shetland fiddler",
+   "years": "born 1946",
+   "text": "Born in Lerwick in Shetland. He learned from the old fiddler Tom Anderson and played for over 30 years with the band Boys of the Lough.",
+   "img": {
+    "src": "media/scotland/p-bain.webp",
+    "alt": "Aly Bain at the Cambridge Folk Festival.",
+    "credit": {
+     "by": "Bryan Ledgard",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ali_Bain,_Cambridge_Folk_Festival_50th_Anniversary_(14851529023).jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Karen Matheson",
+   "role": "Gaelic singer",
+   "years": "born 1963",
+   "text": "The lead singer of the band Capercaillie. She grew up in Taynuilt in Argyll and often sings in Scottish Gaelic.",
+   "img": {
+    "src": "media/scotland/p-matheson.webp",
+    "alt": "Karen Matheson of Capercaillie singing at a folk festival.",
+    "credit": {
+     "by": "jptaverne",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Capercaillie_-_Karen_Matheson.jpg"
+    },
+    "w": 900,
+    "h": 490
+   }
+  },
+  {
+   "name": "Julie Fowlis",
+   "role": "Gaelic singer and multi-instrumentalist",
+   "years": "born 1979",
+   "text": "Raised in a Gaelic-speaking community on North Uist. She sings mostly in Gaelic, plays whistle and pipes, and sang songs for the film Brave.",
+   "img": {
+    "src": "media/scotland/p-fowlis.webp",
+    "alt": "Julie Fowlis performing in Edinburgh at Hogmanay.",
+    "credit": {
+     "by": "Daniel Farrell",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Julie_Fowlis_Edinburgh's_Hogmanay_2011_(pic_2).jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  }
+ ],
+ "facts": [
+  "The Highland bagpipe chanter has nine notes. A modern set has three drones: two tenor drones and one bass drone.",
+  "Highland pipes are tuned a bit higher than a piano: about 470–480 Hz for A, a little above B flat. So the Play it! chanter does not match a piano.",
+  "Pibroch (piobaireachd) means “piping”. It is the classical music of the bagpipe: a slow theme called the ùrlar (ground), then variations. Lighter dance tunes are “ceòl beag”, little music. Pibroch is “ceòl mòr”, great music.",
+  "Puirt à beul means “tunes from a mouth”. People sing Gaelic words to dance tunes, so they can dance even when no instrument is there.",
+  "Waulking songs are sung by women while they beat wet woollen cloth to shrink it. One singer leads each verse and everyone joins the chorus. The songs start slowly and get faster.",
+  "Gaelic psalm singing has no instruments. A leader sings each line, then the whole congregation joins, each person decorating the tune in their own way.",
+  "About 57,000 people spoke Gaelic in Scotland in the 2011 census, most of them in the Outer Hebrides and on Skye."
+ ],
+ "sources": [
+  {
+   "label": "Great Highland bagpipe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Great_Highland_bagpipe"
+  },
+  {
+   "label": "Pipe band (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pipe_band"
+  },
+  {
+   "label": "Pibroch (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pibroch"
+  },
+  {
+   "label": "Scottish smallpipes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Scottish_smallpipes"
+  },
+  {
+   "label": "Clàrsach (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cl%C3%A0rsach"
+  },
+  {
+   "label": "Puirt à beul (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Puirt_%C3%A0_beul"
+  },
+  {
+   "label": "Waulking song (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Waulking_song"
+  },
+  {
+   "label": "Gaelic psalm singing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gaelic_psalm_singing"
+  },
+  {
+   "label": "Highland dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Highland_dance"
+  },
+  {
+   "label": "Highland games (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Highland_games"
+  },
+  {
+   "label": "Scottish country dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Scottish_country_dance"
+  },
+  {
+   "label": "Royal Edinburgh Military Tattoo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Royal_Edinburgh_Military_Tattoo"
+  },
+  {
+   "label": "Auld Lang Syne (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  },
+  {
+   "label": "Robert Burns (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Burns"
+  },
+  {
+   "label": "Niel Gow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Niel_Gow"
+  },
+  {
+   "label": "Jimmy Shand (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jimmy_Shand"
+  },
+  {
+   "label": "Aly Bain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aly_Bain"
+  },
+  {
+   "label": "Karen Matheson (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karen_Matheson"
+  },
+  {
+   "label": "Julie Fowlis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Julie_Fowlis"
+  },
+  {
+   "label": "Scottish Gaelic (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Scottish_Gaelic"
+  },
+  {
+   "label": "Gaelic phrases incl. “madainn mhath” (Freesound)",
+   "url": "https://freesound.org/people/ingsey101/sounds/50399/"
+  }
+ ]
+}

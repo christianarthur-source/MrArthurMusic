@@ -1,0 +1,954 @@
+{
+ "id": "iran",
+ "name": "Iran",
+ "tagline": "Radif and dastgah, tar, setar and santur, the zarb and daf, the zurkhaneh and Nowruz",
+ "region": "Middle East",
+ "where": "Iran, in West Asia: Tehran, Isfahan, Shiraz, Yazd, the Kurdish west (Kermanshah, Kurdistan), Gilan and Mazandaran by the Caspian Sea, Khorasan in the north-east, Azerbaijan in the north-west, and the Persian Gulf coast (Bushehr)",
+ "intro": "Iran is a large country with many peoples and languages: Persians, Kurds, Azeris, Lurs, Baluch, Turkmen and more. Persian classical music is built on the radif, a huge collection of old melodies that students learn by ear from a master, and on the dastgah, a group of melodies that share one mood. Singers and players also improvise inside the music, and the poems of Hafez, Rumi and Saadi give the songs their words. Besides classical music there are many regional folk traditions, songs for Nowruz (the Iranian New Year), and the zurkhaneh, a “house of strength” where athletes exercise to a drum. Music is regulated in Iran today, and women are not allowed to sing solo for male or mixed audiences there. This page uses only openly licensed recordings and photos, and says when a performer lives or plays abroad.",
+ "hello": "Say hello in Persian (also called Farsi): “Salaam!” (sah-LAHM)",
+ "hero": {
+  "src": "media/iran/hero.webp",
+  "alt": "Hossein Alizadeh and the Hamavayan Ensemble in a concert hall in Gothenburg, Sweden, in September 2013. This is an Iranian ensemble on tour.",
+  "credit": {
+   "by": "Blondinrikard Fröberg",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Hamavayan_Ensemble_2013.jpg"
+  },
+  "wide": true,
+  "w": 1600,
+  "h": 736
+ },
+ "listen": [
+  {
+   "title": "Santur, played by Peyman Heydarian",
+   "performer": "Peyman Heydarian, recorded at SOAS in London on 7 April 2011 (uploaded by xserra)",
+   "instrument": "Santur (hammered dulcimer)",
+   "src": "media/iran/santur-heydarian.mp3",
+   "listenFor": "The santur is played with two light mallets. Listen for fast runs of notes and the shimmering ring that carries from one note into the next. This was recorded abroad, in London.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/125654/"
+   },
+   "img": {
+    "src": "media/iran/santur-annecy.webp",
+    "alt": "A street musician playing a santur on a pavement beside a canal in Annecy, France. He is not Peyman Heydarian; it shows the same instrument.",
+    "credit": {
+     "by": "Guilhem Vellut from Annecy, France",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santur_Player_@_Annecy_(7898408658).jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "Santur in Iranian style, played by Mohammad R. Azadehfar",
+   "performer": "Mohammad R. Azadehfar, a santur player and professor of ethnomusicology (Commons, 2014)",
+   "instrument": "Santur",
+   "src": "media/iran/santur-azadehfar.mp3",
+   "listenFor": "A second santur player. Compare it with the first one. Is the touch softer or harder? Do the phrases stop and start in the same places?",
+   "credit": {
+    "by": "Mohammad R Azadehfar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Santur_by_Mohammad_R_Azadehfar.wav"
+   },
+   "img": {
+    "src": "media/iran/santur-sadeghi.webp",
+    "alt": "Manoochehr Sadeghi playing the santur, showing the hand position and the two thin mallets. He is not the player on this recording.",
+    "credit": {
+     "by": "Afshin Max Sadeghi",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Manoochehr_Sadeghi_Santur.jpg"
+    },
+    "w": 1200,
+    "h": 1428
+   }
+  },
+  {
+   "title": "Setar improvisation",
+   "performer": "Alireza Farrokhzadi, recorded in Barcelona on 25 November 2014 (a community workshop)",
+   "instrument": "Setar (long-necked lute)",
+   "src": "media/iran/setar-farrokhzadi.mp3",
+   "listenFor": "The setar is a very quiet instrument, so lean in. Listen for pauses between phrases, as in a spoken sentence. This is an improvisation recorded abroad, in Spain.",
+   "credit": {
+    "by": "sonsbcnintercultural",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/sonsbcnintercultural/sounds/256120/"
+   },
+   "img": {
+    "src": "media/iran/setar-tajrish.webp",
+    "alt": "A man sitting on a pavement in Tajrish, Tehran, playing a setar, with two men standing nearby. He is not the player on this recording.",
+    "credit": {
+     "by": "Kamyar Adl from Oxford, UK",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Setar_Player_in_Tajrish_(9821784064).jpg"
+    },
+    "w": 1000,
+    "h": 662
+   }
+  },
+  {
+   "title": "Tombak improvisation",
+   "performer": "Iman Hadjar (the recordist’s spelling), recorded in Barcelona on 26 November 2014",
+   "instrument": "Tombak (also called zarb)",
+   "src": "media/iran/tombak-hadjar.mp3",
+   "listenFor": "The tombak is the main drum of Persian music. The player uses fingers and the palm. Listen for quick ringing taps near the rim and deeper sounds from the middle of the skin.",
+   "credit": {
+    "by": "sonsbcnintercultural",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/sonsbcnintercultural/sounds/256123/"
+   },
+   "img": {
+    "src": "media/iran/tombak-khalaj.webp",
+    "alt": "Madjid Khaladj, a tombak player, sitting on a carpet on a stage. He is not the player on this recording.",
+    "credit": {
+     "by": "Reza1615",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Majid_khalaj.jpg"
+    },
+    "w": 1200,
+    "h": 1348
+   }
+  },
+  {
+   "title": "Kamancheh and voice: Dokhtaran-e Quchan",
+   "performer": "Arya Tabibzadeh (kamancheh and voice), published on Wikimedia Commons in 2023",
+   "instrument": "Kamancheh (bowed spike fiddle) and voice",
+   "src": "media/iran/kamancheh-tabibzadeh.mp3",
+   "listenFor": "A bowed fiddle and a singer play together. The song is a tasnif, a composed song, with words by the writer Ali-Akbar Dehkhoda. It is about the girls of Quchan, a town in Khorasan.",
+   "credit": {
+    "by": "Arya tabibzadeh",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dokhtaran-e_Quchan-_دختران_قوچان.ogg"
+   },
+   "img": {
+    "src": "media/iran/kamanche-jamshidi.webp",
+    "alt": "The Kurdish musician Shahriyar Jamshidi playing the kamancheh at a concert in Ontario, Canada, in 2016, according to the Commons description. He is not Arya Tabibzadeh.",
+    "credit": {
+     "by": "Pirehelokan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Shahriyar_Jamshidi,_2014.JPG"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "title": "A Kurdish Nowruz song from Marivan",
+   "performer": "Ebrahim Moradi (singer); the title also names Aram Baleki. Recorded in Marivan, Kurdistan province, Iran, for Nowruz 2022",
+   "instrument": "Voice",
+   "src": "media/iran/nowruz-kurdish.mp3",
+   "listenFor": "The singer says he sang this short song to welcome spring and the new year. It was recorded in Iran. Listen to how the voice bends and slides between notes.",
+   "credit": {
+    "by": "Ebrahim_Moradi",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Ebrahim_Moradi/sounds/650377/"
+   },
+   "img": {
+    "src": "media/iran/nowruz-fire.webp",
+    "alt": "A woman in Kurdish dress walking in front of a big Nowruz bonfire in the mountains of Kurdistan. It is a different place from Marivan, but the same Kurdish celebration of Nowruz.",
+    "credit": {
+     "by": "Zahra beyrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kurdish_Nowruz_ceremony.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Daf improvisation",
+   "performer": "A daf player who is not named, uploaded by ajneye in 2006",
+   "instrument": "Daf (frame drum)",
+   "src": "media/iran/daf-impro.mp3",
+   "listenFor": "A frame drum with metal rings inside that jingle. Listen for the deep hit in the middle of the skin and the lighter hits near the rim. The player and the place are not stated.",
+   "credit": {
+    "by": "ajneye",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/ajneye/sounds/17890/"
+   },
+   "img": {
+    "src": "media/iran/daf-bojnourd.webp",
+    "alt": "Many men and boys playing big frame drums (daf) together at a daf players’ gathering in Bojnourd, northeast Iran, in 2025. They are not the player on this recording.",
+    "credit": {
+     "by": "Maryam Davernia",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%22Daf_Players%22_Conference_in_Bojnourd_7_Mehr.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A tar and a Spanish singer practise together",
+   "performer": "A tar player (not named) and a singer from Spain, rehearsal in Barcelona, 24 November 2014",
+   "instrument": "Tar and voice",
+   "src": "media/iran/tar-voice.mp3",
+   "listenFor": "This is not a classical Persian performance. It is a rehearsal where an Iranian instrument and a singer from another country learn to play together, and the recordist says it shows that music has no borders.",
+   "credit": {
+    "by": "sonsbcnintercultural",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/sonsbcnintercultural/sounds/256122/"
+   },
+   "img": {
+    "src": "media/iran/tar-haghighi.webp",
+    "alt": "Mehdi Haghighi playing the tar at a concert in the summer of 2017, with a drummer behind him. He is not the tar player on this recording.",
+    "credit": {
+     "by": "Mahdimusique",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%87%D8%AF%DB%8C_%D8%AD%D9%82%DB%8C%D9%82%DB%8C.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Santur technique and improvisation",
+   "src": "media/iran/santur-technique.mp4",
+   "poster": "media/iran/santur-technique.poster.webp",
+   "watchFor": "Manoochehr Sadeghi, a master of the santur, plays live at UCLA in 1989. Watch how his two mallets move over the strings. The picture is older and small, but the playing is clear.",
+   "credit": {
+    "by": "Santurman",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Santur_Technique_Video.theora.ogv"
+   }
+  },
+  {
+   "title": "A santur improvisation",
+   "src": "media/iran/santur-improv.mp4",
+   "poster": "media/iran/santur-improv.poster.webp",
+   "watchFor": "A long live improvisation by Manoochehr Sadeghi at the UCLA Department of Ethnomusicology in 1989. Listen for how the music rises and falls like a conversation.",
+   "credit": {
+    "by": "Santurman",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Manoochehr_Sadeghi_Santur.theora.ogv"
+   }
+  },
+  {
+   "title": "A zurkhaneh session near Tehran",
+   "src": "media/iran/zurkhaneh-tehran.mp4",
+   "poster": "media/iran/zurkhaneh-tehran.poster.webp",
+   "watchFor": "This clip has no sound. In a zurkhaneh, athletes exercise in a pit while a drum sets the pace. The filmer was invited to a club near Tehran in 2015 and says the drums push everyone to go a little further. Watch the movements and imagine the beat that drives them.",
+   "credit": {
+    "by": "Oxlaey",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:POWER_Workout_•_Zurkhaneh_Ritual_•_Tehran_•_IRAN_زور_خانه.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Tar",
+   "local": "(say “tahr”)",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/iran/tar.webp",
+    "alt": "A tar made in 1898 by Isfahan Khâchik.",
+    "caption": "A tar from 1898, in the Leipzig University museum.",
+    "credit": {
+     "by": "Thomas Quine",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tar_(1898)_by_Isfahan_Khâchik,_MfM.Uni-Leipzig.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A long-necked lute with a body shaped like a figure eight. The word tar means “string” in Persian. It is a favourite instrument for playing the radif. Mirza Abdollah (1843–1918) is best known for his radif for tar and setar."
+  },
+  {
+   "name": "Setar",
+   "local": "(say “seh-TAHR”)",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/iran/setar.webp",
+    "alt": "A setar player in northern Iran.",
+    "caption": "A setar player in northern Iran.",
+    "credit": {
+     "by": "Mostafameraji",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:\"An_Iranian_setar_player_in_northern_Iran-Canon_Photography-Photogrspher_Mostafa_Meraji\"_10.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The name means “three strings”. Today it usually has four, and the fourth is credited to the Sufi musician Moshtaq Ali Shah. The setar is played with the right index finger and has a soft voice, so it is often played alone or to accompany a singer. You can play it in Play it! below.",
+   "play": "iran-setar"
+  },
+  {
+   "name": "Santur",
+   "local": "(say “san-TOOR”)",
+   "family": "String · hammered dulcimer",
+   "img": {
+    "src": "media/iran/santur.webp",
+    "alt": "A Persian santur.",
+    "caption": "A Persian santur.",
+    "credit": {
+     "by": "Persian Dutch Network (photo by Dena Barmas)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santur_Persian_Musical-Instrument-Photo-by_Dena_Barmas.jpg"
+    },
+    "w": 1200,
+    "h": 774
+   },
+   "text": "A flat box with many strings that are struck with two light mallets. It is a hammered dulcimer of Iranian origin. The santur can play fast and shimmering runs."
+  },
+  {
+   "name": "Kamancheh",
+   "local": "(say “kah-mahn-CHEH”)",
+   "family": "String · bowed spike fiddle",
+   "img": {
+    "src": "media/iran/silent-city.webp",
+    "alt": "A kamancheh player sitting on a stage and bowing the instrument, which is held upright. According to the Commons file this is Kayhan Kalhor at Vahdat Hall in Tehran, 2019.",
+    "caption": "A kamancheh is held upright and played with a bow.",
+    "credit": {
+     "by": "Majid Haghdoust",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Silent_City_concert_staged_at_Tehran’s_Vahdat_Hall_12.jpg"
+    },
+    "w": 1000,
+    "h": 668
+   },
+   "text": "A bowed string instrument, related to the rebab. It is used in Persian, Kurdish, Azerbaijani and other music. In 2017 the art of making and playing the kamancheh was added to UNESCO’s lists for Iran and Azerbaijan."
+  },
+  {
+   "name": "Ney",
+   "local": "(say “nay”)",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/iran/ney.webp",
+    "alt": "A Persian ney with six holes.",
+    "caption": "A Persian ney with six holes.",
+    "credit": {
+     "by": "Zimbricchio",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_ney_with_6_holes.jpg"
+    },
+    "w": 700,
+    "h": 1634
+   },
+   "text": "A flute made from a hollow reed. It has five or six finger holes and one thumb hole. A player is called a neyzen. People have played the ney for more than 4,500 years."
+  },
+  {
+   "name": "Tombak",
+   "local": "(also tonbak or zarb, say “tom-BAHK”)",
+   "family": "Percussion · goblet drum",
+   "img": {
+    "src": "media/iran/tombak.webp",
+    "alt": "A painted goblet drum, said to be a tombak from the 19th century, in a glass museum case.",
+    "caption": "A tombak from the 19th century.",
+    "credit": {
+     "by": "Persian Dutch Network",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_percussion_instrument_TOMBAK.jpg"
+    },
+    "w": 1200,
+    "h": 1102
+   },
+   "text": "The main drum of Persian music. The player holds it across the body and plays with fingers and palms. Some players wear metal rings on their fingers for an extra click. Solos can last ten minutes or more. In the zurkhaneh the same drum is called the zarb."
+  },
+  {
+   "name": "Daf",
+   "local": "(say “dahf”)",
+   "family": "Percussion · frame drum",
+   "img": {
+    "src": "media/iran/daf.webp",
+    "alt": "The musician Reza Samani playing the daf.",
+    "caption": "The musician Reza Samani plays the daf.",
+    "credit": {
+     "by": "Ellen Schmauss",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_musician_Reza_Samani,_playing_Daf.jpg"
+    },
+    "w": 900,
+    "h": 1348
+   },
+   "text": "A big round frame drum with a wooden frame, a thin skin and rings that jingle inside. The left hand holds it and hits near the rim and the right hand hits the middle. It is played in classical music and also by Kurdish groups. The daf is also called dayereh, and Sima Bina plays it."
+  },
+  {
+   "name": "Barbat",
+   "local": "(say “bar-BAHT”)",
+   "family": "String · old lute",
+   "img": {
+    "src": "media/iran/barbat-dish.webp",
+    "alt": "A musician playing a lute, shown on an old metal dish made in Tabaristan, Iran, in the 7th or 8th century.",
+    "caption": "A lute player on a dish from Tabaristan, 7th or 8th century (British Museum).",
+    "credit": {
+     "by": "Unknown artist",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Barbat_or_Oud_from_7th_or_8th_Century_Iran.jpg"
+    },
+    "w": 480,
+    "h": 854
+   },
+   "text": "An old Persian lute carved from one piece of wood. It is an ancestor of the oud. Legend says the musician Barbad, at the Sasanian court, organised seven royal modes, 30 smaller modes and 360 melodies. Today Iranian makers have built a new barbat inspired by the old one. We show an old picture, because no photo of a modern barbat with an open licence was found."
+  },
+  {
+   "name": "Tanbur",
+   "local": "(Kurdish long-necked lute, say “tahn-BOOR”)",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/iran/tanbur-maker.webp",
+    "alt": "An older maker of the Kurdish tanbur at work in his workshop in Kerend-e Gharb, Kermanshah province.",
+    "caption": "A tanbur maker in Kermanshah province.",
+    "credit": {
+     "by": "DTH-BD-NVT",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kurdish_tanbur_maker_from_Kermanshah,_Iran.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A fretted lute of the Kurdish people of western Iran. The tanbur is also used in the sacred music of the Yarsan community, which is private, so we show only the maker at work and no ritual."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The zurkhaneh, the “house of strength”",
+   "img": {
+    "src": "media/iran/zurkhaneh-yazd.webp",
+    "alt": "Pahlevani and zoorkhaneh rituals in a zurkhaneh in Yazd, Iran.",
+    "credit": {
+     "by": "Bernard Gagnon",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zurkhaneh,_Yazd_02.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "A zurkhaneh is a domed hall with a sunken pit in the middle. Athletes train there with ritual exercises, and the main practice is a style of folk wrestling. A master called the morshed plays the zarb drum and recites poems to set the pace. The whole system, called Pahlevani and zoorkhaneh rituals, was listed by UNESCO in 2010. It is also a moral and spiritual tradition, with roots in Sufi and Shia customs, and not only a sport. We show only what anyone can watch in public: the drum, the pit and the exercises."
+  },
+  {
+   "name": "A thousand dafs in Palangan",
+   "img": {
+    "src": "media/iran/palangan-daf.webp",
+    "alt": "A daf-playing ceremony in Palangan village, Kurdistan, Iran, in 2024.",
+    "credit": {
+     "by": "Zahra beyrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tambourine_playing_ceremony.jpg"
+    },
+    "w": 1600,
+    "h": 1080
+   },
+   "text": "Palangan is a village in Kurdistan province. This 2024 photo shows a daf-playing ceremony, and the Commons category lists Kurdish women from Iran. Another photo of the same event is titled “The Thousand Dafs and Thousand Colors of Palangan Ceremony”. The daf is also played in Sufi gatherings, which are private, so we show only this public ceremony."
+  },
+  {
+   "name": "Kurdish dance at Nowruz",
+   "img": {
+    "src": "media/iran/kurdish-nowruz-dance.webp",
+    "alt": "Kurdish women in traditional dress performing a group dance for Nowruz in Sisar village, Iran.",
+    "credit": {
+     "by": "Farbod Bavehie",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Kurdish_Women’s_Dance_during_Nowruz_Celebration.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Kurdish group dances are danced in a line or a circle, and people join by holding hands or scarves. This photo shows women dancing together for Nowruz in the village of Sisar in March 2025. Kurdish songs, instruments and dances differ from place to place in Iran."
+  },
+  {
+   "name": "The karna of the Qashqai and Bakhtiari",
+   "img": {
+    "src": "media/iran/qashqai-karna.webp",
+    "alt": "Qashqai musicians (Commons title). The file description explains the karna, a cone-shaped oboe.",
+    "credit": {
+     "by": "فرامرز قره قانی (Faramarz Qarehqani)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Qashqai-musicians.jpg"
+    },
+    "w": 800,
+    "h": 510
+   },
+   "text": "The Qashqai are a Turkic-speaking people of southern Iran. The Qashqai and the Bakhtiari play a long wooden oboe called the karna, about 90 centimetres long, with seven finger holes and one thumb hole."
+  },
+  {
+   "name": "Folk music of Gilan",
+   "img": {
+    "src": "media/iran/gilan-band.webp",
+    "alt": "The Gil va Amard band, with vocalist Naser Vahdati, playing Gilan folk music at Vahdat Hall in Tehran.",
+    "credit": {
+     "by": "Mostafa Roudaki",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gil_va_Amard_band_concert_in_Vahrat_Hall_(1).jpg"
+    },
+    "w": 800,
+    "h": 532
+   },
+   "text": "Gilan is a green region by the Caspian Sea. The band Gil va Amard, led by the vocalist Naser Vahdati, plays folk music of Gilan on stage. Folk music in Iran varies from region to region, with Kurdish, Luri, Baluchi, Azerbaijani, Khorasani and southern coastal (Bandari) songs, each with its own sound."
+  },
+  {
+   "name": "The ashik of Azerbaijan",
+   "img": {
+    "src": "media/iran/ashik.webp",
+    "alt": "A portrait of the ashik Rasool Qorbani, taken in 1955 when he was 22.",
+    "credit": {
+     "by": "Abdossamad Talebpour",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ashik_Rasool_Qorbani.jpg"
+    },
+    "w": 700,
+    "h": 924
+   },
+   "text": "An ashik is a travelling singer-poet, sometimes called a mystic troubadour, and there are ashiks among the Azerbaijani people of north-western Iran. Commons files Rasool Qorbani under Azerbaijani saz poets and tar players from Iran. His portrait was taken in 1955, so it is a historical photo and not a modern performance."
+  },
+  {
+   "name": "Classical ensembles in Tehran",
+   "img": {
+    "src": "media/iran/dastan.webp",
+    "alt": "The Dastan Ensemble playing with the singer Salar Aghili at Vahdat Hall in Tehran in 2011.",
+    "credit": {
+     "by": "Fatemeh Erfanian",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dastan_Ensemble_concert_with_Salar_Aghili_(5).jpg"
+    },
+    "w": 900,
+    "h": 584
+   },
+   "text": "Persian classical music can be played by a small group of singers and instrumentalists. This 2011 photo shows the Dastan Ensemble with the singer Salar Aghili on stage at Vahdat Hall in Tehran."
+  },
+  {
+   "name": "Kayhan Kalhor and the Miniature Quartet",
+   "img": {
+    "src": "media/iran/kalhor-2017.webp",
+    "alt": "Kayhan Kalhor with a hand on his heart at the launch of a collection of his recordings in Tehran in December 2017. This is not from the 2019 concert, and no instrument is in the photo.",
+    "credit": {
+     "by": "Iman Hamikhah",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kayhan_Kalhor_20171226_04.jpg"
+    },
+    "w": 1000,
+    "h": 668
+   },
+   "text": "A concert in Tehran in 2019 where the kamancheh player Kayhan Kalhor played with the Miniature Quartet, a group of young string players. It shows how Persian classical music mixes with other styles today."
+  },
+  {
+   "name": "Persian music travels: the Rumi Ensemble",
+   "img": {
+    "src": "media/iran/rumi-ensemble.webp",
+    "alt": "The Rumi Ensemble in concert at the Bimhuis in Amsterdam in November 2013.",
+    "credit": {
+     "by": "Persian Dutch Network (photo by Pejman Akbarzadeh)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bimhuis-Amsterdam-Persian-Music-Concert-2013.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Many Iranians live outside Iran, and many musicians perform abroad. The Rumi Ensemble played at the Bimhuis in Amsterdam in 2013. Several recordings and photos on this page come from concerts and workshops in London, Barcelona, Gothenburg and Amsterdam, and we say so each time."
+  }
+ ],
+ "people": [
+  {
+   "name": "Mirza Abdollah",
+   "role": "Tar and setar master",
+   "years": "1843–1918",
+   "text": "Born in Farahan. He is best known for his radif for tar and setar, and for teaching. His students included Abolhasan Saba, Esmaeil Ghahremani and Ali-Naqi Vaziri.",
+   "img": {
+    "src": "media/iran/p-mirza.webp",
+    "alt": "Mirza Abdollah, an older man with a moustache, holding a tar in an old photograph.",
+    "credit": {
+     "by": "Amir Jahed (d. 1978)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mirza_Abdollah.jpg"
+    },
+    "w": 638,
+    "h": 720
+   }
+  },
+  {
+   "name": "Sima Bina",
+   "role": "Singer, setar and daf player, folk-song collector",
+   "years": "born 1945",
+   "text": "Born in Birjand, in Khorasan. She gathered and revived nearly forgotten folk songs from many regions of Iran, and has sung at festivals around the world since 1993. Her book Iranian Lullabies (2009) has forty lullabies.",
+   "img": {
+    "src": "media/iran/p-sima.webp",
+    "alt": "Sima Bina in concert in the Netherlands in December 2014.",
+    "credit": {
+     "by": "Persian Dutch Network",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian-Vocalist-Sima-Bina-2014.jpg"
+    },
+    "w": 900,
+    "h": 1174
+   }
+  },
+  {
+   "name": "Hayedeh",
+   "role": "Singer",
+   "years": "1942–1990",
+   "text": "Born in Tehran. She began her professional career in 1968 on the radio programme Golha. She left Iran in 1978 and moved to the United States in 1982. Her older sister was the singer Mahasti.",
+   "img": {
+    "src": "media/iran/p-hayedeh.webp",
+    "alt": "Hayedeh in a magazine photograph from 1974.",
+    "credit": {
+     "by": "Unknown author (Ettelaat-e Banovan magazine, 1974)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hayedeh_1974.jpg"
+    },
+    "w": 743,
+    "h": 908
+   }
+  },
+  {
+   "name": "Googoosh",
+   "role": "Singer and actress",
+   "years": "born 1950",
+   "text": "Born in Tehran. She sang as a child in her father’s stage shows. After the 1979 revolution she was not allowed to perform in public for about 21 years. In 2000 she left for Canada and began a comeback tour in Toronto.",
+   "img": {
+    "src": "media/iran/p-googoosh.webp",
+    "alt": "Googoosh on stage at the Hollywood Bowl in Los Angeles in May 2018.",
+    "credit": {
+     "by": "BBC Persian",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Googoosh_at_the_Hollywood_Bowl,_May_2018_01.jpg"
+    },
+    "w": 900,
+    "h": 506
+   }
+  },
+  {
+   "name": "Parissa",
+   "role": "Classical singer",
+   "years": "born 1950",
+   "text": "Born in Tonekabon. She studied Persian classical singing with Mahmoud Karimi and has sung in Iran and abroad, including at the Shiraz Arts Festival.",
+   "img": {
+    "src": "media/iran/p-parissa.webp",
+    "alt": "Parissa, a Persian classical singer.",
+    "credit": {
+     "by": "Daraafraz",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Parissa_(aka_Parisa),_Persian_Classical_Vocalist_(Singer)_and_Persian_Vocal_Music_Master.jpg"
+    },
+    "w": 400,
+    "h": 600
+   }
+  },
+  {
+   "name": "Mahsa Vahdat",
+   "role": "Singer",
+   "years": "born 1973",
+   "text": "Born in Tehran. She sings Persian classical and world music, often to poems by Hafez and Rumi. Since 1979 women in Iran have not been allowed to sing solo for mixed or male audiences, so she has recorded and performed mostly abroad. She also sings with her sister Marjan Vahdat.",
+   "img": {
+    "src": "media/iran/p-mahsa.webp",
+    "alt": "Mahsa Vahdat in 2018.",
+    "credit": {
+     "by": "Persian Dutch Network",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_vocalist_Mahsa_Vahdat_2018.jpg"
+    },
+    "w": 900,
+    "h": 624
+   }
+  },
+  {
+   "name": "Mohammad-Reza Shajarian",
+   "role": "Singer, ostad (master)",
+   "years": "1940–2020",
+   "text": "He began singing on Radio Khorasan in 1959. He is widely seen as a master of Persian classical singing, and his voice was loved in Iran and around the world.",
+   "img": {
+    "src": "media/iran/p-shajarian.webp",
+    "alt": "Mohammad-Reza Shajarian.",
+    "credit": {
+     "by": "Hamed Malekpour (حامد ملک‌پور)",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mohammad-Reza_Shajarian-ahuR.jpg"
+    },
+    "w": 742,
+    "h": 534
+   }
+  },
+  {
+   "name": "Hossein Alizadeh",
+   "role": "Tar, shurangiz and setar player, composer",
+   "years": "born 1951",
+   "text": "A teacher and player who has worked to preserve the radif and has played with many singers. He appears in this page’s hero photo with the Hamavayan Ensemble.",
+   "img": {
+    "src": "media/iran/p-alizadeh.webp",
+    "alt": "Hossein Alizadeh in concert in the Netherlands in 2016.",
+    "credit": {
+     "by": "Persian Dutch Network",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hossein_Alizadeh_-_Persian_musician_2016.jpg"
+    },
+    "w": 900,
+    "h": 644
+   }
+  },
+  {
+   "name": "Kayhan Kalhor",
+   "role": "Kamancheh and setar player, composer",
+   "years": "born 1964",
+   "text": "An Iranian Kurdish musician. He won a Grammy Award for Best Global Music Album as a member of the Silk Road Ensemble.",
+   "img": {
+    "src": "media/iran/p-kalhor.webp",
+    "alt": "Kayhan Kalhor at an event in Tehran in December 2017.",
+    "credit": {
+     "by": "Iman Hamikhah",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kayhan_Kalhor_20171226_08.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Shahram Nazeri",
+   "role": "Singer of classical, Kurdish and Sufi music",
+   "years": "born 1950",
+   "text": "Born in Kermanshah, of Kurdish origin. He sings classical and traditional Kurdish and Persian music, and has been accompanied by masters such as Jalil Shahnaz and Hossein Alizadeh.",
+   "img": {
+    "src": "media/iran/p-nazeri.webp",
+    "alt": "Shahram Nazeri in concert in Madrid in 2011.",
+    "credit": {
+     "by": "Reza1615",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Shahram_Nazeri.jpg"
+    },
+    "w": 900,
+    "h": 666
+   }
+  },
+  {
+   "name": "Manoochehr Sadeghi",
+   "role": "Santur master",
+   "years": "born 1938",
+   "text": "Born in Tehran, and now a teacher and performer in the United States. He received a National Heritage Fellowship from the US National Endowment for the Arts in 2003. He plays the santur in the two videos on this page.",
+   "img": {
+    "src": "media/iran/p-sadeghi.webp",
+    "alt": "Manoochehr Sadeghi in a white jacket holding two mallets over a santur, in an older studio photograph.",
+    "credit": {
+     "by": "Afshin Max Sadeghi",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Manoochehr_Sadeghi.gif"
+    },
+    "w": 645,
+    "h": 564
+   }
+  },
+  {
+   "name": "Mohammad Reza Azadehfar",
+   "role": "Santur player and professor of ethnomusicology",
+   "years": "born 1969",
+   "text": "Born in Isfahan. He studied the santur with Faramarz Payvar and Saeed Sabet. He is the player in one of the santur recordings on this page.",
+   "img": {
+    "src": "media/iran/p-azadehfar.webp",
+    "alt": "Mohammad Reza Azadehfar in a studio portrait, wearing a hat and a light jacket.",
+    "credit": {
+     "by": "Mup99ma",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Prof_Mohammad_Reza_Azadehfar.jpg"
+    },
+    "w": 900,
+    "h": 852
+   }
+  },
+  {
+   "name": "Peyman Heydarian",
+   "role": "Santur player",
+   "years": "",
+   "text": "He plays the santur in the first recording on this page, made at SOAS in London on 7 April 2011. We know nothing more from the sources we found, so we say nothing more.",
+   "img": {
+    "src": "media/iran/p-heydarian.webp",
+    "alt": "Peyman Heydarian playing the santoor in London in 2011.",
+    "credit": {
+     "by": "Xavier Serra",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santoor_(8629144022).jpg"
+    },
+    "w": 768,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Arya Tabibzadeh",
+   "role": "Kamancheh player and singer",
+   "years": "",
+   "text": "He plays the kamancheh and sings in the Dokhtaran-e Quchan recording on this page. We know nothing more from the sources we found, so we say nothing more.",
+   "img": {
+    "src": "media/iran/p-arya.webp",
+    "alt": "A young man and an older man standing in an instrument shop. The Commons file is named for Arya Tabibzadeh, 2016.",
+    "credit": {
+     "by": "Pirhayati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:AryaTabibzadeh2.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  }
+ ],
+ "facts": [
+  "The radif is the old repertoire of Persian classical music. It has more than 250 melodic units called gushe, and it is passed from master to student by ear. Learning it takes at least ten years. UNESCO listed it in 2009.",
+  "A dastgah is a group of melodies in one mood. More than 50 are known, but 12 are most often played. Shur and Mahur are called the “mothers” of all dastgahs.",
+  "The word setar means “three strings” in Persian, though today it usually has four. It is played with the right index finger.",
+  "The santur is a hammered dulcimer of Iranian origin.",
+  "In 2017 the art of making and playing the kamancheh was added to UNESCO’s Intangible Cultural Heritage lists of Iran and Azerbaijan.",
+  "The tombak (also called tonbak or zarb) is a goblet drum and the main percussion instrument of Persian music. Solos can last ten minutes or more.",
+  "The zurkhaneh (“house of strength”) has a sunken pit. Athletes train to the beat of a zarb played by the morshed, who also recites poems. UNESCO listed the rituals in 2010.",
+  "Nowruz means “new day”. It is the Iranian New Year, on the spring equinox around 20 March, and has been celebrated for more than 3,000 years.",
+  "The ney has five or six finger holes and one thumb hole, and has been played for more than 4,500 years.",
+  "Since the 1979 revolution, women in Iran have not been allowed to sing solo for mixed or male audiences. Women can still sing in groups or for women-only audiences. This is one reason several women on this page perform or record abroad."
+ ],
+ "sources": [
+  {
+   "label": "Music of Iran (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Iran"
+  },
+  {
+   "label": "Radif of Iranian music (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/radif-of-iranian-music-00279"
+  },
+  {
+   "label": "Radif (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Radif_(music)"
+  },
+  {
+   "label": "Dastgah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dastgah"
+  },
+  {
+   "label": "Tar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tar_(string_instrument)"
+  },
+  {
+   "label": "Setar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Setar"
+  },
+  {
+   "label": "Santur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Santur"
+  },
+  {
+   "label": "Kamancheh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kamancheh"
+  },
+  {
+   "label": "Ney (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ney"
+  },
+  {
+   "label": "Tombak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tombak"
+  },
+  {
+   "label": "Daf (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daf"
+  },
+  {
+   "label": "Barbat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Barbat_(lute)"
+  },
+  {
+   "label": "Pahlevani and zoorkhaneh rituals (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pahlevani_and_zoorkhaneh_rituals"
+  },
+  {
+   "label": "Nowruz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nowruz"
+  },
+  {
+   "label": "Sima Bina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sima_Bina"
+  },
+  {
+   "label": "Mahsa Vahdat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahsa_Vahdat"
+  },
+  {
+   "label": "Googoosh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Googoosh"
+  },
+  {
+   "label": "Parisa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Parisa"
+  },
+  {
+   "label": "Hayedeh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hayedeh"
+  },
+  {
+   "label": "Mohammad-Reza Shajarian (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohammad-Reza_Shajarian"
+  },
+  {
+   "label": "Hossein Alizadeh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hossein_Alizadeh"
+  },
+  {
+   "label": "Kayhan Kalhor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kayhan_Kalhor"
+  },
+  {
+   "label": "Shahram Nazeri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shahram_Nazeri"
+  },
+  {
+   "label": "Mirza Abdollah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mirza_Abdollah"
+  },
+  {
+   "label": "Manoochehr Sadeghi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Manoochehr_Sadeghi"
+  },
+  {
+   "label": "Mohammad Reza Azadehfar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohammad_Reza_Azadehfar"
+  }
+ ]
+}

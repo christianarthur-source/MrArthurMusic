@@ -1,0 +1,346 @@
+{
+ "id": "zimbabwe",
+ "name": "Zimbabwe",
+ "tagline": "Mbira, hosho and the sound of Shona music",
+ "region": "Africa",
+ "where": "Zimbabwe: home of the Shona people, who are at least 70% of the country",
+ "intro": "The mbira (say \"mm-BEER-ah\") is a Shona instrument: a wooden board with metal keys that you pluck with your thumbs. The Shona people live mostly in Zimbabwe, and they speak chiShona. The mbira makes a rippling, repeating sound, and the music builds in cycles that change a little each time round. Hosho shakers keep the beat, and singers and dancers join in. For many Shona families the mbira dzavadzimu (\"mbira of the ancestors\") is very special, so we show only public music and teaching here.",
+ "hello": "Say hello in Shona: \"Mhoro!\" (MHO-ro). To an elder or a group, say \"Mhoroi\" (mho-ROY). Then ask \"Makadii?\" (ma-ka-DEE), which means \"How are you?\"",
+ "hero": {
+  "src": "media/zimbabwe/hero-mbira-hosho.webp",
+  "alt": "Zimbabwean musicians pose with a mbira and hosho shakers.",
+  "credit": {
+   "by": "Malante",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:AFRO_BREEZE_MBIRA_AND_HOSHO_POSE.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "A mbira being played",
+   "performer": "A mbira player (name and place not stated), recorded by jakobthiesen",
+   "instrument": "Mbira",
+   "src": "media/zimbabwe/mbira-recording.mp3",
+   "listenFor": "Rippling, repeating notes plucked with the thumbs. Listen for how the pattern keeps going round and changes a little each time. We do not know which mbira tradition this player follows.",
+   "credit": {
+    "by": "jakobthiesen",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/jakobthiesen/sounds/120739/"
+   },
+   "img": {
+    "src": "media/zimbabwe/kwenda-ucla.webp",
+    "alt": "A smiling man with long locks, in a black-and-white patterned shirt, sits outdoors under a large tree and holds a wooden mbira on his lap. The Commons file names him as the mbira player Forward Kwenda, playing at the UCLA campus in Los Angeles in 2011. He is not named as the player on this recording; the photo shows a mbira player in a public performance.",
+    "credit": {
+     "by": "Nolan Warden",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Forward_Kwenda.jpg"
+    },
+    "w": 1200,
+    "h": 1804
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Mbira dzavadzimu",
+   "local": "(mbira of the ancestors)",
+   "family": "Plucked idiophone · lamellophone",
+   "img": {
+    "src": "media/zimbabwe/mbira-in-deze.webp",
+    "alt": "A mbira dzavadzimu with rows of metal keys sitting inside a large gourd.",
+    "caption": "A mbira dzavadzimu in its deze.",
+    "credit": {
+     "by": "Alex Weeks",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mbira_dzavadzimu_in_deze.jpg"
+    },
+    "w": 1200,
+    "h": 1148
+   },
+   "text": "A mbira dzavadzimu has a wooden board with metal keys, usually 22 to 28 of them, in three groups: two on the left and one on the right. The player plucks the keys with the thumbs and fingers. The mbira dzavadzimu is used in the bira, an all-night ceremony where families call on their ancestors, so it is very important to many Shona families. Players often play in pairs: the kushaura leads, and the kutsinhira answers with a matching part. The Play it! keys are real recordings of a mbira from Zimbabwe.",
+   "play": "mbira"
+  },
+  {
+   "name": "Deze",
+   "local": "(gourd)",
+   "family": "Resonator",
+   "img": {
+    "src": "media/zimbabwe/deze.webp",
+    "alt": "A large round gourd, called a deze, used to hold a mbira.",
+    "caption": "A deze.",
+    "credit": {
+     "by": "Alex Weeks (English Wikipedia)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Deze.jpg"
+    },
+    "w": 1200,
+    "h": 1164
+   },
+   "text": "The deze is a large gourd (a calabash). Players often set the mbira inside it. The gourd makes the sound louder and fuller, like a built-in amplifier."
+  },
+  {
+   "name": "Nyunga nyunga",
+   "family": "Plucked idiophone · lamellophone",
+   "img": {
+    "src": "media/zimbabwe/nyunga-nyunga-met.webp",
+    "alt": "A small nyonganyonga mbira made of wood, shell, metal and beads.",
+    "caption": "A nyonganyonga from about 1900. The Met says it is possibly Barwe, from Mozambique, next to Zimbabwe.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Crosby Brown Collection of Musical Instruments, 1889 (Open Access)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/503679"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1624
+   },
+   "text": "The nyunga nyunga is a smaller mbira. It normally has 15 keys in two rows. It is part of the same family of instruments as the mbira dzavadzimu."
+  },
+  {
+   "name": "Hosho",
+   "local": "(shakers)",
+   "family": "Percussion · shaker",
+   "img": {
+    "src": "media/zimbabwe/hosho.webp",
+    "alt": "A pair of hosho, two round gourd shakers.",
+    "caption": "A pair of hosho.",
+    "credit": {
+     "by": "Alex Weeks (English Wikipedia)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hosho_instrument.jpg"
+    },
+    "w": 1200,
+    "h": 770
+   },
+   "text": "Hosho are a pair of gourds filled with seeds, usually hota seeds. A player holds one in each hand and shakes them. Some people think hosho just fill in the background, but mbira players treat them as a lead part. They keep everyone together, and they have also been a way for women to join in mbira music."
+  }
+ ],
+ "arts": [
+  {
+   "name": "A mbira group",
+   "img": {
+    "src": "media/zimbabwe/mbira-group.webp",
+    "alt": "Five musicians standing on a stage with microphones, some holding instruments.",
+    "credit": {
+     "by": "Magadu emily",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mbira_DzeNharira.jpg"
+    },
+    "w": 1080,
+    "h": 810
+   },
+   "text": "This group, Mbira dzeNharira, was photographed in Zimbabwe in 2020. The person who shared the photo says the group is keeping the art of African culture alive through music."
+  },
+  {
+   "name": "Three instruments, one sound",
+   "img": {
+    "src": "media/zimbabwe/three-instruments.webp",
+    "alt": "A mbira dzavadzimu in a deze, a nyunga nyunga mbira and hosho shakers together.",
+    "credit": {
+     "by": "Kkhemet at English Wikipedia",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mbiras.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "This photo shows a mbira dzavadzimu in a deze at the top, a nyunga nyunga at the bottom and hosho at the bottom left. Together they are the sounds of a mbira group."
+  },
+  {
+   "name": "Music and dance",
+   "img": {
+    "src": "media/zimbabwe/music-dance.webp",
+    "alt": "Dancers at a music and dance event in Zimbabwe.",
+    "credit": {
+     "by": "Darius mutamba",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Music_and_dance_-2.jpg"
+    },
+    "w": 1600,
+    "h": 1098
+   },
+   "text": "Music and dance go together. This photo of dancers in Zimbabwe was taken in 2015 for the Wiki Loves Africa photo contest."
+  },
+  {
+   "name": "A carnival drummer",
+   "img": {
+    "src": "media/zimbabwe/carnival-drummer.webp",
+    "alt": "A drummer at the carnival in Harare, Zimbabwe.",
+    "credit": {
+     "by": "TJ Maposhere",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carnival_Harare_Drummer.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A drummer plays at the carnival in Harare, the capital of Zimbabwe, in 2015."
+  }
+ ],
+ "people": [
+  {
+   "name": "Stella Chiweshe",
+   "role": "Mbira player and singer",
+   "years": "1946–2023",
+   "text": "She learned the mbira dzavadzimu in the late 1960s, when few women played it. She began recording in 1974, joined the National Dance Company of Zimbabwe in 1981, and later added electric instruments to her band.",
+   "img": {
+    "src": "media/zimbabwe/p-stella.webp",
+    "alt": "Stella Chiweshe being interviewed on a news programme.",
+    "credit": {
+     "by": "ATV News",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:StellaChiweshe2012.jpg"
+    },
+    "w": 478,
+    "h": 660
+   }
+  },
+  {
+   "name": "Chiwoniso Maraire",
+   "role": "Singer, songwriter and mbira player",
+   "years": "1976–2013",
+   "text": "She was the daughter of mbira master Dumisani Maraire. Her first album, Ancient Voices, came out in 1998, and she was nominated for a Kora Award in 1999.",
+   "img": {
+    "src": "media/zimbabwe/p-chiwoniso.webp",
+    "alt": "Chiwoniso Maraire singing into a microphone.",
+    "credit": {
+     "by": "CHR!S",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chiwoniso.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Hope Masike",
+   "role": "Mbira player, singer and dancer",
+   "years": "born 1984",
+   "text": "Called the “Princess of Mbira”, she is from Harare. She studied ethnomusicology at the Zimbabwe College of Music and won the first Outstanding Female Musician award at the National Arts Merit Awards in 2013.",
+   "img": {
+    "src": "media/zimbabwe/p-hope.webp",
+    "alt": "Hope Masike in 2014.",
+    "credit": {
+     "by": "Times Up LInz",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hope_Masike_in_2014.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Ephat Mujuru",
+   "role": "Mbira master",
+   "years": "1950–2001",
+   "text": "He learned mbira from his grandfather, a spirit medium. He formed the group Spirit of the People and taught mbira at the University of Washington in Seattle."
+  },
+  {
+   "name": "Thomas Mapfumo",
+   "role": "Singer and bandleader",
+   "years": "born 1945",
+   "text": "Known as the “Lion of Zimbabwe”. He created chimurenga music by moving the sound of the mbira onto electric guitars, and he sang mostly in Shona. He lived in the United States for about twenty years and gave concerts in Zimbabwe again in 2018.",
+   "img": {
+    "src": "media/zimbabwe/p-mapfumo.webp",
+    "alt": "Thomas Mapfumo performing at a festival in Toronto.",
+    "credit": {
+     "by": "Anya Wassenberg",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:ThomasMapfumo2011.jpg"
+    },
+    "w": 754,
+    "h": 574
+   }
+  },
+  {
+   "name": "Oliver “Tuku” Mtukudzi",
+   "role": "Singer and guitarist",
+   "years": "1952–2019",
+   "text": "Born in Highfield, Harare. His “Tuku Music” was sung mostly in Shona, and he was a UNICEF Goodwill Ambassador for Southern Africa.",
+   "img": {
+    "src": "media/zimbabwe/p-tuku.webp",
+    "alt": "Oliver Mtukudzi and his band performing in Columbus, Ohio.",
+    "credit": {
+     "by": "Jshecket",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tuku.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  }
+ ],
+ "facts": [
+  "The mbira is a Shona instrument: a wooden board with metal keys, plucked with the thumbs and fingers.",
+  "A mbira dzavadzimu usually has 22 to 28 keys. The nyunga nyunga mbira normally has 15.",
+  "The deze is a gourd that holds the mbira and makes it louder.",
+  "Hosho are gourd shakers filled with seeds, and mbira players treat them as a lead part.",
+  "In 2020 UNESCO added the art of making and playing mbira in Malawi and Zimbabwe to its list of Intangible Cultural Heritage.",
+  "Chimurenga music takes its name from Murenga, a leader of the 1896 uprising, and Thomas Mapfumo helped move the sound of the mbira onto electric guitar."
+ ],
+ "sources": [
+  {
+   "label": "Mbira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mbira"
+  },
+  {
+   "label": "Hosho (instrument) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hosho_(instrument)"
+  },
+  {
+   "label": "Shona people (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shona_people"
+  },
+  {
+   "label": "Mbira/Sansi (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
+  },
+  {
+   "label": "Shona greetings (Bantu Plaza)",
+   "url": "https://bantuplaza.com/chishona-for-beginners-greetings-tone-first-phrases/"
+  },
+  {
+   "label": "Stella Chiweshe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Stella_Chiweshe"
+  },
+  {
+   "label": "Chiwoniso Maraire (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chiwoniso_Maraire"
+  },
+  {
+   "label": "Hope Masike (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hope_Masike"
+  },
+  {
+   "label": "Ephat Mujuru (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ephat_Mujuru"
+  },
+  {
+   "label": "Thomas Mapfumo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Mapfumo"
+  },
+  {
+   "label": "Oliver Mtukudzi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oliver_Mtukudzi"
+  }
+ ]
+}

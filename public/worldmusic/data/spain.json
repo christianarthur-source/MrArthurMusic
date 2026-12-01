@@ -1,0 +1,632 @@
+{
+ "id": "spain",
+ "name": "Spain",
+ "tagline": "Flamenco, guitar, bagpipes and human towers",
+ "region": "Europe",
+ "where": "Spain, in south-west Europe. Flamenco comes from Andalusia in the south. Sardana and castells come from Catalonia in the north-east, the gaita from Galicia in the north-west, and the txalaparta from the Basque Country.",
+ "intro": "Spain is not one sound, it is many. In the south, flamenco joins singing (cante), guitar (toque), dance (baile) and handclaps (palmas) in one fiery art. In Catalonia, people join hands to dance the sardana, and teams climb on each other’s shoulders to build human towers. In Galicia, bands of bagpipes play. In the Basque Country, two players hit long wooden boards like a rhythm conversation. Spain’s music mixed Roman, Jewish, Moorish and Roma ideas over many centuries.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-la). In the morning say \"Buenos días\" (BWEH-nos DEE-as).",
+ "hero": {
+  "src": "media/spain/hero-street-musicians.webp",
+  "tall": true,
+  "alt": "Four street musicians play a double bass, two violins and a cello on a Madrid street at night, with sheet music on stands and neon shop signs behind them.",
+  "credit": {
+   "by": "Tomás Fano",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Madrid._Street_musicians._Arenal_street._Spain_(4080449926).jpg"
+  },
+  "w": 1600,
+  "h": 2400
+ },
+ "listen": [
+  {
+   "title": "Flamenco in a small café in Seville",
+   "performer": "Guitarists, a percussionist and a woman dancer, recorded in Seville in 2015",
+   "instrument": "Guitar, cajón, palmas, dance",
+   "src": "media/spain/flamenco-cafe.mp3",
+   "listenFor": "Guitar chords and fast runs, the thump of a drum, handclaps (palmas) and the dancer’s shoes, all in one room. Flamenco usually repeats a cycle of 12 beats.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/499645/"
+   },
+   "img": {
+    "src": "media/spain/hero.webp",
+    "alt": "A flamenco show in Madrid: a woman dancer, a man dancer and a singer all clap together. This is a different group from the recording.",
+    "credit": {
+     "by": "Gerda Arendt",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flamenco,_Madrid,_clapping.jpg"
+    },
+    "w": 1600,
+    "h": 1194
+   }
+  },
+  {
+   "title": "Flamenco guitar on a street in Granada",
+   "performer": "A street guitarist in Granada, 2011",
+   "instrument": "Flamenco guitar",
+   "src": "media/spain/guitar-granada.mp3",
+   "listenFor": "Quick strumming and super-fast single notes (picados) on a nylon-string guitar, played by a busker in the city of the Alhambra.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/161702/"
+   },
+   "img": {
+    "src": "media/spain/guitar-jerez.webp",
+    "alt": "A flamenco guitarist seated at a table with his guitar at a feria in Jerez de la Frontera. He is a different player from the Granada busker on the recording.",
+    "credit": {
+     "by": "El Pantera",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Luis_de_Perikin_-_IMG_20230506_190653.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "A dancer’s heel rhythms",
+   "performer": "A Spanish flamenco dancer, no music",
+   "instrument": "Footwork (zapateado)",
+   "src": "media/spain/heel-rhythms.mp3",
+   "listenFor": "The dancer’s shoes are the drum. The rhythms speed up, slow down and change suddenly. Near the end, the audience cheers “olé!”.",
+   "credit": {
+    "by": "phonoflora",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/phonoflora/sounds/500141/"
+   },
+   "img": {
+    "src": "media/spain/bailaora-seville.webp",
+    "alt": "A flamenco dancer in black with a red shawl dances on a small wooden board in front of a guitarist and a cajón player, with a crowd watching, at the Plaza de España in Seville. She is not the dancer on the recording.",
+    "credit": {
+     "by": "Fresandia",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bailaora_at_the_Plaza_de_Espa%C3%B1a_in_Seville.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "A sardana in Catalonia",
+   "performer": "Cobla Ciutat de Girona, at a town festival in Cardedeu, 2011",
+   "instrument": "Cobla (band)",
+   "src": "media/spain/sardana-cobla.mp3",
+   "listenFor": "A cobla is a band of mostly wind instruments. The sardana has a light, steady beat that the dancers count as they step in their circle.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/141555/"
+   },
+   "img": {
+    "src": "media/spain/cobla-palamos.webp",
+    "alt": "A cobla band in blue shirts playing oboe-like tenoras, trumpets, trombone and a double bass at a sardana gathering in Palamós. It is a different cobla from the recording.",
+    "credit": {
+     "by": "Peminsu",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cobla_Baix_Empord%C3%A0_Aplec_de_Palam%C3%B3s.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Gaitas (bagpipes) in Galicia",
+   "performer": "Real Banda de Gaitas, at a wine festival in Ribadavia, 2018",
+   "instrument": "Gaita band",
+   "src": "media/spain/gaitas-ribadavia.mp3",
+   "listenFor": "Many bagpipes play the same tune together with a steady low drone underneath. This was recorded outdoors on a phone, so you can also hear the festival.",
+   "credit": {
+    "by": "MonkeyEDZ",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/MonkeyEDZ/sounds/428760/"
+   },
+   "img": {
+    "src": "media/spain/gaiteiros-pontevedra.webp",
+    "alt": "A group of gaiteiros in traditional dress playing bagpipes and drums in a square in Pontevedra, Galicia. It is a different band from the recording.",
+    "credit": {
+     "by": "Estevoaei",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gaiteiros_na_praza_da_Peregrina,_Pontevedra.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Txalaparta in the Basque Country",
+   "performer": "Txalaparta players in Santurtzi, Bizkaia, 2013",
+   "instrument": "Txalaparta",
+   "src": "media/spain/txalaparta.mp3",
+   "listenFor": "Wooden boards hit with sticks. Two players answer each other: one hits, then the other, like a conversation in rhythm.",
+   "credit": {
+    "by": "kushif",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/kushif/sounds/201160/"
+   },
+   "img": {
+    "src": "media/spain/txalaparta-vitoria.webp",
+    "alt": "Two players strike wooden boards with long sticks at a txalaparta in Vitoria-Gasteiz. They are not the players on the recording.",
+    "credit": {
+     "by": "Alberto Cabello from Vitoria Gasteiz",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Txalaparta_(19806751883).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "A sardana in Barcelona",
+   "src": "media/spain/sardana-santjaume.mp4",
+   "poster": "media/spain/sardana-santjaume.poster.webp",
+   "watchFor": "Everyone holds hands in a circle and takes small counted steps. The dancers are in Plaça de Sant Jaume, and a cobla band plays nearby.",
+   "credit": {
+    "by": "Túrelio",
+    "licence": "CC BY-SA 3.0 DE",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source": "https://commons.wikimedia.org/wiki/File:SardanaPlSantJaume_9081.ogv"
+   }
+  },
+  {
+   "title": "Castells: a human tower in Barcelona",
+   "src": "media/spain/castellers-pi.mp4",
+   "poster": "media/spain/castellers-pi.poster.webp",
+   "watchFor": "This team (a colla castellera) is building a castell in Plaça del Pi in 2024. Watch the tower go up level by level. Castells are on UNESCO’s list of cultural heritage.",
+   "credit": {
+    "by": "Joe Mabel",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Castellers_ascending_in_the_Plaça_del_Pi.webm"
+   }
+  },
+  {
+   "title": "Palmas for tangos",
+   "src": "media/spain/palmas-tangos.mp4",
+   "poster": "media/spain/palmas-tangos.poster.webp",
+   "watchFor": "Palmas are the handclaps that keep the beat in flamenco. This is a rhythm for “tangos” counted at 120 beats per minute. Try clapping along!",
+   "credit": {
+    "by": "Santiago Sanchez Cifuentes",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Palmas_para_tangos,_120_BPM.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Guitar",
+   "local": "(guitarra)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/spain/guitar-ramirez.webp",
+    "alt": "A Spanish guitar with a light wooden body and a dark neck.",
+    "caption": "A guitar made in Madrid in 1912 by Manuel Ramírez. It was given to the museum by Emilita Segovia.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Guitar_MET_DP335036.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "Spain’s best-loved instrument. Flamenco players strum fast (rasgueado) and play lightning-quick single notes (picados). Classical guitarists such as Francisco Tárrega and Andrés Segovia moved the guitar from small rooms to big concert halls. The blind composer Joaquín Rodrigo wrote the famous guitar concerto Concierto de Aranjuez."
+  },
+  {
+   "name": "Cajón",
+   "local": "(say \"ka-HONE\")",
+   "family": "Percussion · box drum",
+   "img": {
+    "src": "media/spain/cajon.webp",
+    "alt": "A cajón player shows typical hand positions on a flamenco cajón.",
+    "credit": {
+     "by": "Gibmetal77 at English Wikipedia",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cajón_hand_positions.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A wooden box you hit with your hands. It comes from Peru, not Spain! After a 1977 visit to Lima, the guitarist Paco de Lucía brought one to Spain, and now it is part of flamenco. Hitting different spots on the front gives different sounds, from deep thumps to sharp slaps.",
+   "play": "flamenco-kit"
+  },
+  {
+   "name": "Castanets",
+   "local": "(castañuelas, palillos)",
+   "family": "Percussion · clappers",
+   "img": {
+    "src": "media/spain/castanets.webp",
+    "alt": "A pair of wooden castanets with a cord.",
+    "credit": {
+     "by": "TheMexican",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Castanuelas1.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Two hollow shells tied together with a cord, held in the hand. The name comes from castanea, the chestnut. You see them most in folk dances like the jota and in classical Spanish dance. In traditional flamenco the rhythm usually comes from palmas and footwork instead. The Play it! pad uses a plastic castanet.",
+   "play": "flamenco-kit"
+  },
+  {
+   "name": "Gaita",
+   "local": "(say \"GUY-ta\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/spain/gaita-galega.webp",
+    "alt": "Galician bagpipes with a bag, a melody pipe and drone pipes.",
+    "caption": "Galician bagpipes with the tenor drone (ronqueta).",
+    "credit": {
+     "by": "Policisne",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gaita_Galega.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The bagpipe of Galicia, in north-west Spain. The bag is made from a whole goat hide. A conical melody pipe plays the tune and a low drone (the ronco) hums underneath. “Gaita” is the general word for bagpipe across northern Spain."
+  },
+  {
+   "name": "Txalaparta",
+   "local": "(say \"cha-la-PAR-ta\")",
+   "family": "Percussion · wooden boards",
+   "img": {
+    "src": "media/spain/txalaparta.webp",
+    "alt": "Players hit wooden boards with sticks at a txalaparta performance.",
+    "credit": {
+     "by": "Donostia-San Sebastian 2016",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Txalaparta_0001.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "A Basque instrument made of long boards of wood (or stone). Traditionally it was played at cider-making time: the board that pressed the apples was hit to call the neighbours to a party. Two players take turns hitting the boards."
+  },
+  {
+   "name": "Trikitixa",
+   "local": "(say \"tree-kee-CHEE-ya\")",
+   "family": "Free reed · button accordion",
+   "img": {
+    "src": "media/spain/trikitixa.webp",
+    "alt": "Iker Goenaga, a trikitixa player.",
+    "caption": "Iker Goenaga, a trikitilari (trikitixa player).",
+    "credit": {
+     "by": "Dani Blanco, Argia",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Iker-goenaga.jpg"
+    },
+    "w": 320,
+    "h": 428
+   },
+   "text": "A small two-row button accordion, played at Basque festivals and dances. The first written evidence of it in the Basque Country is from 1889."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Flamenco",
+   "img": {
+    "src": "media/spain/bailaora.webp",
+    "alt": "A flamenco dancer (bailaora) in a long dress at a tablao in Barcelona.",
+    "credit": {
+     "by": "ArmKa",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bailaora_of_Tablao_de_Carmen.jpg"
+    },
+    "w": 768,
+    "h": 960
+   },
+   "text": "Flamenco grew in Andalusia, in the south, and Roma (gitano) families have shaped it a great deal. It has four parts: cante (singing), toque (guitar), baile (dance) and palmas (handclaps). Each style has its own rhythm, called a palo, such as soleá or bulerías. UNESCO listed flamenco as world cultural heritage in 2010."
+  },
+  {
+   "name": "The jota",
+   "img": {
+    "src": "media/spain/jota.webp",
+    "alt": "Dancers perform the jota aragonesa in traditional costume.",
+    "credit": {
+     "by": "Azahara00",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Baile_de_Jota_aragonesa.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "A song and dance known all over Spain, and most important in Aragon. It usually has a bouncy three-beat rhythm, and dancers often wear regional costume and play castanets."
+  },
+  {
+   "name": "The sardana",
+   "img": {
+    "src": "media/spain/sardana.webp",
+    "alt": "People of all ages dance a sardana in circles on a city square while a cobla musician plays; the bell of a brass horn and a sheet of music fill the left foreground.",
+    "credit": {
+     "by": "Ekaterina Díaz",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sardana_(71558317).jpeg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "The dance of Catalonia. People hold hands in a circle and take counted steps sideways, young and old together. Anyone can join a circle. Today’s long sardana lasts about 12 to 13 minutes."
+  },
+  {
+   "name": "Castells",
+   "img": {
+    "src": "media/spain/castells.webp",
+    "alt": "A multi-level human tower, called a castell, in Catalonia.",
+    "credit": {
+     "by": "Mike McBey",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Human_Towers_-_Castellers_(27756507567).jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "At festivals in Catalonia, teams called colles build human towers, standing on each other’s shoulders. The first towers were recorded in the town of Valls in 1712. Today women and men both take part. UNESCO listed castells as world cultural heritage in 2010."
+  }
+ ],
+ "people": [
+  {
+   "name": "Paco de Lucía",
+   "role": "Flamenco guitarist",
+   "years": "1947–2014",
+   "text": "A virtuoso known for super-fast picados and for adding ideas from jazz. In the 1970s he made ten albums with the singer Camarón de la Isla.",
+   "img": {
+    "src": "media/spain/p-paco.webp",
+    "alt": "Paco de Lucía at a festival in Málaga.",
+    "credit": {
+     "by": "montuno",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Paco_de_Lucia_1.jpg"
+    },
+    "w": 768,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Camarón de la Isla",
+   "role": "Flamenco singer",
+   "years": "1950–1992",
+   "text": "From San Fernando, near Cádiz. Many people think he was the greatest flamenco singer of all time. With Paco de Lucía and the guitarist Tomatito he helped bring flamenco back to a huge audience.",
+   "img": {
+    "src": "media/spain/p-camaron.webp",
+    "alt": "Camarón de la Isla (left) and Paco de Lucía in 1969.",
+    "caption": "Camarón (left) and Paco de Lucía, 1969.",
+    "credit": {
+     "by": "Pérez De León",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Camarón_De_La_Isla_and_Paco_De_Lucía_(1969).jpg"
+    },
+    "w": 480,
+    "h": 364
+   }
+  },
+  {
+   "name": "Carmen Amaya",
+   "role": "Flamenco dancer",
+   "years": "1918–1963",
+   "text": "Born in the Somorrostro district of Barcelona, she was nicknamed “La Capitana” (The Captain). She was the first woman to master the fast footwork that had been kept for the best male dancers.",
+   "img": {
+    "src": "media/spain/p-amaya.webp",
+    "alt": "A statue honouring Carmen Amaya in Begur.",
+    "caption": "A monument to Carmen Amaya in Begur, Catalonia.",
+    "credit": {
+     "by": "flamenc",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carmen_Amaya_Begur.jpg"
+    },
+    "w": 900,
+    "h": 1500
+   }
+  },
+  {
+   "name": "La Niña de los Peines",
+   "role": "Flamenco singer (Pastora Pavón)",
+   "years": "1890–1969",
+   "text": "From Seville. She began singing for the public at age 8 and is thought of as the most important woman flamenco singer of the 20th century.",
+   "img": {
+    "src": "media/spain/p-ninapeines.webp",
+    "alt": "An old portrait of Pastora Pavón.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:La_niña_de_los_peines.jpg"
+    },
+    "w": 216,
+    "h": 324
+   }
+  },
+  {
+   "name": "Estrella Morente",
+   "role": "Flamenco singer",
+   "years": "born 1980",
+   "text": "Born in Granada, the daughter of the singer Enrique Morente and the dancer Aurora Carbonell. She has sung with her father since she was seven and made her first album in 2001.",
+   "img": {
+    "src": "media/spain/p-morente.webp",
+    "alt": "Estrella Morente singing.",
+    "credit": {
+     "by": "Junta Informa (Alelapenya)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Estrella_Morente_cropped.jpg"
+    },
+    "w": 597,
+    "h": 802
+   }
+  },
+  {
+   "name": "Montserrat Caballé",
+   "role": "Opera singer",
+   "years": "1933–2018",
+   "text": "A soprano from Barcelona who became world famous in 1965 when she stepped in at the last minute at Carnegie Hall. She sang the song “Barcelona” with Freddie Mercury.",
+   "img": {
+    "src": "media/spain/p-caballe.webp",
+    "alt": "Montserrat Caballé in 1971.",
+    "credit": {
+     "by": "Unknown photographer (Mondadori Publishers)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Montserrat_Caballé_1971c.jpg"
+    },
+    "w": 673,
+    "h": 972
+   }
+  },
+  {
+   "name": "Rosalía",
+   "role": "Singer-songwriter",
+   "years": "born 1992",
+   "text": "A Catalan singer who studied music at college. Her album El mal querer (2018) mixes flamenco with pop and hip-hop and made flamenco ideas popular with a new generation.",
+   "img": {
+    "src": "media/spain/p-rosalia.webp",
+    "alt": "Rosalía at an awards show.",
+    "credit": {
+     "by": "MTV International",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rosalía_MTV.jpg"
+    },
+    "w": 900,
+    "h": 506
+   }
+  },
+  {
+   "name": "Francisco Tárrega",
+   "role": "Classical guitarist and composer",
+   "years": "1852–1909",
+   "text": "Called the “father of the modern classical guitar”. He wrote Recuerdos de la Alhambra, which uses a fast shimmering strumming sound called tremolo.",
+   "img": {
+    "src": "media/spain/p-tarrega.webp",
+    "alt": "Francisco Tárrega.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Francisco_Tarrega.jpg"
+    },
+    "w": 829,
+    "h": 600
+   }
+  }
+ ],
+ "facts": [
+  "UNESCO named flamenco part of the world’s cultural heritage on 16 November 2010. Flamenco joins song, guitar, dance, handclaps and footwork.",
+  "Most flamenco counts a repeating cycle of 12 beats. Soleá, seguiriya and bulería are three different ways of placing the accents in it.",
+  "The cajón is a box drum from Peru. After visiting Lima in 1977, Paco de Lucía brought one to Spain for his music.",
+  "Spain’s music is a melting pot of Roman, Jewish, Moorish and Roma influences. In Al-Andalus, the Muslim-ruled south, rulers kept court musicians, such as the lute player Ziryab.",
+  "Castells (human towers) were named world cultural heritage by UNESCO on the same day as flamenco: 16 November 2010.",
+  "Joaquín Rodrigo lost his sight at age three and wrote his music in Braille. His Concierto de Aranjuez is one of the most famous pieces for classical guitar."
+ ],
+ "sources": [
+  {
+   "label": "Flamenco (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Flamenco"
+  },
+  {
+   "label": "Cajón (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Caj%C3%B3n"
+  },
+  {
+   "label": "Music of Spain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Spain"
+  },
+  {
+   "label": "Castell (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Castell"
+  },
+  {
+   "label": "Sardana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sardana"
+  },
+  {
+   "label": "Jota (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jota_(music)"
+  },
+  {
+   "label": "Galician gaita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Galician_gaita"
+  },
+  {
+   "label": "Txalaparta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Txalaparta"
+  },
+  {
+   "label": "Trikiti (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Trikiti"
+  },
+  {
+   "label": "Castanets (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Castanets"
+  },
+  {
+   "label": "Paco de Lucía (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Paco_de_Luc%C3%ADa"
+  },
+  {
+   "label": "Camarón de la Isla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Camar%C3%B3n_de_la_Isla"
+  },
+  {
+   "label": "Carmen Amaya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carmen_Amaya"
+  },
+  {
+   "label": "La Niña de los Peines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/La_Ni%C3%B1a_de_los_Peines"
+  },
+  {
+   "label": "Estrella Morente (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Estrella_Morente"
+  },
+  {
+   "label": "Montserrat Caballé (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Montserrat_Caball%C3%A9"
+  },
+  {
+   "label": "Rosalía (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rosal%C3%ADa"
+  },
+  {
+   "label": "Francisco Tárrega (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Francisco_T%C3%A1rrega"
+  },
+  {
+   "label": "Andrés Segovia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Segovia"
+  },
+  {
+   "label": "Joaquín Rodrigo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Rodrigo"
+  }
+ ]
+}

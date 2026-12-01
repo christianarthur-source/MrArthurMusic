@@ -1,0 +1,863 @@
+{
+ "id": "france",
+ "name": "France",
+ "tagline": "Breton pipe bands and night dances, Paris accordions, gypsy jazz, Corsican voices and a festival that started here",
+ "region": "Europe",
+ "where": "France: Brittany in the northwest, Auvergne and Provence in the centre and south, the island of Corsica, the city of Paris, and the overseas islands of Guadeloupe and Réunion",
+ "intro": "France has many musical worlds. In Brittany, bagads (pipe bands with bagpipes, bombardes and drums) march and compete, and whole villages dance together at a fest-noz, a “night festival”. In Paris, dance halls and street corners rang with accordions. In Provence one player holds a pipe in one hand and a drum stick in the other. In Corsica, men sing in three parts with no instruments. In the 1930s, Django Reinhardt and Stéphane Grappelli made gypsy jazz in Paris, and composers like Rameau, Debussy and Ravel changed classical music. France also includes islands like Guadeloupe and Réunion, which have their own music. And since 1982, France has celebrated the Fête de la Musique every 21 June, a day when anyone can play music outside. Today about 120 countries join in.",
+ "hello": "Say hello in French: \"Bonjour!\" (bohn-ZHOOR) in the day, or \"Salut!\" (sah-LOO) with friends",
+ "hero": {
+  "src": "media/france/hero.webp",
+  "alt": "Bagad Melinerion, a Breton pipe band, at the national bagad championship at Le Quartz in Brest, Brittany, in 2019.",
+  "credit": {
+   "by": "Jérémy Kergourlay",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Bagadoù_Brest_2019_-_Bagad_Bagad_Melinerion_02.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "A wedding band in Brittany",
+   "performer": "A traditional band playing for newlyweds at a wedding in Brittany (recorded by Anilan)",
+   "instrument": "Traditional Breton band",
+   "src": "media/france/wedding-brittany.mp3",
+   "listenFor": "A traditional band plays for a wedding in Brittany. The recordist does not name the players or the instruments, so listen for yourself: can you hear a bombarde, bagpipes or an accordion?",
+   "credit": {
+    "by": "Anilan",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Anilan/sounds/840922/"
+   },
+   "img": {
+    "src": "media/france/bombarde-biniou-players.webp",
+    "alt": "Dancers in a hand-held circle at a fest-deiz in Loc-Envel, Brittany, in 2016. Two small seated musicians are on the stage at the right; the file title names them as Gwen Dayot (bombarde) and Job Defernez (biniou). They are not the band in the recording.",
+    "credit": {
+     "by": "Kergourlay",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dayot-Defernez_fest-deiz_Rando_Muco_01.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Singing in Breton in a bar on Ouessant",
+   "performer": "A group of folk singers in a bar on the island of Ouessant (Ushant), Brittany",
+   "instrument": "Voices",
+   "src": "media/france/ushant-singers.mp3",
+   "listenFor": "Friends sing in the Breton language, then talk and laugh between songs. This is a real evening in a bar, recorded with permission, not a concert.",
+   "credit": {
+    "by": "Anilan",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/Anilan/sounds/840905/"
+   },
+   "img": {
+    "src": "media/france/fest-deiz-singers.webp",
+    "alt": "Serge and Maudez Louarn singing at a fest-deiz in Loc-Envel, Brittany, in 2016. They are not the singers in the recording.",
+    "credit": {
+     "by": "Kergourlay",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Louarn_fest-deiz_Rando_Muco.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "A fest-noz far away in the night",
+   "performer": "A fest-noz in Brittany, heard from a distance (recorded by philippe b)",
+   "instrument": "Dance music, heard in the distance",
+   "src": "media/france/fest-noz-distant.mp3",
+   "listenFor": "Dance music drifting across a summer night in Brittany. Because it is far away, you hear the beat and the tune but not the details, just like someone walking toward the dance.",
+   "credit": {
+    "by": "philippe b",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/philippe%20b/sounds/165568/"
+   },
+   "img": {
+    "src": "media/france/fest-noz-craca.webp",
+    "alt": "People dancing in a ring at a fest-noz at the old mill of Craca in Brittany, in daylight. A different fest-noz from the one in the recording.",
+    "credit": {
+     "by": "PhilEOS",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fest-noz_%C3%A0_Moulin_de_Craca.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "A street accordion in Paris",
+   "performer": "A street accordionist near the Centre Pompidou, Paris, recorded in 2011 by Luís Gustavo Martins",
+   "instrument": "Accordion",
+   "src": "media/france/accordion-paris.mp3",
+   "listenFor": "The accordion is the sound of the Paris dance halls. This one was recorded on a phone on the street, so you can hear the city around the music.",
+   "credit": {
+    "by": "lmartins",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/lmartins/sounds/131481/"
+   },
+   "img": {
+    "src": "media/france/balluche.webp",
+    "alt": "Le Balluche de la Saugrenue, a modern band that plays the bal musette and the realist chanson of the 1920s and 1930s. They are not the player in the recording.",
+    "credit": {
+     "by": "Jean-françois Caire",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Balluche_saugrenue_ptit_bal_perdu.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "An old-fashioned accordion in Nice",
+   "performer": "An accordion player on Castle Hill in Nice, recorded in 2023 by kevp888",
+   "instrument": "Accordion",
+   "src": "media/france/accordion-nice.mp3",
+   "listenFor": "A gentle, old-style tune in a garden, with blackbirds singing and visitors walking by. The recordist says it sounded like music from old French films. Headphones work best.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/688091/"
+   },
+   "img": {
+    "src": "media/france/accordionist-montmartre.webp",
+    "alt": "A street accordionist playing a red accordion in Montmartre, Paris. A different player from the one in Nice in the recording.",
+    "credit": {
+     "by": "Neo_II",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Accordionist,_Montmartre,_Paris.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The town band on the Fête de la Musique",
+   "performer": "Fanfare municipale de Nanterre (the town brass band), Nanterre near Paris, 21 June 2022",
+   "instrument": "Brass band",
+   "src": "media/france/fanfare-nanterre.mp3",
+   "listenFor": "On 21 June, bands play in the streets for free. This French town band plays an Italian folk song, Bella Ciao: on the Fête de la Musique, people share music from everywhere. Listen for the crowd clapping at the end.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/640068/"
+   },
+   "img": {
+    "src": "media/france/fete-brest-band.webp",
+    "alt": "A town band with brass and woodwind players under trees at the Fête de la Musique 2011 in Brest. A different band from the Nanterre band in the recording.",
+    "credit": {
+     "by": "Thesupermat",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Brest_-_f%C3%AAte_de_la_musique_2011_-_Jazzyroise_big_band_-_001.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A hurdy-gurdy in the street (recorded in Italy)",
+   "performer": "A street musician in Turin, Italy, recorded in 2016 by dobroide",
+   "instrument": "Hurdy-gurdy (vielle à roue)",
+   "src": "media/france/hurdy-gurdy-turin.mp3",
+   "listenFor": "We could not find an open recording of a French hurdy-gurdy player, so this one comes from a street in Turin, Italy. The same kind of instrument is played in France. Listen for the steady drone under the tune, like a bagpipe made of strings.",
+   "credit": {
+    "by": "dobroide",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/dobroide/sounds/352575/"
+   },
+   "img": {
+    "src": "media/france/hurdy-gurdy-player.webp",
+    "alt": "A man playing a hurdy-gurdy at a street market in Grand Rapids, USA, in 2011. A different player from the street player in Italy in the recording.",
+    "credit": {
+     "by": "Steven Depolo from Grand Rapids MI, USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jesse_McIntosh_plays_the_hurdy_gurdy_Eastown_Bizarre_Bazaar_Grand_Rapids_MI_June_2011.jpg"
+    },
+    "w": 1000,
+    "h": 668
+   }
+  },
+  {
+   "title": "Ma bergère est tendre et fidèle (1600s)",
+   "performer": "Trio Musica Humana (Gérémie Arcache, Lucie Larnicol, Samuel Auclair) with about 250 young singers, La Seine Musicale, near Paris, 2026",
+   "instrument": "Children’s choir, cello and keyboard",
+   "src": "media/france/lambert-bergere.mp3",
+   "listenFor": "Michel Lambert wrote this song in the 1600s. Today 250 young singers aged 11 to 14 perform it with a cello. Listen for the simple, flowing tune and the clapping at the end.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/859776/"
+   },
+   "img": {
+    "src": "media/france/lambert-house.webp",
+    "alt": "The gothic doorway of the house of the Baroque composer Michel Lambert in Vivonne, France.",
+    "credit": {
+     "by": "Thérèse Gaigé",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maison_Michel_Lambert_(Vivonne,_86)_-_03.jpg"
+    },
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Rameau, Gavotte and Variations",
+   "performer": "Martha Goldstein, harpsichord (named in the Commons categories; we do not know where it was recorded)",
+   "instrument": "Harpsichord",
+   "src": "media/france/rameau-gavotte.mp3",
+   "listenFor": "Jean-Philippe Rameau wrote this dance tune for the harpsichord. Hear the tune first, then how it changes in each variation. A harpsichord plucks its strings, so each note starts sharp and fades fast.",
+   "credit": {
+    "by": "Martha Goldstein",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_(1).ogg"
+   },
+   "img": {
+    "src": "media/france/rameau.webp",
+    "alt": "A portrait of Jean-Philippe Rameau, attributed to Joseph Aved, about 1728.",
+    "credit": {
+     "by": "Attributed to Joseph Aved",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Attribué_à_Joseph_Aved,_Portrait_de_Jean-Philippe_Rameau_(vers_1728)_-_001.jpg"
+    },
+    "w": 600,
+    "h": 818
+   }
+  },
+  {
+   "title": "Ravel, Pavane pour une infante défunte",
+   "performer": "Thérèse Dussaut, piano (recorded in Seattle in 1976)",
+   "instrument": "Piano",
+   "src": "media/france/ravel-pavane.mp3",
+   "listenFor": "A slow, noble dance written by Maurice Ravel in 1899. The pianist, Thérèse Dussaut, was born in Versailles, France. This is an older recording from 1976. Listen for the long, singing tune and Ravel’s soft, colourful chords.",
+   "credit": {
+    "by": "Therese Dussaut (pianist)",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Thérèse_Dussaut_-_Pavane_pour_une_infante_défunte.ogg"
+   },
+   "img": {
+    "src": "media/france/ravel-house.webp",
+    "alt": "The house of Maurice Ravel in Montfort-l’Amaury near Paris, where he lived from 1921. Not a picture of the performer in the recording.",
+    "credit": {
+     "by": "Lionel Allorge",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maison_de_Maurice_Ravel_%C3%A0_Montfort-l%27Amaury_le_24_juillet_2012_-_01.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Debussy, Deuxième Arabesque (played in Madrid)",
+   "performer": "Patrizia Prati, piano, live at the Museum of Romanticism in Madrid, Spain, 2016",
+   "instrument": "Piano",
+   "src": "media/france/debussy-arabesque.mp3",
+   "listenFor": "Claude Debussy wrote this as a young man. Listen for the quick, rippling notes that curl and turn like the curved lines called arabesques in art. This performance was recorded in Spain, not in France.",
+   "credit": {
+    "by": "Patrizia Prati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Deuxième_Arabesque_-_Patrizia_Prati.ogg"
+   },
+   "img": {
+    "src": "media/france/debussy-piano-1893.webp",
+    "alt": "Claude Debussy at the piano in 1893 in the house of his friend Ernest Chausson at Luzancy, with other people around. Not the pianist in the recording.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Debussy_1893.jpg"
+    },
+    "w": 1160,
+    "h": 1186
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Kost ar c’hoad: a Breton gavotte at a fest-deiz",
+   "src": "media/france/kost-ar-c-hoad.mp4",
+   "poster": "media/france/kost-ar-c-hoad.poster.webp",
+   "watchFor": "A fest-deiz is a “day festival”, like a fest-noz but in the afternoon. The dancers move together and repeat the same crossed steps of the “kost ar c’hoad”, a Breton gavotte. It was filmed at Loc-Envel in 2016 at a dance led by the Frères Morvan.",
+   "credit": {
+    "by": "Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kost_ar_c'hoad.ogv"
+   }
+  },
+  {
+   "title": "Skolvan: a Breton kas a-barzh dance",
+   "src": "media/france/skolvan-kas-a-barzh.mp4",
+   "poster": "media/france/skolvan-kas-a-barzh.poster.webp",
+   "watchFor": "Breton dancers perform a dance called the kas a-barzh at a concert by the band Skolvan at the Festival Interceltique de Lorient in 2014. This clip has no sound, so watch the steps only.",
+   "credit": {
+    "by": "XIIIfromTOKYO",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:FIL_2014_-_Skolvan_-_Kas_a-barzh_-_1538_2.ogv"
+   }
+  },
+  {
+   "title": "A bagad at the Festival des filets bleus",
+   "src": "media/france/bagad-concarneau.mp4",
+   "poster": "media/france/bagad-concarneau.poster.webp",
+   "watchFor": "Watch the pipers and bombarde players and the drummers. A bagad plays all together, and the drums keep the beat steady. This clip comes from the Festival des filets bleus in Concarneau, 2015.",
+   "credit": {
+    "by": "Julien1978",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Festival_des_filets_bleus_2015.webm"
+   }
+  },
+  {
+   "title": "Gwoka in the spice market, Basse-Terre, Guadeloupe",
+   "src": "media/france/gwoka-basse-terre.mp4",
+   "poster": "media/france/gwoka-basse-terre.poster.webp",
+   "watchFor": "Guadeloupe is an island that belongs to France. Gwoka is its music, with ka drums and singing in Creole. This short clip shows traditional gwoka music played at the spice market of Basse-Terre in 2013, to raise money for the Red Cross. The picture is not very sharp.",
+   "credit": {
+    "by": "LPLT",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Musique_Gwoka.webm"
+   }
+  },
+  {
+   "title": "A free concert on the Fête de la Musique",
+   "src": "media/france/fete-aulnay.mp4",
+   "poster": "media/france/fete-aulnay.poster.webp",
+   "watchFor": "On 21 June towns across France put stages in the street. Here the French singer Gilbert Montagné sings in Aulnay-sous-Bois in 2023. This is a pop song, shown here to give you a feel for the festival. The video is tall, made for a phone screen.",
+   "credit": {
+    "by": "ESC0601",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Vidéo_de_Gilbert_Montagné_interprétant_son_titre_«_Les_Sunlights_des_tropiques_»_à_Aulnay-sous-Bois_pour_la_fête_de_la_musique_2023.webm"
+   }
+  },
+  {
+   "title": "Hurdy-gurdy: a song by Machaut from the 1300s",
+   "src": "media/france/hurdy-gurdy-machaut.mp4",
+   "poster": "media/france/hurdy-gurdy-machaut.poster.webp",
+   "watchFor": "Watch how the crank spins a wheel against the strings while the other hand presses the keys. The song, “Je vivroie liement”, was written by the French composer Guillaume de Machaut. The player, Emilio Villalba, plays a hurdy-gurdy built after pictures from the 1400s. We have not checked where he is from, so this is not a recording of a French player.",
+   "credit": {
+    "by": "Emilio Villalba",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Emilio_Villalba.-_Zanfona_s._XV_(Hurdy_gurdy)._Je_vivroie_liement.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Bombarde",
+   "local": "(say “bom-BARD”)",
+   "family": "Wind · double-reed shawm",
+   "img": {
+    "src": "media/france/bombarde.webp",
+    "alt": "A bombard, the Breton oboe, in F, made by Tudual Hervieux.",
+    "credit": {
+     "by": "Talabardio",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bombard_in_F_by_Tudual_Hervieux.jpg"
+    },
+    "w": 900,
+    "h": 1480
+   },
+   "text": "A loud, bright double-reed pipe from Brittany, a cousin of the oboe. It is played in the fest-noz and in the bagad, often with a bagpipe. In the photo from a fest-deiz at Loc-Envel (see the recordings above), Gwen Dayot plays the bombarde and Job Defernez the biniou."
+  },
+  {
+   "name": "Binioù kozh",
+   "local": "(say “BEEN-yoo KOZH”)",
+   "family": "Wind · small bagpipe",
+   "img": {
+    "src": "media/france/biniou-kozh.webp",
+    "alt": "A biniou kozh, a small Breton bagpipe, made by Jorj Bothua.",
+    "credit": {
+     "by": "Limesle",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Biniou-kozh-monte.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Kozh means “old” in Breton. This is the small, high-sounding bagpipe of Brittany. A bagad uses bigger bagpipes (binioù) together with bombardes and drums. The idea of the bagad came from Scottish pipe bands, but it plays mainly Breton music."
+  },
+  {
+   "name": "Cabrette",
+   "local": "(say “kah-BRET”)",
+   "family": "Wind · bellows bagpipe",
+   "img": {
+    "src": "media/france/cabrette.webp",
+    "alt": "A cabrette, the bagpipe of Auvergne, made in a workshop in Toulouse.",
+    "credit": {
+     "by": "Claude Roméro (atelier de facture instrumentale du Centre Occitan des Musiques et Danses Traditionnelles, Toulouse)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cabreta.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "The cabrette (“little goat”) is a bagpipe from Auvergne in central France. Instead of blowing into it, the player pumps a bellows. When people from Auvergne moved to Paris in the 1800s, they opened cafés where dancers danced the bourrée to the cabrette. It is also called a musette, and the bal musette dances began with this bagpipe."
+  },
+  {
+   "name": "Hurdy-gurdy",
+   "local": "(vielle à roue, say “vee-YELL ah ROO”)",
+   "family": "String · wheel-bowed",
+   "img": {
+    "src": "media/france/hurdy-gurdy.webp",
+    "alt": "A hurdy-gurdy made by Joseph Pajot in 1893.",
+    "caption": "A vielle à roue made by Joseph Pajot in 1893.",
+    "credit": {
+     "by": "Cjp24",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pajot_Jeune,_Vielle_à_roue.jpg"
+    },
+    "w": 1200,
+    "h": 814
+   },
+   "text": "A string instrument that makes its sound with a hand-cranked wheel rubbing the strings, like a round violin bow. The player presses keys with the other hand to change notes. Most have drone strings, so it sounds a bit like a bagpipe. In the Paris cafés of the 1800s it was often heard with the cabrette at the bourrée."
+  },
+  {
+   "name": "Accordion",
+   "local": "(accordéon)",
+   "family": "Free reed · bellows",
+   "img": {
+    "src": "media/france/accordion-met.webp",
+    "alt": "A French accordion made by Alexandre Père & Fils in 1850–55, with a decorated case.",
+    "caption": "An accordion made in France in 1850–55, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Accordion_MET_DP105215.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1200
+   },
+   "text": "Squeeze the bellows and air flows over metal reeds. Italian and Paris players who played the accordion joined the Auvergne cafés, and it took over from the bagpipe in the bal musette, playing waltzes and polkas. The sound is still the sound of Paris for many people."
+  },
+  {
+   "name": "Galoubet and tambourin",
+   "local": "(say “gah-loo-BAY” and “tom-boor-AN”)",
+   "family": "Wind and percussion · pipe and drum",
+   "img": {
+    "src": "media/france/tambourinaire.webp",
+    "alt": "A tambourinaire (woman) of Provence, a player of the galoubet and tambourin.",
+    "credit": {
+     "by": "jean-louis zimmermann",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tambourinaire_femme.jpg"
+    },
+    "w": 900,
+    "h": 1336
+   },
+   "text": "In Provence, in southern France, one person plays both. The galoubet is a small pipe with only three holes, played with one hand, while the other hand beats the tambourin, a long, narrow drum. A player of the pair is a tambourinaire."
+  },
+  {
+   "name": "Breton harp",
+   "local": "(telenn, say “TEL-en”)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/france/telenn.webp",
+    "alt": "The Telenn Gentañ, a Celtic harp made in 1953 by Jord Cochevelou.",
+    "caption": "The Telenn Gentañ, the first new Breton harp, made in 1953.",
+    "credit": {
+     "by": "Jérémy Kergourlay",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Harpe_Celtique_Telenn_Gentañ_-_Alan_Stivell_-_01.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "The telenn is the harp of Brittany. In 1953 Jord Cochevelou built a new Celtic harp, the Telenn Gentañ. His son Alan Stivell learned to play it and, from the 1970s on, brought the Breton harp to listeners all over the world."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Fest-noz: the “night festival”",
+   "img": {
+    "src": "media/france/fest-noz-cleder.webp",
+    "alt": "A fest-noz of the Frères Morvan in Cléder, Finistère, in 2013.",
+    "credit": {
+     "by": "Kergourlay",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fest-Noz_Cléder_2013_11.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Fest means “festival” and noz means “night” in Breton. At a fest-noz, people dance in groups while musicians play acoustic instruments. About a thousand are held every year, and UNESCO notes how open they are to others. A fest-deiz is the same thing in the afternoon. The fest-noz joined UNESCO’s list of living heritage in 2012."
+  },
+  {
+   "name": "Bagads",
+   "img": {
+    "src": "media/france/bagad-parade.webp",
+    "alt": "Bagadoù from the Lorient area in the Moustoir stadium during the Grande Parade of the Festival Interceltique de Lorient, 2024.",
+    "credit": {
+     "by": "XIIIfromTOKYO",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:FIL_2024_-_Grande_parade_-_Bagadoù_du_pays_de_Lorient_-_8Y4A3354.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A bagad is a Breton band of bagpipes, bombardes and drums. Bagads march in parades like this one at the Festival Interceltique de Lorient, and they compete in a national championship."
+  },
+  {
+   "name": "Women of the bagad world",
+   "img": {
+    "src": "media/france/ploermel-women.webp",
+    "alt": "Women with accordions and clarinets in traditional costume at the bagad contest in Ploërmel, 2025.",
+    "credit": {
+     "by": "Annick Bregain",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bombarde_et_accordéons_à_Ploërmel_en_2025.jpg"
+    },
+    "w": 900,
+    "h": 1260
+   },
+   "text": "Brittany’s music is played by women and men. At a bagad contest in Ploërmel in 2025, women played accordions and clarinets in traditional costume."
+  },
+  {
+   "name": "Gypsy jazz (jazz manouche)",
+   "img": {
+    "src": "media/france/kamlo.webp",
+    "alt": "The Kamlo quintet on stage at the Festival Django Reinhardt in Samois-sur-Seine, 2009: three guitarists (including Victorine Martin), a double bass player and a harmonica player.",
+    "credit": {
+     "by": "Myrabella",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:30e_festival_Django_Reinhardt_Samois_-_Kamlo_quintet.jpg"
+    },
+    "w": 1200,
+    "h": 698
+   },
+   "text": "Gypsy jazz grew out of the Quintette du Hot Club de France, formed in Paris in 1934 by the guitarist Django Reinhardt and the violinist Stéphane Grappelli. It came from the Manouche people, a Romani group in France, and it has stayed popular with them. Every year the Festival Django Reinhardt is held at Samois-sur-Seine, where Django lived at the end of his life. The photo shows the Kamlo quintet there in 2009, with three guitars, a double bass and a harmonica."
+  },
+  {
+   "name": "Bal musette in Paris",
+   "img": {
+    "src": "media/france/balajo.webp",
+    "alt": "The Balajo dance hall in the rue de Lappe, Paris, 1936, where the musette is played and danced to.",
+    "credit": {
+     "by": "Willem van de Poll (Nationaal Archief, The Hague)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:De_Balajo_in_de_Rue_de_Lappe_waar_de_Musette_wordt_gespeeld_en_gedanst,_Bestanddeelnr_190-0798.jpg"
+    },
+    "w": 1200,
+    "h": 986
+   },
+   "text": "A “bal musette” is a dance hall with a small band. It began in Paris in the 1880s in cafés owned by people from Auvergne, with bagpipes and hurdy-gurdies, and then the accordion took over. The music played waltzes, polkas and the bourrée. This photo of the Balajo was taken in 1936. The singer Édith Piaf sang about the accordion in “L’Accordéoniste”."
+  },
+  {
+   "name": "Corsican voices",
+   "img": {
+    "src": "media/france/filetta.webp",
+    "alt": "The Corsican polyphonic group A Filetta performing in Reims in 2022.",
+    "credit": {
+     "by": "G.Garitan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flaneries_musicales_a_filetta_1160239.jpg"
+    },
+    "w": 1200,
+    "h": 682
+   },
+   "text": "In Corsica, singers stand close together and sing in three parts with no instruments: this is cantu in paghjella. UNESCO lists it as a living heritage that needs help to be passed on. We could not find an open recording to put here, so please look up a group such as A Filetta, shown here, and listen with care: this singing is sung in church and outside it."
+  },
+  {
+   "name": "Fête de la Musique",
+   "img": {
+    "src": "media/france/fete-palais-royal.webp",
+    "alt": "Celtic music on the main stage in the Palais Royal gardens for the Fête de la Musique, Paris, 2015.",
+    "credit": {
+     "by": "Jean-Pierre Dalbéra",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:La_fête_de_la_musique_au_Palais_Royal_à_Paris,_2015.jpg"
+    },
+    "w": 1200,
+    "h": 808
+   },
+   "text": "It began in Paris in 1982. The culture minister Jack Lang and Maurice Fleuret wanted people to come out into the streets and play. Every 21 June, bands, choirs and beginners play for free in squares, gardens and streets. The idea spread, and about 120 countries now celebrate it. Could your school have one?"
+  },
+  {
+   "name": "Maloya from Réunion",
+   "img": {
+    "src": "media/france/waro.webp",
+    "alt": "Danyel Waro in concert at a Kabar on Réunion Island, 2015.",
+    "credit": {
+     "by": "Reneza",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Danyel_Waro_-_Kabar_Etang_Salé_1.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Réunion is an island in the Indian Ocean that belongs to France. Maloya began with the music of enslaved people from Africa and Madagascar and of workers from India. It is sung in Réunionese Creole with percussion. It was banned in the 1970s, but today it is on UNESCO’s list (2009). Danyel Waro, shown here, is a maloya singer and poet. Guadeloupe has its own music, gwoka (UNESCO 2014): see the video above."
+  }
+ ],
+ "people": [
+  {
+   "name": "Édith Piaf",
+   "role": "Singer",
+   "years": "1915–1963",
+   "text": "Born in Paris as Édith Giovanna Gassion. Her signature song is “La Vie en rose” (words written 1945). She also sang “Non, je ne regrette rien” (1960) and kept performing at the Paris Olympia until months before her death at age 47.",
+   "img": {
+    "src": "media/france/p-piaf.webp",
+    "alt": "Édith Piaf singing in Rotterdam in 1962.",
+    "credit": {
+     "by": "Eric Koch for Anefo (Nationaal Archief)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Édith_Piaf_914-6440.jpg"
+    },
+    "w": 900,
+    "h": 1364
+   }
+  },
+  {
+   "name": "Django Reinhardt",
+   "role": "Guitarist and composer",
+   "years": "1910–1953",
+   "text": "Born in Belgium into a French family of Manouche Romani people. A fire burned two fingers of his left hand, so he taught himself to play with the other fingers. In 1934 he and the violinist Stéphane Grappelli formed the Quintette du Hot Club de France in Paris, which started gypsy jazz.",
+   "img": {
+    "src": "media/france/p-django.webp",
+    "alt": "Django Reinhardt at the Aquarium jazz club in New York, about 1946.",
+    "credit": {
+     "by": "William P. Gottlieb (restored by Adam Cuerden)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Django_Reinhardt_(Gottlieb_07301).jpg"
+    },
+    "w": 900,
+    "h": 944
+   }
+  },
+  {
+   "name": "Nadia Boulanger",
+   "role": "Composer, conductor and teacher",
+   "years": "1887–1979",
+   "text": "Born in Paris. She became a famous music teacher: Aaron Copland, Quincy Jones, Philip Glass and Astor Piazzolla all studied with her.",
+   "img": {
+    "src": "media/france/p-boulanger.webp",
+    "alt": "Nadia Boulanger in 1910.",
+    "credit": {
+     "by": "Agence de presse Meurisse",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nadia_Boulanger_1910.jpg"
+    },
+    "w": 900,
+    "h": 1174
+   }
+  },
+  {
+   "name": "Cécile Chaminade",
+   "role": "Composer and pianist",
+   "years": "1857–1944",
+   "text": "Born in Paris. She wrote piano pieces, songs and a Concertino for flute (1902). In 1913 she became the first woman composer to receive the French Legion of Honour.",
+   "img": {
+    "src": "media/france/p-chaminade.webp",
+    "alt": "A black-and-white portrait of Cécile Chaminade.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cecile_chaminade.jpg"
+    },
+    "w": 900,
+    "h": 1424
+   }
+  },
+  {
+   "name": "Alan Stivell",
+   "role": "Breton harpist, singer and bombarde player",
+   "years": "born 1944",
+   "text": "Born Alan Cochevelou. His father Georges Cochevelou rebuilt the Breton harp, and Alan began playing it at age nine. From the early 1970s he brought the Breton harp and Celtic music to listeners around the world.",
+   "img": {
+    "src": "media/france/p-stivell.webp",
+    "alt": "Alan Stivell playing live at the Festival de Cornouaille in Quimper, 2016.",
+    "credit": {
+     "by": "Jérémy Kergourlay",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Festival_de_Cornouaille_2016_-_Alan_Stivell_-_01.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Maurice Ravel",
+   "role": "Composer",
+   "years": "1875–1937",
+   "text": "Born in the Basque town of Ciboure near Biarritz and raised in Paris. He wrote the Pavane pour une infante défunte (1899) and Boléro (1928), where repetition takes the place of development.",
+   "img": {
+    "src": "media/france/p-ravel.webp",
+    "alt": "A portrait of Maurice Ravel published in 1925.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_1925.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Claude Debussy",
+   "role": "Composer",
+   "years": "1862–1918",
+   "text": "Born in Saint-Germain-en-Laye and admitted to the Paris Conservatoire at age ten. He wrote Prelude to the Afternoon of a Faun (1894) and 24 piano preludes. He is often called the first Impressionist composer, though he did not like the label.",
+   "img": {
+    "src": "media/france/p-debussy.webp",
+    "alt": "A photograph of Claude Debussy by Nadar, about 1908.",
+    "credit": {
+     "by": "Nadar",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908,_foto_av_Félix_Nadar.jpg"
+    },
+    "w": 900,
+    "h": 1212
+   }
+  }
+ ],
+ "facts": [
+  "The Fête de la Musique began in Paris in 1982, an idea of culture minister Jack Lang and Maurice Fleuret. It is held every 21 June, and about 120 countries now celebrate it too.",
+  "Fest-noz means “night festival” in Breton. These dances from Brittany were added to UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity in 2012.",
+  "A bagad is a Breton band of bagpipes, bombards and drums. The pipe band tradition in Brittany was inspired by the Scottish example and has grown since the mid-1900s. A bagad plays mainly Breton music.",
+  "Bal musette began in Paris in the 1880s. People from Auvergne opened cafés where dancers danced the bourrée to the cabrette (a bellows bagpipe, also called musette) and the hurdy-gurdy. Later the accordion took over.",
+  "Gypsy jazz (jazz manouche) grew out of the Quintette du Hot Club de France, formed in Paris in 1934 by Django Reinhardt and Stéphane Grappelli. The Festival Django Reinhardt has been held at Samois-sur-Seine since 1968.",
+  "Cantu in paghjella, Corsican singing for three voices with no instruments, is on UNESCO’s list of living heritage that needs urgent safeguarding (inscribed 2009).",
+  "Gwoka, the music, song and dance of Guadeloupe (singing in Creole and rhythms on the ka drums), joined UNESCO’s Representative List in 2014. Maloya from Réunion joined it in 2009.",
+  "The galoubet is a three-hole pipe played with one hand, while the same musician beats a long drum, the tambourin, with the other hand. It is the music of Provence.",
+  "A hurdy-gurdy makes sound with a hand-cranked rosined wheel that rubs the strings. Most have drone strings, so it sounds a bit like a bagpipe."
+ ],
+ "sources": [
+  {
+   "label": "Fête de la Musique (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/F%C3%AAte_de_la_Musique"
+  },
+  {
+   "label": "Fest-noz, Brittany (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/fest-noz-festive-gathering-based-on-the-collective-practice-of-traditional-dances-of-brittany-00707"
+  },
+  {
+   "label": "Fest noz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fest_noz"
+  },
+  {
+   "label": "Bagad (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bagad"
+  },
+  {
+   "label": "Bal-musette (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bal-musette"
+  },
+  {
+   "label": "Cabrette (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cabrette"
+  },
+  {
+   "label": "Hurdy-gurdy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hurdy-gurdy"
+  },
+  {
+   "label": "Gypsy jazz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gypsy_jazz"
+  },
+  {
+   "label": "Django Reinhardt (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Django_Reinhardt"
+  },
+  {
+   "label": "Cantu in paghjella (UNESCO)",
+   "url": "https://ich.unesco.org/en/USL/cantu-in-paghjella-a-secular-and-liturgical-oral-tradition-of-corsica-00315"
+  },
+  {
+   "label": "Gwoka (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/gwoka-music-song-dance-and-cultural-practice-representative-of-guadeloupean-identity-00991"
+  },
+  {
+   "label": "Maloya (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/maloya-00249"
+  },
+  {
+   "label": "Maloya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maloya"
+  },
+  {
+   "label": "The Galoubet in Provence (Pipe and Tabor Compendium)",
+   "url": "https://www.pipeandtaborcompendium.co.uk/worldwide_traditions/France/The%20Galoubet%20A%20Short%20History.html"
+  },
+  {
+   "label": "Alan Stivell (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alan_Stivell"
+  },
+  {
+   "label": "Édith Piaf (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+  },
+  {
+   "label": "Nadia Boulanger (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+  },
+  {
+   "label": "Cécile Chaminade (Britannica)",
+   "url": "https://www.britannica.com/biography/Cecile-Chaminade"
+  },
+  {
+   "label": "Maurice Ravel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  },
+  {
+   "label": "Claude Debussy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+  },
+  {
+   "label": "Jean-Philippe Rameau (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Rameau"
+  },
+  {
+   "label": "Accordion by Alexandre Père & Fils (The Met)",
+   "url": "https://www.metmuseum.org/art/collection/search/503502"
+  }
+ ]
+}

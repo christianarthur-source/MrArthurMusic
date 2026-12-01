@@ -1,0 +1,508 @@
+{
+ "id": "ireland",
+ "name": "Ireland",
+ "tagline": "Jigs, reels, pipes and step dance",
+ "region": "Europe",
+ "where": "The island of Ireland, and Irish communities all over the world",
+ "intro": "Irish traditional music, or \"trad\", is dance music passed from player to player, mostly by ear. Fiddles, tin whistles, flutes, accordions, concertinas, uilleann pipes and the bodhrán drum all play the same melody together, decorating it with quick little ornaments. Musicians meet in pubs and kitchens for a session, and dancers join in at a céilí.",
+ "hello": "Say hello in Irish: \"Dia duit!\" (DEE-ah gwitch)",
+ "hero": {
+  "src": "media/ireland/hero-poitin.webp",
+  "wide": true,
+  "alt": "The Irish band Poitín plays together in a pub: a fiddler, two guitarists, a singer playing the bodhrán and a woman singing, with old posters on the wooden wall behind them.",
+  "credit": {
+   "by": "Jeremy King",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Poitin_Saint_Patrick%27s_night_Zach%27s_Pub_Plzen_CZECHIA_March_2011.jpg"
+  },
+  "w": 1024,
+  "h": 428
+ },
+ "listen": [
+  {
+   "title": "Tin whistle busker",
+   "performer": "A street musician in Belfast, 2022",
+   "instrument": "Tin whistle",
+   "src": "media/ireland/whistle-busker.mp3",
+   "listenFor": "Very fast notes with tiny decorations called cuts and rolls. The player flicks a finger to add a grace note too quick to hear on its own.",
+   "credit": {
+    "by": "iainmccurdy",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/iainmccurdy/sounds/644366/"
+   },
+   "img": {
+    "src": "media/ireland/whistle-spider-stacy.webp",
+    "alt": "A musician plays a tin whistle on stage in front of a microphone, his eyes closed and his fingers on the holes, with drums behind him. He is Spider Stacy of the band The Pogues, not the busker in the recording.",
+    "credit": {
+     "by": "Constantino14",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Spider_stacy_2_-_9_16_2025.jpg"
+    },
+    "w": 1179,
+    "h": 1794
+   }
+  },
+  {
+   "title": "Kesh Jig and Leitrim Fancy",
+   "performer": "Sláinte (band), 2010",
+   "instrument": "Band",
+   "src": "media/ireland/kesh-jig.mp3",
+   "listenFor": "A jig! The notes go in groups of three: “dum-da-da, dum-da-da”. That is 6/8 time.",
+   "credit": {
+    "by": "Sláinte",
+    "licence": "CC BY-SA 3.0 US",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+    "source": "https://commons.wikimedia.org/wiki/File:Slainte_-_Kesh_Jig_Leitrim_Fancy.ogg"
+   },
+   "img": {
+    "src": "media/ireland/ceili-virginia.poster.webp",
+    "alt": "A band plays on a stage while people dance in lines and couples in a hall at a céilí in Virginia, USA. It is not the band in the recording, but jigs are dance music.",
+    "credit": {
+     "by": "Sdkb",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ceili_dance_(Alexandria,_VA,_2019).webm"
+    },
+    "w": 1280,
+    "h": 720
+   }
+  },
+  {
+   "title": "A reel on the uilleann pipes",
+   "performer": "Two street musicians, uilleann pipes and bouzouki, 2007",
+   "instrument": "Uilleann pipes, bouzouki",
+   "src": "media/ireland/pipes-street-reel.mp3",
+   "listenFor": "The drones hum one steady note under the melody. A reel has even, running notes in 4/4 time, so count 1-2-3-4.",
+   "credit": {
+    "by": "dobroide",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/dobroide/sounds/45918/"
+   },
+   "img": {
+    "src": "media/ireland/pipes-david-lim.poster.webp",
+    "alt": "A man in a striped jumper sits at home playing the uilleann pipes, with the bag under his arm. He is not one of the players in the recording.",
+    "credit": {
+     "by": "David Lim (davidlim-uilleannpipes.com)",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%22Down_the_Back_Lane%22,_David_Lim.webm"
+    },
+    "w": 480,
+    "h": 360
+   }
+  },
+  {
+   "title": "A session in a Dublin pub",
+   "performer": "Musicians at The Cobblestone, Dublin, 2016",
+   "instrument": "Session",
+   "src": "media/ireland/cobblestone-session.mp3",
+   "listenFor": "Several instruments play the same tune together while people talk and listen. This is what a real session sounds like.",
+   "credit": {
+    "by": "traggeldy",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/traggeldy/sounds/368830/"
+   },
+   "img": {
+    "src": "media/ireland/session-hamburg.webp",
+    "alt": "Musicians play at a session in an Irish pub: a man with a bodhrán, a woman with a button accordion and a man with a concertina, with candles and pints on the round tables. This is The Old Dubliner pub in Hamburg, Germany, not the pub in Dublin in the recording.",
+    "credit": {
+     "by": "Hinnerk Rümenapf",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Irish_Folk_Session-The_Old_Dubliner_Hamburg_208-0350-f-hinnerk-ruemenapf-prev.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "The bodhrán",
+   "performer": "Hinnerk Rümenapf",
+   "instrument": "Bodhrán",
+   "src": "media/ireland/bodhran.mp3",
+   "listenFor": "The player’s hand inside the drum presses on the skin to change the sound from low and boomy to high and tight.",
+   "credit": {
+    "by": "Hinnerk Rümenapf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodhran-improvisation_hinnerk-ruemenapf.ogg"
+   },
+   "img": {
+    "src": "media/ireland/bodhran-top-end.webp",
+    "alt": "A hand holds a long thin stick upright over the goatskin head of a bodhrán, in the top-end playing style, with the shadow of the other hand on the skin. It is a demonstration photo, not the player in the recording.",
+    "credit": {
+     "by": "Hinnerk Rümenapf",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:203-0046-bodhran_top-end_hinnerk-ruemenapf-v01-i01-h3000.jpg"
+    },
+    "w": 1200,
+    "h": 1792
+   }
+  },
+  {
+   "title": "Step dance shoes",
+   "performer": "An Irish dancer in a school gym, 2013",
+   "instrument": "Hard shoes",
+   "src": "media/ireland/step-dance-feet.mp3",
+   "listenFor": "The dancer’s shoes are the drum: clicks, stamps and super-fast “trebles”.",
+   "credit": {
+    "by": "tim.kahn",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/tim.kahn/sounds/185228/"
+   },
+   "img": {
+    "src": "media/ireland/hard-shoes.webp",
+    "alt": "A black-and-white close-up of a young dancer’s legs in white socks and black leather Irish dance hard shoes with thick heels, standing on a carpet. Shoes like these make the sounds in the recording, but this is a different dancer.",
+    "credit": {
+     "by": "Skubik",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jig_shoe_3.jpg"
+    },
+    "w": 1200,
+    "h": 1254
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Uilleann pipes: Down the Back Lane",
+   "src": "media/ireland/pipes-david-lim.mp4",
+   "poster": "media/ireland/pipes-david-lim.poster.webp",
+   "watchFor": "Watch David Lim’s right elbow pump the bellows. The piper never blows into the uilleann pipes!",
+   "credit": {
+    "by": "David Lim (davidlim-uilleannpipes.com)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Down_the_Back_Lane%22,_David_Lim.webm"
+   }
+  },
+  {
+   "title": "A céilí with a live band",
+   "src": "media/ireland/ceili-virginia.mp4",
+   "poster": "media/ireland/ceili-virginia.poster.webp",
+   "watchFor": "Everyone dances together in lines and couples while a caller tells them the next move. This céilí was in Virginia, USA: Irish music and dance travelled all over the world.",
+   "credit": {
+    "by": "Sdkb",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceili_dance_(Alexandria,_VA,_2019).webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Uilleann pipes",
+   "local": "(say \"ILL-un\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/ireland/pipes-met.webp",
+    "alt": "A set of uilleann pipes lying flat: a leather bag with a pipe attached.",
+    "caption": "Uilleann pipes in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501469"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 528
+   },
+   "text": "“Uilleann” comes from the Irish word for elbow. A small bellows under the arm fills the bag with air. The chanter plays the melody over two octaves, three drones hum underneath, and keys called regulators can add chords."
+  },
+  {
+   "name": "Harp",
+   "local": "(cláirseach)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/ireland/harp-trinity.webp",
+    "alt": "An old wooden harp in a glass case.",
+    "caption": "The Trinity College harp, about 600 years old.",
+    "credit": {
+     "by": "JackGavin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Trinity_College_harp,_Dublin,_Ireland,_2017_(cropped).jpg"
+    },
+    "w": 1000,
+    "h": 1700
+   },
+   "text": "The harp is Ireland’s national symbol. This medieval harp in Trinity College Dublin is the model for the harp on Ireland’s coat of arms and its coins.",
+   "play": "harp"
+  },
+  {
+   "name": "Tin whistle",
+   "local": "(feadóg stáin)",
+   "family": "Wind · whistle",
+   "img": {
+    "src": "media/ireland/whistles.webp",
+    "alt": "Seven tin whistles of different colours lying side by side.",
+    "credit": {
+     "by": "Daniel Fernandez",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tin_Whistles.jpg"
+    },
+    "w": 1400,
+    "h": 1050
+   },
+   "text": "A simple metal whistle with six finger holes, played a bit like a recorder. It is cheap and small, so it is often the first instrument children learn in Ireland.",
+   "play": "whistle"
+  },
+  {
+   "name": "Bodhrán",
+   "local": "(say \"BOW-rawn\")",
+   "family": "Percussion · frame drum",
+   "img": {
+    "src": "media/ireland/bodhran.webp",
+    "alt": "A round frame drum with a goatskin head, and a small double-ended stick.",
+    "credit": {
+     "by": "Leah Ní Chaiside",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bodhr%C3%A1n_agus_Cip%C3%ADn.jpg"
+    },
+    "w": 1197,
+    "h": 1370
+   },
+   "text": "A frame drum with a goatskin head, played with a small stick called a cipín or tipper. It became popular in Irish music in the 1960s."
+  },
+  {
+   "name": "Concertina",
+   "family": "Wind · free reed (squeezebox)",
+   "img": {
+    "src": "media/ireland/concertina-met.webp",
+    "alt": "A small six-sided concertina with buttons on each end.",
+    "caption": "This one was made in London in the 1850s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Purchase, Robert Alonzo Lehman Bequest, 2003",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/503683"
+    },
+    "fit": "contain",
+    "w": 1000,
+    "h": 1202
+   },
+   "text": "A small squeezebox with buttons on both ends. It is especially popular in County Clare. Squeeze and pull the bellows and press the buttons to play the notes."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Sean-nós dance",
+   "img": {
+    "src": "media/ireland/sean-nos.webp",
+    "alt": "People hold hands and dance in a circle at a sean-nós dance workshop.",
+    "credit": {
+     "by": "Benjicarter",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Celtic_Knot_Conference_2024_-_Damhsa_Sean_N%C3%B3s_Dance_Workshop_with_Tura_Artura_7815.jpg"
+    },
+    "w": 1600,
+    "h": 984
+   },
+   "text": "Sean-nós (say \"shan-NOHSS\") means “old style”. Sean-nós dancing is relaxed and low to the floor, and dancers often make up the steps as they go. At this workshop in 2024 people join hands to dance together."
+  },
+  {
+   "name": "The session",
+   "img": {
+    "src": "media/ireland/session-fleadh.webp",
+    "alt": "Musicians play on a small stage at the Fleadh Cheoil festival in Belfast.",
+    "credit": {
+     "by": "Kenneth Allen, geograph.org.uk",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fleadh_Cheoil_session,_Belfast_-_geograph.org.uk_-_8378002.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "A session (seisiún) is a friendly gathering where musicians sit together and play tunes. Anyone who knows the tune can join in. These musicians are at the Fleadh Cheoil, Ireland’s biggest traditional music festival."
+  },
+  {
+   "name": "Step dancing",
+   "img": {
+    "src": "media/ireland/step-pub.webp",
+    "alt": "Step dancers perform on a small stage in a Dublin pub.",
+    "credit": {
+     "by": "charanpal (Flickr)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Irish_girl_step_dancing.jpg"
+    },
+    "w": 1280,
+    "h": 776
+   },
+   "text": "Step dancers keep their arms and upper body still while their feet move fast and precisely. Dance competitions are called feiseanna."
+  },
+  {
+   "name": "Dancing at the pier",
+   "img": {
+    "src": "media/ireland/pier-1913.webp",
+    "alt": "An old black-and-white photo of people dancing on a pier in County Kerry.",
+    "caption": "County Kerry, about 1913.",
+    "credit": {
+     "by": "National Library of Ireland",
+     "licence": "No known copyright restrictions",
+     "licenceUrl": "https://www.flickr.com/commons/usage/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dancing_on_a_pier_during_the_Kilmakilloge_Pattern_in_Co._Kerry_(9347401993).jpg"
+    },
+    "w": 1600,
+    "h": 1136
+   },
+   "text": "A hundred years ago, people danced outdoors at local festivals, on piers and at crossroads, to a fiddle or a melodeon."
+  },
+  {
+   "name": "A whistle in space!",
+   "img": {
+    "src": "media/ireland/whistle-space.webp",
+    "alt": "Astronaut Catherine Coleman plays a tin whistle on board the International Space Station.",
+    "credit": {
+     "by": "NASA TV",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Catherine_Coleman_plays_Paddy_Maloney's_tin_whistle_in_the_Space_Station.jpg"
+    },
+    "w": 1277,
+    "h": 716
+   },
+   "text": "On St. Patrick’s Day 2011, astronaut Catherine Coleman played a tin whistle belonging to Paddy Moloney of The Chieftains on the International Space Station."
+  }
+ ],
+ "people": [
+  {
+   "name": "Turlough O’Carolan",
+   "role": "Harper and composer",
+   "years": "1670–1738",
+   "text": "A blind harper who travelled around Ireland composing tunes for the families he stayed with. His melodies are so loved he is sometimes called Ireland’s national composer."
+  },
+  {
+   "name": "Séamus Ennis",
+   "role": "Uilleann piper and song collector",
+   "years": "1919–1982",
+   "text": "A famous piper who collected almost 2,000 Irish songs and tunes, and helped save the uilleann pipes from dying out."
+  },
+  {
+   "name": "Liam O’Flynn",
+   "role": "Uilleann piper",
+   "years": "1945–2018",
+   "text": "Often called Ireland’s greatest uilleann piper. He played with the band Planxty and took the pipes to audiences around the world.",
+   "img": {
+    "src": "media/ireland/p-oflynn.webp",
+    "alt": "Liam O’Flynn.",
+    "credit": {
+     "by": "Ganainm",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Liam_O'Flinn.jpg"
+    },
+    "w": 250,
+    "h": 382
+   }
+  },
+  {
+   "name": "Sharon Shannon",
+   "role": "Button accordion and fiddle player",
+   "years": "born 1968",
+   "text": "Her first album, in 1991, became the best-selling album of Irish traditional music ever released in Ireland.",
+   "img": {
+    "src": "media/ireland/p-sharon.webp",
+    "alt": "Sharon Shannon playing a button accordion.",
+    "credit": {
+     "by": "Stefan Brending (2eight)",
+     "licence": "CC BY-SA 3.0 DE",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+     "source": "https://commons.wikimedia.org/wiki/File:2018_Sharon_Shannon_-_by_2eight_-_DSC3303.jpg"
+    },
+    "w": 900,
+    "h": 1114
+   }
+  },
+  {
+   "name": "Iarla Ó Lionáird",
+   "role": "Sean-nós singer",
+   "text": "Sings in the old unaccompanied sean-nós style, usually in the Irish language, with long, highly decorated melodies.",
+   "img": {
+    "src": "media/ireland/p-iarla.webp",
+    "alt": "Iarla Ó Lionáird.",
+    "credit": {
+     "by": "Xyzdude",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Iarla_%C3%93_Lion%C3%A1ird_(2011).jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Mary Black",
+   "role": "Folk singer",
+   "years": "born 1955",
+   "text": "One of Ireland’s best-known singers. She sings both traditional folk songs and new songs.",
+   "img": {
+    "src": "media/ireland/p-mary-black.webp",
+    "alt": "Mary Black singing.",
+    "credit": {
+     "by": "MaxPride",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maryolympia.jpg"
+    },
+    "w": 371,
+    "h": 380
+   }
+  }
+ ],
+ "facts": [
+  "Jigs are in groups of three: a double jig is in 6/8 and a slip jig is in 9/8. Reels are in 4/4 with even, running notes.",
+  "Most Irish tunes have two parts, A and B, and each part is usually played twice: AABB.",
+  "Trad musicians learn tunes by ear, from other players, more than from written music.",
+  "The harp on Ireland’s coat of arms is gold with silver strings on a blue background.",
+  "Sean-nós means “old style”. Sean-nós singing has no instruments at all and is usually in the Irish language. Sean-nós dancing is relaxed, low to the floor and often made up on the spot.",
+  "Uilleann pipes are filled with air by a bellows, not by blowing, so the piper’s mouth is free."
+ ],
+ "sources": [
+  {
+   "label": "Jig (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jig"
+  },
+  {
+   "label": "Reel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Reel_(dance)"
+  },
+  {
+   "label": "Uilleann pipes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Uilleann_pipes"
+  },
+  {
+   "label": "Irish traditional music session (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Irish_traditional_music_session"
+  },
+  {
+   "label": "Bodhrán (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bodhr%C3%A1n"
+  },
+  {
+   "label": "Sean-nós singing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sean-n%C3%B3s_singing"
+  },
+  {
+   "label": "Coat of arms of Ireland (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ireland"
+  },
+  {
+   "label": "Irish stepdance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Irish_stepdance"
+  }
+ ]
+}

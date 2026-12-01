@@ -1,0 +1,555 @@
+{
+ "id": "cuba",
+ "name": "Cuba",
+ "tagline": "Son, clave, rumba and Cuban percussion",
+ "region": "Americas",
+ "where": "The island of Cuba in the Caribbean, and Cuban communities all over the world",
+ "intro": "Cuban music mixes Spanish and African roots. Its heartbeat is the clave, a pattern of five taps played on two wooden sticks. Around it, a band plays son cubano: a tres (a small guitar), bongos, congas, maracas, a güiro, a double bass and a trumpet. Dancers move to son, danzón, mambo and cha-cha-chá, and rumba is played with hand drums and sung in call and response. Salsa grew from Cuban son.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-lah). Friends in Cuba also say \"¿Qué bolá?\" (keh boh-LAH), which means \"What's up?\"",
+ "hero": {
+  "src": "media/cuba/hero-band.webp",
+  "alt": "A band in red shirts plays in a covered courtyard at La Canchanchara in Trinidad, Cuba: guitars and a bass, a singer shaking maracas, a flute, and drums at the back.",
+  "credit": {
+   "by": "Ji-Elle",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Trinidad-Musiciens.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "Salsa band at the Bodeguita del Medio",
+   "performer": "A live band in a small bar in Havana (recorded 2013)",
+   "instrument": "Dance band",
+   "src": "media/cuba/bodeguita.mp3",
+   "listenFor": "A whole band in a Havana bar. Try to hear the clave keeping time, the hand drums, the bass and the voices answering each other.",
+   "credit": {
+    "by": "Maxime Bedot",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/MaximeBedot/sounds/672432/"
+   },
+   "img": {
+    "src": "media/cuba/band-plaza-catedral.webp",
+    "alt": "Five older Cuban musicians in straw hats sit on a step in front of a blue gate on the Plaza de la Catedral in Havana. Two play guitars, one plays small drums and one holds a small wooden percussion instrument. It is a street band in Havana, not the band in the bar in the recording.",
+    "credit": {
+     "by": "Carol M. Highsmith (Library of Congress)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cuban_band_members_play_on_the_Plaza_de_la_Cathedral_in_Havana,_Cuba_LCCN2010638660.tif"
+    },
+    "w": 1200,
+    "h": 938
+   }
+  },
+  {
+   "title": "A live band on a terrace in Havana",
+   "performer": "A Cuban band recorded outdoors in 2008",
+   "instrument": "Band",
+   "src": "media/cuba/havana-terrace.mp3",
+   "listenFor": "A small band outdoors. Listen for the guitar or tres, the shakers and the drums that keep the groove going.",
+   "credit": {
+    "by": "kyles",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/kyles/sounds/362058/"
+   },
+   "img": {
+    "src": "media/cuba/bassist-havana.webp",
+    "alt": "A man in sunglasses and a white shirt holds a large upright double bass at a café courtyard with plants in Havana, while another man stands behind him near some drums. It is not the band in the recording.",
+    "credit": {
+     "by": "Bryan Ledgard",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cuba_May_2014_(13967273627).jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "A band in a bar in Trinidad",
+   "performer": "A band in a bar in the town of Trinidad, Cuba",
+   "instrument": "Band with saxophone",
+   "src": "media/cuba/trinidad-bar.mp3",
+   "listenFor": "This is what live music is like in a Cuban town: a band, a saxophone, and people talking and clinking glasses.",
+   "credit": {
+    "by": "zachrau",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/zachrau/sounds/362284/"
+   },
+   "img": {
+    "src": "media/cuba/hero.webp",
+    "alt": "Two guitarists play in a club in Santiago de Cuba. It is a different place and band from the recording, and no saxophone is in the photo.",
+    "credit": {
+     "by": "Savageblu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Two_Cuban_Guitarists_In_A_Club_in_Santiago_de_Cuba.jpg"
+    },
+    "w": 1600,
+    "h": 1316
+   }
+  },
+  {
+   "title": "A band across the street in Viñales",
+   "performer": "A band at a restaurant in Viñales, recorded from across the street",
+   "instrument": "Band",
+   "src": "media/cuba/vinales.mp3",
+   "listenFor": "Cars and voices pass by while a band plays. Live music is part of everyday life in Cuban towns.",
+   "credit": {
+    "by": "Sassaby",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Sassaby/sounds/407446/"
+   },
+   "img": {
+    "src": "media/cuba/vinales-street.webp",
+    "alt": "A street in Viñales, Cuba, at sunset, with yellow taxis parked beside a restaurant with lit tables. No band is in the photo; it shows a street in the town where the recording was made.",
+    "credit": {
+     "by": "Raf24",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1ales,_ulica.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "Congas",
+   "performer": "bigjoedrummer, a hobby drummer (not recorded in Cuba)",
+   "instrument": "Congas",
+   "src": "media/cuba/congas.mp3",
+   "listenFor": "Congas are tall hand drums. Listen for the deep open tones, the sharp slap, and a steady salsa-style pattern called a tumbao.",
+   "credit": {
+    "by": "bigjoedrummer",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/bigjoedrummer/sounds/214899/"
+   },
+   "img": {
+    "src": "media/cuba/congas-player.webp",
+    "alt": "A man in a cap and sunglasses plays a pair of congas with his hands, outdoors on a patio. He is not the drummer on the recording.",
+    "credit": {
+     "by": "m anima",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Congas_256.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Tres",
+   "local": "(Spanish for \"three\")",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/cuba/tres.webp",
+    "alt": "A Cuban tres, a small guitar-like instrument.",
+    "credit": {
+     "by": "dblackadder",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tres_cubano.jpg"
+    },
+    "w": 800,
+    "h": 600
+   },
+   "text": "A small guitar with six strings in three pairs. It was developed in eastern Cuba in the 1800s. In son, the tres plays a repeating pattern called the guajeo."
+  },
+  {
+   "name": "Claves",
+   "family": "Percussion · wooden sticks",
+   "img": {
+    "src": "media/cuba/claves.webp",
+    "alt": "A pair of wooden claves.",
+    "credit": {
+     "by": "Hannes Grobe",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Claves_hg.jpg"
+    },
+    "w": 1200,
+    "h": 996
+   },
+   "text": "Two short hardwood sticks. One rests loosely in a cupped hand and the other strikes it. The clave pattern is the heartbeat of Cuban music, and all the other parts fit around it.",
+   "play": "cuban-kit"
+  },
+  {
+   "name": "Maracas",
+   "family": "Percussion · shaken",
+   "img": {
+    "src": "media/cuba/maracas.webp",
+    "alt": "A pair of wooden maracas.",
+    "caption": "A pair of wooden maracas (not photographed in Cuba).",
+    "credit": {
+     "by": "Axel Heymann",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maracas.jpg"
+    },
+    "w": 693,
+    "h": 768
+   },
+   "text": "A pair of hollow shakers with seeds or beads inside, one in each hand. Maracas keep a steady, bright rhythm in a son band."
+  },
+  {
+   "name": "Güiro",
+   "family": "Percussion · scraped",
+   "img": {
+    "src": "media/cuba/guiro.webp",
+    "alt": "A güiro from Cuba, a long hollow instrument with notches carved along one side.",
+    "credit": {
+     "by": "Miguel Andrade",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Guiro_cubano.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A hollow gourd or wooden tube with notches on one side. You hold it with one hand and scrape a stick along the notches with the other. It makes a long “scratch-scratch” sound."
+  },
+  {
+   "name": "Bongós",
+   "family": "Percussion · hand drums",
+   "img": {
+    "src": "media/cuba/bongos.webp",
+    "alt": "A pair of bongos joined together.",
+    "caption": "Bongos of Cuban design.",
+    "credit": {
+     "by": "Rodriguez4444",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bongos,_Kubanische_Bauart.jpg"
+    },
+    "w": 1200,
+    "h": 878
+   },
+   "text": "Two small drums joined together, a smaller one and a larger one. The player holds them between the knees and plays with the fingers. In son, the bongo player adds a busy, steady pattern."
+  },
+  {
+   "name": "Congas",
+   "family": "Percussion · hand drums",
+   "img": {
+    "src": "media/cuba/conga.webp",
+    "alt": "A conga drum.",
+    "caption": "A conga drum (not photographed in Cuba).",
+    "credit": {
+     "by": "Ely1",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Conga123.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "Tall hand drums played with the palms and fingers. Congas come in different sizes: the highest is the quinto and the lowest is the tumba. They are central in rumba and were added to son bands by Arsenio Rodríguez.",
+   "play": "cuban-kit"
+  },
+  {
+   "name": "Marímbula",
+   "family": "Plucked box bass",
+   "img": {
+    "src": "media/cuba/marimbula.webp",
+    "alt": "A Cuban marímbula, a wooden box with metal tongues.",
+    "credit": {
+     "by": "Dr clave",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Marimbula.JPG"
+    },
+    "w": 1200,
+    "h": 1004
+   },
+   "text": "A big wooden box with metal tongues over a hole. The player sits on it and plucks the tongues to make low bass notes. In early son groups it was the bass, before the double bass took over."
+  },
+  {
+   "name": "Trumpet",
+   "family": "Brass",
+   "img": {
+    "src": "media/cuba/trumpet.webp",
+    "alt": "Reinaldo Melián plays trumpet with Chucho Valdés & The Afro-Cuban Messengers.",
+    "caption": "A trumpeter with a Cuban jazz band in Madrid.",
+    "credit": {
+     "by": "Carlos Delgado",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chucho_Valdés_&_The_Afro-Cuban_Messengers_-_29.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Trumpets joined son groups to play bright answers to the singer. Cuban bands and Cuban jazz still use them for fast, exciting solos."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The son sextet",
+   "img": {
+    "src": "media/cuba/sexteto-occidente.webp",
+    "alt": "An old black-and-white photo of a six-member son group with a guitar, tres, bongo, maracas, clave and double bass.",
+    "caption": "Sexteto Occidente, 1926.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Occidente.jpg"
+    },
+    "w": 568,
+    "h": 350
+   },
+   "text": "Son became popular in Havana in the early 1900s. A classic group was a sextet: guitar, tres, claves, bongo, maracas and double bass. Maria Teresa Vera is the guitarist in this 1926 group."
+  },
+  {
+   "name": "Danzón",
+   "img": {
+    "src": "media/cuba/danzon-arcano.webp",
+    "alt": "An old black-and-white photo of a charanga orchestra at a radio station in Havana.",
+    "caption": "Arcaño y sus Maravillas at Radio CMQ, about 1945.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Arcaño_CMQ.jpg"
+    },
+    "w": 591,
+    "h": 364
+   },
+   "text": "Danzón is Cuba’s official dance. Couples dance slowly and elegantly to a charanga band with violins, flute, timbales, güiro and bass. Danzón led to the mambo and the cha-cha-chá."
+  },
+  {
+   "name": "Arsenio Rodríguez’s conjunto",
+   "img": {
+    "src": "media/cuba/arsenio-conjunto.webp",
+    "alt": "An old black-and-white photo of the ten members of a Cuban conjunto, some standing and some crouching.",
+    "caption": "Conjunto de Arsenio Rodríguez, 1940s.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Conjunto_de_Arsenio_Rodríguez.JPG"
+    },
+    "w": 1200,
+    "h": 934
+   },
+   "text": "Arsenio Rodríguez played tres and led a conjunto in the 1940s. He added congas and more trumpets to son, a sound that later fed into salsa."
+  },
+  {
+   "name": "Carnival comparsas",
+   "img": {
+    "src": "media/cuba/comparsa.webp",
+    "alt": "Musicians of a comparsa, a Cuban carnival street group.",
+    "caption": "Musicians of the comparsa Los Marqueses de Atarés.",
+    "credit": {
+     "by": "Foto Maria",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Comparsa_de_Los_Marqueses_de_Atarés._Los_musicos04.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A comparsa is a neighbourhood carnival group that dances through the streets with drums, horns and costumes. Its sound is loud, fast and meant to get everyone moving."
+  }
+ ],
+ "people": [
+  {
+   "name": "Celia Cruz",
+   "role": "Salsa singer",
+   "years": "1925–2003",
+   "text": "Born in Havana, she was called the Queen of Salsa. She was famous for shouting “¡Azúcar!” (“Sugar!”) and sang with La Sonora Matancera for 15 years.",
+   "img": {
+    "src": "media/cuba/p-celia.webp",
+    "alt": "Celia Cruz in Havana in 1957.",
+    "credit": {
+     "by": "Ibrahim Arce (Narcy Studios, most likely)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Celia_Cruz,_1957.jpg"
+    },
+    "w": 600,
+    "h": 736
+   }
+  },
+  {
+   "name": "Omara Portuondo",
+   "role": "Bolero and son singer",
+   "years": "born 1930",
+   "text": "She grew up in Havana and sings smooth, emotional boleros. She was a member of the vocal group Cuarteto d’Aida and sang on the Buena Vista Social Club album. She still sings in Havana.",
+   "img": {
+    "src": "media/cuba/p-omara.webp",
+    "alt": "Omara Portuondo.",
+    "credit": {
+     "by": "Ajuntament de Vilanova i la Geltrú",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:La_cantant_cubana_Omara_Portuondo_(3736772084).jpg"
+    },
+    "w": 900,
+    "h": 602
+   }
+  },
+  {
+   "name": "Compay Segundo",
+   "role": "Singer, guitarist and tres player",
+   "years": "1907–2003",
+   "text": "He invented the armónico, a seven-string instrument between a guitar and a tres. His song “Chan Chan” opens the Buena Vista Social Club album. He became world famous when he was almost 90.",
+   "img": {
+    "src": "media/cuba/p-compay.webp",
+    "alt": "Compay Segundo playing at the Hotel Nacional in Havana in 2002.",
+    "credit": {
+     "by": "David Shankbone",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:CompaySegundoHotelNacional.JPG"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Benny Moré",
+   "role": "Singer and bandleader",
+   "years": "1919–1963",
+   "text": "Called “El Bárbaro del Ritmo” (the Rhythm Master). He led a big band, the Banda Gigante. He could not read music, so he taught his arrangers each part by singing it.",
+   "img": {
+    "src": "media/cuba/p-benny.webp",
+    "alt": "Beny Moré’s orchestra at Radio Progreso in Havana, late 1950s.",
+    "caption": "His orchestra at Radio Progreso in Havana.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Beny_Moré_y_su_Orquesta_Gigante.jpg"
+    },
+    "w": 900,
+    "h": 516
+   }
+  },
+  {
+   "name": "Chucho Valdés",
+   "role": "Jazz pianist and bandleader",
+   "years": "born 1941",
+   "text": "A pianist who mixes Afro-Cuban rhythms with jazz. In 1973 he co-founded the group Irakere. His father, Bebo Valdés, was also a famous pianist.",
+   "img": {
+    "src": "media/cuba/p-chucho.webp",
+    "alt": "Chucho Valdés at a jazz festival in Poland in 2022.",
+    "credit": {
+     "by": "Jacek Proszyk",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chucho_Valdés.jpg"
+    },
+    "w": 900,
+    "h": 904
+   }
+  },
+  {
+   "name": "Silvio Rodríguez",
+   "role": "Singer-songwriter",
+   "years": "born 1946",
+   "text": "A leader of the Nueva Trova movement, where singers accompany themselves on guitar and sing poetic lyrics about life and society. Pablo Milanés is another main figure of this movement.",
+   "img": {
+    "src": "media/cuba/p-silvio.webp",
+    "alt": "Silvio Rodríguez singing at a concert in Montevideo in 2011.",
+    "credit": {
+     "by": "Zeroth",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Silvio_Rodriguez_2011.jpg"
+    },
+    "w": 900,
+    "h": 690
+   }
+  }
+ ],
+ "facts": [
+  "Son cubano grew up in rural eastern Cuba in the late 1800s. It reached Havana around 1909, and the first recordings were made there in 1917.",
+  "Clave means “key”. The son clave has five strokes over two bars: three on one side and two on the other. A song in 3-2 clave starts on the three side, and one in 2-3 starts on the two side.",
+  "The Cuban tres has six strings in three pairs. It plays a repeating pattern called the guajeo.",
+  "Rumba grew up among Afro-Cuban workers in Havana and Matanzas in the 1800s. Its three styles are yambú, columbia and guaguancó. UNESCO listed rumba in Cuba as intangible cultural heritage in 2016.",
+  "Danzón is the official music and dance of Cuba. Miguel Failde’s “Las alturas de Simpson” premiered in Matanzas in 1879.",
+  "Violinist Enrique Jorrín is credited with creating the cha-cha-chá in the early 1950s. Its name imitates the sound of dancers’ shuffling feet.",
+  "Salsa got its name in New York in the 1960s and 1970s. Its core is Cuban son, and the clave is the foundation of its groove.",
+  "The Buena Vista Social Club album was recorded in about six days in 1996 in Havana and released in 1997. Because the recording is copyrighted, you can only read about it here."
+ ],
+ "sources": [
+  {
+   "label": "Son cubano (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Son_cubano"
+  },
+  {
+   "label": "Clave (rhythm) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "label": "Tres (instrument) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tres_(instrument)"
+  },
+  {
+   "label": "Rumba in Cuba (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/rumba-in-cuba-a-festive-combination-of-music-and-dances-and-all-the-practices-associated-01185"
+  },
+  {
+   "label": "Rumba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rumba"
+  },
+  {
+   "label": "Danzón (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Danz%C3%B3n"
+  },
+  {
+   "label": "Cha-cha-chá (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_(music)"
+  },
+  {
+   "label": "Salsa music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Salsa_music"
+  },
+  {
+   "label": "Nueva trova (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nueva_trova"
+  },
+  {
+   "label": "Buena Vista Social Club album (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)"
+  },
+  {
+   "label": "Arsenio Rodríguez (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arsenio_Rodr%C3%ADguez"
+  },
+  {
+   "label": "Celia Cruz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Celia_Cruz"
+  },
+  {
+   "label": "Omara Portuondo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Omara_Portuondo"
+  },
+  {
+   "label": "Compay Segundo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Compay_Segundo"
+  },
+  {
+   "label": "Benny Moré (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Benny_Mor%C3%A9"
+  },
+  {
+   "label": "Chucho Valdés (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chucho_Vald%C3%A9s"
+  },
+  {
+   "label": "Silvio Rodríguez (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Silvio_Rodr%C3%ADguez"
+  }
+ ]
+}

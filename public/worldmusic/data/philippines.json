@@ -1,0 +1,978 @@
+{
+ "id": "philippines",
+ "name": "Philippines",
+ "tagline": "Gongs of Mindanao, mountain dances, string bands and a bamboo organ",
+ "region": "Southeast Asia",
+ "where": "The Philippines: Mindanao in the south, the Cordillera mountains of northern Luzon, the island of Palawan, the Visayas (Cebu, Leyte, Bohol) and Manila",
+ "intro": "The Philippines has more than one music, because it is home to many peoples. In the south, Maguindanao, Maranao and Tausug musicians play kulintang, a row of small gongs with big hanging gongs and a drum. In the Cordillera mountains of the north, Kalinga, Ifugao and other peoples play flat gongs and bamboo instruments. In the lowlands, string bands called rondallas play folk songs like Bahay Kubo and music for the bamboo-pole dance, tinikling. Spanish rule left guitars, serenades and church music, and the people of the islands made all of it their own. This page shares public performances only: some Indigenous songs and rituals are private, and we leave those out.",
+ "hello": "Say hello in Tagalog: \"Kumusta!\" (koo-moos-TAH)",
+ "hero": {
+  "src": "media/philippines/hero.webp",
+  "alt": "A large youth rondalla, a band of plucked strings, sitting in rows in blue and gold outfits. Most players hold bandurria-family instruments. The Commons description says it is the Sariaya Community Rondalla in Quezon.",
+  "credit": {
+   "by": "P1898",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Sariaya,_Quezon_October_4_2026_Samahan_ng_Rondalla_01.jpg"
+  },
+  "wide": true,
+  "w": 1600,
+  "h": 588
+ },
+ "listen": [
+  {
+   "title": "Sinulog a Kamamatuan, a kulintang piece",
+   "performer": "Philip Dominguez Mercurio, solo kulintang, recorded in 2007",
+   "instrument": "Kulintang (eight gongs)",
+   "src": "media/philippines/sinulog-kamamatuan.mp3",
+   "listenFor": "Eight small gongs in a row, played with two sticks. This piece is played for fun and celebrations among the Maguindanao people of Mindanao. In a full ensemble, big hanging gongs and a drum would join in. This is a solo, and the kulintang in the picture belongs to a university in California.",
+   "credit": {
+    "by": "Philip Dominguez Mercurio (PhilipDM)",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sinulog_a_Kamamatuan_Ver._1.ogg"
+   },
+   "img": {
+    "src": "media/philippines/kulintang-navy.webp",
+    "alt": "A US Navy musician kneels and plays a row of knobbed kulintang gongs with two sticks while children and adults watch, in Guidulungan, Philippines, in 2008. He is not the player in the recording.",
+    "credit": {
+     "by": "U.S. Navy photo by Mass Communication Specialist 2nd Class James Seward",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:US_Navy_080606-N-1328S-001_Musician_2nd_Class_Robert_Taylor_plays_a_traditional_Philippine_kulintang_during_a_Pacific_Partnership_medical_civic_action_program_at_Poblacion_Elementary_School.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "Kulintang in T’boli country",
+   "performer": "A kulintang player, uploaded as a soundscape of the T’boli of South Cotabato (the player is not named)",
+   "instrument": "Kulintang",
+   "src": "media/philippines/tboli-kulintang.mp3",
+   "listenFor": "A kulintang played with thick wooden sticks, with the sounds of nature behind it. The uploader says it pictures a morning beside a lake in South Cotabato, in southern Mindanao.",
+   "credit": {
+    "by": "Peligro8",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Peligro8/sounds/797987/"
+   },
+   "img": {
+    "src": "media/philippines/lumad-kulintang.webp",
+    "alt": "A row of gongs on a carved wooden stand, with woven textiles behind. The Commons title says Lumad kulintang from Bukidnon. This is a different set from the one in the recording.",
+    "credit": {
+     "by": "Obsidian Soul",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lumad_Kulintang_(Philippines).jpg"
+    },
+    "w": 1200,
+    "h": 594
+   }
+  },
+  {
+   "title": "Gongs and drums at Tam-awan Village, Baguio",
+   "performer": "Igorot (Cordillera) musicians, recorded by kevp888 in 2015",
+   "instrument": "Gongs (gangsa) and drums",
+   "src": "media/philippines/igorot-gongs.mp3",
+   "listenFor": "The recording was made close to the players, so you can hear each gong clearly. Listen to how the different gong sounds fit together to make one rhythm.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440903/"
+   },
+   "img": {
+    "src": "media/philippines/tamawan-hut.webp",
+    "alt": "A thatched Ifugao house on stilts, with a sign reading Kinakin, in the Tam-Awan cultural village in Baguio. The recording was made at this village; the photo shows the place, not the music.",
+    "credit": {
+     "by": "Ilya Batuev",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Ifugao_hut_in_Tam-Awan_cultural_village.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   }
+  },
+  {
+   "title": "Music and dance in Banaue",
+   "performer": "People of the Banaue area, Ifugao, recorded by kevp888 in 2015",
+   "instrument": "Gongs, drums and voices",
+   "src": "media/philippines/banaue-dance.mp3",
+   "listenFor": "Music for a dance, played by people from Banaue, a town in Ifugao province in the mountains. You may hear voices and people around the players too, because it was recorded outdoors as a visitor.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/440905/"
+   },
+   "img": {
+    "src": "media/philippines/ifugao-beat.webp",
+    "alt": "Young dancers in feathered headdresses and woven Cordillera clothing step together on a stage while some strike flat gongs. The Commons title is Ifugao Beat; it is not the group in the recording.",
+    "credit": {
+     "by": "Jumphoto2000",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ifugao_Beat.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Tagbanwa percussion, Palawan",
+   "performer": "Tagbanwa people of Palawan, recorded by kevp888 in 2018",
+   "instrument": "Gongs and drums",
+   "src": "media/philippines/tagbanwa-percussion.mp3",
+   "listenFor": "The Tagbanwa live in Palawan, an island in the west of the Philippines. Listen for a steady beat from gongs and drums, and notice whether the pattern repeats.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/441466/"
+   },
+   "img": {
+    "src": "media/philippines/tagbanua-zither.webp",
+    "alt": "A bamboo tube zither lying in a white box. The Commons title says it carries Tagbanua script and is from Palawan; the writing is not readable here. It is a different instrument from the ones in the recording.",
+    "credit": {
+     "by": "Darwgon0801",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tagbanua_musical_instrument_with_inscription_of_Tagbanua_characters.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "Tagbanwa jaw harp",
+   "performer": "A Tagbanwa player in Palawan, recorded by kevp888 in 2018",
+   "instrument": "Bamboo jaw harp",
+   "src": "media/philippines/tagbanwa-jawharp.mp3",
+   "listenFor": "A very quiet, buzzing twang. The player changes the shape of the mouth to change the notes. Bamboo jaw harps have many names in the Philippines; the Tagbanwa name is aru-ding.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/441468/"
+   },
+   "img": {
+    "src": "media/philippines/jawharps-museum.webp",
+    "alt": "A museum wall in Manila with bamboo jaw harps, flutes and a tube zither. The label names kubing jaw harps of the Maranao and an arusting jaw harp of the Molbog of Palawan; not the Tagbanwa player in the recording.",
+    "credit": {
+     "by": "Gary Todd",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jaw_harps,_flutes,_and_a_slit_drum_from_the_Maranao,_Molbog,_and_Sama_people_(Philippines).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Sinulog street band, Cebu",
+   "performer": "A street band at the Sinulog Festival, recorded by kevp888 in 2018",
+   "instrument": "Big drums, trumpets and percussion",
+   "src": "media/philippines/sinulog-street-band.mp3",
+   "listenFor": "Big drums, trumpets and a crowd: the sound of a festival parade. The Sinulog Festival is held every January in Cebu.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/441436/"
+   },
+   "img": {
+    "src": "media/philippines/sinulog-cebu.webp",
+    "alt": "A festival queen in a red and gold gown holds a figure of the Santo Niño in the Sinulog parade in Cebu City, with a dancer holding another figure up beside her. No band is shown.",
+    "credit": {
+     "by": "Ranieljosecastaneda",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sinulog_Festival_Cebu_City.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "Kay ganda nang ating musika",
+   "performer": "The Philippine Madrigal Singers, recorded outdoors in Paris by kevp888 in 2025",
+   "instrument": "Choir, no instruments",
+   "src": "media/philippines/madrigal-singers.mp3",
+   "listenFor": "The title means “Our music is so beautiful.” Listen to how men’s and women’s voices blend with no instruments. This choir was founded by conductor Andrea Veneracion in 1963. It was recorded in the street at a music festival, so you can hear the city and the applause.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/814449/"
+   },
+   "img": {
+    "src": "media/philippines/madrigal-2014.webp",
+    "alt": "The Philippine Madrigal Singers in concert at UP Diliman in 2014. It is the same choir at a different concert.",
+    "credit": {
+     "by": "Wars1052",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Philippine_Madrigal_Singers.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Kolitong, six strings",
+   "performer": "Recorded in 2012 on a kolitong of the University of the Philippines Center for Ethnomusicology",
+   "instrument": "Kolitong (bamboo tube zither)",
+   "src": "media/philippines/kolitong-strings.mp3",
+   "listenFor": "The six strings are played one after another from low to high. The strings run along a tube of bamboo, and the tube makes the sound bigger.",
+   "credit": {
+    "by": "Jfmrili",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kolitong_Strings.ogg"
+   },
+   "img": {
+    "src": "media/philippines/kolitong-kalinga.webp",
+    "alt": "A person holds a bamboo tube zither with strings lifted from its surface and a small opening cut in the side. The Commons title says a kolitong from Kalinga; it is not the instrument in the recording.",
+    "credit": {
+     "by": "Valenzuela400",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kolitong_Kalinga_BambooF.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Diwas, bamboo panpipe",
+   "performer": "Recorded in 2012 on a Diwas of the University of the Philippines Center for Ethnomusicology",
+   "instrument": "Diwas (panpipe)",
+   "src": "media/philippines/diwas.mp3",
+   "listenFor": "Each pipe is played in turn, going up and then down. Short pipes sound high and long pipes sound low. A Diwas has no finger holes: the player moves from pipe to pipe.",
+   "credit": {
+    "by": "Axilepesa",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwas_sound_sample.ogg"
+   },
+   "img": {
+    "src": "media/philippines/tumpong.webp",
+    "alt": "Bamboo flutes with carved patterns in baskets in a shop. The Commons title calls them Philippine bamboo flutes (tumpong). They are flutes, not a panpipe, and not the instrument in the recording.",
+    "credit": {
+     "by": "IlshatS Ilshat Saitgalin bashkir from Bashkortostan of Russian Federation",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:TumpongPhilippines.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Parini Na! (a song for Quezon province)",
+   "performer": "Clark Aranilla and band, 2016",
+   "instrument": "Modern band: voices, guitars, bass, drums, keys",
+   "src": "media/philippines/parini-na.mp3",
+   "listenFor": "A modern Filipino band singing about the culture and traditions of Quezon province. This is OPM, original Pilipino music, and the band chose to share this clip with an open licence.",
+   "credit": {
+    "by": "Clark Aranilla and band",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Parini_Na!_by_Clark_Aranilla.ogg"
+   },
+   "img": {
+    "src": "media/philippines/rondalla-sariaya2.webp",
+    "alt": "Young players of the Sariaya Community Rondalla in blue and cream costumes, each holding a bandurria. They play in Sariaya, Quezon, the province this song is about, and are not the band in the recording.",
+    "credit": {
+     "by": "P1898",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sariaya,_Quezon_October_4_2026_Samahan_ng_Rondalla_02.jpg"
+    },
+    "w": 1200,
+    "h": 678
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Traditional dance by elder women, Ifugao",
+   "src": "media/philippines/igorot-elder-dance.mp4",
+   "poster": "media/philippines/igorot-elder-dance.poster.webp",
+   "watchFor": "This dance was shown at a public Cultural Arts Workshop showcase in Tinoc, Ifugao, in 2013. Watch the women’s small, steady steps and listen to the gongs that keep the beat.",
+   "credit": {
+    "by": "Joanna Lerio",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Igorot_Ifugao_Traditional_Dance_by_Elder_Women.webm"
+   }
+  },
+  {
+   "title": "Bahay Kubo played by a youth rondalla",
+   "src": "media/philippines/bahay-kubo-rondalla.mp4",
+   "poster": "media/philippines/bahay-kubo-rondalla.poster.webp",
+   "watchFor": "The Kabataang Silay Rondalla is a youth band of plectrum (pick) strings. Many players strum or play the tune at once. Bahay Kubo is a folk song about a little house surrounded by vegetables. This concert was filmed in Singapore in 2015.",
+   "credit": {
+    "by": "marsilingco",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bahay_Kubo_by_Kabataang_Silay_Rondalla.webm"
+   }
+  },
+  {
+   "title": "Flight of the Bumblebee on rondalla strings",
+   "src": "media/philippines/bumblebee-rondalla.mp4",
+   "poster": "media/philippines/bumblebee-rondalla.poster.webp",
+   "watchFor": "Watch how fast the picks move. Rondalla players use tremolo, a very fast back-and-forth pick, to keep a note ringing. This piece was written by the Russian composer Rimsky-Korsakov, and this youth rondalla plays it on strings from the Philippines. Filmed in Singapore in 2015.",
+   "credit": {
+    "by": "marsilingco",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Flight_of_The_Bumble_Bee_by_Kabataang_Silay_Rondalla.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Kulintang",
+   "local": "(say \"koo-lin-TUNG\")",
+   "family": "Idiophone · gong row",
+   "img": {
+    "src": "media/philippines/kulintang.webp",
+    "alt": "A row of small knobbed gongs lying on a carved frame on the floor, with a player kneeling to play and others sitting behind. The Commons title says eight gongs, played Tausug-style.",
+    "caption": "A kulintang played on the floor, Tausug style.",
+    "credit": {
+     "by": "Philip Dominguez Mercurio (PhilipDM)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kulintang_05.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A row of eight small gongs that lie on a frame and play the melody. The player hits them with two sticks. It is the lead instrument of the kulintang ensemble, played by peoples of the southern Philippines such as the Maguindanao, Maranao and Tausug. Gong-chime music like this has been played for many centuries."
+  },
+  {
+   "name": "Agung",
+   "local": "(say \"ah-GOONG\")",
+   "family": "Idiophone · hanging gong",
+   "img": {
+    "src": "media/philippines/agung.webp",
+    "alt": "Two large brass gongs with raised centre knobs, held up by cords while two people strike them with padded mallets.",
+    "caption": "A pair of agungs used by the Maguindanao.",
+    "credit": {
+     "by": "Philip Dominguez Mercurio (PhilipDM)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Agung_(Philippine_hanging_gong).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A pair of wide gongs that hang up, played to support the kulintang. The Maguindanao, Maranao, Sama-Bajau and Tausug peoples all use them in their kulintang ensembles."
+  },
+  {
+   "name": "Gandingan",
+   "local": "(say \"gahn-DING-an\")",
+   "family": "Idiophone · hanging gongs",
+   "img": {
+    "src": "media/philippines/gandingan.webp",
+    "alt": "Four brass gongs of different sizes hanging in a row.",
+    "caption": "The four gongs of a gandingan.",
+    "credit": {
+     "by": "Philip Dominguez Mercurio (PhilipDM)",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gandingan_01.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A set of four big hanging gongs used by the Maguindanao as a second melody instrument. Players can copy the tones of the Maguindanao language on it, so it is called the “talking gongs”. Long ago, players could send messages over long distances."
+  },
+  {
+   "name": "Dabakan",
+   "local": "(say \"dah-BAH-kan\")",
+   "family": "Membranophone · drum",
+   "img": {
+    "src": "media/philippines/dabakan.webp",
+    "alt": "A tall painted drum in front, with a player behind it striking a row of gongs on a stand while others stand nearby. The Commons title calls the drum a dabakan.",
+    "caption": "A dabakan, part of a Maranao ensemble.",
+    "credit": {
+     "by": "P1898",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Meranaw_October_3_2026_Kulintang_Dubakan_Agong_Langkongan_06.jpg"
+    },
+    "w": 900,
+    "h": 1318
+   },
+   "text": "A drum with one skin, used to support the kulintang. In the Maguindanao ensemble it is the only instrument that is not a gong. The babandil, a single small gong, keeps the time."
+  },
+  {
+   "name": "Gangsa",
+   "local": "(say \"GAHNG-sah\")",
+   "family": "Idiophone · flat gong",
+   "img": {
+    "src": "media/philippines/gangsa.webp",
+    "alt": "Flat gongs, called gangsa, waiting to be played in Kalinga.",
+    "caption": "Gangsa in Upper Uma, Kalinga.",
+    "credit": {
+     "by": "Chris Gain",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:UpperUma71015cg.jpg"
+    },
+    "w": 1200,
+    "h": 976
+   },
+   "text": "Shallow hand-held gongs of the Cordillera peoples of northern Luzon. In a gangsa ensemble, each musician plays one gong. Kalinga musician Alonzo Saclag worked to bring back the playing of the gangsa when the tradition was fading."
+  },
+  {
+   "name": "Kubing",
+   "local": "(say \"KOO-bing\")",
+   "family": "Idiophone · jaw harp",
+   "img": {
+    "src": "media/philippines/kubing.webp",
+    "alt": "Two people in a candle-lit room holding what the Commons title calls kubing, bamboo jaw harps, to their mouths.",
+    "caption": "Two players with the kubing.",
+    "credit": {
+     "by": "Shubert Ciencia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Playing_kubing.jpg"
+    },
+    "w": 1200,
+    "h": 888
+   },
+   "text": "A jaw harp made of bamboo. It is held to the mouth, and the player plucks it while changing the shape of the mouth to change the notes. It has many names: kobing (Maranao), kolibau (Tingguian), aru-ding (Tagbanwa) and ulibaw (Kalinga). It is traditionally an intimate instrument, played between family or loved ones."
+  },
+  {
+   "name": "Kolitong",
+   "local": "(say \"ko-LEE-tong\")",
+   "family": "Chordophone · tube zither",
+   "img": {
+    "src": "media/philippines/kolitong.webp",
+    "alt": "A long bamboo tube zither, the kolitong, with strings along its body.",
+    "caption": "A kolitong from the University of the Philippines.",
+    "credit": {
+     "by": "Jfmrili",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_Kolitong,_a_bamboo_string_instrument..jpg"
+    },
+    "w": 1200,
+    "h": 296
+   },
+   "text": "A tube of bamboo with six strings running along its body. The tube itself makes the sound louder. Among the Kalinga people, men play the kolitong at night as a solo instrument. Try listening to its six strings in order."
+  },
+  {
+   "name": "Kutiyapi (kudyapi)",
+   "local": "(say \"koo-tee-YAH-pee\")",
+   "family": "Chordophone · boat lute",
+   "img": {
+    "src": "media/philippines/kutiyapi.webp",
+    "alt": "Three long wooden boat-shaped lutes with tags, hanging on a wall. The Commons title calls them kudyapi of the Palaw’an.",
+    "caption": "A kudyapi of the Palaw’an in Puerto Princesa, Palawan.",
+    "credit": {
+     "by": "Filipinayzd",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kudyapi_of_Palaw’an_tribe.jpeg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A two-stringed lute that looks like a boat, about four to six feet long, carved from soft wood such as jackfruit wood. It has frets made of hardened beeswax. One string plays a steady drone and the other, an octave higher, plays the melody. It is the only stringed instrument among the Palawano people."
+  },
+  {
+   "name": "Gabbang",
+   "local": "(say \"gahb-BAHNG\")",
+   "family": "Idiophone · bamboo xylophone",
+   "img": {
+    "src": "media/philippines/gabbang.webp",
+    "alt": "A gabbang: a bamboo xylophone with a row of bamboo bars.",
+    "caption": "A gabbang owned by UP Kontra-Gapi.",
+    "credit": {
+     "by": "Jfmrili",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Philippine_Gabbang.jpg"
+    },
+    "w": 1200,
+    "h": 886
+   },
+   "text": "A xylophone with bars made of bamboo, played in the southern Philippines. The Tausug and Sama peoples play it alone, or to accompany songs and dances."
+  },
+  {
+   "name": "Diwas",
+   "local": "(say \"dee-WAHS\")",
+   "family": "Aerophone · panpipe",
+   "img": {
+    "src": "media/philippines/diwas.webp",
+    "alt": "A Diwas: a bundle of bamboo pipes of different lengths.",
+    "caption": "A Diwas from the UP Center for Ethnomusicology.",
+    "credit": {
+     "by": "Axilepesa",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Diwas_upce.jpg"
+    },
+    "w": 760,
+    "h": 1184
+   },
+   "text": "A bamboo panpipe with pipes of graduated lengths and no finger holes. The player moves from pipe to pipe. In Kalinga the single pipes are called saggeypo, and a Diwas can have five to eight of them."
+  },
+  {
+   "name": "Rondalla strings",
+   "local": "(bandurria, laúd, octavina)",
+   "family": "Chordophone · plucked, with a pick",
+   "img": {
+    "src": "media/philippines/octavina.webp",
+    "alt": "An octavina, a guitar-shaped plucked instrument.",
+    "caption": "An octavina.",
+    "credit": {
+     "by": "dongkwan",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Octavina.jpg"
+    },
+    "w": 1024,
+    "h": 680
+   },
+   "text": "A rondalla is a band of plucked strings played with a pick (plectrum). The idea came from Spain, and the word comes from Spanish ronda, “serenade”. A rondalla in the Philippines mixes instruments like the bandurria (a small, high instrument like a mandolin), the laúd, the octavina and the guitar. You can watch one play above."
+  },
+  {
+   "name": "Las Piñas Bamboo Organ",
+   "family": "Aerophone · church organ",
+   "img": {
+    "src": "media/philippines/bamboo-organ.webp",
+    "alt": "The church organ in Las Piñas with its tall case and pipes.",
+    "caption": "The Las Piñas Bamboo Organ, 2026.",
+    "credit": {
+     "by": "Ralff Nestor Nacor",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Organ,_Las_Piñas,_Mar_2026_(2).jpg"
+    },
+    "w": 1200,
+    "h": 904
+   },
+   "text": "A church organ in Las Piñas near Manila, finished in 1824 by Father Diego Cera. Of its 1,031 pipes, 902 are made of bamboo. After storms and earthquakes it had to be sent to Germany to be repaired in the 1970s. It was declared a National Cultural Treasure in 2003, and a Bamboo Organ Festival is held every year."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Tinikling",
+   "img": {
+    "src": "media/philippines/tinikling-bohol.webp",
+    "alt": "Dancers stepping between two bamboo poles in Bohol.",
+    "credit": {
+     "by": "Ronnie Dayo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_National_Dance_of_The_Philippines_with_Bamboo_Poles.jpg"
+    },
+    "w": 1600,
+    "h": 1068
+   },
+   "text": "Tinikling is a folk dance from before the Spanish period. Two people beat, tap and slide long bamboo poles on the ground, and the dancers hop in and between the poles. It is traditionally danced to rondalla music. Folk dance teacher Francisca Reyes-Aquino wrote down the steps so teachers could share them."
+  },
+  {
+   "name": "Kulintang and the Maranao singkil",
+   "img": {
+    "src": "media/philippines/maranao-ensemble.webp",
+    "alt": "A row of small knobbed gongs on a carved, painted wooden stand, with a player's hand and mallet above. The Commons title names a Maranao kulintang ensemble; only the row of gongs is clearly visible here.",
+    "credit": {
+     "by": "P1898",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Meranaw_October_3_2026_Kulintang_Dubakan_Agong_Langkongan_03.jpg"
+    },
+    "w": 1600,
+    "h": 608
+   },
+   "text": "Singkil is a Maranao royal dance. A prince and a princess weave through bamboo poles that clap together, and a kulintang and agung ensemble always plays for it. The Maranao live around Lake Lanao in Mindanao. They also keep the Darangen, an epic of 72,000 lines that is sung or chanted. UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity in 2005."
+  },
+  {
+   "name": "Kulintang far from home",
+   "img": {
+    "src": "media/philippines/parangal.webp",
+    "alt": "Three men in yellow shirts playing a kulintang set and a large hanging gong outdoors in California. The Commons title says Parangal Dance Company.",
+    "credit": {
+     "by": "BrokenSphere",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Parangal_Dance_Co._kulintang_ensemble_performing_at_14th_AF-AFC_1.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Filipino families have carried their music around the world. This is the San Francisco Parangal Dance Company, playing a kulintang ensemble for a Bangsamoro suite of dances in California in 2008. Some of the kulintang recordings in this page were made by players in California too."
+  },
+  {
+   "name": "Dances of the Cordillera",
+   "img": {
+    "src": "media/philippines/cordillera-dance.webp",
+    "alt": "A line of dancers in red and white costumes in the street, in the middle of a performance. The Commons title says Cordillera dance performance.",
+    "credit": {
+     "by": "Khymoe",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_Symphony_of_Dance_and_Petals.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The Cordillera peoples, often called Igorot, are 11 main groups living in the mountains of northern Luzon. Each group has its own songs, dances and gongs. Many of their songs and rituals are private, so this page shows only dances and music shared in public."
+  },
+  {
+   "name": "Banaue rice terraces",
+   "img": {
+    "src": "media/philippines/banaue.webp",
+    "alt": "Green rice terraces climbing the mountains of Banaue.",
+    "credit": {
+     "by": "Billy Palatino",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Banaue_-_Stairways_to_Heaven.jpg"
+    },
+    "w": 1600,
+    "h": 1060
+   },
+   "text": "The Ifugao carved these terraces into the mountains. The Rice Terraces of the Philippine Cordilleras joined UNESCO’s World Heritage List in 1995. Dance music like the Banaue recording is played in the villages around them."
+  },
+  {
+   "name": "Sinulog Festival",
+   "img": {
+    "src": "media/philippines/sinulog.webp",
+    "alt": "A group of dancers in costumes in the Sinulog parade.",
+    "credit": {
+     "by": "Bernardo \"Berniemack\" Arellano III",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sinulog_Festival_Parade.jpg"
+    },
+    "w": 1600,
+    "h": 1200
+   },
+   "text": "Every third Sunday of January, Cebu fills with drummers and dancers for the Sinulog Festival, held in honour of the Santo Niño (the Child Jesus). It is one of the largest cultural and religious festivals in the country."
+  },
+  {
+   "name": "The rondalla",
+   "img": {
+    "src": "media/philippines/rondalla-zarzuela.webp",
+    "alt": "A rondalla of mandolin-like plucked strings and a double bass on a dark stage, with a pianist in the foreground, at a 2024 Filipino zarzuela.",
+    "credit": {
+     "by": "Valenzuela400",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Act_I_Walang_Sugat_2024_zarzuela_rondalla_Nicolasora_pianist13.jpg"
+    },
+    "w": 1200,
+    "h": 852
+   },
+   "text": "Towns across the Philippines have rondalla groups, and many are made of young people. This is the Sariaya Community Rondalla in Quezon. They play serenades and folk songs on picks and strings."
+  },
+  {
+   "name": "Harana and kundiman",
+   "img": {
+    "src": "media/philippines/harana.webp",
+    "alt": "Seven men in matching blue-and-white shirts and neckerchiefs stand on a staircase, one with a guitar, looking toward a woman in a gold dress on the balcony. The Commons title says harana serenade tradition.",
+    "credit": {
+     "by": "Markytour777",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Philippine_culture_harana_0.jpg"
+    },
+    "w": 1200,
+    "h": 816
+   },
+   "text": "The harana is a serenade tradition in rural areas, in which young men may formally meet young women. The songs sung are usually kundiman, romantic ballads sung in Tagalog."
+  },
+  {
+   "name": "Kundiman in a painting",
+   "img": {
+    "src": "media/philippines/kundiman-painting.webp",
+    "alt": "A painting of a room where a man and a woman sit in the foreground and another woman stands at a piano at the back.",
+    "credit": {
+     "by": "EyeTrick",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kundiman_-_Fabián_de_la_Rosa.jpg"
+    },
+    "w": 1200,
+    "h": 994
+   },
+   "text": "Fabián de la Rosa painted Kundiman in 1932. Composers like Nicanor Abelardo gave the kundiman its art-song form, with a smooth, flowing melody and big, dramatic jumps."
+  },
+  {
+   "name": "Choirs: the Philippine Madrigal Singers",
+   "img": {
+    "src": "media/philippines/madrigal-2016.webp",
+    "alt": "The Philippine Madrigal Singers bowing to the audience at the Cultural Center of the Philippines.",
+    "credit": {
+     "by": "Titopao",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Philippine_Madrigal_Singers_(CCP_Main_Theater,_2016-10-08).jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "The University of the Philippines Madrigal Singers was the first choir to win the European Grand Prix for Choral Singing twice, in 1997 and 2007. This photo shows them thanking the audience after their concert Trionfo in 2016."
+  },
+  {
+   "name": "The bamboo organ a century ago",
+   "img": {
+    "src": "media/philippines/bamboo-organ-old.webp",
+    "alt": "An old black-and-white photo of the bamboo organ inside the church at Las Piñas.",
+    "credit": {
+     "by": "Frank and Frances Carpenter Collection, Library of Congress",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bamboo_organ_in_church,_Las_Piñas,_Luzon_Island,_Philippines_LCCN00652440.jpg"
+    },
+    "w": 900,
+    "h": 1116
+   },
+   "text": "A photographer took this picture of the organ between 1890 and 1923. It was made in 1824, so by then it was already very old."
+  }
+ ],
+ "people": [
+  {
+   "name": "Lea Salonga",
+   "role": "Singer and actress",
+   "years": "born 1971",
+   "text": "Known as the “Pride of the Philippines”. She started on stage at age seven. She played Kim in the London show Miss Saigon in 1989 and sang the voices of Princess Jasmine and Mulan in Disney films.",
+   "img": {
+    "src": "media/philippines/p-salonga.webp",
+    "alt": "Lea Salonga at the opening night of Old Friends on Broadway, 2025.",
+    "credit": {
+     "by": "PhilipRomanoPhoto",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:LeaSalonga-byPhilipRomano_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1352
+   }
+  },
+  {
+   "name": "Pilita Corrales",
+   "role": "Singer",
+   "years": "1939–2025",
+   "text": "Called “Asia’s Queen of Songs”. She recorded 135 albums in six decades, mostly in English and Filipino, and was one of the first women to reach the top of the Australian pop charts.",
+   "img": {
+    "src": "media/philippines/p-corrales.webp",
+    "alt": "Pilita Corrales as a guest on a TV show in 2017.",
+    "credit": {
+     "by": "An Evening with Raoul Season 1",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pilita_Corrales_-_2017.jpg"
+    },
+    "w": 480,
+    "h": 670
+   }
+  },
+  {
+   "name": "Andrea Veneracion",
+   "role": "Choral conductor",
+   "years": "1928–2013",
+   "text": "She started the Philippine Madrigal Singers in 1963 and was named a National Artist for Music in 1999. She also judged choir competitions around the world."
+  },
+  {
+   "name": "Lucrecia Kasilag",
+   "role": "Composer and pianist",
+   "years": "1918–2008",
+   "text": "A National Artist who is known for putting traditional Filipino instruments inside orchestra music.",
+   "img": {
+    "src": "media/philippines/p-kasilag.webp",
+    "alt": "Lucrecia Kasilag on a 2018 Philippine stamp.",
+    "credit": {
+     "by": "Victorino Z. Serevo, Philippine Postal Corporation",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lucrecia_Roces_Kasilag_2018_Philippines_stamp.jpg"
+    },
+    "w": 350,
+    "h": 466
+   }
+  },
+  {
+   "name": "Francisca Reyes-Aquino",
+   "role": "Folk dance teacher",
+   "years": "1899–1983",
+   "text": "In the 1920s she travelled to villages in Luzon to write down folk dances and games. Her books taught Tinikling and Maglalatik to teachers. She became a National Artist for Dance.",
+   "img": {
+    "src": "media/philippines/p-reyes-aquino.webp",
+    "alt": "A portrait photo of Francisca Reyes Aquino.",
+    "credit": {
+     "by": "National Commission for Culture and the Arts",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Francisca_Reyes_Aquino_Order_of_National_Artists_(cropped).jpg"
+    },
+    "w": 240,
+    "h": 344
+   }
+  },
+  {
+   "name": "Nicanor Abelardo",
+   "role": "Composer",
+   "years": "1893–1934",
+   "text": "Born in Bulacan. His father taught him bandurria and guitar when he was small. He is famous for his kundiman songs.",
+   "img": {
+    "src": "media/philippines/p-abelardo.webp",
+    "alt": "Nicanor Abelardo on a 1982 Philippine stamp.",
+    "credit": {
+     "by": "Philippine Postal Corporation",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nicanor_Abelardo_Postage_Stamp.jpg"
+    },
+    "w": 200,
+    "h": 270
+   }
+  },
+  {
+   "name": "Alonzo Saclag",
+   "role": "Kalinga musician and dancer",
+   "years": "1942–2025",
+   "text": "Born in Lubuagan, Kalinga. He taught himself his people’s music and dance and worked to bring back the playing of the gangsa gong. He received the National Living Treasures Award."
+  }
+ ],
+ "facts": [
+  "Kulintang is a row of small gongs that play the melody, with bigger hanging gongs and drums. The tradition has been played for many centuries in the southern Philippines.",
+  "The gandingan, four big hanging gongs of the Maguindanao, can copy the tones of the Maguindanao language. People call it the “talking gongs”.",
+  "A rondalla is a band of plucked strings played with picks. The idea came from Spain, and the word comes from the Spanish word for “serenade”.",
+  "Tinikling is a folk dance from before the Spanish period. Dancers step in and between bamboo poles that are beaten and slid together.",
+  "The Las Piñas Bamboo Organ has 1,031 pipes and 902 of them are bamboo. It was finished in 1824 and became a National Cultural Treasure in 2003.",
+  "The bamboo jaw harp has many names: kubing, kobing, kolibau, aru-ding and ulibaw, depending on the people who play it.",
+  "The Rice Terraces of the Philippine Cordilleras, built by the Ifugao, joined UNESCO’s World Heritage List in 1995.",
+  "The Darangen, a Maranao epic of 72,000 lines, is sung or chanted. UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity in 2005.",
+  "The Cordillera peoples, often called Igorot, are 11 main groups in the mountains of northern Luzon.",
+  "“Bahay Kubo” is a Tagalog folk song that was first printed in a 1924 collection. Many Filipino schoolchildren sing it."
+ ],
+ "sources": [
+  {
+   "label": "Kulintang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kulintang"
+  },
+  {
+   "label": "Gandingan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gandingan"
+  },
+  {
+   "label": "Agung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Agung"
+  },
+  {
+   "label": "Dabakan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dabakan"
+  },
+  {
+   "label": "Kubing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kubing"
+  },
+  {
+   "label": "Kolitong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kolitong"
+  },
+  {
+   "label": "Kutiyapi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kutiyapi"
+  },
+  {
+   "label": "Gabbang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gabbang"
+  },
+  {
+   "label": "Diwas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Diwas"
+  },
+  {
+   "label": "Gangsa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gangsa"
+  },
+  {
+   "label": "Rondalla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rondalla"
+  },
+  {
+   "label": "Tinikling (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tinikling"
+  },
+  {
+   "label": "Singkil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Singkil"
+  },
+  {
+   "label": "Darangen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Darangen"
+  },
+  {
+   "label": "Bamboo Organ (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bamboo_Organ"
+  },
+  {
+   "label": "Kundiman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kundiman"
+  },
+  {
+   "label": "Harana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harana_(serenade)"
+  },
+  {
+   "label": "Bahay Kubo, the song (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bahay_Kubo_(song)"
+  },
+  {
+   "label": "Sinulog (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sinulog"
+  },
+  {
+   "label": "Igorot people (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Igorot_people"
+  },
+  {
+   "label": "Rice Terraces of the Philippine Cordilleras (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras"
+  },
+  {
+   "label": "University of the Philippines Madrigal Singers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/University_of_the_Philippines_Madrigal_Singers"
+  },
+  {
+   "label": "Lea Salonga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lea_Salonga"
+  },
+  {
+   "label": "Pilita Corrales (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pilita_Corrales"
+  },
+  {
+   "label": "Andrea Veneracion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Andrea_Veneracion"
+  },
+  {
+   "label": "Lucrecia Kasilag (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lucrecia_Kasilag"
+  },
+  {
+   "label": "Francisca Reyes-Aquino (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Francisca_Reyes-Aquino"
+  },
+  {
+   "label": "Nicanor Abelardo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nicanor_Abelardo"
+  },
+  {
+   "label": "Alonzo Saclag (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alonzo_Saclag"
+  }
+ ]
+}

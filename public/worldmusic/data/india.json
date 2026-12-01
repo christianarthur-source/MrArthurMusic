@@ -1,0 +1,555 @@
+{
+ "id": "india",
+ "name": "India",
+ "tagline": "Sitar, tabla, raga and dance",
+ "region": "South Asia",
+ "where": "India has two great classical traditions: Hindustani music in the north and Carnatic music in the south",
+ "intro": "Indian classical music is built on two big ideas. A raga is a set of notes and favourite phrases that creates a mood, and musicians make up music inside it as they play. A tala is a rhythm cycle that goes round and round. Underneath it all, a tanpura hums a drone, a steady note that never stops.",
+ "hello": "Say hello in Hindi: \"Namaste!\" (nah-mah-STAY), with your palms together.",
+ "hero": {
+  "src": "media/india/hero-shubha.webp",
+  "alt": "Singer Shubha Mudgal sits on stage holding a tanpura.",
+  "credit": {
+   "by": "Sajal Kayan",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Shubha_Mudgal_in_playing_the_Tanpura_(2527339532).jpg"
+  },
+  "w": 1600,
+  "h": 1106
+ },
+ "listen": [
+  {
+   "title": "Tabla in concert",
+   "performer": "Pandit Suresh Talwalkar and friends, Mumbai, 2011",
+   "instrument": "Tabla, pakhawaj, harmonium",
+   "src": "media/india/tabla-talwalkar.mp3",
+   "listenFor": "The small right drum rings with a clear pitch, and the big left drum makes low, booming sounds that bend up and down.",
+   "credit": {
+    "by": "Pandit Suresh Talwalkar, recorded by Xavier Serra (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/125995/"
+   },
+   "img": {
+    "src": "media/india/tabla-ranendra.webp",
+    "alt": "A tabla player in a green patterned shirt bends over a pair of tabla drums, his hands blurred as he plays. The Commons title names Ranendra Das of the Om Shalom Trio; he is not the player in the recording.",
+    "credit": {
+     "by": "Abzeronow",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ranendra_Das_of_Om_Shalom_Trio_playing_the_tabla,_taken_on_March_20,_2026.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Raga Bag Bhim, fast part",
+   "performer": "Ranjit Makkuni (sitar) and Mithilesh Jha (tabla), 2012",
+   "instrument": "Sitar, tabla",
+   "src": "media/india/sitar-bag-bhim.mp3",
+   "listenFor": "The sitar’s bright, buzzing tone and the shimmer of the strings no one is touching. The tabla locks in with the sitar’s fast melody.",
+   "credit": {
+    "by": "Ranjit Makkuni & Mithilesh Jha",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Raga_Bag_Bhim,_Ranjit_Makkuni.ogg"
+   },
+   "img": {
+    "src": "media/india/sitar-debu.webp",
+    "alt": "A sitar player in a cream kurta presses the strings on the long neck of his sitar on a dark stage. The Commons title names Pandit Debu Chaudhri; he is not the player in the recording.",
+    "credit": {
+     "by": "Ramesh lalwani",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pandit_Debu_Chaudhri.jpg"
+    },
+    "w": 800,
+    "h": 534
+   }
+  },
+  {
+   "title": "The tanpura drone",
+   "performer": "An acoustic tanpura, IIT Bombay, 2012",
+   "instrument": "Tanpura",
+   "src": "media/india/tanpura.mp3",
+   "listenFor": "No melody at all! Four strings are plucked over and over to make a buzzing, shimmering hum that singers tune to.",
+   "credit": {
+    "by": "Sankalp Gulati (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/sankalp/sounds/155274/"
+   },
+   "img": {
+    "src": "media/india/tanpuras-pair.webp",
+    "alt": "Two tanpuras leaning against a purple sofa, with long necks, round gourd bodies and inlaid decoration. The Commons title says a pair of female vocal tanpuras ready for a concert; not the tanpura in the recording.",
+    "credit": {
+     "by": "Martin spaink",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_pair_of_female_vocal_tanpuras.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "Hindustani singing",
+   "performer": "A concert at IIT Mumbai, 2010",
+   "instrument": "Voice, two tanpuras, tabla",
+   "src": "media/india/hindustani-vocal.mp3",
+   "listenFor": "The drone of the two tanpuras underneath. The singer bends and decorates each note of the raga before the tabla comes in.",
+   "credit": {
+    "by": "Xavier Serra (CompMusic)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/93983/"
+   },
+   "img": {
+    "src": "media/india/singer-chhannulal.webp",
+    "alt": "A singer in white with a red scarf sings into a microphone and shapes the music with his hand, with a tanpura behind him and a stringed instrument in front. The Commons title names Chhannulal Mishra, live in Pune; he is not the singer in the recording.",
+    "credit": {
+     "by": "Aparna Subramanian from Pune, India",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chhannulal_Mishra.jpg"
+    },
+    "w": 662,
+    "h": 1024
+   }
+  },
+  {
+   "title": "Carnatic singing: Evvare Ramayya",
+   "performer": "Ramakrishnan Murthy (voice), R. K. Shriramkumar (violin), K. Arun Prakash (mridangam), 2015",
+   "instrument": "Voice, violin, mridangam",
+   "src": "media/india/carnatic-vocal.mp3",
+   "listenFor": "This is the southern style. Listen for the shaking ornaments on the notes (gamakas), the violin following the voice like a shadow, and the two-sided mridangam drum.",
+   "credit": {
+    "by": "Ramakrishnan Murthy, R. K. Shriramkumar & K. Arun Prakash",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Evvare_Ramayya_Nee_Sari-Gangeyabhushani-Adi-Tyagaraja~Ramakrishnan_Murthy-R_K_Shriramkumar-K_Arun_Prakash.wav"
+   },
+   "img": {
+    "src": "media/india/carnatic-mahathi.webp",
+    "alt": "A Carnatic singer in a yellow silk sari sits at a microphone and keeps the beat with her hand. The Commons title names SK Mahathi at a concert in Kannur, Kerala; she is not the singer in the recording.",
+    "credit": {
+     "by": "Vinayaraj",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sk_Mahathi,_during_a_Carnatic_Music_concert_at_Kakkengad,_Kannur_(183).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Veena: Raga Kiravani",
+   "performer": "L. Ramakrishnan (Saraswati veena), 2004",
+   "instrument": "Veena",
+   "src": "media/india/veena-kiravani.mp3",
+   "listenFor": "A slow opening with no drum at all. The player explores the raga one note at a time, sliding between notes.",
+   "credit": {
+    "by": "L. Ramakrishnan (veena)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiravani-L_Ramakrishnan.ogg"
+   },
+   "img": {
+    "src": "media/india/veena-jayanthi.webp",
+    "alt": "A woman in a cream and purple sari plays a Saraswati veena across her lap on a dark stage; the carved dragon head curves up at the end of the neck. The Commons title names Jayanthi Kumaresh; she is not the player in the recording.",
+    "credit": {
+     "by": "FactEcho",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:JayanthiKumaresh-Veena_Artiste.jpg"
+    },
+    "w": 1200,
+    "h": 750
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Zakir Hussain plays tabla",
+   "src": "media/india/zakir-tabla.mp4",
+   "poster": "media/india/zakir-tabla.poster.webp",
+   "watchFor": "His right hand makes crisp, ringing strokes on the small drum. The heel of his left hand presses the big drum to bend its pitch.",
+   "credit": {
+    "by": "Suyash Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ustad_Zakir_Hussain_Performing_Tabla_at_Bharat_Bhavan_Bhopal_-_07.webm"
+   }
+  },
+  {
+   "title": "Bharatanatyam: Alarippu",
+   "src": "media/india/alarippu.mp4",
+   "poster": "media/india/alarippu.poster.webp",
+   "watchFor": "Spoken rhythm syllables, stamping feet with ankle bells that match the beat, and sharp, geometric arm shapes.",
+   "credit": {
+    "by": "Lasyakam",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alarippu.webm"
+   }
+  },
+  {
+   "title": "Kathak spins",
+   "src": "media/india/kathak-spins.mp4",
+   "poster": "media/india/kathak-spins.poster.webp",
+   "watchFor": "Very fast spins! Listen for the ghungroo, the strings of small bells tied around the dancer’s ankles.",
+   "credit": {
+    "by": "Suyash Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rounds_in_Kathak.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Sitar",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/india/sitar-met.webp",
+    "alt": "A sitar with a long wooden neck, curved frets and a round gourd body.",
+    "caption": "A sitar, late 1800s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/502150"
+    },
+    "fit": "contain",
+    "w": 1194,
+    "h": 1836
+   },
+   "text": "A sitar can have 18 to 21 strings, but only 6 or 7 are played. The rest are sympathetic strings: they ring all by themselves when a played string sounds their note. That is the sitar’s shimmer."
+  },
+  {
+   "name": "Tabla",
+   "family": "Percussion · pair of hand drums",
+   "img": {
+    "src": "media/india/tabla-dayan-met.webp",
+    "alt": "The right-hand tabla drum, made of wood with a skin head and a black spot in the middle.",
+    "caption": "The dayan, the right-hand tabla drum.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500712"
+    },
+    "fit": "contain",
+    "w": 1000,
+    "h": 954
+   },
+   "text": "The tabla is two drums. The small right-hand drum (dayan) makes high, ringing notes, and the big left-hand drum (bayan) makes the bass. The black spot on each head is a paste that helps the drum sing a clear note.",
+   "play": "tabla"
+  },
+  {
+   "name": "Tanpura",
+   "family": "String · drone",
+   "img": {
+    "src": "media/india/tanpura-met.webp",
+    "alt": "A tall tanpura with a long neck and a round gourd.",
+    "caption": "A tanpura (tambura), 1800s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500758"
+    },
+    "fit": "contain",
+    "w": 1000,
+    "h": 1464
+   },
+   "text": "The tanpura does not play a tune. Its four strings, usually tuned to Sa and Pa (like Do and Sol), are plucked over and over to make the drone that holds the music together."
+  },
+  {
+   "name": "Bansuri",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/india/bansuri-chaurasia.webp",
+    "alt": "Hariprasad Chaurasia plays a long bamboo flute sideways.",
+    "caption": "Hariprasad Chaurasia in concert, 2010.",
+    "credit": {
+     "by": "Kayaniv",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hariprasad_Chaurasia_in_Concert.jpg"
+    },
+    "w": 1400,
+    "h": 1050
+   },
+   "text": "The bansuri is a simple bamboo flute played sideways. Players slide their fingers off the holes to bend from one note to the next, the way a singer would."
+  },
+  {
+   "name": "Saraswati veena",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/india/vina-met.webp",
+    "alt": "A long veena with a large round body at one end and a carved head at the other.",
+    "caption": "A veena, late 1700s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/506151"
+    },
+    "fit": "contain",
+    "w": 1400,
+    "h": 848
+   },
+   "text": "The veena is one of the oldest instruments of South India and a star of Carnatic music. Players pull the strings sideways to bend notes."
+  },
+  {
+   "name": "Mridangam",
+   "family": "Percussion · two-headed drum",
+   "img": {
+    "src": "media/india/mridangam.webp",
+    "alt": "A musician plays a barrel-shaped drum lying across his lap.",
+    "caption": "Mannargudi Easwaran plays the mridangam, 2019.",
+    "credit": {
+     "by": "Vijayanrajapuram",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mannargudi_Easwaran_plays_Mridangam.jpg"
+    },
+    "w": 1000,
+    "h": 1778
+   },
+   "text": "The mridangam is the main drum of Carnatic music. It lies across the player’s lap and has a skin on each end, one high and one low."
+  },
+  {
+   "name": "Sarangi",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/india/sarangi-met.webp",
+    "alt": "A short bowed sarangi carved from one block of wood.",
+    "caption": "A sarangi, about 1900.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Open Access",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/503204"
+    },
+    "fit": "contain",
+    "w": 1000,
+    "h": 1334
+   },
+   "text": "The sarangi is played with a bow and is famous for sounding very much like a human voice. It has three main strings and many sympathetic strings."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Bharatanatyam",
+   "img": {
+    "src": "media/india/bharatanatyam.webp",
+    "alt": "A Bharatanatyam dancer in a colourful costume strikes a pose with bent knees.",
+    "credit": {
+     "by": "Vijay Sundararaman Iyer",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bharatanatyam_is_a_major_form_of_Indian_classical_dance_that_originated_in_the_state_of_Tamil_Nadu.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "A classical dance from Tamil Nadu in South India. Dancers tell stories with their hands, eyes and faces, and keep the rhythm with their feet. Temple carvings show that dance like this existed there over 1,000 years ago."
+  },
+  {
+   "name": "Kathak",
+   "img": {
+    "src": "media/india/kathak.webp",
+    "alt": "A Kathak dancer in a red and gold costume.",
+    "credit": {
+     "by": "Suyash Dwivedi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kathak_Solo_Performance_(15).jpg"
+    },
+    "w": 1000,
+    "h": 1500
+   },
+   "text": "Kathak comes from the word katha, “story”. It grew from travelling storytellers in North India. Look for fast spins and feet that play rhythms with ankle bells."
+  },
+  {
+   "name": "Bhangra",
+   "img": {
+    "src": "media/india/bhangra.webp",
+    "alt": "Bhangra dancers in bright costumes perform on stage.",
+    "credit": {
+     "by": "Ramesh lalwani",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bhangra_Performance.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "A folk dance from Punjab that celebrates the spring harvest. Dancers kick, leap and throw their arms up to the beat of the dhol, a big two-headed drum."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ravi Shankar",
+   "role": "Sitar player and composer",
+   "years": "1920–2012",
+   "text": "Brought Indian classical music to audiences all over the world. In 1999 he received the Bharat Ratna, India’s highest civilian honour.",
+   "img": {
+    "src": "media/india/p-ravi.webp",
+    "alt": "Ravi Shankar playing sitar on stage.",
+    "credit": {
+     "by": "Josiehen",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ravi_Shankar,_Fes_Sacred_Music_Festival.jpg"
+    },
+    "w": 900,
+    "h": 678
+   }
+  },
+  {
+   "name": "Anoushka Shankar",
+   "role": "Sitar player and composer",
+   "years": "born 1981",
+   "text": "Ravi Shankar’s daughter and student. She plays classical music and also mixes the sitar with new styles, and has many Grammy nominations.",
+   "img": {
+    "src": "media/india/p-anoushka.webp",
+    "alt": "Anoushka Shankar playing sitar on stage.",
+    "credit": {
+     "by": "Harald Krichel",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Anoushka_Shankar_2016.jpg"
+    },
+    "w": 900,
+    "h": 1222
+   }
+  },
+  {
+   "name": "Zakir Hussain",
+   "role": "Tabla player",
+   "years": "1951–2024",
+   "text": "Son of tabla master Alla Rakha and one of the greatest tabla players of his time. He played with musicians from every part of the world.",
+   "img": {
+    "src": "media/india/p-zakir.webp",
+    "alt": "Zakir Hussain smiling as he plays tabla.",
+    "credit": {
+     "by": "Suyash Dwivedi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ustad_Zakir_Hussain_Performing_Tabala_at_Bharat_Bhavan_Bhopal_-_055.JPG"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "M. S. Subbulakshmi",
+   "role": "Carnatic singer",
+   "years": "1916–2004",
+   "text": "The first musician ever given the Bharat Ratna. In 1966 she became the first Indian to perform at the United Nations General Assembly.",
+   "img": {
+    "src": "media/india/p-subbulakshmi.webp",
+    "alt": "A portrait of M. S. Subbulakshmi from 1944.",
+    "credit": {
+     "by": "Chandraprabha Cinetone (1944)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ms_subbulakshmi_(cropped).jpg"
+    },
+    "w": 226,
+    "h": 324
+   }
+  },
+  {
+   "name": "Hariprasad Chaurasia",
+   "role": "Bansuri player",
+   "years": "born 1938",
+   "text": "Turned the simple bamboo flute into a concert instrument and became one of India’s best-known musicians around the world.",
+   "img": {
+    "src": "media/india/bansuri-hc06.webp",
+    "alt": "Hariprasad Chaurasia in a blue kurta and tan vest plays his bamboo flute at a microphone on a night stage.",
+    "credit": {
+     "by": "Krupasindhu Muduli",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hariprasad_Chaurasia_06.jpg"
+    },
+    "w": 1200,
+    "h": 1528
+   }
+  },
+  {
+   "name": "Lata Mangeshkar",
+   "role": "Film singer",
+   "years": "1929–2022",
+   "text": "Called the “Queen of Melody”. For eight decades she was the singing voice behind thousands of songs in Indian films.",
+   "img": {
+    "src": "media/india/p-lata.webp",
+    "alt": "Lata Mangeshkar.",
+    "credit": {
+     "by": "Bollywood Hungama",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lata_Mangeshkar_-_still_29065_crop.jpg"
+    },
+    "w": 440,
+    "h": 400
+   }
+  }
+ ],
+ "facts": [
+  "Teentaal, the most common rhythm cycle in North India, has 16 beats in four groups of four. Beat 1 is called sam, and it is the strongest beat.",
+  "Sympathetic strings are never touched. They vibrate “in sympathy” when another string plays their note.",
+  "Indian musicians name the notes Sa Re Ga Ma Pa Dha Ni, a lot like Do Re Mi Fa Sol La Ti.",
+  "Each raga is meant to create a mood, and some ragas are traditionally played only at a certain time of day.",
+  "India’s two classical traditions, Hindustani (north) and Carnatic (south), began to grow apart around 800 years ago.",
+  "Tabla players learn rhythms by speaking them first, using syllables called bols like “dha”, “dhin” and “na”."
+ ],
+ "sources": [
+  {
+   "label": "Raga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raga"
+  },
+  {
+   "label": "Tala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tala_(music)"
+  },
+  {
+   "label": "Teentaal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Teental"
+  },
+  {
+   "label": "Sitar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sitar"
+  },
+  {
+   "label": "Tabla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tabla"
+  },
+  {
+   "label": "Tanpura (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tanpura"
+  },
+  {
+   "label": "Hindustani classical music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hindustani_classical_music"
+  },
+  {
+   "label": "Bharatanatyam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bharatanatyam"
+  },
+  {
+   "label": "Kathak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kathak"
+  },
+  {
+   "label": "Bhangra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+  }
+ ]
+}

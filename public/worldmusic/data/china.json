@@ -1,0 +1,648 @@
+{
+ "id": "china",
+ "name": "China",
+ "tagline": "Erhu, guzheng, Peking opera and the lion dance",
+ "region": "Asia",
+ "where": "China, a very large country in East Asia, and Chinese communities all over the world",
+ "intro": "China has many kinds of music, from quiet music for one scholar to loud street music for a whole festival. There are bowed fiddles like the erhu, plucked instruments like the guzheng and the pipa, and bamboo flutes called dizi. There is Peking opera, which mixes singing, acting, martial arts and acrobatics, and there are lion dances and dragon dances with big drums and gongs at Lunar New Year. The guzheng is tuned to a pentatonic scale, which has just five notes.",
+ "hello": "Say hello in Mandarin Chinese: \"Nǐ hǎo!\" (nee-how)",
+ "hero": {
+  "src": "media/china/lion-henan.webp",
+  "alt": "Lion dancers perform on a street during the Huangdi Festival in Xinzheng, Henan, China.",
+  "credit": {
+   "by": "Gary Todd",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Huangdi_Festival,_2006,_Lion_Dancers_on_Renmin_Lu.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "Er Quan Ying Yue: The Moon Reflected on the Second Spring",
+   "performer": "Zhang Peijian, erhu. Music by Abing",
+   "instrument": "Erhu",
+   "src": "media/china/erhu-erquan.mp3",
+   "listenFor": "A slow, singing tune that rises and falls like a voice. The erhu has only two strings. This piece was made by Abing, a blind street musician, and first recorded in 1950.",
+   "credit": {
+    "by": "Zhang Peijian (erhu), recorded by David290",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:二泉映月.ogg"
+   },
+   "img": {
+    "src": "media/china/erhu-busker.poster.webp",
+    "alt": "A man sits on a folding stool on a street in Beijing and plays the erhu with a bow. This is a street musician in a video, not the player on this recording.",
+    "credit": {
+     "by": "Nesnad",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Erhu_-_street_busker_in_Beijing_-_march_29_2017.webm"
+    },
+    "w": 1280,
+    "h": 720
+   }
+  },
+  {
+   "title": "Guzheng recital",
+   "performer": "A student at the Central Conservatory of Music, Beijing (2012)",
+   "instrument": "Guzheng",
+   "src": "media/china/guzheng-recital.mp3",
+   "listenFor": "Plucked notes that ring one after another across many strings. Count how many different notes you hear. This was recorded in a concert hall, so you may hear the room.",
+   "credit": {
+    "by": "Xavier Serra (xserra, CompMusic project)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/162088/"
+   },
+   "img": {
+    "src": "media/china/guzheng-yulin-band.webp",
+    "alt": "Three women in blue dresses sit at long guzheng zithers on a red stage, playing together (the Yulin Guzheng Band, Taiwan, from the Commons description). A different group from the recording.",
+    "credit": {
+     "by": "玄史生",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Guzheng_Players_of_Yulin_Guzheng_Band_on_Stage_20150609.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Pipa recital",
+   "performer": "A student at the Central Conservatory of Music, Beijing (2012)",
+   "instrument": "Pipa",
+   "src": "media/china/pipa-recital.mp3",
+   "listenFor": "Plucked notes, some slow and some very fast. Can you tell when the player plays one note and when the notes come in quick bursts?",
+   "credit": {
+    "by": "Xavier Serra (xserra, CompMusic project)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/162087/"
+   },
+   "img": {
+    "src": "media/china/pipa-zhou-yi.webp",
+    "alt": "A young woman in a blue jacket sits under trees and holds a pipa upright, a lute with a pear-shaped body and four strings (Commons: the player Zhou Yi). A different player from the recording.",
+    "credit": {
+     "by": "ArchieLilac",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zhou_Yi_Chinese_Pipa.jpg"
+    },
+    "w": 1200,
+    "h": 1394
+   }
+  },
+  {
+   "title": "Dizi solo",
+   "performer": "A student at the Central Conservatory of Music, Beijing (2012)",
+   "instrument": "Dizi",
+   "src": "media/china/dizi-solo.mp3",
+   "listenFor": "A bright, buzzy flute sound with fast, bird-like phrases. Listen for where the player breathes.",
+   "credit": {
+    "by": "Xavier Serra (xserra, CompMusic project)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/162092/"
+   },
+   "img": {
+    "src": "media/china/dizi-orchestra.webp",
+    "alt": "The wind section of a Chinese orchestra at a concert in Taiwan: the first four players hold dizi bamboo flutes of different sizes (Commons description). A different group from the recording.",
+    "credit": {
+     "by": "總統府",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dizi_players_in_a_Chinese_orchestra.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Yangguan Sandie on the guqin",
+   "performer": "Charlie Huang, guqin (2013)",
+   "instrument": "Guqin",
+   "src": "media/china/guqin-yangguan.mp3",
+   "listenFor": "Very quiet, slow notes that ring and then fade. The guqin was played by scholars in small, quiet rooms, not for a big audience. Turn up the volume and listen closely.",
+   "credit": {
+    "by": "Charlie Huang",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Guqin-Yangguan_Sandie.ogg"
+   },
+   "img": {
+    "src": "media/china/guqin-wu-na.webp",
+    "alt": "A woman plays a guqin, a long flat zither, on a low table under a bamboo roof (Commons: the guqin musician Wu Na in Chiang Mai, Thailand). A different player from the recording.",
+    "credit": {
+     "by": "Takeaway",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wu_Na_with_guqin_02.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  },
+  {
+   "title": "A scene from Peking opera",
+   "performer": "Performers at the Temple Theatre Beijing Opera House (2012)",
+   "instrument": "Voice, dizi, pipa, drum, gong",
+   "src": "media/china/opera-dan.mp3",
+   "listenFor": "A very high, bright singing voice in a dan role (a female role; here sung by a man). Listen for the clapper drum keeping time and the gong.",
+   "credit": {
+    "by": "Xavier Serra (xserra, CompMusic project)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/162036/"
+   },
+   "img": {
+    "src": "media/china/opera-changban.webp",
+    "alt": "Five Peking opera actors in tall feathered headdresses, painted faces and embroidered robes stand on a stage in a scene from The Battle of Changban, at the Tianchan Theatre in Shanghai (Commons description). A different play from the recording.",
+    "credit": {
+     "by": "陈文 https://www.flickr.com/photos/univers-finder",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Changban_Peking_Opera_3.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  },
+  {
+   "title": "Lion dance drums and gongs",
+   "performer": "A lion dance troupe in front of a shop, Hong Kong",
+   "instrument": "Drum, gongs, cymbals",
+   "src": "media/china/lion-dance-hk.mp3",
+   "listenFor": "A big drum keeps a strong beat while the gongs and cymbals crash on top. Lion dancers perform in front of shops to bring good luck. Tap along with the drum.",
+   "credit": {
+    "by": "Jor92",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Jor92/sounds/792544/"
+   },
+   "img": {
+    "src": "media/china/lion-gong-player.webp",
+    "alt": "A man in white and yellow strikes a gong beside a big lion dance drum on a drum cart (Commons: the gong player of a lion dance troupe, who keeps the beat for the drummer). A different troupe from the recording, and the place is not stated.",
+    "credit": {
+     "by": "Red Eyes Black Dragon 92",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hok_San_Gong_Player.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Yangge dance in Songyuan",
+   "src": "media/china/yangge-songyuan.mp4",
+   "poster": "media/china/yangge-songyuan.poster.webp",
+   "watchFor": "This clip is short. It was filmed in a city square on the fifth day of the Lunar New Year, 2025. Yangge is a group folk dance. Look at how people move together.",
+   "credit": {
+    "by": "纳瓦拉的亨利",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangge_at_People's_Square,_Songyuan_(2025)_-_01.ogg"
+   }
+  },
+  {
+   "title": "Fire dragon dance, Pok Fu Lam Village",
+   "src": "media/china/fire-dragon.mp4",
+   "poster": "media/china/fire-dragon.poster.webp",
+   "watchFor": "A dragon dance, filmed in Pok Fu Lam Village, Hong Kong, in September 2026. A dragon dance needs many people, each holding a pole. Watch how the long dragon moves like a wave.",
+   "credit": {
+    "by": "LN9267",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2026_Pok_Fu_Lam_Village_Fire_Dragon_Dance(1).webm"
+   }
+  },
+  {
+   "title": "An erhu player in Beijing",
+   "src": "media/china/erhu-busker.mp4",
+   "poster": "media/china/erhu-busker.poster.webp",
+   "watchFor": "A street musician plays the erhu in Beijing. This clip is short. Watch the bow: it moves between the two strings.",
+   "credit": {
+    "by": "Nesnad",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Erhu_-_street_busker_in_Beijing_-_march_29_2017.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Erhu",
+   "local": "(二胡, say \"ar-hoo\")",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/china/erhu-met.webp",
+    "alt": "An erhu with a long neck, two strings and a small round body.",
+    "caption": "An erhu from the 19th century, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500616"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1736
+   },
+   "text": "The erhu is a bowed instrument with two strings. People sometimes call it the Chinese violin or Chinese fiddle. It is played alone, in small groups and in big orchestras, and you can hear it in pop, rock and jazz too."
+  },
+  {
+   "name": "Guzheng",
+   "local": "(古筝, say \"goo-jung\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/china/zheng-met.webp",
+    "alt": "A long zheng, a plucked zither with many strings.",
+    "caption": "A zheng from Chizhou, 19th century, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500623"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 676
+   },
+   "text": "A plucked zither about 1.6 metres (5 feet 4 inches) long. Today it usually has 21, 25 or 26 strings, tuned to a pentatonic scale. The guzheng is an ancestor of the Japanese koto, the Korean gayageum and the Vietnamese dan tranh."
+  },
+  {
+   "name": "Pipa",
+   "local": "(琵琶, say \"pee-pah\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/china/pipa-met.webp",
+    "alt": "A pipa, a lute with a pear-shaped body and a short neck with frets.",
+    "caption": "A pipa from the 19th century, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500625"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1650
+   },
+   "text": "The pipa has a pear-shaped body and between 12 and 31 frets. It has been played in China for almost two thousand years. The Japanese biwa comes from it."
+  },
+  {
+   "name": "Dizi",
+   "local": "(笛子, say \"dee-dzuh\")",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/china/dizi-met.webp",
+    "alt": "A dizi, a long side-blown bamboo flute.",
+    "caption": "A dizi from the late 19th century, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500630"
+    },
+    "fit": "contain",
+    "w": 98,
+    "h": 844
+   },
+   "text": "A flute you play sideways, usually made of bamboo. The dizi is used in folk music, in Chinese opera and in the Chinese orchestra."
+  },
+  {
+   "name": "Guqin",
+   "local": "(古琴, say \"goo-chin\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/china/guqin-met.webp",
+    "alt": "A guqin, a long flat wooden zither with seven strings.",
+    "caption": "A guqin made in 1634, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Purchase, Clara Mertens Bequest, in memory of Andre Mertens, and others",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/503523"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 556
+   },
+   "text": "The guqin has seven strings and thirteen marked spots for pitch. It is very quiet. Scholars played it for themselves and close friends, and learned it along with calligraphy, painting and a board game. UNESCO lists the guqin and its music as world heritage, and says fewer than a thousand well-trained players are left."
+  },
+  {
+   "name": "Sheng and suona",
+   "local": "(笙 say \"shung\", 嗩吶 say \"swo-nah\")",
+   "family": "Wind · mouth organ and double reed",
+   "img": {
+    "src": "media/china/sheng-met.webp",
+    "alt": "A sheng, a mouth organ made of a bundle of vertical pipes.",
+    "caption": "A sheng from about 1850-89, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/505403"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The sheng is a mouth organ with vertical pipes. Pictures of instruments like it are about 3,000 years old. The suona is a loud, high double-reed instrument that is good outdoors. Together with gongs and drums they play at weddings and festivals."
+  },
+  {
+   "name": "Gongs and drums (Peking opera percussion)",
+   "local": "(luo 锣 and gu 鼓)",
+   "family": "Percussion",
+   "img": {
+    "src": "media/china/luo-met.webp",
+    "alt": "A luo, a round hanging gong.",
+    "caption": "A luo (gong) from the 19th century, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500584"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1132
+   },
+   "text": "In Peking opera the percussion players tell the performers when to move and when to stop. The big gong is the daluo and the small gong is the xiaoluo. Cymbals are called naobo. The drum-and-clapper player acts as the conductor. Try the real strokes in Play it!",
+   "play": "china-opera-percussion"
+  }
+ ],
+ "arts": [
+  {
+   "name": "Peking opera",
+   "img": {
+    "src": "media/china/opera-cao-cao.webp",
+    "alt": "An actor in the role of Cao Cao in Beijing opera, in costume on stage at the Mei Lanfang Grand Theatre in Beijing.",
+    "credit": {
+     "by": "Shizhao",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cao_Cao_in_Beijing_Opera.JPG"
+    },
+    "w": 1600,
+    "h": 1084
+   },
+   "text": "Peking opera (Jingju) mixes singing, speech, acting, martial arts, dance and acrobatics. It began in Beijing and UNESCO listed it as intangible cultural heritage in 2010. There are four main kinds of role: sheng, dan, jing and chou. Actors’ movements are symbolic, not realistic, and the stage has very little scenery."
+  },
+  {
+   "name": "Face paint",
+   "img": {
+    "src": "media/china/face-paint-xiahou-dun.webp",
+    "alt": "Face paint for the character Xiahou Dun in Peking opera, with a blue base colour.",
+    "caption": "Xiahou Dun’s face paint. The blue shows that he is upright and courageous.",
+    "credit": {
+     "by": "Darkgrayfox",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Xiahou_Dun_Face_Paint.gif"
+    },
+    "w": 556,
+    "h": 700
+   },
+   "text": "Jing characters wear painted faces. There are 16 basic patterns and over 100 variations. Colours show character: red means uprightness and loyalty, white means a crafty or evil person, and black means integrity."
+  },
+  {
+   "name": "Lion dance and dragon dance",
+   "img": {
+    "src": "media/china/lion-chaozhou.webp",
+    "alt": "A lion dance at Chaozhou, photographed in 2023.",
+    "caption": "A lion dance in Chaozhou.",
+    "credit": {
+     "by": "Pauloleong2002",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lion_dance_at_ChaoZhou.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A lion dance usually has two dancers, one for the head and one for the tail. They dance to a strong drumbeat with gongs and cymbals, mostly at Lunar New Year, to bring good luck. A dragon dance needs many dancers holding poles, and the longer the dragon, the more luck it brings."
+  },
+  {
+   "name": "Yangge",
+   "img": {
+    "src": "media/china/yangge-xuexiang.webp",
+    "alt": "A yangge team at Xuexiang, photographed in December 2023.",
+    "credit": {
+     "by": "EditQ",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:雪乡秧歌队_1.jpg"
+    },
+    "w": 1600,
+    "h": 1200
+   },
+   "text": "Yangge means “rice sprout song”. It is a folk dance from northern China, danced in lines or circles by people in bright costumes, often with red silk. Drums, a trumpet and a gong keep the beat. Everybody can join in."
+  }
+ ],
+ "people": [
+  {
+   "name": "Abing (Hua Yanjun)",
+   "role": "Blind street musician, erhu and pipa",
+   "years": "1893 or 1898–1950",
+   "text": "Born in Wuxi. He lost his sight as an adult and played erhu and pipa in the streets. In 1950 two professors from the Central Conservatory of Music recorded him playing three erhu pieces and three pipa pieces, including Er Quan Ying Yue. He died later that year, so those recordings are how we know his music.",
+   "img": {
+    "src": "media/china/p-abing.webp",
+    "alt": "Abing, from his identity card.",
+    "caption": "The only known photo of Abing, from his identity card.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:阿炳证件照.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Wu Man",
+   "role": "Pipa player and composer",
+   "years": "born 1963",
+   "text": "Born in Hangzhou and trained at the Central Conservatory of Music in Beijing. She moved to the United States around 1990 and has played with the Kronos Quartet and the Silk Road Ensemble. In 2013 she was named Musical America Instrumentalist of the Year, the first player of a non-Western instrument to win it.",
+   "img": {
+    "src": "media/china/p-wu-man.webp",
+    "alt": "Wu Man performing.",
+    "credit": {
+     "by": "Michael Coghlan",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wu_Man.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Liu Fang",
+   "role": "Pipa and guzheng player",
+   "years": "born 1974",
+   "text": "Born in Kunming. She moved to Canada at age 22 and lives in Montreal. She plays the pipa and the guzheng, and performed at UNESCO’s 60th anniversary in Paris in 2005.",
+   "img": {
+    "src": "media/china/p-liu-fang.webp",
+    "alt": "Liu Fang after a concert.",
+    "credit": {
+     "by": "FSIM09",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Liu_Fang.jpg"
+    },
+    "w": 566,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Mei Lanfang",
+   "role": "Peking opera artist",
+   "years": "1894–1961",
+   "text": "Born in Beijing. He was famous for playing dan roles, the female lead parts, and was called the Queen of Peking Opera. He toured Japan, the United States and Europe, and helped bring Peking opera to the world.",
+   "img": {
+    "src": "media/china/p-mei-lanfang.webp",
+    "alt": "Mei Lanfang.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mei_Lanfang.jpg"
+    },
+    "w": 277,
+    "h": 354
+   }
+  },
+  {
+   "name": "Lang Lang",
+   "role": "Concert pianist",
+   "years": "born 1982",
+   "text": "Born in Shenyang. His father plays the erhu. Lang Lang was the first Chinese pianist engaged by the Berlin Philharmonic and the Vienna Philharmonic.",
+   "img": {
+    "src": "media/china/p-lang-lang.webp",
+    "alt": "Lang Lang acknowledging applause.",
+    "credit": {
+     "by": "Michael Wuertenberg / World Economic Forum",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lang_Lang_-_World_Economic_Forum_Annual_Meeting_2010_Davos_cropped_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1188
+   }
+  },
+  {
+   "name": "Tan Dun",
+   "role": "Composer and conductor",
+   "years": "born 1957",
+   "text": "Born in Hunan. He won an Academy Award and a Grammy for the music of the film Crouching Tiger, Hidden Dragon. Some of his pieces use instruments made of paper, water and stone.",
+   "img": {
+    "src": "media/china/p-tan-dun.webp",
+    "alt": "Tan Dun.",
+    "credit": {
+     "by": "en:User:Iluv2write",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tan_Dun.JPG"
+    },
+    "w": 900,
+    "h": 1314
+   }
+  }
+ ],
+ "facts": [
+  "A pentatonic scale has five notes per octave instead of seven. Pentatonic scales are used in music from China and from all over the world, and the guzheng is tuned to one.",
+  "The erhu is a bowed fiddle with just two strings. People sometimes call it the Chinese violin.",
+  "The guqin has seven strings. UNESCO says fewer than a thousand well-trained players are left.",
+  "In Peking opera the colour of a painted face tells you about the character: red for loyalty, white for a crafty person, black for integrity.",
+  "The modern Chinese orchestra has four sections: wind, plucked strings, bowed strings and percussion, like a Western orchestra, but all with Chinese instruments. It developed in the 1920s.",
+  "A dragon needs many dancers holding poles. The longer the dragon, the more luck it brings."
+ ],
+ "sources": [
+  {
+   "label": "Erhu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Erhu"
+  },
+  {
+   "label": "Guzheng (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guzheng"
+  },
+  {
+   "label": "Pipa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pipa"
+  },
+  {
+   "label": "Dizi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dizi_(instrument)"
+  },
+  {
+   "label": "Guqin and its music (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/guqin-and-its-music-00061"
+  },
+  {
+   "label": "Peking opera (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/peking-opera-00418"
+  },
+  {
+   "label": "Peking opera (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Peking_opera"
+  },
+  {
+   "label": "Pentatonic scale (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pentatonic_scale"
+  },
+  {
+   "label": "Sheng (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sheng_(instrument)"
+  },
+  {
+   "label": "Suona (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Suona"
+  },
+  {
+   "label": "Lion dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lion_dance"
+  },
+  {
+   "label": "Dragon dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dragon_dance"
+  },
+  {
+   "label": "Yangge (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yangge"
+  },
+  {
+   "label": "Chinese orchestra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chinese_orchestra"
+  },
+  {
+   "label": "Abing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abing"
+  },
+  {
+   "label": "Wu Man (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wu_Man"
+  },
+  {
+   "label": "Liu Fang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Liu_Fang"
+  },
+  {
+   "label": "Mei Lanfang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mei_Lanfang"
+  },
+  {
+   "label": "Lang Lang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lang_Lang"
+  },
+  {
+   "label": "Tan Dun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tan_Dun"
+  }
+ ]
+}

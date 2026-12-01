@@ -1,0 +1,382 @@
+{
+ "id": "trinidad",
+ "name": "Trinidad & Tobago",
+ "tagline": "Steelpan, calypso, soca and Carnival",
+ "region": "Americas",
+ "where": "Trinidad and Tobago, two islands in the southern Caribbean",
+ "intro": "Trinidad and Tobago is the home of the steelpan, the instrument you may know as the steel drum. Pannists play melodies on dented metal, and whole steel orchestras fill the streets at Carnival. The islands are also famous for calypso, soca, tassa drumming and parang. Calypso songs tell stories and make people think. Soca is made for dancing.",
+ "hero": {
+  "src": "media/trinidad/hero.webp",
+  "alt": "Steelpan instruments at Trinidad and Tobago Carnival.",
+  "credit": {
+   "by": "Kip1234",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "A steel band in a hall",
+   "performer": "Les Métallos, a steel band from a music school in Nanterre, France (2023)",
+   "instrument": "Steel band",
+   "src": "media/trinidad/steelband-1.mp3",
+   "listenFor": "Lots of pans playing together. Try to pick out the high tune and the lower pans under it. This band is from France, but they play in the steelband tradition that began in Trinidad. You may hear people talking in the hall.",
+   "credit": {
+    "by": "kevp888 (Kevin Luce)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/674290/"
+   },
+   "img": {
+    "src": "media/trinidad/renegades-hall.webp",
+    "alt": "Seen from above: about a dozen players in white shirts stand at tenor and other steel pans on stands on a red stage, with a drum kit, congas and rows of bass pans on white drums behind them. The Renegades Steel Orchestra, a Trinidad band, playing in a concert hall at La Folle Journée in Nantes, France, in 2017. A different band from the recording.",
+    "credit": {
+     "by": "Llann Wé²",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:W2517_RenegadesSteelOrchestra_FolleJournee_1fev17_0342.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "The same steel band, a different piece",
+   "performer": "Les Métallos, Nanterre, France (2023)",
+   "instrument": "Steel band",
+   "src": "media/trinidad/steelband-5.mp3",
+   "listenFor": "Does this piece feel lively and festive? Tap the beat. The pans are metal, so each note rings and then fades.",
+   "credit": {
+    "by": "kevp888 (Kevin Luce)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/674932/"
+   },
+   "img": {
+    "src": "media/trinidad/ngc-panorama.webp",
+    "alt": "Young players in red T-shirts and red caps hold sticks over silver steel pans, in the NGC Steel Xplosion orchestra playing at the Panorama competition in Port of Spain, Trinidad, in 2014. A different band from the recording.",
+    "credit": {
+     "by": "David Stanley from Nanaimo, Canada",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:NGC_Steel_Xplosion_Orchestra_(13499482343).jpg"
+    },
+    "w": 1024,
+    "h": 768
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Tenor pan",
+   "local": "(steelpan, steel drum)",
+   "family": "Percussion · idiophone",
+   "img": {
+    "src": "media/trinidad/tenor-museum.webp",
+    "alt": "A tenor steel pan from Trinidad, shown in a museum collection.",
+    "caption": "A tenor pan from Trinidad in a museum in the Netherlands.",
+    "credit": {
+     "by": "Nationaal Museum van Wereldculturen",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Collectie_Nationaal_Museum_van_Wereldculturen_TM-2586-1_Steel_drum_Trinidad.jpg"
+    },
+    "w": 1200,
+    "h": 926
+   },
+   "text": "A pan is made from a 200-litre industrial drum. The top is shaped into dented sections, and each section plays a different note. Because the metal itself vibrates, a pan is an idiophone, not really a drum. Pannists hit it with rubber-tipped sticks."
+  },
+  {
+   "name": "Pans in a steel orchestra",
+   "family": "Percussion · idiophones",
+   "img": {
+    "src": "media/trinidad/pan-family.webp",
+    "alt": "A colourful diagram of four kinds of steel pan, each circle labelled with its note names. The tenor pan is large with many notes; the bass pans have only a few low notes.",
+    "caption": "Diagram: tenor (1, enlarged), double seconds (2), double guitars (3) and bass (4).",
+    "credit": {
+     "by": "Cmglee",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Steel_pan_notes.svg"
+    },
+    "w": 1200,
+    "h": 1200
+   },
+   "text": "A steel orchestra uses pans of many sizes. A short pan can carry about 30 high notes. A bass pan may have only three low notes, and one player can play six of them. Players called section leaders listen to each voice in the band."
+  },
+  {
+   "name": "Oil drums",
+   "local": "(the rhythm section)",
+   "family": "Percussion",
+   "img": {
+    "src": "media/trinidad/oil-drums.webp",
+    "alt": "Oil drums set up together.",
+    "caption": "Batteries of oil drums are a feature of Trinidadian steel bands.",
+    "credit": {
+     "by": "David Stanley",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oil_Drum_Battery_(13512837255).jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "The first steel bands in the 1930s played frying pans, dustbin lids and oil drums. Oil drums became the raw material for pans around 1947, and rows of drums are still part of steel bands today."
+  },
+  {
+   "name": "Tassa drums",
+   "family": "Percussion · drum ensemble",
+   "img": {
+    "src": "media/trinidad/tassa.webp",
+    "alt": "Members of the tassa band Trinidad and Tobago Sweet Tassa, with bass, tassa and jhal players.",
+    "caption": "Trinidad and Tobago Sweet Tassa: three bass players, three tassa players and one jhal player.",
+    "credit": {
+     "by": "Chrisbal",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_Sweet_Tassa.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Tassa is a drumming ensemble. It comes from North Indian folk drumming and was brought to Trinidad by indentured workers who arrived from the 1830s until 1918."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Carnival",
+   "img": {
+    "src": "media/trinidad/jab-jab.webp",
+    "alt": "Children at the Junior Jab competition in Paramin during Carnival.",
+    "caption": "Junior Jab competition, Paramin, 2023.",
+    "credit": {
+     "by": "Lesley Granderson",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jab_Jab.jpg"
+    },
+    "w": 1600,
+    "h": 1068
+   },
+   "text": "Carnival happens on the Monday and Tuesday before Ash Wednesday. It has colourful costumes called mas, stick-fighting, limbo and steelpan competitions. These children keep the blue devil tradition alive in the hills of Paramin."
+  },
+  {
+   "name": "Panorama",
+   "img": {
+    "src": "media/trinidad/panorama-london.webp",
+    "alt": "A steel band on a truck moves toward the stage at the Panorama competition in London.",
+    "caption": "A Panorama competition at Notting Hill Carnival in London, 2008. The original Panorama is in Trinidad.",
+    "credit": {
+     "by": "David Hawgood",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Steel_band_float_moving_to_competition_stage_-_geograph.org.uk_-_934800.jpg"
+    },
+    "w": 640,
+    "h": 480
+   },
+   "text": "Panorama is the largest steelband contest in the world. It takes place in Trinidad during Carnival. Steel orchestras around the world hold their own Panorama competitions too."
+  },
+  {
+   "name": "Tuning a pan",
+   "img": {
+    "src": "media/trinidad/tuning.webp",
+    "alt": "A person tunes a steel drum using a strobe electronic tuner.",
+    "credit": {
+     "by": "Andrew Hitchcock",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Steel_drum_tuning.jpg"
+    },
+    "w": 532,
+    "h": 800
+   },
+   "text": "Tuning is a special skill. Tuners use hammers to shape each note, and a strobe tuner helps them check the pitch. Bands often get their pans retuned once or twice a year."
+  },
+  {
+   "name": "Parang",
+   "img": {
+    "src": "media/trinidad/parang.webp",
+    "alt": "Four women in red tops and flowered skirts sing into microphones at a parang event in Valsayn, Trinidad.",
+    "caption": "A parang party in Valsayn, 2012.",
+    "credit": {
+     "by": "Edmund Gall",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2012_Trinidad_&_Tobago_parang.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Parang is folk music that came to Trinidad and Tobago with Venezuelan migrants. The word comes from the Spanish parranda, which means a spree. Parang is especially strong in Paramin, Lopinot and Arima."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ellie Mannette",
+   "role": "Steel pan maker and player",
+   "years": "1927–2018",
+   "text": "Called the \"father of the modern steel drum\". He played in TASPO, the band that took the steelpan to the Festival of Britain in 1951.",
+   "img": {
+    "src": "media/trinidad/p-mannette.webp",
+    "alt": "Ellie Mannette making a steel pan.",
+    "credit": {
+     "by": "Jake Lambuth",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ellie_Mannette.jpg"
+    },
+    "w": 900,
+    "h": 494
+   }
+  },
+  {
+   "name": "Winston “Spree” Simon",
+   "role": "Steelpan inventor and player",
+   "years": "1930–1976",
+   "text": "A pioneer of the steelpan and a skilled player of the “Ping Pong” pan. He was also a member of TASPO."
+  },
+  {
+   "name": "Lord Kitchener",
+   "role": "Calypsonian",
+   "years": "1922–2000",
+   "text": "His real name was Aldwyn Roberts. People called him “the grand master of calypso”.",
+   "img": {
+    "src": "media/trinidad/p-kitchener.webp",
+    "alt": "Lord Kitchener in 1945.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:1945_-_Lord_Kitchener.jpg"
+    },
+    "w": 608,
+    "h": 2048
+   }
+  },
+  {
+   "name": "Calypso Rose",
+   "role": "Calypsonian and activist",
+   "years": "born 1940",
+   "text": "Born in Bethel Village, Tobago, she was the first female calypso star. She has written more than 1000 songs, and many of them speak about social problems like racism and sexism.",
+   "img": {
+    "src": "media/trinidad/p-rose.webp",
+    "alt": "Calypso Rose, Trinidadian calypso singer.",
+    "credit": {
+     "by": "Dalia Del Arte",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Calypso_Rose.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Machel Montano",
+   "role": "Soca singer and producer",
+   "years": "born 1974",
+   "text": "A singer, songwriter and producer known for high-energy shows. Many people credit him with helping soca reach audiences around the world.",
+   "img": {
+    "src": "media/trinidad/p-montano.webp",
+    "alt": "Machel Montano singing on stage in New York, 2007.",
+    "credit": {
+     "by": "Gregg",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Machel_Montano_(Reggae_Awards_2007).jpg"
+    },
+    "w": 859,
+    "h": 1280
+   }
+  },
+  {
+   "name": "Fay-Ann Lyons",
+   "role": "Soca singer and songwriter",
+   "years": "born 1980",
+   "text": "A soca recording artist and songwriter who is also known as Lyon Empress and Mane the Matriarch.",
+   "img": {
+    "src": "media/trinidad/p-fayann.webp",
+    "alt": "Fay-Ann Lyons at Fire Fete, Queen’s Park Savannah, Port of Spain, 2014.",
+    "credit": {
+     "by": "Grueslayer",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MUSIC_Fay-Ann_Lyons.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  }
+ ],
+ "facts": [
+  "The steelpan developed in Trinidad and Tobago in the 1930s and 1940s, growing out of earlier Carnival percussion like tamboo bamboo.",
+  "Oil drums were first used to make steelpans around 1947. A pan is an idiophone, so the metal itself vibrates, and tuning is done mostly with hammers.",
+  "In 1951 TASPO played at the Festival of Britain. It was the first steelband with instruments all made from oil drums.",
+  "Calypso began in Trinidad and Tobago in the early to mid 1800s. It let ordinary people comment on and challenge those in power. Soca, “the soul of calypso”, began in the 1970s.",
+  "Tassa drumming came from North India with indentured workers who arrived from the 1830s until 1918.",
+  "The steelpan became the national instrument of Trinidad and Tobago in 1992. The United Nations named 11 August World Steelpan Day in 2023."
+ ],
+ "sources": [
+  {
+   "label": "Steelpan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Steelpan"
+  },
+  {
+   "label": "Calypso music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calypso_music"
+  },
+  {
+   "label": "Soca music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Soca_music"
+  },
+  {
+   "label": "Tassa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tassa"
+  },
+  {
+   "label": "Trinidad and Tobago Carnival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_Carnival"
+  },
+  {
+   "label": "Canboulay (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Canboulay"
+  },
+  {
+   "label": "Parang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Parang"
+  },
+  {
+   "label": "Ellie Mannette (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ellie_Mannette"
+  },
+  {
+   "label": "Winston Simon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Winston_Simon"
+  },
+  {
+   "label": "Lord Kitchener (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lord_Kitchener_(calypsonian)"
+  },
+  {
+   "label": "Calypso Rose (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calypso_Rose"
+  },
+  {
+   "label": "Machel Montano (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Machel_Montano"
+  },
+  {
+   "label": "Fay-Ann Lyons (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fay-Ann_Lyons"
+  },
+  {
+   "label": "Beryl McBurnie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Beryl_McBurnie"
+  }
+ ]
+}

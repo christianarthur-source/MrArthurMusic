@@ -1,0 +1,485 @@
+{
+ "id": "pakistan",
+ "name": "Pakistan",
+ "tagline": "Qawwali, Sufi poetry, dhol and dance",
+ "region": "South Asia",
+ "where": "Pakistan, in South Asia, where Punjabi, Sindhi, Pashtun, Baloch, Kashmiri and Saraiki communities each have their own songs and dances",
+ "intro": "Music in Pakistan is closely tied to poetry. Singers perform poems in Urdu, Punjabi, Sindhi, Pashto, Balochi and many other languages. A lot of this music is Sufi, from the mystical side of Islam, and it is sung at shrines and gatherings. The best known form is qawwali. Out in the villages, big drums lead the dancing at weddings and festivals.",
+ "hello": "Say hello in Urdu: \"Assalam-o-alaikum!\" (uh-SAH-lahm oh ah-LAY-koom). It means \"peace be upon you\". The reply is \"Wa alaikum assalam\" (wah ah-LAY-koom uh-SAH-lahm).",
+ "hero": {
+  "src": "media/pakistan/hero-cholistan.webp",
+  "alt": "A group of folk singers with their instruments in the Cholistan Desert, Punjab, Pakistan.",
+  "credit": {
+   "by": "Tahsin Shah",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:A_group_of_folk_singers_in_the_Cholistan_Desert_with_unique_musical_instruments.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Dhol, a Punjabi folk rhythm",
+   "performer": "Aphijoiya, 2024 (a short home recording in Pakistan; the player is not named)",
+   "instrument": "Dhol",
+   "src": "media/pakistan/dhol-thap.mp3",
+   "listenFor": "A big two-headed drum played with a stick. Listen for the deep thump of the bass side and the sharper rattle of the thin side, going round in a steady pattern.",
+   "credit": {
+    "by": "Aphijoiya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhol_Thap_Punjab_Folk.ogg"
+   },
+   "img": {
+    "src": "media/pakistan/dhol-bhangra-night.webp",
+    "alt": "A young man plays a large two-headed dhol, held in front of him with a stick in one hand, while another man sings into a microphone beside him on a stage. Commons files this 2005 photo of a bhangra night under concerts in Pakistan. A different player from the recording.",
+    "credit": {
+     "by": "Guilhem Vellut from Annecy, France",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bhangra_Night_E%3DMC_and_a_dohl_player_(19036468).jpg"
+    },
+    "w": 1200,
+    "h": 998
+   }
+  },
+  {
+   "title": "Damal drumming in Lahore",
+   "performer": "Drummers at a Sufi gathering in Lahore, recorded by nickcase, 2021",
+   "instrument": "Damal (drum)",
+   "src": "media/pakistan/damal-lahore.mp3",
+   "listenFor": "Heavy, driving drums that repeat and build, with voices and footsteps around them. The recorder says Sufi devotees dance to this music. It is made for moving, not for sitting still.",
+   "credit": {
+    "by": "nickcase",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/nickcase/sounds/553179/"
+   },
+   "img": {
+    "src": "media/pakistan/damal-mela-chiraghan.webp",
+    "alt": "A devotee with a grey beard, a patchwork coat and garlands of flowers and beads raises both arms with his mouth open, at the Mela Chiraghan (Festival of Lights), a public Sufi festival at the shrine of Shah Hussain in Lahore. Clay lamps and a fire burn behind him. No drums are in the picture, and it was taken in 2016, not at the time of the recording.",
+    "credit": {
+     "by": "Tahsin Shah",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Festival_of_Light_-_A_Dervish_in_ecstasy.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Mahsud attan, a Pashtun dance",
+   "performer": "Saifty, 2010 (a short clip of Mahsud dance music from Waziristan)",
+   "instrument": "Attan dance music",
+   "src": "media/pakistan/mahsud-attan.mp3",
+   "listenFor": "Attan music speeds up as it goes. Listen for the driving drum beat. Dancers move in a circle, clapping in time with the drum.",
+   "credit": {
+    "by": "Saifty",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahsud_Attan_(dance).ogg"
+   },
+   "img": {
+    "src": "media/pakistan/attan-shinkai.webp",
+    "alt": "Men in turbans and long white and grey clothes dance outdoors on dusty ground while a man with a hanging two-headed drum plays beside them and a crowd watches. The source calls it a traditional dance by residents of Shinkai, Afghanistan, in 2012: a different group, place and time from the recording.",
+    "credit": {
+     "by": "MCC Bill Mesta",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Residents_perform_a_traditional_dance_after_an_Afghan_Local_Police_validation_ceremony_in_Shinkai,_Afghanistan,_Aug._27,_2012_120827-N-OH262-972.jpg"
+    },
+    "w": 1200,
+    "h": 858
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Dhamaal at the shrine of Sachal Sarmast",
+   "src": "media/pakistan/dhamaal-sachal-1.mp4",
+   "poster": "media/pakistan/dhamaal-sachal-1.poster.webp",
+   "watchFor": "Dhamaal is a devotional dance, and this one is filmed at the shrine of the Sufi poet Sachal Sarmast in Sindh. Watch how drums and singing of Sufi poetry lead the movement. This is a religious gathering, so watch with respect.",
+   "credit": {
+    "by": "JogiAsad",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sachal_Sarmast_ji_Dhamaal_(episode_1).webm"
+   }
+  },
+  {
+   "title": "Dhamaal at the shrine, part 2",
+   "src": "media/pakistan/dhamaal-sachal-2.mp4",
+   "poster": "media/pakistan/dhamaal-sachal-2.poster.webp",
+   "watchFor": "More of the same gathering, filmed by a visitor in March 2023. Can you find the beat? Notice that everyone moves together with the drums.",
+   "credit": {
+    "by": "JogiAsad",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sachal-sarmast-ji-dhamaal-episode-2.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Harmonium",
+   "local": "(say \"har-MOH-nee-um\")",
+   "family": "Keyboard · hand-pumped reed organ",
+   "img": {
+    "src": "media/pakistan/harmonium.webp",
+    "alt": "A wooden qawwali-style harmonium with a keyboard.",
+    "caption": "A qawwali-style harmonium made in Lahore, photographed in California (2011).",
+    "credit": {
+     "by": "David Estes",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pakistani_Qawwali_Harmonium.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A harmonium is a small organ. One hand pumps the bellows to push air over thin metal reeds, and the other hand plays the keys. It came to India in the mid-1800s and became central to qawwali, ghazal and other devotional music in South Asia. ",
+   "play": "pakistan-harmonium"
+  },
+  {
+   "name": "Dhol",
+   "local": "(say \"dohl\")",
+   "family": "Percussion · two-headed drum",
+   "img": {
+    "src": "media/pakistan/dhol-urs.webp",
+    "alt": "Men in white clothes stand at night with large dhol drums, at the Urs of Shah Bhola in Pakistan.",
+    "caption": "A dhol at the Urs of Shah Bhola (2016).",
+    "credit": {
+     "by": "Nisarchoudary",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Urs_Shah_Bhola.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The dhol is a barrel drum with a skin on each end. The player uses two sticks: a thick curved stick on the bass side and a thin, bendy one on the high side. A dhol player is called a dholi. Dholis lead wedding processions and play for bhangra and other dances, mostly in Punjab."
+  },
+  {
+   "name": "Tabla",
+   "local": "(say \"TUB-lah\")",
+   "family": "Percussion · pair of hand drums",
+   "img": {
+    "src": "media/pakistan/tabla-tari-khan.webp",
+    "alt": "Ustad Tari Khan plays a tabla solo on stage.",
+    "caption": "Ustad Tari Khan at the Festival of Tabla, 2019.",
+    "credit": {
+     "by": "Rupesh Kotecha",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tari_Khan_-_Festival_of_Tabla_2019_02.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The tabla is a pair of small drums played with the hands. Qawwali and ghazal groups use it to keep the rhythm. Many Pakistani players belong to the Punjab gharana, a family style of playing that started with Mian Qadir Baksh and is passed from teacher to student."
+  },
+  {
+   "name": "Rabab",
+   "local": "(say \"rah-BAHB\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/pakistan/rabab.webp",
+    "alt": "A rabab, a wooden lute with a skin-covered body.",
+    "caption": "A rabab (2017).",
+    "credit": {
+     "by": "M.Ahmad Hussnain",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rabab.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The rabab (also spelled rubab) is a lute from Central Asia. Its body is carved from one piece of wood and covered with skin. It has three main melody strings, a few drone strings and many extra strings that ring on their own. It is the national instrument of Afghanistan and is also played in Pakistan."
+  },
+  {
+   "name": "Yaktaro",
+   "local": "(also called ektara; say \"yak-TAH-roh\")",
+   "family": "String · spike lute",
+   "img": {
+    "src": "media/pakistan/yaktaro.webp",
+    "alt": "A Sindhi yaktaro, a spike lute, on display in a museum case.",
+    "caption": "A yaktāro made in Bhitshah, Sindh, 2008, at the Musical Instrument Museum, Phoenix.",
+    "credit": {
+     "by": "ksblack99",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yakt%C4%81ro_(spike_lute)_(2008,_Bhitshah,_Sindh,_Pakistan)_by_Jan_Mohammad_-_Pakistani_Fringed_Instrument_-_MIM_PHX_(2011-04-09_17.46.24_by_ksblack99).jpg"
+    },
+    "w": 1200,
+    "h": 782
+   },
+   "text": "The yaktaro, also called the ektara, is a spike lute used in the folk music of Sindh. This one was made in Bhitshah, Sindh, from wood, gourd and animal skin. "
+  },
+  {
+   "name": "Bin and algoza",
+   "local": "(double flutes of Sindh and Punjab)",
+   "family": "Wind · double flute",
+   "img": {
+    "src": "media/pakistan/bin.webp",
+    "alt": "Two wooden flutes decorated with silver bands and hung with beaded, tasselled cords (the bin), in a museum display. Below them hangs a red painted two-headed drum, which is a different instrument.",
+    "caption": "A bin (double-duct flute) made in Rukko Burro, Sindh, 2009, at the Musical Instrument Museum, Phoenix.",
+    "credit": {
+     "by": "Terry Ballard",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:B%C4%ABn_(double-duct_flute,_2009,_Rukko_Burro,_Sindh)_by_Qadish_Bux_Tahim,_and_T%C4%81li_(cymbals,_early_21st_c.,_Karachi)_-_MIM_PHX_(2022-04-06_02.33.29_by_Terry_Ballard).jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   },
+   "text": "A bin is a double flute from Sindh, made of wood. Its cousin, the algoza, is two beak flutes joined together: one plays the tune and the other plays a drone. The player has to keep air flowing through both, so the music swings along without stopping."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Qawwali",
+   "img": {
+    "src": "media/pakistan/qawwali-faiz.webp",
+    "alt": "Qawwali singer Faiz Ali Faiz performing at Millennium Park in Chicago.",
+    "credit": {
+     "by": "Bart Heird",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Faiz_Ali_Faiz_in_Action.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Qawwali is Sufi devotional music. A group of about eight or nine men sings, with one or two harmoniums, tabla and dholak. A chorus repeats the main lines and claps. The words often come from Sufi poetry, and the singers make up new twists as they go. Qawwali is religious music, so we share only recordings made public by the musicians."
+  },
+  {
+   "name": "Sufi poetry and shrine music",
+   "img": {
+    "src": "media/pakistan/sachal-shrine.webp",
+    "alt": "Two men sit on a white marble floor; one holds a bowed string instrument. The source says this is at the shrine of Sachal Sarmast in Sindh.",
+    "credit": {
+     "by": "Sarfarazz.ahmed",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Followers_sing_Poetry_of_Sachal_Sarmast.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "In Sindh, the poems of Shah Abdul Latif Bhittai are sung in two main styles, bait (vocal) and waee, also called kafi. Pilgrims visit shrines of Sufi saints in large numbers. Thousands go to the tomb of Lal Shahbaz Qalandar in Sehwan every Thursday. At the shrine of Sachal Sarmast in Khairpur, devotees sing Sufi poetry and dance dhamaal."
+  },
+  {
+   "name": "Attan and the Khattak dance",
+   "img": {
+    "src": "media/pakistan/khattak-dance.webp",
+    "alt": "Men of the Khattak, a Pashtun people, dancing the Khattak dance in a photograph from the 1930s.",
+    "credit": {
+     "by": "The National Archives UK",
+     "licence": "No known copyright restrictions",
+     "licenceUrl": "https://www.flickr.com/commons/usage/",
+     "source": "https://commons.wikimedia.org/wiki/File:Khattack_dance_(16669311736).jpg"
+    },
+    "w": 1200,
+    "h": 834
+   },
+   "text": "Attan is a dance of the Pashtuns. Dancers form a circle, often holding hands or turning in smaller circles, and a drum called the dohol sets the beat. It begins slowly and speeds up. This old photograph shows the Khattak dance, a Pashtun dance, in the 1930s."
+  },
+  {
+   "name": "Baloch dance",
+   "img": {
+    "src": "media/pakistan/baloch-dance.webp",
+    "alt": "People in traditional white clothes dance together in a traditional dance of the Baloch tribes.",
+    "credit": {
+     "by": "Ahsan Farooq Bakhri",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_dance_of_Baloch_tribes.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "The Baloch people of Balochistan have their own circle dances, and the jhumar is one of them. Baloch music uses instruments such as the suroz, the donali and the benju."
+  },
+  {
+   "name": "Folk music of Sindh and Cholistan",
+   "img": {
+    "src": "media/pakistan/toli-sindh.webp",
+    "alt": "A Sindhi music group sits together with their instruments.",
+    "credit": {
+     "by": "Khalid Mahmood",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sindhi_Music_Toli.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Punjabi folk music uses the dhol, flute, dholak and tumbi, and its songs often tell stories of farm life, love and joy. The tumbi is a one-string plucked instrument, and the chimta, a pair of iron tongs with jingles, keeps the beat. Sindhi groups, like the one in this photo, play instruments such as the yaktaro, algoza, dhol and dholak. Bhangra, a harvest dance, is traced to the Sialkot area of Punjab, and luddi is a Punjabi dance often done to celebrate a victory."
+  }
+ ],
+ "people": [
+  {
+   "name": "Nusrat Fateh Ali Khan",
+   "role": "Qawwali singer",
+   "years": "1948–1997",
+   "text": "Born in Lyallpur (now Faisalabad), he came from a family that sang qawwali for almost 600 years. He won the UNESCO Music Prize in 1995 and recorded more than 125 qawwali albums.",
+   "img": {
+    "src": "media/pakistan/p-nusrat.webp",
+    "alt": "Nusrat Fateh Ali Khan (1948 to 1997).",
+    "credit": {
+     "by": "Thomas Rome",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nusrat_Fateh_Ali_Khan_(1948-1997).jpg"
+    },
+    "w": 400,
+    "h": 400
+   }
+  },
+  {
+   "name": "Abida Parveen",
+   "role": "Sufi singer",
+   "years": "born 1954",
+   "text": "Born in Larkana, Sindh, she learned first from her father, Ustad Ghulam Haider. Kafi, a form of Sufi music, is her specialty, and she also sings ghazal and qawwali.",
+   "img": {
+    "src": "media/pakistan/p-abida.webp",
+    "alt": "Abida Parveen singing in concert in Oslo, 2007.",
+    "credit": {
+     "by": "Tore Urnes",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Abida_Parveen_concert_1.jpg"
+    },
+    "w": 900,
+    "h": 590
+   }
+  },
+  {
+   "name": "Noor Jehan",
+   "role": "Singer and actress",
+   "years": "1926–2000",
+   "text": "Called Malika-e-Tarannum, “Queen of Melody”. She sang thousands of songs, acted in films, and in 1951 became Pakistan’s first woman film director."
+  },
+  {
+   "name": "Farida Khanum",
+   "role": "Ghazal singer",
+   "years": "born 1934",
+   "text": "Known as Malika-e-Ghazal, “Queen of Ghazal”. She sings ghazal, a poem of rhyming couplets set to music, and also thumri and dadra.",
+   "img": {
+    "src": "media/pakistan/p-farida.webp",
+    "alt": "Farida Khanum rehearsing for a show in New Delhi, 2005.",
+    "credit": {
+     "by": "Lecartia (edited by Hekerui)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Farida_Khanum_rehearsing.jpg"
+    },
+    "w": 578,
+    "h": 732
+   }
+  },
+  {
+   "name": "Alam Lohar",
+   "role": "Punjabi folk singer",
+   "years": "1928–1979",
+   "text": "Played the chimta, the iron tongs with jingles, while he sang. He is credited with making the Jugni genre popular, and he was famous for his version of the story of Heer. His son Arif Lohar is a folk singer too.",
+   "img": {
+    "src": "media/pakistan/p-alam-lohar.webp",
+    "alt": "A singer in a long embroidered coat sings with one arm stretched out, holding a long object. Commons labels this photo Alam Lohar.",
+    "credit": {
+     "by": "CakeMaster22",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Alam_Lohar.jpg"
+    },
+    "w": 640,
+    "h": 770
+   }
+  },
+  {
+   "name": "Shaukat Hussain Khan",
+   "role": "Tabla player",
+   "years": "1930–1996",
+   "text": "Worked for Radio Pakistan in Lahore for 43 years and played tabla for great singers like Mehdi Hassan and Ghulam Ali. His student Tari Khan is now a famous tabla player too.",
+   "img": {
+    "src": "media/pakistan/p-shaukat.webp",
+    "alt": "Ustad Shaukat Hussain Khan, tabla player, in Lahore.",
+    "credit": {
+     "by": "Ally Adnan",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ustad_Shaukat_Hussain_Khan.jpg"
+    },
+    "w": 731,
+    "h": 1024
+   }
+  }
+ ],
+ "facts": [
+  "Qawwali comes from the word qawl, meaning “utterance” or “saying”. The form is linked to the 13th-century Sufi poet and musician Amir Khusrau.",
+  "A qawwali party has about eight or nine men: lead singer, side singers, one or two harmoniums, tabla and dholak. A chorus of four or five repeats key verses and claps.",
+  "The harmonium is a hand-pumped reed organ. It reached India in the mid-1800s and became central to qawwali and ghazal.",
+  "A dhol has two heads. The player hits the bass head with a thick curved stick (the dagga) and the high head with a thin stick (the teeli).",
+  "The algoza is two joined flutes, one for the tune and one for a drone. The player needs a steady flow of air to blow both at once.",
+  "Sindhi music has two main styles, bait (vocal) and waee (kafi). Shah Abdul Latif Bhittai’s Shah Jo Risalo has 30 chapters that are sung as raags.",
+  "Attan is a Pashtun circle dance. It starts slowly and speeds up, and it usually lasts about 5 to 30 minutes.",
+  "The chimta is a pair of iron tongs with brass jingles. Alam Lohar is credited with introducing it to audiences around the world."
+ ],
+ "sources": [
+  {
+   "label": "Qawwali (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Qawwali"
+  },
+  {
+   "label": "Harmonium (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harmonium"
+  },
+  {
+   "label": "Dhol (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dhol"
+  },
+  {
+   "label": "Algoza (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Algoza"
+  },
+  {
+   "label": "Rubab (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rubab_(instrument)"
+  },
+  {
+   "label": "Sindhi music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sindhi_music"
+  },
+  {
+   "label": "Attan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Attan"
+  },
+  {
+   "label": "Lal Shahbaz Qalandar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lal_Shahbaz_Qalandar"
+  },
+  {
+   "label": "Bhangra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+  },
+  {
+   "label": "Chimta (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chimta"
+  },
+  {
+   "label": "Tumbi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tumbi"
+  },
+  {
+   "label": "Luddi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Luddi"
+  },
+  {
+   "label": "Music of Pakistan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Pakistan"
+  }
+ ]
+}

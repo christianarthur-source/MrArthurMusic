@@ -1,0 +1,531 @@
+{
+ "id": "usa",
+ "name": "United States",
+ "tagline": "Blues, jazz, bluegrass, gospel and Native nations’ music",
+ "region": "North America",
+ "where": "The United States: from the Mississippi Delta and New Orleans to the Appalachian Mountains, and Native nations across the whole country",
+ "intro": "The United States has no single kind of music. Many communities made their own. Blues and jazz grew up in African American communities in the South. Bluegrass and old-time music grew in the Appalachian Mountains. Gospel is sung in churches everywhere. Native nations have their own songs, dances and flutes, and each nation is different. This page shows only a small part of the story. Some Native songs and ceremonies are private. They are not shared with the public, so they are not here, and that is how it should be.",
+ "hero": {
+  "src": "media/usa/brass-jam.webp",
+  "alt": "Brass band musicians play outdoors in New Orleans while people dance around them.",
+  "caption": "Musicians jam near the Armstrong Park arch in New Orleans, Easter Sunday 2017.",
+  "credit": {
+   "by": "Infrogmation of New Orleans",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Easter_Sunday_in_New_Orleans_-_Brass_Band_Jam_by_Armstrong_Arch_01.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "Love in Vain, a Delta blues song",
+   "performer": "The Colin Ross Band, recorded in Reno, Nevada (2004)",
+   "instrument": "Guitar, voices, upright bass, drums",
+   "src": "media/usa/love-in-vain.mp3",
+   "listenFor": "This is a modern band playing a classic Delta blues song linked to Robert Johnson. It is not Johnson himself. Listen for the guitar answering the singer, and the upright bass walking underneath.",
+   "credit": {
+    "by": "Colin Ross",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Love_In_Vain_Blues_-_Colin_Ross_Band,_2004.ogg"
+   },
+   "img": {
+    "src": "media/usa/blues-patton.webp",
+    "alt": "An old black-and-white studio portrait from about 1929 of the Delta blues musician Charley Patton, sitting in a chair with a guitar across his knee. He is not in this recording, which is by a modern band.",
+    "credit": {
+     "by": "Paramount Records publicity photo, photographer unknown",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Charley_Patton_(1929_photo_portrait).jpg"
+    },
+    "w": 1200,
+    "h": 1474
+   }
+  },
+  {
+   "title": "Brass band on Frenchman Street",
+   "performer": "Street musicians in New Orleans (names not given)",
+   "instrument": "Brass band",
+   "src": "media/usa/frenchman-brass.mp3",
+   "listenFor": "Horns and a tuba playing together outdoors. You can hear the street and the crowd too. This is what a New Orleans night sounds like.",
+   "credit": {
+    "by": "shelf-employed",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/shelf-employed/sounds/751844/"
+   },
+   "img": {
+    "src": "media/usa/brass-parade-fq.webp",
+    "alt": "A brass band in black suits and white caps marches down a street in the French Quarter of New Orleans, playing trombone, clarinet and tuba. A different band than the one in this recording.",
+    "credit": {
+     "by": "nathanmac87",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Brass_band_parade_in_the_French_Quarter_of_New_Orleans,_28_January_2012_05.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Red Wing on a Dobro",
+   "performer": "A player credited as Ragesoss",
+   "instrument": "Dobro (resonator guitar)",
+   "src": "media/usa/red-wing-dobro.mp3",
+   "listenFor": "A well-known fiddle tune played on a guitar with a metal resonator inside. Listen for the bright, ringing sound and the smooth slides between notes.",
+   "credit": {
+    "by": "Ragesoss",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Wing_played_on_a_dobro.flac"
+   },
+   "img": {
+    "src": "media/usa/dobro-shindig.webp",
+    "alt": "A close-up of a player’s hand on a Dobro (resonator guitar) resting across his lap, with the round metal cover over the resonator cone and a small flag sticker on the side. A different player than in this recording.",
+    "credit": {
+     "by": "Frank Kovalchek from USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dobro_player_-_I_think_this_is_a_dobro_guitar_-_this_guy_was_good_-_Shindig_on_the_Green_2008_(2008-08-10_16.05.37_by_Frank_Kovalchek).jpg"
+    },
+    "w": 1200,
+    "h": 774
+   }
+  },
+  {
+   "title": "Appalachian dulcimer",
+   "performer": "Fabio Pesce (where it was recorded is not stated)",
+   "instrument": "Appalachian dulcimer",
+   "src": "media/usa/dulcimer.mp3",
+   "listenFor": "A soft, humming sound. Some strings ring on one steady note, called a drone, while the melody string plays the tune.",
+   "credit": {
+    "by": "Wikith",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Appalachian_dulcimer.ogg"
+   },
+   "img": {
+    "src": "media/usa/dulcimer-kretzner.webp",
+    "alt": "A black-and-white photo of a man in a flowered shirt playing an Appalachian dulcimer on his lap, with a microphone close to the strings. A different player than in this recording.",
+    "credit": {
+     "by": "Prayitno from Los Angeles, USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Leo_Kretzner.jpg"
+    },
+    "w": 1200,
+    "h": 1500
+   }
+  },
+  {
+   "title": "A tune on the Native American flute",
+   "performer": "Jossi Fresco, on a flute made by Arthur “Two Crows” Yates",
+   "instrument": "Native American flute",
+   "src": "media/usa/native-flute.mp3",
+   "listenFor": "Breathy, wooden notes that slide and wobble. The maker, Mr. Yates, is described as having Minqua-Cherokee roots. The player is not described as Native. Many Native flute players share their music; this is one short example.",
+   "credit": {
+    "by": "Jossi Fresco",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Native_American_Flute.ogg"
+   },
+   "img": {
+    "src": "media/usa/flute-redhouse.webp",
+    "alt": "A Native American flute player wearing a beaded headband and feather headdress plays a long wooden flute on stage, with a row of hanging chimes in front of him. A different player than in this recording; the photo is titled as Tony Redhouse, a Navajo performer.",
+    "credit": {
+     "by": "NPS Photo",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tony_Redhouse,_Navajo_Hoop_Dancer_(a3f8627c-066a-411e-8be5-b7b60c412fd2).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The Storm Is Passing Over",
+   "performer": "The Advanced Choirs of the Children’s Chorus of San Antonio (2012)",
+   "instrument": "Children’s choir",
+   "src": "media/usa/storm-passing-over.mp3",
+   "listenFor": "Voices singing different notes at the same time. That is harmony. Gospel songs often have a strong beat that makes you want to clap.",
+   "credit": {
+    "by": "Childrenschorussa",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Advanced_Choirs_-_\"The_Storm_is_Passing_Over\"_(May_2012).ogg"
+   },
+   "img": {
+    "src": "media/usa/gospel-choir.webp",
+    "alt": "The Harlem Gospel Choir, an adult choir from New York, sings in concert in Toruń, Poland. It is not the children’s chorus from San Antonio in the recording, but it shows what a gospel choir looks like.",
+    "credit": {
+     "by": "Aviv ben Jehuda",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Harlem_Gospel_Choir.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "A fast banjo player",
+   "src": "media/usa/banjo-fast.mp4",
+   "poster": "media/usa/banjo-fast.poster.webp",
+   "watchFor": "Watch the picking hand. It moves fast but stays steady. This video was made for a software company, but the player is a real banjo player.",
+   "credit": {
+    "by": "Mozilla",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Firefox_3.5_fastest_Banjo_Player.ogv"
+   }
+  },
+  {
+   "title": "Shape-note gospel singing in Alabama",
+   "src": "media/usa/shapenote-oak-grove.mp4",
+   "poster": "media/usa/shapenote-oak-grove.poster.webp",
+   "watchFor": "Singers at Oak Grove Baptist Church in Elba, Alabama, in 2003. There are no instruments, only voices. The video’s title calls it “7-shapenote” singing, a way of printing notes in different shapes. This is a home-style video, not a studio recording.",
+   "credit": {
+    "by": "Steve Grauberger",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oak_Grove_Baptist_Church,_Elba_Alabama,_African_American_7-shapenote_gospel_singing_10-11-2003.webm"
+   }
+  },
+  {
+   "title": "A powwow dance",
+   "src": "media/usa/powwow-solo.mp4",
+   "poster": "media/usa/powwow-solo.poster.webp",
+   "watchFor": "A dancer at the Apache Gold Powwow, shown in a spotlight solo. Watch how the footwork follows the drum. Powwows are public gatherings. Some songs and ceremonies in Native communities are private and are not filmed or shared.",
+   "credit": {
+    "by": "Garrett HD Begay",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Isaiah_Bob_@_Apache_Gold_Powwow_2017_(Spotlight_Solo)`.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Banjo",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/usa/banjo-met.webp",
+    "alt": "An old banjo with a round skin head and a long, narrow neck, hanging in a museum display.",
+    "caption": "A 19th-century banjo on display at Two Temple Place, London.",
+    "credit": {
+     "by": "Acabashi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vintage_19th-century_banjo_at_Two_Temple_Place,_Astor_House.jpg"
+    },
+    "w": 1200,
+    "h": 2132
+   },
+   "text": "The banjo comes from instruments that enslaved people from West and Central Africa made in North America and the Caribbean. The first ones were made from split gourds with skin stretched over them. Today the banjo is important in bluegrass and old-time music."
+  },
+  {
+   "name": "Appalachian dulcimer",
+   "family": "String · plucked or strummed",
+   "img": {
+    "src": "media/usa/dulcimer-met.webp",
+    "alt": "A black-and-white photo of an Appalachian dulcimer: a long, narrow body with a curved waist and a scroll at the top.",
+    "caption": "An Appalachian dulcimer in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Appalachian_Dulcimer_MET_247105.jpg"
+    },
+    "fit": "contain",
+    "w": 868,
+    "h": 1908
+   },
+   "text": "It has three or four strings and rests flat on the player’s lap. The player presses the melody strings and lets the others ring as drones. It first appeared in the early 1800s in the Appalachian Mountains."
+  },
+  {
+   "name": "Mandolin",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/usa/mandolin-monroe.webp",
+    "alt": "A Gibson F-5 mandolin from 1923.",
+    "caption": "A 1923 Gibson F-5 mandolin. The photo’s title links it to Bill Monroe.",
+    "credit": {
+     "by": "Cliff",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gibson_F-5_Mandolin_(1923),_Bill_Monroe,_CMHF.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Bill Monroe, the “Father of Bluegrass,” played the mandolin. In a bluegrass band it plays both the tune and a sharp, chopping beat."
+  },
+  {
+   "name": "Dobro (resonator guitar)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/usa/dobro-kentucky.webp",
+    "alt": "A Dobro guitar in a bluegrass band in Kentucky.",
+    "caption": "A Dobro in a bluegrass band, Kentucky, 2011.",
+    "credit": {
+     "by": "Navin75",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dobro_guitar_-_Bluegrass_Band,_Kentucky_(2011-10-16_by_Navin75).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A guitar with a metal cone inside, which makes it louder and gives a ringing tone. Dobro is a brand name that many players use for any resonator guitar. You can hear one in the Red Wing clip above."
+  },
+  {
+   "name": "Harmonica",
+   "local": "(the “blues harp”)",
+   "family": "Wind · free reed",
+   "img": {
+    "src": "media/usa/harmonica.webp",
+    "alt": "A musician playing the harmonica on stage in Seattle.",
+    "caption": "A harmonica player at a tribute concert in Seattle, 2011.",
+    "credit": {
+     "by": "Joe Mabel",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sean_Devine_(harmonica)_01.jpg"
+    },
+    "w": 1200,
+    "h": 1462
+   },
+   "text": "A tiny instrument you blow and draw air through. Blues players bend the notes so the harmonica seems to cry or sing, and it is a favourite in blues and folk music."
+  },
+  {
+   "name": "Native American flute",
+   "family": "Wind · flute",
+   "img": {
+    "src": "media/usa/flute-two-crows.webp",
+    "alt": "A Native American flute made in 1987 by Arthur “Two Crows” Yates.",
+    "caption": "The flute heard in the Listen clip above, made in 1987.",
+    "credit": {
+     "by": "Jossi Fresco",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Native_American_Flute_by_Chief_Arthur_Two_Crows.jpg"
+    },
+    "w": 1200,
+    "h": 836
+   },
+   "text": "It has no reed. A block on top sends the breath across an edge inside, and the player covers finger holes (usually five or six) to change the note. Many Native nations have flute traditions and their own names for the instrument. Courting songs are one use, which is why it is sometimes called a love flute."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The second line",
+   "img": {
+    "src": "media/usa/second-line.webp",
+    "alt": "A second line parade on North Claiborne Avenue in New Orleans on All Saints Day, 2009.",
+    "credit": {
+     "by": "Infrogmation of New Orleans",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:N_Claiborne_Avenue_New_Orleans_-_All_Saints_Day_Second_Line_Parade_2009_04.jpg"
+    },
+    "w": 1600,
+    "h": 1200
+   },
+   "text": "In a New Orleans parade, the brass band and the club members are the main line. Everyone who follows to dance is the second line. They dance with parasols and handkerchiefs. Social Aid and Pleasure Clubs, started by African Americans to help each other, hold these parades in their neighborhoods."
+  },
+  {
+   "name": "Delta blues",
+   "img": {
+    "src": "media/usa/honeyboy.webp",
+    "alt": "The photo is titled “David Honeyboy Edwards and band” and was taken in 2008.",
+    "caption": "David “Honeyboy” Edwards was a Delta blues musician.",
+    "credit": {
+     "by": "Bengt Nyman",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:David_Honeyboy_Edwards_and_band.jpg"
+    },
+    "w": 1600,
+    "h": 1046
+   },
+   "text": "Blues began among African Americans in the Deep South around the 1860s. Many listeners first heard it as the music of the Mississippi Delta. Most blues use a twelve-bar pattern built on three chords."
+  },
+  {
+   "name": "Where the blues is remembered",
+   "img": {
+    "src": "media/usa/delta-blues-museum.webp",
+    "alt": "The Delta Blues Museum in Clarksdale, Mississippi.",
+    "credit": {
+     "by": "Joe Mazzola",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Delta_Blues_Museum.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "The Delta Blues Museum is in Clarksdale, in the Mississippi Delta. Visitors can learn about the musicians who made blues."
+  },
+  {
+   "name": "Powwow dancing",
+   "img": {
+    "src": "media/usa/powwow-nmai.webp",
+    "alt": "A member of the Warriors of AniKituhwa, an Eastern Cherokee dance troupe, at a powwow in 2007.",
+    "caption": "A Warriors of AniKituhwa dancer at the National Powwow, 2007.",
+    "credit": {
+     "by": "Smithsonian Institution (National Museum of the American Indian)",
+     "licence": "No known copyright restrictions",
+     "licenceUrl": "https://www.flickr.com/commons/usage/",
+     "source": "https://commons.wikimedia.org/wiki/File:National_Powwow_dancer_2007.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "Powwows are gatherings of dance, drumming, song and food held by many Native nations. A host drum group leads the songs. Some events are private, and some ban filming or photos. Ask first, and never touch a dancer’s regalia or a drum without permission."
+  }
+ ],
+ "people": [
+  {
+   "name": "Robert Johnson",
+   "role": "Delta blues singer and guitarist",
+   "years": "1911–1938",
+   "text": "He was born in Hazlehurst, Mississippi. He made only two recording sessions, in 1936 and 1937, with 29 songs. He died at age 27. His photos are protected by copyright, so there is none here."
+  },
+  {
+   "name": "Bill Monroe",
+   "role": "Mandolin player and bandleader",
+   "years": "1911–1996",
+   "text": "Born in Rosine, Kentucky. His band, the Blue Grass Boys, gave bluegrass music its name. People call him the “Father of Bluegrass.”",
+   "img": {
+    "src": "media/usa/p-monroe.webp",
+    "alt": "Bill Monroe with his band in 1989.",
+    "credit": {
+     "by": "Rockalore",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bill_Monroe.jpg"
+    },
+    "w": 900,
+    "h": 564
+   }
+  },
+  {
+   "name": "Louis Armstrong",
+   "role": "Trumpeter and singer",
+   "years": "1901–1971",
+   "text": "Born in New Orleans. He played cornet and trumpet and helped make improvised solos and scat singing famous around the world.",
+   "img": {
+    "src": "media/usa/p-armstrong.webp",
+    "alt": "Louis Armstrong in a photo from between 1938 and 1948.",
+    "credit": {
+     "by": "William P. Gottlieb (Library of Congress)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong,_between_1938_and_1948_(William_P._Gottlieb_09601).jpg"
+    },
+    "w": 886,
+    "h": 1218
+   }
+  },
+  {
+   "name": "Mavis Staples",
+   "role": "Gospel and soul singer",
+   "years": "born 1939",
+   "text": "Born in Chicago. She started singing with her family group, The Staple Singers, in 1950. In the 1960s their songs were the voice of the civil rights movement.",
+   "img": {
+    "src": "media/usa/p-staples.webp",
+    "alt": "Mavis Staples.",
+    "credit": {
+     "by": "SecretName101",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mavis_Staples_IMG_7414.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Rhiannon Giddens",
+   "role": "Banjo and fiddle player, singer, composer",
+   "years": "born 1977",
+   "text": "Born in Greensboro, North Carolina. She was a founding member of the Carolina Chocolate Drops. In 2023 she won the Pulitzer Prize for Music for an opera called Omar.",
+   "img": {
+    "src": "media/usa/p-giddens.webp",
+    "alt": "Rhiannon Giddens with a banjo, in North Carolina, 2009.",
+    "credit": {
+     "by": "Appalachian Encounters",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rhiannon_Giddens_of_Carolina_Chocolate_Drops_North_Carolina_USA_July_2009.jpg"
+    },
+    "w": 900,
+    "h": 598
+   }
+  },
+  {
+   "name": "R. Carlos Nakai",
+   "role": "Native American flute player",
+   "years": "born 1946",
+   "text": "Born in Flagstaff, Arizona, with Navajo and Ute family roots. In 1972 he was given a cedar flute and taught himself to play. His 1989 album Canyon Trilogy went Gold.",
+   "img": {
+    "src": "media/usa/p-nakai.webp",
+    "alt": "R. Carlos Nakai in concert in Moscow, 2012.",
+    "credit": {
+     "by": "Hugo Ramos",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carlos_Nakai_no_concerto_em_Moscovo.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  }
+ ],
+ "facts": [
+  "Blues began among African Americans in the Deep South around the 1860s. The most common form is the twelve-bar blues, built on three related chords.",
+  "Jazz began in the late 1800s and early 1900s in African American communities in New Orleans. It grew from blues, ragtime, spirituals and marches.",
+  "In a New Orleans parade, the main line is the club and the brass band. The second line is everyone who follows and dances.",
+  "The banjo comes from instruments played by enslaved West and Central Africans in North America and the Caribbean.",
+  "Bluegrass is named after Bill Monroe’s band, the Blue Grass Boys. Each player takes a turn improvising a solo.",
+  "The Appalachian dulcimer usually has three or four strings. The player rests it on the lap and lets some strings ring as drones."
+ ],
+ "sources": [
+  {
+   "label": "Blues (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Blues"
+  },
+  {
+   "label": "Jazz (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jazz"
+  },
+  {
+   "label": "Second line (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Second_line_(parades)"
+  },
+  {
+   "label": "Banjo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Banjo"
+  },
+  {
+   "label": "Bluegrass music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bluegrass_music"
+  },
+  {
+   "label": "Appalachian dulcimer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Appalachian_dulcimer"
+  },
+  {
+   "label": "Native American flute (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Native_American_flute"
+  },
+  {
+   "label": "Powwow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Powwow"
+  }
+ ]
+}

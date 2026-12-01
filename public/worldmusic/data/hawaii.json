@@ -1,0 +1,550 @@
+{
+ "id": "hawaii",
+ "name": "Hawaiʻi",
+ "tagline": "ʻUkulele, slack key and hula",
+ "region": "Oceania",
+ "where": "The Hawaiian Islands, in the middle of the Pacific Ocean (part of the United States)",
+ "intro": "Hawaiian music and dance come from the Native Hawaiian people (Kānaka Maoli). In hula, the hands and body tell the story of the words, while a chanter or singer gives the words. In the 1800s new instruments came to the islands, and Hawaiian musicians made them their own: the ʻukulele, slack-key guitar and steel guitar. The Hawaiian language, ʻōlelo Hawaiʻi, is at the heart of it all. Hula is more than a show: many chants and dances honor Hawaiian gods, ancestors and the land. Some are sacred or private, and they are not for sharing. This page shows only what Hawaiian practitioners share in public, such as at festivals and concerts.",
+ "hello": "Say hello in Hawaiian: \"Aloha!\" (ah-LOH-hah). It also means goodbye and love. \"Mahalo\" (mah-HAH-loh) means thank you.",
+ "hero": {
+  "src": "media/hawaii/hero-hula-auana.webp",
+  "alt": "Hula ʻauana dancers perform on stage at the Merrie Monarch Festival.",
+  "credit": {
+   "by": "Thomas Tunsch",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Hula_ʻauana_dancers_(a0006734).jpg"
+  },
+  "w": 1600,
+  "h": 1060
+ },
+ "listen": [
+  {
+   "title": "A little tune on a ʻukulele",
+   "performer": "Cassa342, 2020 (a home recording; the place is not stated)",
+   "instrument": "ʻUkulele",
+   "src": "media/hawaii/ukulele-play.mp3",
+   "listenFor": "A ʻukulele is small, so its notes are bright and fade quickly. Can you hear each note start with a pluck and then die away?",
+   "credit": {
+    "by": "Cassa342",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukulele_playing.ogg"
+   },
+   "img": {
+    "src": "media/hawaii/ukulele-tiffany.webp",
+    "alt": "A woman in a black beret sits and plays a small wooden ʻukulele, with sheet music on her lap, in a busy music room in New Orleans. She is not the player in the recording.",
+    "credit": {
+     "by": "Infrogmation of New Orleans",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tiffany_Plays_Ukulele.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "Strumming a ʻukulele",
+   "performer": "mricken1, 2017 (a home recording; the place is not stated)",
+   "instrument": "ʻUkulele",
+   "src": "media/hawaii/ukulele-strum.mp3",
+   "listenFor": "Strumming plays all four strings together to make a chord. Tap along with the strums. Is the pattern steady?",
+   "credit": {
+    "by": "mricken1",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/mricken1/sounds/384390/"
+   },
+   "img": {
+    "src": "media/hawaii/ukulele-strum-workshop.webp",
+    "alt": "Two park rangers in uniform hats strum ʻukulele at a music workshop table at Hawaiʻi Volcanoes National Park, with a Hawaiian songbook, He Mele Aloha, in front of them. They are not the players in the recording.",
+    "credit": {
+     "by": "Hawai‘i Volcanoes NPS",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ho%E2%80%98okani_pila_(play_music)_workshop_(40857815894).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Steel guitar playing Hawaiian music",
+   "performer": "Eagledj, 2025 (the player and the place are not named)",
+   "instrument": "Steel guitar (kīkā kila)",
+   "src": "media/hawaii/steel-guitar.mp3",
+   "listenFor": "Notes that glide and slide, up and down, almost like a singing voice. That gliding sound comes from a steel bar moving along the strings.",
+   "credit": {
+    "by": "Eagledj",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_of_a_Steel_guitar_playing_Hawaiian_music.ogg"
+   },
+   "img": {
+    "src": "media/hawaii/steel-guitar-gibson-eh150.webp",
+    "alt": "An old Gibson EH-150 “Electro Hawaiian” lap steel guitar from 1937 in a museum case: a long neck with strings stretched over it, a pickup and a metal bridge. It is an instrument photo, not the guitar or player in the recording.",
+    "credit": {
+     "by": "doryfour",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gibson_EH-150_Electro_Hawaiian_Guitar_(1937),_Museum_of_Making_Music.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "ʻUliʻuli, a hula rattle",
+   "performer": "bassronin, 2024 (the rattle recorded by itself, not a dance)",
+   "instrument": "ʻUliʻuli (feathered gourd rattle)",
+   "src": "media/hawaii/uliuli.mp3",
+   "listenFor": "A dry, shaking rattle. In hula, an ʻuliʻuli helps keep the time for the chant. Shake your hand and try to copy the rhythm.",
+   "credit": {
+    "by": "bassronin",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/bassronin/sounds/771153/"
+   },
+   "img": {
+    "src": "media/hawaii/uliuli-rattle-met.webp",
+    "alt": "An old ʻuliʻuli from the 1800s: a round brown gourd with a thick crown of red, purple and white feathers on top. It is a museum rattle, not the one in the recording.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501366"
+    },
+    "fit": "contain",
+    "w": 926,
+    "h": 720
+   }
+  },
+  {
+   "title": "A Hawaiian dance performance at a public event",
+   "performer": "Performers in Kailua-Kona, recorded by a visitor, 2016",
+   "instrument": "Live performance",
+   "src": "media/hawaii/dance-kona.mp3",
+   "listenFor": "This was recorded at a live show, so you will hear the room too. Listen to the whole performance: the voices, the instruments and the audience. How many different sounds can you pick out?",
+   "credit": {
+    "by": "Subhashish Panigrahi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_folk_dance_performance,_Kona,_Hawaii.wav"
+   },
+   "img": {
+    "src": "media/hawaii/hula-festival-hvnp.webp",
+    "alt": "Young hula dancers in yellow skirts and leaf crowns hold short bamboo sticks on a lawn while a woman in a blue and white dress sits on a mat and plays a small ʻukulele beside a microphone. This is the Hawaiʻi Volcanoes National Park Cultural Festival, a different event from the recording in Kailua-Kona.",
+    "credit": {
+     "by": "National Park Service/Jay Robinson",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Keiki_o_H%C4%81lau_o_Kekuhi.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "An old Hawaiian ʻukulele (about 1910)",
+   "src": "media/hawaii/kumalae-ukulele.mp4",
+   "poster": "media/hawaii/kumalae-ukulele.poster.webp",
+   "watchFor": "Chris J. Day, a curator at St Cecilia’s Hall in Edinburgh, shows a koa-wood ʻukulele by Kumalae, a Hawaiian maker. Watch him strum it, then pluck each string by itself. The ʻukulele’s strings go high, lower, lower, then high again.",
+   "credit": {
+    "by": "St Cecilia's Hall: all things musical instruments",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumalae_ukulele_of_c._1910.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "ʻUkulele",
+   "local": "(say \"OO-koo-LEH-leh\")",
+   "family": "String · plucked and strummed",
+   "img": {
+    "src": "media/hawaii/ukulele-met.webp",
+    "alt": "An old wooden ʻukulele from Hawaiʻi with a small body and a long neck.",
+    "caption": "An ʻukulele made in Hawaiʻi about 1880, in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ukulele_MET_DP218831.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1706
+   },
+   "text": "A small instrument with four strings, usually tuned G-C-E-A. It grew from little Portuguese string instruments that came to Hawaiʻi with workers from Madeira in 1879. Hawaiian makers and players made it their own. The name means “jumping flea”, maybe because of how the player’s fingers move. The Play it! notes are from a real soprano ʻukulele.",
+   "play": "hawaii-ukulele"
+  },
+  {
+   "name": "Steel guitar",
+   "local": "(kīkā kila)",
+   "family": "String · plucked, played with a bar",
+   "img": {
+    "src": "media/hawaii/steel-guitar-ingano.webp",
+    "alt": "Hawaiian steel guitarist Bobby Ingano sits on a lawn beside a flat grave marker and plays a lap steel guitar, with a small amplifier at his feet.",
+    "caption": "Bobby Ingano, a Hawaiian steel guitarist, 2024.",
+    "credit": {
+     "by": "Michael Kiese / Puʻuloa Hawaiian Band (Cubic.Beaters)",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bobby_Ingano_playing_lap_steel_guitar,_2024.jpg"
+    },
+    "w": 1200,
+    "h": 1030
+   },
+   "text": "The guitar lies flat. One hand plucks the strings while the other slides a smooth steel bar along them. This makes a gliding, singing sound. Joseph Kekuku, a young Hawaiian, is credited with inventing this way of playing. It spread around the world."
+  },
+  {
+   "name": "Pahu",
+   "local": "(say \"PAH-hoo\")",
+   "family": "Percussion · drum",
+   "img": {
+    "src": "media/hawaii/pahu-met.webp",
+    "alt": "A tall Hawaiian drum, a pahu, with a skin head on top and a carved wavy base, in a museum.",
+    "caption": "A pahu from the Hawaiian Islands, about 1778, made of wood and shark skin, in the Los Angeles County Museum of Art.",
+    "credit": {
+     "by": "Los Angeles County Museum of Art",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drum_(pahu)_LACMA_M.2008.66.11.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A drum that plays with hula kahiko and chant. In the past the pahu was also played in sacred ceremonies, so it is treated with great respect. That is why there is no Play it! for it here."
+  },
+  {
+   "name": "Ipu",
+   "local": "(say \"EE-poo\")",
+   "family": "Percussion · gourd drum",
+   "img": {
+    "src": "media/hawaii/ipu-met.webp",
+    "alt": "Two dancers in the middle of a hula. Behind them a man sits on the floor and plays an ipu heke, a double gourd drum.",
+    "caption": "An ipu heke player with hula dancers at the Imin Center in Manoa, Honolulu, 2002.",
+    "credit": {
+     "by": "Meutia Chaerani and Indradi Soemardjan",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hula_Ipu_Heke_2002.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A drum made from dried, hollowed gourds. The ipu heke is two gourds of different sizes joined together. A player strikes it to give the beat for hula."
+  },
+  {
+   "name": "Pūʻili",
+   "local": "(say \"poo-EE-lee\")",
+   "family": "Percussion · bamboo rattle",
+   "img": {
+    "src": "media/hawaii/puili-met.webp",
+    "alt": "A hula dancer in a red skirt and white top, holding a pūʻili (a split-bamboo rattle) at the Merrie Monarch Festival in 2003.",
+    "caption": "Dancers with pūʻili at the Merrie Monarch Festival, Hilo, 2003.",
+    "credit": {
+     "by": "Thomas Tunsch",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hula0082200.jpg"
+    },
+    "w": 1024,
+    "h": 1228
+   },
+   "text": "A bamboo stick split into thin strips. Dancers use pūʻili to keep the rhythm. The strips rattle and click when the pūʻili is tapped or shaken."
+  },
+  {
+   "name": "ʻUliʻuli",
+   "local": "(say \"OO-lee-OO-lee\")",
+   "family": "Percussion · gourd rattle",
+   "img": {
+    "src": "media/hawaii/uliuli-met.webp",
+    "alt": "A hula kahiko dancer in a leaf crown and leaf lei at the Merrie Monarch Festival, Hilo, 2003. The source says he holds ʻuliʻuli, but the rattle is hard to see; a red and black feathered object at the lower left may be one.",
+    "caption": "A hula kahiko dancer at the Merrie Monarch Festival, Hilo, 2003, with ʻuliʻuli (feathered rattles) that are hard to see in this picture.",
+    "credit": {
+     "by": "Thomas Tunsch",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hula0081110.jpg"
+    },
+    "w": 1024,
+    "h": 1536
+   },
+   "text": "A gourd rattle with a bright crown of feathers. Dancers shake it to keep the time for chant. It is used in both hula kahiko and hula ʻauana. You can hear one in the Listen section."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Hula kahiko (the old style)",
+   "img": {
+    "src": "media/hawaii/hula-kahiko.webp",
+    "alt": "Hula kahiko dancers on stage at the Merrie Monarch Festival.",
+    "caption": "Hula kahiko dancers at the 50th Merrie Monarch Festival, 2013.",
+    "credit": {
+     "by": "Thomas Tunsch",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hula_dancers_(a0006785).jpg"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "Kahiko means “ancient”. This style of hula is danced to chant (oli and mele) with traditional instruments such as the pahu and the ipu. The dancers’ hands and bodies tell the story of the words. Hula is taught in a hālau (a hula school) by a kumu hula (a hula teacher). Many hula kahiko honor Hawaiian gods and goddesses, and in the past students learned under the care of Laka, the goddess of hula. It is more than a show. American missionaries arrived in 1820 and urged chiefs to stop hula, and in 1830 Queen Kaʻahumanu banned public performances. Many Hawaiians kept hula alive in private, and King Kalākaua helped bring it back. Some chants and dances are still sacred or private. We show only a public performance."
+  },
+  {
+   "name": "Hula ʻauana (the modern style)",
+   "img": {
+    "src": "media/hawaii/hula-auana-smith.webp",
+    "alt": "A hula dancer on a stage at the Merrie Monarch Festival.",
+    "caption": "Piʻilaniwahine Smith dancing hula ʻauana at the 50th Merrie Monarch Festival, 2013.",
+    "credit": {
+     "by": "Thomas Tunsch",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hula_dancer_Piʻilaniwahine_Smith_(a0006884).jpg"
+    },
+    "w": 900,
+    "h": 1358
+   },
+   "text": "ʻAuana means “to wander” or “to drift”. This style grew in the 1800s and 1900s, when new ideas and instruments came to the islands. Hula ʻauana is danced to songs played on guitar, ʻukulele and bass. Dancers still use their hands to tell the story of the song."
+  },
+  {
+   "name": "Slack-key guitar (kī hōʻalu)",
+   "img": {
+    "src": "media/hawaii/slack-key-kamakahi.webp",
+    "alt": "Dennis Kamakahi and his son in concert.",
+    "caption": "Dennis Kamakahi, a slack-key guitarist, and his son in concert, 2001.",
+    "credit": {
+     "by": "Jens Bludau",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dennis_Kamakahi.jpg"
+    },
+    "w": 900,
+    "h": 1116
+   },
+   "text": "Kī hōʻalu means “loosen the key”. Players loosen some of the guitar’s tuning keys so that the open strings make a chord. Then the thumb plays a steady bass while the fingers play the melody. There are about fifty tunings, and families once kept their tunings secret. For a long time slack key was music for family at home. Today people love it all over the world."
+  },
+  {
+   "name": "The Merrie Monarch Festival",
+   "img": {
+    "src": "media/hawaii/merrie-monarch.webp",
+    "alt": "A decoration at a stadium in Hilo with a portrait of King Kalākaua and an ipu heke.",
+    "caption": "A decoration for the festival: King Kalākaua and an ipu heke.",
+    "credit": {
+     "by": "ThT",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Merrie_Monarch_Festival_decoration_(DSC9202).jpg"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "Every year, in the week after Easter, hālau from Hawaiʻi and far away travel to Hilo for this festival. It honors King David Kalākaua, who was nicknamed the “Merrie Monarch” and who supported hula and other Hawaiian arts. The hula competition, on Thursday, Friday and Saturday, is shown on TV and online for free."
+  }
+ ],
+ "people": [
+  {
+   "name": "Queen Liliʻuokalani",
+   "role": "Queen and composer",
+   "years": "1838–1917",
+   "text": "The last queen of the Hawaiian Kingdom. She wrote many songs, including “Aloha ʻOe” (“Farewell to Thee”) about 1878, which is a symbol of Hawaiʻi. In 1893 a small group of businessmen took over the government, and U.S. Marines came ashore to support them. She gave up her power to avoid bloodshed and asked the United States to put her back. In 1898 she wrote a book about her life.",
+   "img": {
+    "src": "media/hawaii/p-liliuokalani.webp",
+    "alt": "Queen Liliʻuokalani, a head-and-shoulders photograph.",
+    "caption": "A photograph dated 1917.",
+    "credit": {
+     "by": "Library of Congress, Prints and Photographs Division",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Liliuokalani,_Queen_of_Hawaii,_head_and_shoulders_portrait_LCCN2016651074.jpg"
+    },
+    "w": 900,
+    "h": 1138
+   }
+  },
+  {
+   "name": "Joseph Kekuku",
+   "role": "Credited with inventing the steel guitar",
+   "years": "1874/75–1932",
+   "text": "Born in Lāʻie, on Oʻahu. As a student in Honolulu, about 1889, he is said to have slid a metal bolt along guitar strings and liked the sound. Later he used a smooth steel bar. He toured the United States and Europe with his music.",
+   "img": {
+    "src": "media/hawaii/p-kekuku.webp",
+    "alt": "Joseph Kekuku in a newspaper picture from 1912.",
+    "credit": {
+     "by": "Los Angeles Times, 1912 (author unknown)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Joseph_Kekuku_in_the_Los_Angeles_Times_1912_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Kealiʻi Reichel",
+   "role": "Singer, songwriter, dancer, chanter and teacher",
+   "years": "born 1962",
+   "text": "From Maui. He has spent his life sharing Hawaiian culture through music and dance. He helped start a Hawaiian-language preschool, Pūnana Leo O Maui. His recordings are copyrighted, so we do not play them here.",
+   "img": {
+    "src": "media/hawaii/p-reichel.webp",
+    "alt": "Kealiʻi Reichel at a concert on Maui.",
+    "credit": {
+     "by": "Charles Haynes",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kealii_Reichel_Kukahi_2005.jpg"
+    },
+    "w": 725,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Jake Shimabukuro",
+   "role": "ʻUkulele player and composer",
+   "years": "born 1976",
+   "text": "From Hawaiʻi. He is famous for fast, tricky fingers. In 2006 a video of him playing a Beatles song on the ʻukulele was shared by people all over the world.",
+   "img": {
+    "src": "media/hawaii/p-shimabukuro.webp",
+    "alt": "Jake Shimabukuro singing and playing the ʻukulele on stage.",
+    "credit": {
+     "by": "GaoKyle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jake_Shimabukuro_August_29_2025_Beacon_NY_Towne_Crier_Cafe.jpg"
+    },
+    "w": 900,
+    "h": 1600
+   }
+  },
+  {
+   "name": "Raiatea Helm",
+   "role": "Singer",
+   "years": "born 1984",
+   "text": "From Molokaʻi. She sings in the high Hawaiian falsetto style called leo kiʻekiʻe. She began her music career at 16 and was the first Hawaiian woman singer nominated for a Grammy for Best Hawaiian Music Album.",
+   "img": {
+    "src": "media/hawaii/p-helm.webp",
+    "alt": "Raiatea Helm in a video interview, smiling, wearing a yellow flower lei and a blue and white leaf-print dress, with mountains behind her.",
+    "credit": {
+     "by": "ThinkTech Hawaii",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Raiatea_Helm_on_ThinkTech_Hawaii.jpg"
+    },
+    "w": 900,
+    "h": 996
+   }
+  },
+  {
+   "name": "Israel Kamakawiwoʻole",
+   "role": "Singer and ʻukulele player",
+   "years": "1959–1997",
+   "text": "Known as “IZ”. NPR called him “The Voice of Hawaiʻi”. His ʻukulele medley of “Somewhere Over the Rainbow” and “What a Wonderful World” is one of the best-known Hawaiian recordings. It is copyrighted, so we cannot play it here."
+  }
+ ],
+ "facts": [
+  "Three Portuguese cabinet makers from Madeira (Manuel Nunes, José do Espírito Santo and Augusto Dias) are generally named as the first ʻukulele makers. They arrived by ship in 1879.",
+  "Slack-key guitar is kī hōʻalu in Hawaiian, “loosen the key”. As many as fifty guitar tunings have been used, and families once guarded their tunings as secrets.",
+  "The steel guitar began in Hawaiʻi. In 1916, recordings of Hawaiian music outsold every other kind of music in the United States.",
+  "In 1893 the Hawaiian Kingdom was overthrown by a group of businessmen, with the support of U.S. Marines. The United States annexed Hawaiʻi in 1898. In 1993 the U.S. Congress apologized, and its resolution says Native Hawaiians never gave up their claim to self-rule. Many Native Hawaiians still work for their rights today.",
+  "Hula kahiko is the ancient style, with chant and traditional instruments. Hula ʻauana is the modern style, with song, guitar and ʻukulele.",
+  "The Merrie Monarch Festival is held in Hilo in the week after Easter. It is considered the most prestigious hula competition.",
+  "For 91 years, from 1896 to 1987, Hawaiian could not be used for teaching in public schools. The first Pūnana Leo Hawaiian-language preschools opened in 1984, and Hawaiian is now an official language of Hawaiʻi along with English."
+ ],
+ "more": [
+  {
+   "label": "Merrie Monarch Festival (official website)",
+   "url": "https://www.merriemonarch.com/",
+   "note": "Dates and information about the festival."
+  },
+  {
+   "label": "Jake Shimabukuro (official website)",
+   "url": "https://www.jakeshimabukuro.com/",
+   "note": "His music is copyrighted."
+  },
+  {
+   "label": "Kealiʻi Reichel (official website)",
+   "url": "https://kealiireichel.com/",
+   "note": "His music is copyrighted."
+  }
+ ],
+ "sources": [
+  {
+   "label": "ʻUkulele (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ukulele"
+  },
+  {
+   "label": "Slack-key guitar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Slack-key_guitar"
+  },
+  {
+   "label": "Steel guitar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Steel_guitar"
+  },
+  {
+   "label": "Joseph Kekuku (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Kekuku"
+  },
+  {
+   "label": "Hula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hula"
+  },
+  {
+   "label": "Overthrow of the Hawaiian Kingdom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+  },
+  {
+   "label": "Merrie Monarch Festival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Merrie_Monarch_Festival"
+  },
+  {
+   "label": "Hawaiian language (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hawaiian_language"
+  },
+  {
+   "label": "Ipu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ipu"
+  },
+  {
+   "label": "ʻUliʻuli (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%CA%BBUli%CA%BBuli"
+  },
+  {
+   "label": "Pahu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pahu"
+  },
+  {
+   "label": "Liliʻuokalani (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lili%CA%BBuokalani"
+  },
+  {
+   "label": "Aloha ʻOe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aloha_%CA%BBOe"
+  },
+  {
+   "label": "Kealiʻi Reichel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Keali%CA%BBi_Reichel"
+  },
+  {
+   "label": "Jake Shimabukuro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jake_Shimabukuro"
+  },
+  {
+   "label": "Raiatea Helm (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Raiatea_Helm"
+  },
+  {
+   "label": "Israel Kamakawiwoʻole (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Israel_Kamakawiwo%CA%BBole"
+  },
+  {
+   "label": "Pahu hula, The Met",
+   "url": "https://www.metmuseum.org/art/collection/search/501417"
+  }
+ ]
+}

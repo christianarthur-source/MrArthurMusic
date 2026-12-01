@@ -1,0 +1,1050 @@
+{
+ "id": "turkey",
+ "name": "Turkey",
+ "tagline": "Saz and bards, ney and whirling, zurna and davul, and the first military band",
+ "region": "Middle East",
+ "where": "Turkey (Türkiye): from Istanbul and İzmir in the west, to Konya and Ankara in the middle, to the Black Sea coast in the north",
+ "intro": "Turkey sits where Europe and Asia meet, and its music has many layers. In villages, wandering poet-singers called âşıks play the saz (also called bağlama) and sing stories. At weddings, a loud zurna and a big davul drum lead the dancing. On the Black Sea coast, fast horon dances are often played on a small fiddle called the kemençe. In Istanbul, Ottoman classical music uses scales with notes between the piano keys. And long ago the Ottoman army marched with the mehter, one of the first military bands in the world.",
+ "hello": "Say hello in Turkish: \"Merhaba!\" (mehr-hah-BAH)",
+ "hero": {
+  "src": "media/turkey/hero.webp",
+  "alt": "Musicians in red and gold Ottoman costumes and tall hats stand on a stone bridge with large drums, pipes, a red flag and a green flag. Some wear face masks. The sign on the drum names the Eyüpsultan municipality mehter band; the Commons description says it was at the reopening of the Old Bridge in Silivri, Istanbul.",
+  "credit": {
+   "by": "CeeGee",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Mehter_(1).jpg"
+  },
+  "w": 1600,
+  "h": 1060
+ },
+ "listen": [
+  {
+   "title": "Bağlama in a music shop in Istanbul",
+   "performer": "A shopkeeper in a music store in Beyoğlu, Istanbul (not named), recorded in 2011",
+   "instrument": "Bağlama (saz)",
+   "src": "media/turkey/baglama-shop.mp3",
+   "listenFor": "A solo bağlama played by a shop owner who could play most Turkish instruments. Near the end he also sings a little. Listen for the quick strumming and the notes in between the piano keys.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/115227/"
+   },
+   "img": {
+    "src": "media/turkey/saz-family.webp",
+    "alt": "Four instruments of the saz family side by side: the cura, the çöğür, the bağlama and the divan saz. Not the shop’s own instrument.",
+    "credit": {
+     "by": "Sven Kraus",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cura_cogur_baglama_divan_saz.jpg"
+    },
+    "w": 1200,
+    "h": 1598
+   }
+  },
+  {
+   "title": "Zurna and davul at a wedding",
+   "performer": "Zurna and davul players at a Turkish wedding (not named), recorded in 2014",
+   "instrument": "Zurna and davul",
+   "src": "media/turkey/zurna-davul-wedding.mp3",
+   "listenFor": "A loud, reedy zurna and a deep davul drum, the sound that leads dances at weddings. The zurna is so loud that it is played outdoors. The recordist is not Turkish and the place is not named, so this may be a Turkish wedding abroad.",
+   "credit": {
+    "by": "klankbeeld",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/klankbeeld/sounds/246334/"
+   },
+   "img": {
+    "src": "media/turkey/kas-musicians.webp",
+    "alt": "Two street musicians playing zurna and davul in the streets of Kaş, Turkey. Not the players in the recording.",
+    "credit": {
+     "by": "Baltazar Faunbäck",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Turkish_street_musicians_together.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "Ney played by Yavuz Akalın",
+   "performer": "Yavuz Akalın (ney master), in his studio in İzmir, 2011",
+   "instrument": "Ney",
+   "src": "media/turkey/ney-akalin.mp3",
+   "listenFor": "A breathy, wandering melody from a reed flute you blow across the end of. The ney is part of the Mevlevi (whirling) music, and it is also played in concerts.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/115615/"
+   },
+   "img": {
+    "src": "media/turkey/ney-player.webp",
+    "alt": "A man in a white shirt playing an end-blown bamboo flute in front of a microphone on a dark stage. The file is titled “Ney (Flute) Player” and the player is not named; he is not Yavuz Akalın.",
+    "credit": {
+     "by": "Michael Coghlan from Adelaide, Australia",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ney_(Flute)_Player_(13305680305).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Kemençe solo",
+   "performer": "Selim Güler (kemençe) of İstanbul Sazendeleri, in concert in Barcelona, 2011",
+   "instrument": "Kemençe (classical Istanbul type), with percussion",
+   "src": "media/turkey/kemence-guler.mp3",
+   "listenFor": "A small bowed instrument held upright, with a thin, singing sound. This is the kemençe of Ottoman classical music. It is a different instrument from the Black Sea kemençe that plays for horon dances.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126095/"
+   },
+   "img": {
+    "src": "media/turkey/met-kemence.webp",
+    "alt": "A Turkish kemençe of the 1800s in The Met. Not the player’s own instrument.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kemen%C3%A7e_MET_midp06.1309.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 682
+   }
+  },
+  {
+   "title": "Kanun solo",
+   "performer": "Göksel Baktagir (kanun) of İstanbul Sazendeleri, in concert in Barcelona, 2011",
+   "instrument": "Kanun, with percussion",
+   "src": "media/turkey/kanun-baktagir.mp3",
+   "listenFor": "Quick plucked notes from the many strings of a kanun, which lies flat on the player’s lap like a harp. Some notes sound “between” the notes of a piano.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126094/"
+   },
+   "img": {
+    "src": "media/turkey/kanun-musician.webp",
+    "alt": "A man in a dark suit sits and plays a kanun, a flat zither laid across his knees. The Commons title says a kanun musician in Turkey; he is not the player in the recording.",
+    "credit": {
+     "by": "Dennis G. Jarvis",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kanun_musician5.jpg"
+    },
+    "w": 960,
+    "h": 1280
+   }
+  },
+  {
+   "title": "Ud solo",
+   "performer": "Yurdal Tokcan (ud) of İstanbul Sazendeleri, in concert in Barcelona, 2011",
+   "instrument": "Ud, with percussion",
+   "src": "media/turkey/ud-tokcan.mp3",
+   "listenFor": "A warm, round plucked sound. The ud has no frets, so the player can slide to any pitch. It is the ancestor of the European lute.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126093/"
+   },
+   "img": {
+    "src": "media/turkey/ud-venios.webp",
+    "alt": "A Turkish ud made in Istanbul in 1900, with a pear-shaped body and carved mother-of-pearl sound holes, in a museum case. Not the player’s own ud.",
+    "credit": {
+     "by": "Terry Ballard from Merrick, New York, USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%E2%80%98%C5%AAd_(1900,_Istanbul,_Turkey)_by_Manolis_%E2%80%9CManol%E2%80%9D_Venios_(maker),_formerly_owned_by_virtuoso_%E2%80%9Cudi%E2%80%9D_John_Bilezikjian_-_MIM_PHX_(2022-04-06_02.18.59_by_Terry_Ballard).jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "A song with ud, sung by Asım Tokel",
+   "performer": "Asım Tokel (voice and ud), recorded in Ankara in 2011",
+   "instrument": "Voice and ud",
+   "src": "media/turkey/ud-song-tokel.mp3",
+   "listenFor": "One person singing and playing the ud at the same time, the way many Turkish folk and art songs are performed. Listen to how the ud answers the voice.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126098/"
+   },
+   "img": {
+    "src": "media/turkey/ud-zaduryan.webp",
+    "alt": "An old black-and-white portrait of Onnik Zaduryan, an Istanbul ud player and publisher of music. He does not hold an ud in the photo and is not the singer in this recording.",
+    "credit": {
+     "by": "Onnik Zaduryan",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oud_player_Onnik_Zaduryan.jpg"
+    },
+    "w": 647,
+    "h": 946
+   }
+  },
+  {
+   "title": "Tanbur played by Selçuk Sipahioğlu",
+   "performer": "Selçuk Sipahioğlu (tanbur), recorded in Ankara in 2011",
+   "instrument": "Tanbur",
+   "src": "media/turkey/tanbur-sipahioglu.mp3",
+   "listenFor": "A long-necked lute with a thin, silvery, singing tone. The tanbur is one of the main instruments of Ottoman classical music.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126099/"
+   },
+   "img": {
+    "src": "media/turkey/tanbur-met.webp",
+    "alt": "An old black-and-white photo of a Turkish tanbur from the late 1800s in The Met: a very long, thin neck on a large round body. Not the player’s own tanbur.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500965"
+    },
+    "fit": "contain",
+    "w": 273,
+    "h": 946
+   }
+  },
+  {
+   "title": "Darbuka solo",
+   "performer": "Bülent Elmas (darbuka) with a tambourine, İstanbul Sazendeleri, in concert in Barcelona, 2011",
+   "instrument": "Darbuka, with tambourine",
+   "src": "media/turkey/darbuka-elmas.mp3",
+   "listenFor": "Deep “dum” hits in the middle of the head and sharp “tek” hits near the rim. Try to follow the repeating pattern.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126096/"
+   },
+   "img": {
+    "src": "media/turkey/darbuka-met.webp",
+    "alt": "A Turkish darbuka of the late 1800s in The Met: a tall goblet-shaped drum of engraved metal with a pale skin head. Not the player’s own drum.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500963"
+    },
+    "fit": "contain",
+    "w": 699,
+    "h": 720
+   }
+  },
+  {
+   "title": "Ottoman art music concert in İzmir",
+   "performer": "Singer Bora Uymaz with ney, kanun, bendir and ud, in İzmir, 2011",
+   "instrument": "Voice, ney, kanun, bendir and ud",
+   "src": "media/turkey/art-music-izmir.mp3",
+   "listenFor": "A singer and four instruments. Can you pick out the ney, the kanun, the ud and the bendir (a frame drum)? In this music all the players follow the same melody.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/116048/"
+   },
+   "img": {
+    "src": "media/turkey/galata-instruments.webp",
+    "alt": "Old instruments of Mevlevi music in a glass case at the Galata Mevlevi House in Istanbul: two frame drums, cymbals, a bowed rebab and a long wooden flute. Not the İzmir concert’s own instruments.",
+    "credit": {
+     "by": "Dosseman",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Mevlevihanesi_Musical_instruments_Drums_and_other_instruments_in_2016_3133.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "İstanbul Sazendeleri play a classical piece",
+   "performer": "İstanbul Sazendeleri: Yurdal Tokcan (ud), Göksel Baktagir (kanun), Selim Güler (kemençe), Emrullah Sengüller (bass kemençe), Katerina Papadopoulou and Bülent Elmas (percussion), 2011",
+   "instrument": "Ud, kanun, kemençe, bass kemençe, percussion",
+   "src": "media/turkey/sazendeleri.mp3",
+   "listenFor": "Six players take turns with the melody while the drums keep a steady cycle underneath.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/126091/"
+   },
+   "img": {
+    "src": "media/turkey/surname-musicians.webp",
+    "alt": "A detail of an Ottoman miniature painting from the 1720s: two court musicians, one with a long-necked lute and one with a large frame drum with jingles. Not the İstanbul Sazendeleri, who play a similar kind of music today.",
+    "credit": {
+     "by": "Levni",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Detail_of_Turkish_musicians_from_Surname_17b.jpg"
+    },
+    "w": 1200,
+    "h": 940
+   }
+  },
+  {
+   "title": "Two clarinets on the Kadıköy pier",
+   "performer": "Two street clarinet players (not named), Kadıköy, Istanbul, recorded in 2021",
+   "instrument": "Clarinet duo",
+   "src": "media/turkey/clarinet-kadikoy.mp3",
+   "listenFor": "Two clarinets playing together outdoors. The clarinet is very common in Turkish folk and Roma music. The recording was made from a distance, so you hear people and the street too.",
+   "credit": {
+    "by": "talhanesb",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/talhanesb/sounds/563618/"
+   },
+   "img": {
+    "src": "media/turkey/kadikoy-pier.webp",
+    "alt": "The old ferry pier of Kadıköy, Istanbul, where the street players were recorded. A photo from another day, without the players.",
+    "credit": {
+     "by": "CeeGee",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:KadıköyOldFerryPier.jpg"
+    },
+    "w": 1200,
+    "h": 780
+   }
+  },
+  {
+   "title": "Violin and frame drum in an İzmir market",
+   "performer": "Two brothers playing violin and frame drum and singing, in a market in İzmir, recorded in 2022",
+   "instrument": "Violin, frame drum and voice",
+   "src": "media/turkey/market-violin-izmir.mp3",
+   "listenFor": "Street music in a busy market: a fiddle, a frame drum and singing, with the market all around.",
+   "credit": {
+    "by": "pravda23",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/pravda23/sounds/634307/"
+   },
+   "img": {
+    "src": "media/turkey/kemeralti-market.webp",
+    "alt": "The Kemeraltı market in İzmir. The recording was made in a traditional market in İzmir; the description does not say it was this one.",
+    "credit": {
+     "by": "Francisco Anzola",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kemeraltı_market_01.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "Fasıl music in an İzmir tavern",
+   "performer": "A fasıl group in a meyhane (tavern) in İzmir, 2011 (musicians not named)",
+   "instrument": "Fasıl group",
+   "src": "media/turkey/fasil-izmir.mp3",
+   "listenFor": "Fasıl is a kind of Turkish tavern music. You can hear how the lively tunes make people want to clap along.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/115699/"
+   },
+   "img": {
+    "src": "media/turkey/kemeralti-street.webp",
+    "alt": "A street in the Kemeraltı market and shops district of İzmir. The recording was made in a tavern in İzmir, not here.",
+    "credit": {
+     "by": "Dosseman",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Izmir_Kemeraltı_Çarşısı_5906.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Mevlevi sema in Istanbul",
+   "src": "media/turkey/sema-istanbul.mp4",
+   "poster": "media/turkey/sema-istanbul.poster.webp",
+   "watchFor": "This is a public performance of the Mevlevi sema, a ceremony of the Sufi order founded in Konya in 1273. It is a religious practice, so watch quietly and with respect. Notice the music (ney, drum and voices) and how the dancers turn slowly with one palm up and one down.",
+   "credit": {
+    "by": "Kamil Pınarcı",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Whirling_Dervishes.webm"
+   }
+  },
+  {
+   "title": "Mehter band at a concert in Küre",
+   "src": "media/turkey/mehter-kure.mp4",
+   "poster": "media/turkey/mehter-kure.poster.webp",
+   "watchFor": "A mehter band playing for a town celebration on 23 April (National Sovereignty and Children’s Day). Watch for the big davul drums, the zurna players, the cymbals and the stick with little bells.",
+   "credit": {
+    "by": "OtuzYedi TV",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Küre_Mehteran_Konseri,_23_Nisan_2020.webm"
+   }
+  },
+  {
+   "title": "Street music with a bağlama",
+   "src": "media/turkey/baglama-street.mp4",
+   "poster": "media/turkey/baglama-street.poster.webp",
+   "watchFor": "A short, upright (phone-shaped) clip of street music with a bağlama. The place and the players are not named. Watch how the right hand strums and the left hand moves along the neck.",
+   "credit": {
+    "by": "Asif Masimov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_street_Music_with_baglama.webm"
+   }
+  },
+  {
+   "title": "Young people dance horon in Arhavi",
+   "src": "media/turkey/horon-arhavi.mp4",
+   "poster": "media/turkey/horon-arhavi.poster.webp",
+   "watchFor": "Only five seconds long, from Arhavi on the Black Sea coast. Watch how the dancers move their shoulders together. Horon is known for its fast shoulder shimmies.",
+   "credit": {
+    "by": "Basak",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20240517_Arhavi'de_Horon_tepen_gençler.webm"
+   }
+  },
+  {
+   "title": "Kılıç-Kalkan, the sword-and-shield dance of Bursa",
+   "src": "media/turkey/kilic-kalkan-bursa.mp4",
+   "poster": "media/turkey/kilic-kalkan-bursa.poster.webp",
+   "watchFor": "Old footage from 1994 of dancers training in Bursa. Kılıç-Kalkan means “sword and shield”. The dance is usually done without instruments: the clash of swords and shields and the steps of the dancers make the rhythm.",
+   "credit": {
+    "by": "Mehmet Kaltıroğlu (IsleOfDance)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Anatolian_Turkish_sword_fighters_old_footage_training,_part_2.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Bağlama (saz)",
+   "local": "(say \"BAH-lah-mah\")",
+   "family": "String · plucked long-necked lute",
+   "img": {
+    "src": "media/turkey/met-saz.webp",
+    "alt": "A young man sitting down and playing a bağlama (saz), a long-necked lute with a pear-shaped body.",
+    "caption": "A bağlama (saz) being played.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Saz_baglama.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The main folk instrument of Turkey. It has a long neck with frets that can be moved, so players can play notes between the piano keys. It comes in sizes: the cura is the smallest and the çöğür is mid-sized. “Saz” and “bağlama” are often used for the same instrument. Try thirteen real notes in Play it!",
+   "play": "turkey-baglama"
+  },
+  {
+   "name": "Ud",
+   "local": "(say \"OOD\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/turkey/ud.webp",
+    "alt": "A Turkish oud with a round, pear-shaped body and a short neck.",
+    "caption": "A Turkish oud built by Jo Dusepo.",
+    "credit": {
+     "by": "Jo Dusepo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dusepo_turkishoud.jpg"
+    },
+    "w": 700,
+    "h": 414
+   },
+   "text": "A pear-shaped lute with a short neck and no frets. The player uses a plectrum (a pick called a mızrap in Turkish). It is the ancestor of the European lute. In Turkey it is played in classical music and folk songs."
+  },
+  {
+   "name": "Ney",
+   "local": "(say \"NAY\")",
+   "family": "Wind · end-blown reed flute",
+   "img": {
+    "src": "media/turkey/p-kudsi.webp",
+    "alt": "Kudsi Erguner holding a ney.",
+    "caption": "Kudsi Erguner holding a ney.",
+    "credit": {
+     "by": "Aspiriniks",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kudsi_Erguner_2012.JPG"
+    },
+    "w": 857,
+    "h": 710
+   },
+   "text": "A long flute made of a reed. You blow across the end, not into a hole. The ney has been played for over 4,500 years, and Turkish neys usually have six holes in front and one thumb hole at the back. It is part of the Mevlevi (whirling) music and is also played in concerts."
+  },
+  {
+   "name": "Kanun",
+   "local": "(say \"kah-NOON\")",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/turkey/met-kanun.webp",
+    "alt": "A Turkish kanun, a wide, flat zither with inlaid wood and many strings, in a museum.",
+    "caption": "A Turkish kanun in The Met’s collection.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Q%C4%81n%C5%ABn_-_MET_89.4.330.jpg"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A flat instrument that lies on the player’s lap. A Turkish kanun usually has 26 courses of three strings each, plucked with picks on the fingers. Little metal levers called mandals change the pitch a tiny bit, so the player can reach the in-between notes of Turkish music."
+  },
+  {
+   "name": "Tanbur",
+   "local": "(say \"tahn-BOOR\")",
+   "family": "String · long-necked lute",
+   "img": {
+    "src": "media/turkey/met-tanbur.webp",
+    "alt": "A tanbur player in a white shirt on a dark stage, with a microphone by the instrument. The instrument is partly out of the picture.",
+    "caption": "A tanbur player of the group İncesaz in concert.",
+    "credit": {
+     "by": "ilvana tanrovic",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Murat_aydemir.jpg"
+    },
+    "w": 1200,
+    "h": 1754
+   },
+   "text": "A lute with a very long, thin neck and a round body built from thin wooden ribs. The classical Turkish tanbur has six metal strings in three pairs. A bowed version, the yaylı tanbur, is also played in Turkey."
+  },
+  {
+   "name": "Kemençe",
+   "local": "(say \"keh-men-CHEH\")",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/turkey/kemence-statue.webp",
+    "alt": "A tall monument shaped like a Black Sea kemençe, with a clock at the top, on a street corner. The Commons description says it is in Trabzon.",
+    "caption": "A statue of the Black Sea kemençe in Trabzon.",
+    "credit": {
+     "by": "Bertramz",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kemence,Rize.jpg"
+    },
+    "w": 1200,
+    "h": 1792
+   },
+   "text": "Two instruments share this name. The Karadeniz kemençe (Black Sea kemençe) has three strings and is held upright with its tail on the player’s knee. It is the sound of horon dances. The classical kemençe of Istanbul is a different, bowl-shaped instrument. You can hear the classical kemençe in the Listen section."
+  },
+  {
+   "name": "Zurna",
+   "local": "(say \"ZOOR-nah\")",
+   "family": "Wind · double reed",
+   "img": {
+    "src": "media/turkey/met-zurna.webp",
+    "alt": "A Turkish zurna, a long wooden double-reed horn with finger holes and a wide bell, standing upright.",
+    "caption": "A zurna made of grenadilla (a hard, dark wood).",
+    "credit": {
+     "by": "KureCewlik81",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zurna,_Boru.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A very loud double-reed pipe, a bit like an oboe. It needs strong air pressure, so players often use circular breathing to keep the sound going without a break. It is played outdoors at festivals and weddings, almost always together with the davul."
+  },
+  {
+   "name": "Davul",
+   "local": "(say \"dah-VOOL\")",
+   "family": "Percussion · double-headed drum",
+   "img": {
+    "src": "media/turkey/mehter-davul.webp",
+    "alt": "A davul in a mehter (Janissary) marching band; the file is titled “Mehter davul”.",
+    "caption": "A davul in a mehter marching band.",
+    "credit": {
+     "by": "Michal Maňas",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mehter_davul.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "A big drum with two heads. In Turkey it is often 60 to 90 cm wide. The player hits one head with a heavy stick (tokmak) for strong beats and the other with a thin switch (çubuk) for light, quick beats. The davul was used in Ottoman mehter bands too."
+  },
+  {
+   "name": "Darbuka",
+   "local": "(say \"dar-BOO-kah\")",
+   "family": "Percussion · goblet drum",
+   "img": {
+    "src": "media/turkey/met-darabuka.webp",
+    "alt": "A Turkish metal darbuka, a goblet-shaped drum with a skin head and a metal rim.",
+    "caption": "A Turkish darbuka made of metal.",
+    "credit": {
+     "by": "Arent",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Darabuka2.jpg"
+    },
+    "w": 908,
+    "h": 1362
+   },
+   "text": "A drum shaped like a goblet, played under one arm or on the lap. A hit near the middle makes a deep “dum”, and a hit near the rim makes a sharp “tek”. Some Turkish players hold a thin stick in one hand."
+  },
+  {
+   "name": "Kaval",
+   "local": "(say \"kah-VAHL\")",
+   "family": "Wind · end-blown flute",
+   "img": {
+    "src": "media/turkey/met-kaval.webp",
+    "alt": "A street musician crouching on a pavement and playing a kaval, an end-blown flute. The picture is black and white.",
+    "caption": "A street musician playing the kaval.",
+    "credit": {
+     "by": "Hidayetgoktas",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kaval_Sokak_Muzigi.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A simple wooden flute that is open at both ends, with seven holes in front and one for the thumb. It is linked to mountain shepherds in Turkey and the Balkans."
+  },
+  {
+   "name": "Tulum",
+   "local": "(say \"too-LOOM\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/turkey/tulum.webp",
+    "alt": "A seated man in a light shirt holding a bagpipe covered in green checked cloth. The Commons description says a Laz tulum player from Rize.",
+    "caption": "A Laz tulum player from Rize.",
+    "credit": {
+     "by": "Macukali",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tulumcu.jpg"
+    },
+    "w": 320,
+    "h": 474
+   },
+   "text": "A bagpipe from the Black Sea region with two chanters side by side and no drone. It is one of the instruments that can play for horon dances. UNESCO listed making and playing the tulum in 2024."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Âşıks, the bards with a saz",
+   "img": {
+    "src": "media/turkey/veysel-saz.webp",
+    "alt": "The bağlama of Aşık Veysel, shown in a museum.",
+    "credit": {
+     "by": "Buzancar",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aşık_Veysel'in_Bağlaması.jpg"
+    },
+    "w": 1200,
+    "h": 1898
+   },
+   "text": "An âşık is a travelling poet-singer who plays the saz and tells stories in verse. Âşıks perform at weddings, in coffeehouses and at festivals, and some make up poems on the spot. The tradition is on UNESCO’s list of living heritage (2009). The picture shows the saz of the famous âşık Aşık Veysel."
+  },
+  {
+   "name": "Mehter, the Ottoman military band",
+   "img": {
+    "src": "media/turkey/mehter-silivri.webp",
+    "alt": "Musicians in red and gold Ottoman costumes playing drums and pipes on a stone bridge, with flags. The Commons description says the Eyüpsultan Municipality mehter band at the reopening of the Old Bridge in Silivri, Istanbul.",
+    "credit": {
+     "by": "CeeGee",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mehter_(2).jpg"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "The mehter is the oldest known kind of military marching band. It had davul drums, zurnas, trumpets (boru), cymbals and a stick with little bells. Europeans called its style “Janissary music”, and Haydn, Mozart and Beethoven wrote pieces inspired by it. The band was revived in 1953, and today mehter bands play at ceremonies and festivals."
+  },
+  {
+   "name": "A mehter in 1720",
+   "img": {
+    "src": "media/turkey/levni-mehter.webp",
+    "alt": "An Ottoman miniature painting of the mehterhane, the military band, by the artist Levni (1720).",
+    "credit": {
+     "by": "Levni",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Levni_mehter.jpg"
+    },
+    "w": 751,
+    "h": 570
+   },
+   "text": "This painting by the artist Levni is from the Surname-i Vehbi, an Ottoman court book. It shows the mehterhane, the military band. Compare it with the mehter of today in the photo above."
+  },
+  {
+   "name": "Sema, the whirling ceremony",
+   "img": {
+    "src": "media/turkey/sema.webp",
+    "alt": "A whirling dancer in a long white skirt, lit in blue light, with people watching. The Commons description says Mevlevi dervishes performing the sema in Sultanahmet, Istanbul.",
+    "credit": {
+     "by": "Kıvanç",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mevlevi_Dervishes_Perform..._(469777809).jpg"
+    },
+    "w": 1200,
+    "h": 1584
+   },
+   "text": "The sema belongs to the Mevlevi, a Sufi order founded in Konya in 1273. The dancers turn on their left foot while the music, called ayin, is played by singers, a ney player, a kettledrummer and a cymbal player. UNESCO listed the ceremony in 2008. It is a religious practice, so it is shown here only as a public performance, with respect."
+  },
+  {
+   "name": "Halay, the circle dance",
+   "img": {
+    "src": "media/turkey/halay.webp",
+    "alt": "A photo titled “halay zamanı” (halay time).",
+    "credit": {
+     "by": "Rotadefterim",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Halay_zamanı.jpg"
+    },
+    "w": 1200,
+    "h": 832
+   },
+   "text": "Halay is the name for many circle and line dances of Turkey. The dancers hold hands, fingers or shoulders, and the ones at the ends may wave a handkerchief called a mendil. A halay usually starts slowly and gets faster. It is danced at weddings and parties, often with zurna and davul."
+  },
+  {
+   "name": "Horon, the dance of the Black Sea",
+   "img": {
+    "src": "media/turkey/horon.webp",
+    "alt": "On a stage, men in jackets dance in a line holding hands while a seated man in black plays a small bowed instrument at a microphone. The Commons title says the horon, a Black Sea folk dance.",
+    "credit": {
+     "by": "Macukali",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Horon_karadeniz.jpg"
+    },
+    "w": 800,
+    "h": 536
+   },
+   "text": "Horon is a group of dances of the Eastern Black Sea. More than 50 forms are known. Dancers move fast, with shoulder shimmies, whole-body trembling and sudden squats. The music may come from a kemençe, a tulum, a clarinet or davul and zurna."
+  },
+  {
+   "name": "Zeybek, the dance of the efe",
+   "img": {
+    "src": "media/turkey/zeybek.webp",
+    "alt": "A man in a patterned headscarf and jacket with his arms stretched wide, photographed from above on a patterned carpet. The Commons title says the zeybek dance in Kütahya.",
+    "credit": {
+     "by": "Serdar Aydın",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zeybek_of_Kutahya.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Zeybek is a dance from the Aegean Region. It is named after the Zeybeks, irregular soldiers of the late Ottoman period, and the lead dancer is called the efe. It has a slow, proud form and a faster form, both in a 9-beat pattern."
+  },
+  {
+   "name": "Karagöz, the shadow theatre",
+   "img": {
+    "src": "media/turkey/karagoz-puppets.webp",
+    "alt": "Shadow puppets of Karagöz and a dancing girl from 1930s Turkey, in the Benaki Museum.",
+    "credit": {
+     "by": "Catlemur",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Benaki_1930s_Karagöz_and_Dancing_Girl.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "In Karagöz shadow theatre, flat puppets of thin, coloured hide are held behind a lit white screen. One puppeteer (the hayalî) gives a voice to every character, and a small band plays and sings. Karagöz and his friend Hacivat are the stars. UNESCO listed the tradition in 2009."
+  },
+  {
+   "name": "Zurna and davul in the street",
+   "img": {
+    "src": "media/turkey/kas-street.webp",
+    "alt": "Street musicians playing zurna and davul outside a shop in Kaş, Turkey.",
+    "credit": {
+     "by": "Baltazar Faunbäck",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Street_musicians_Kaş.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Zurna and davul are almost always played together. The zurna plays the tune, the davul keeps the rhythm, and both are loud enough to be heard across a whole street or village square."
+  }
+ ],
+ "people": [
+  {
+   "name": "Aşık Veysel",
+   "role": "Âşık (bard) and bağlama player",
+   "years": "1894–1973",
+   "text": "Born in Sivrialan, a village in Sivas. He lost his sight from smallpox when he was about seven. He played the bağlama and wrote songs such as “Uzun İnce Bir Yoldayım” and “Kara Toprak”. From 1941 he taught saz at the Village Institutes.",
+   "img": {
+    "src": "media/turkey/p-veysel.webp",
+    "alt": "An old black-and-white photo of a man seated on the ground playing a long-necked lute, with villagers and houses behind him. The Commons description says it is Aşık Veysel, 1948.",
+    "credit": {
+     "by": "Şarkışla Belediyesi (unknown)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aşık_Veysel_(bağlama_çalarken).jpg"
+    },
+    "w": 1200,
+    "h": 884
+   }
+  },
+  {
+   "name": "Neşet Ertaş",
+   "role": "Folk singer and bağlama master",
+   "years": "1938–2012",
+   "text": "Born in Kırşehir Province. He was a virtuoso bağlama player who recorded more than 30 albums and wrote many of his songs. The writer Yaşar Kemal called him “Plectrum of the Steppe”. In 2010 he was named a UNESCO National Living Human Treasure.",
+   "img": {
+    "src": "media/turkey/p-neset.webp",
+    "alt": "A statue near a rocky hillside in a park. English Wikipedia describes the photo, titled Neşet Ertaş, as a statue of him in Kırşehir.",
+    "credit": {
+     "by": "Tevfik Teker",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Neşet_Ertaş_-_panoramio.jpg"
+    },
+    "w": 1200,
+    "h": 450
+   }
+  },
+  {
+   "name": "Müzeyyen Senar",
+   "role": "Singer of Turkish classical music",
+   "years": "1918–2015",
+   "text": "Born in Bursa Province and known as the “Diva of the Republic”. She began to perform in the 1930s, recorded many songs, also acted in films, and stopped singing live in 1983.",
+   "img": {
+    "src": "media/turkey/p-senar.webp",
+    "alt": "An old newspaper photo of two women smiling and each holding a plate of food. The Commons description names them as Zehra Bilir and Müzeyyen Senar, who is on the right.",
+    "credit": {
+     "by": "Akşam Gazetesi",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:1950_01_06_Aksam_Zehra_Bilir_ve_Muzeyyen_Senar.jpg"
+    },
+    "w": 754,
+    "h": 616
+   }
+  },
+  {
+   "name": "Sezen Aksu",
+   "role": "Singer and songwriter",
+   "years": "born 1954",
+   "text": "Born in Sarayköy, Denizli, she is called the “Queen of Turkish Pop”. She began her career in 1975, has sold over 40 million albums and helped lay the foundations of Turkish pop.",
+   "img": {
+    "src": "media/turkey/p-aksu.webp",
+    "alt": "Sezen Aksu performing on stage at a concert in 2013.",
+    "credit": {
+     "by": "Lubunya",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sezen_Aksu_İTÜ_Konseri_1.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "name": "Selda Bağcan",
+   "role": "Folk singer and songwriter",
+   "years": "born 1948",
+   "text": "Born in Muğla. She plays the bağlama as well as the guitar and the mandolin. She became famous with six singles in 1971 and mixes Turkish folk with folk rock and protest music.",
+   "img": {
+    "src": "media/turkey/p-selda.webp",
+    "alt": "A piece of street art of Selda Bağcan in Kadıköy, Istanbul. It is an artwork, not a photo of her.",
+    "credit": {
+     "by": "Jwslubbock",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Selda_Bagcan.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "name": "Niyazi Sayın",
+   "role": "Ney master and teacher",
+   "years": "1927–2025",
+   "text": "Born in Istanbul. A ney player and music teacher called the most important ney player in Turkish classical music. For many years he played duets with the tanbur player Necdet Yaşar.",
+   "img": {
+    "src": "media/turkey/p-sayin.webp",
+    "alt": "A man in a tall felt hat playing a ney, a long end-blown flute. The Commons description says Niyazi Sayın at the Mevlana Festival in Konya in 1970.",
+    "credit": {
+     "by": "Karl Signell",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sayin_serneyzen.jpg"
+    },
+    "w": 346,
+    "h": 678
+   }
+  },
+  {
+   "name": "Kudsi Erguner",
+   "role": "Ney player",
+   "years": "born 1952",
+   "text": "Born in Diyarbakır. He learned the ney from his father, Ulvi Erguner, and is known for Mevlevi music. In the early 1980s he founded the Mevlana Institute in Paris, and in 2016 he was named a UNESCO Artist for Peace.",
+   "img": {
+    "src": "media/turkey/kudsi-ensemble.webp",
+    "alt": "Three men sit on a dark stage in a black-and-white photo: one holds a frame drum, one a long-necked lute, and one a long end-blown flute. The Commons description names Kudsi Erguner as the ney (flute) player, with his ensemble in 2012.",
+    "credit": {
+     "by": "Aspiriniks",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kudsi_Erguner_Ensemble_2012.JPG"
+    },
+    "w": 1024,
+    "h": 528
+   }
+  }
+ ],
+ "facts": [
+  "The âşık (ashik) tradition of travelling poet-singers who play the saz is on UNESCO’s Representative List of Intangible Cultural Heritage (2009). Âşıks perform at weddings, coffeehouses and festivals.",
+  "The saz family comes in sizes: the cura is the smallest and the çöğür is mid-sized. “Saz” and “bağlama” are often used for the same instrument.",
+  "The Mevlevi sema comes from a Sufi order founded in 1273 in Konya. Its music (ayin) is played by singers, a ney player, a kettledrummer and a cymbal player. UNESCO listed it in 2008.",
+  "The mehter is the oldest known type of military marching band. Haydn, Mozart and Beethoven wrote music inspired by its “Janissary” style. The band was revived in 1953.",
+  "A Turkish kanun usually has 26 courses of 3 strings each. Small metal levers (mandals) change the pitch a little, which makes the in-between notes of Turkish music possible.",
+  "The zurna is very loud and is usually played with the davul. Players may use circular breathing so the sound never stops.",
+  "Horon is a group of dances of the Eastern Black Sea with more than 50 known variations, fast shoulder shimmies and sudden squats.",
+  "Karagöz shadow theatre joined UNESCO’s list in 2009. One puppeteer gives a voice to every puppet.",
+  "The ney has been played for over 4,500 years. Turkish neys usually have seven holes: six in front and a thumb hole at the back."
+ ],
+ "sources": [
+  {
+   "label": "Âşıklık (minstrelsy) tradition (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/asiklik-minstrelsy-tradition-00179"
+  },
+  {
+   "label": "Mevlevi Sema ceremony (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100"
+  },
+  {
+   "label": "Bağlama (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ba%C4%9Flama"
+  },
+  {
+   "label": "Mehter (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mehter"
+  },
+  {
+   "label": "Kanun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kanun_(instrument)"
+  },
+  {
+   "label": "Zurna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zurna"
+  },
+  {
+   "label": "Davul (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Davul"
+  },
+  {
+   "label": "Ney (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ney"
+  },
+  {
+   "label": "Oud (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oud"
+  },
+  {
+   "label": "Tanbur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tanbur"
+  },
+  {
+   "label": "Kemençe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kemen%C3%A7e"
+  },
+  {
+   "label": "Tulum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tulum_(bagpipe)"
+  },
+  {
+   "label": "Kaval (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kaval"
+  },
+  {
+   "label": "Darbuka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Darbuka"
+  },
+  {
+   "label": "Halay (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Halay"
+  },
+  {
+   "label": "Horon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Horon_(dance)"
+  },
+  {
+   "label": "Zeybek (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zeybek_(dance)"
+  },
+  {
+   "label": "Karagöz and Hacivat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karag%C3%B6z_and_Hacivat"
+  },
+  {
+   "label": "Intangible Cultural Heritage elements in Turkey (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Turkey"
+  },
+  {
+   "label": "Sword and Shield folk dance, Bursa (GotoBursa)",
+   "url": "https://www.bursa.com.tr/en/icerik/sword-and-shield-folk-dance-190/"
+  },
+  {
+   "label": "Aşık Veysel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1k_Veysel"
+  },
+  {
+   "label": "Neşet Ertaş (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ne%C5%9Fet_Erta%C5%9F"
+  },
+  {
+   "label": "Müzeyyen Senar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C3%BCzeyyen_Senar"
+  },
+  {
+   "label": "Sezen Aksu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sezen_Aksu"
+  },
+  {
+   "label": "Selda Bağcan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Selda_Ba%C4%9Fcan"
+  },
+  {
+   "label": "Niyazi Sayın (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Niyazi_Say%C4%B1n"
+  },
+  {
+   "label": "Kudsi Erguner (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kudsi_Erguner"
+  },
+  {
+   "label": "Bağlama notes by fcerim (Freesound)",
+   "url": "https://freesound.org/people/fcerim/"
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "id": "canada",
+ "name": "Canada",
+ "tagline": "Powwow drums and katajjaq throat singing, Métis fiddle, Cape Breton ceilidhs, ugly sticks and La Bolduc",
+ "region": "Americas",
+ "where": "Canada, the northern part of North America. It stretches from Newfoundland on the Atlantic coast to British Columbia on the Pacific and up to Nunavut in the Arctic",
+ "intro": "Canada’s first music belongs to the First Nations, Métis and Inuit, who lived here long before Europeans came. Each of these peoples has its own songs, languages and instruments, and this page shows only what they share in public. You can hear powwow drums, a game of Inuit throat singing called katajjaq, and the Métis fiddle with its foot-tapping beat. Later settlers brought their own music too. Cape Breton Island has Scottish Gaelic fiddle tunes and kitchen-style ceilidhs. Newfoundland has accordions and the ugly stick. Quebec has songs with foot tapping and a jaw harp, and Ukrainian-Canadians sing with the bandura. Today, folk festivals mix them all together.",
+ "hello": "Say hello in Inuktitut: \"Ai!\" (eye), and ask \"Qanuipit?\" (kah-NOO-ee-pit, how are you?). In Plains Cree say \"Tânisi!\" (TAH-nih-see). In French say \"Bonjour!\" (bohn-ZHOOR)",
+ "hero": {
+  "src": "media/canada/hero.webp",
+  "alt": "The Black Bear singers, an Atikamekw drum group, at the Manawan pow-wow in Quebec in 2017.",
+  "credit": {
+   "by": "Thérèse Ottawa",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Bear_le_groupe_de_drummers_Atikamekw_de_Manawan.jpg"
+  },
+  "wide": true,
+  "w": 1600,
+  "h": 900
+ },
+ "listen": [
+  {
+   "title": "Drums and singers at a powwow",
+   "performer": "A drum group and singers at a powwow in Wendake (Huron-Wendat Nation) near Quebec City, 2022. The drum group is not named.",
+   "instrument": "Powwow drum and voices",
+   "src": "media/canada/powwow-wendake.mp3",
+   "listenFor": "Many voices and one big drum beating together. At a powwow the drum group sits in a circle around the drum, and the dancers follow the beat. This is a public gathering, so we can share it.",
+   "credit": {
+    "by": "Marc-Lautenbacher",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AUDIO_First_Nations_Pow-Wow_Drums_and_singers_stereo.ogg"
+   },
+   "img": {
+    "src": "media/canada/powwow-midland.webp",
+    "alt": "Singers in matching blue shirts standing in a circle on the grass at the 23rd annual powwow in Midland, Ontario, in 2026, with several of them holding hand drums and beaters while an audience sits in the shade behind them. This is a public performance at a different powwow, in another province, with smaller hand drums than the big drum in the recording.",
+    "credit": {
+     "by": "Chicken4War",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Performers,_23rd_annual_powwow_Midland_ON_2026.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Inuit drum dancing in Gjoa Haven",
+   "performer": "Drum dancers at the community hall in Gjoa Haven, Nunavut, filmed by Kerry Raymond in 2019. The drummers are not named.",
+   "instrument": "Qilaut (frame drum) and voices",
+   "src": "media/canada/drumdance-gjoa.mp3",
+   "listenFor": "A short recording from a community hall. Listen for a frame drum hit on its edge, with voices. The drum is not like the powwow drum: it has one skin on a wooden frame, and it is played in a different way.",
+   "credit": {
+    "by": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Drum_dancing,_Gjoa_Haven,_2019_-_02.webm"
+   },
+   "img": {
+    "src": "media/canada/gjoa-community.webp",
+    "alt": "A man in a black and white parka holding a drum and a beater, with a crowd of visitors sitting around and photographing him, at the community centre in Gjoa Haven, Nunavut, in September 2019. This is the same community, but not necessarily the same dancer.",
+    "credit": {
+     "by": "Kerry Raymond",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Inuit_drum_dance_at_the_community_centre,_Gjoa_Haven,_September_2019.jpg"
+    },
+    "w": 900,
+    "h": 1600
+   }
+  },
+  {
+   "title": "La Bolduc turlutes and plays a jaw harp (1930 record)",
+   "performer": "La Bolduc (Mary Travers), \"Ton amour, ma Catherine\", recorded in 1930. From Library and Archives Canada’s Virtual Gramophone.",
+   "instrument": "Voice, turlutage (mouth music) and jaw harp",
+   "src": "media/canada/bolduc-catherine.mp3",
+   "listenFor": "A funny song in Quebec French. At the refrain she sings \"turlutes\", quick mouth music with no words, and a jaw harp (guimbarde) joins in. This is a 78 rpm record almost 100 years old, so it is scratchy, but it is really her voice.",
+   "credit": {
+    "by": "La Bolduc",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ton_amour_ma_Catherine_La_Bolduc.oga"
+   },
+   "img": {
+    "src": "media/canada/jaw-harp-player.webp",
+    "alt": "A close-up of the lower face of a man holding a brass jaw harp (guimbarde) between his lips, with a finger and thumb at each end. He is not La Bolduc and the photo is modern; it only shows how the instrument is played.",
+    "credit": {
+     "by": "Arn",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jeu_guimbarde.jpg"
+    },
+    "w": 1200,
+    "h": 748
+   }
+  },
+  {
+   "title": "La Bolduc, \"Regardez donc mouman\" (1930 record)",
+   "performer": "La Bolduc (Mary Travers), 1930 record from Library and Archives Canada’s Virtual Gramophone",
+   "instrument": "Voice, mouth organ and guitar",
+   "src": "media/canada/bolduc-mouman.mp3",
+   "listenFor": "Another comic song, with a mouth organ (\"musique à bouche\") and a guitar. Listen to the quick, bouncy rhythm. She wrote many songs like this about everyday life, and in the 1930s she was a star all over Quebec.",
+   "credit": {
+    "by": "La Bolduc",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Regardez_donc_mouman_-_La_Bolduc.oga"
+   },
+   "img": {
+    "src": "media/canada/bolduc-1930.webp",
+    "alt": "A studio portrait of La Bolduc in 1930, the year of the record: a woman with short dark hair in a dark dress and long pearl necklace, in front of a painted woodland backdrop (Musée de la Gaspésie).",
+    "credit": {
+     "by": "Musée de la Gaspésie",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Mme_Edouard_Bolduc_en_tenue_de_soiree_-_1930.jpg"
+    },
+    "w": 1024,
+    "h": 654
+   }
+  },
+  {
+   "title": "The sound of Inuktitut (not music)",
+   "performer": "People talking in Inuktitut in a small airport waiting room in Nunavut, recorded by kyles. This is a real room, not a performance.",
+   "instrument": "Spoken Inuktitut",
+   "src": "media/canada/inuktitut-airport.mp3",
+   "listenFor": "This is not music. It is a crowd talking in Inuktitut, the language of many Inuit. Listen to how it sounds, then try saying \"Qanuipit?\" Language and music are linked in Inuit culture: the old word nipi means music, the sound of speech and noise all at once.",
+   "credit": {
+    "by": "kyles",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/kyles/sounds/452101/"
+   },
+   "img": {
+    "src": "media/canada/gjoa-drumdance-2004.webp",
+    "alt": "A dancer at the Drum Dance Festival in Gjoa Haven, Nunavut, in 2004. The recording was made in a different Nunavut airport.",
+    "credit": {
+     "by": "Arctichistorian01",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drumdance.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Drum dancing in the community hall",
+   "src": "media/canada/drumdance-gjoa.mp4",
+   "poster": "media/canada/drumdance-gjoa.poster.webp",
+   "watchFor": "A short, tall phone-style clip of drum dancing at the Gjoa Haven community hall in Nunavut, filmed by Kerry Raymond in 2019. Watch how the drummer holds the frame drum and dances to its beat. Drum dances are shared in public like this at community gatherings.",
+   "credit": {
+    "by": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Drum_dancing,_Gjoa_Haven,_2019_-_01.webm"
+   }
+  },
+  {
+   "title": "Square dancing: the Moon Dance team",
+   "src": "media/canada/square-dancing-gjoa.mp4",
+   "poster": "media/canada/square-dancing-gjoa.poster.webp",
+   "watchFor": "The same community hall in Gjoa Haven. The Commons description says this is the Moon Dance team, doing a square dance. Dances and music in Canada come from many places and people mix them together.",
+   "credit": {
+    "by": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Square_dancing_at_the_Gjoa_Haven_community_hall,_2019.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Qilaut",
+   "local": "(Inuit frame drum; say \"KEE-lowt\")",
+   "family": "Percussion · frame drum",
+   "img": {
+    "src": "media/canada/qilaut-lac.webp",
+    "alt": "A smiling man in a fur-trimmed parka dancing with a large frame drum, with onlookers sitting and standing behind him in a crowded room. Photographed by Doug Wilkinson in 1961 for Library and Archives Canada; filed with Inuit drum dancing.",
+    "caption": "A man playing a drum, 1961 (Library and Archives Canada).",
+    "credit": {
+     "by": "Doug Wilkinson (Library and Archives Canada)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Homme_jouant_un_tambour.jpg"
+    },
+    "w": 1000,
+    "h": 1024
+   },
+   "text": "A wooden frame drum with caribou skin stretched across it. It can be about a metre across, but most are smaller. The drummer strikes the edge, not the skin, with a wooden beater called a qatuk, and tilts the drum from side to side while dancing. Among the Copper Inuit, a drummer’s song is a personal song that goes with the drum and the dance."
+  },
+  {
+   "name": "Powwow drum",
+   "local": "(a big drum shared by a drum group)",
+   "family": "Percussion · large drum",
+   "img": {
+    "src": "media/canada/manawan-circle.webp",
+    "alt": "An Atikamekw pow-wow drum circle in Manawan, Quebec, in 2011.",
+    "caption": "An Atikamekw pow-wow drum circle in Manawan, Quebec.",
+    "credit": {
+     "by": "Thérèse Ottawa",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pow-Wow_avec_les_drummers.jpg"
+    },
+    "w": 1024,
+    "h": 686
+   },
+   "text": "At a powwow, a drum group of singers sits around one big drum, and each player hits it together. The host drum leads the songs at the start and end of each session, and the dancers follow. Many drum groups have their own names, such as the Black Bear singers of Manawan in the hero photo. Many people think of the drum as alive, like a heartbeat. It is not a toy, so this page does not have a Play it! for it."
+  },
+  {
+   "name": "Hand drum",
+   "local": "(Mi’kmaw and other First Nations hand drums)",
+   "family": "Percussion · frame drum",
+   "img": {
+    "src": "media/canada/hand-drum.webp",
+    "alt": "Four people in formal clothes holding two painted Mi’kmaq hand drums, in front of a Mi’kmaq Confederacy of PEI banner. Presented as gifts at the Mi’kmaq Cultural Exhibit on Prince Edward Island in 2014.",
+    "caption": "Mi’kmaq hand drums, given as gifts at a cultural exhibit in 2014.",
+    "credit": {
+     "by": "US Embassy Canada",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hand_drum_gifts_(15116988176).jpg"
+    },
+    "w": 1200,
+    "h": 820
+   },
+   "text": "Many First Nations make hand drums that are shaped a bit like a tambourine. The size and shape depend on the nation and on what the drummer wants to do with it. Many are painted or decorated. Hand drums in this photo were gifts at a public Mi’kmaq cultural exhibit on Prince Edward Island."
+  },
+  {
+   "name": "Fiddle",
+   "local": "(violin; played Cape Breton style, Métis style and more)",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/canada/fiddle-dingwall.webp",
+    "alt": "Andrew O’Sullivan playing the fiddle in Dingwall, Cape Breton, in 2017.",
+    "caption": "A fiddler in Dingwall, Cape Breton.",
+    "credit": {
+     "by": "Iainmacharg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fiddling_in_Dingwall.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The fiddle is a violin played for dancing. Cape Breton fiddlers play with a driving up-bow and the heel taps the floor on the beat, in a Scottish Gaelic style that came with settlers. Métis fiddlers play with a sharp, choppy bow and foot-tapping, mixing First Nations, Scottish and French-Canadian rhythms."
+  },
+  {
+   "name": "Ugly stick",
+   "local": "(a Newfoundland percussion stick)",
+   "family": "Percussion · shaken and struck",
+   "img": {
+    "src": "media/canada/ugly-stick.webp",
+    "alt": "An ugly stick, a Newfoundland musical instrument made from household items.",
+    "caption": "An ugly stick from Newfoundland.",
+    "credit": {
+     "by": "KKKNL1488",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ugly_Stick_Newfoundland.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A mop handle with bottle caps, tin cans and small bells nailed to it. The player thumps it on the floor and hits it with a drum stick or a notched stick. At a kitchen party the accordion and fiddle play the tune, and the ugly stick keeps the beat. Many people call it traditional, but Wikipedia notes it likely became well known in Newfoundland only in the early 1980s."
+  },
+  {
+   "name": "Bandura",
+   "local": "(Ukrainian multi-string instrument)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/canada/bandurists.webp",
+    "alt": "Group photo of the Canadian Bandurist Capella, a Ukrainian-Canadian choir and bandura ensemble in Toronto, 2014.",
+    "caption": "The Canadian Bandurist Capella, Toronto, 2014.",
+    "credit": {
+     "by": "Canadianbandurists",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Canadian_Bandurist_Capella_2014.jpg"
+    },
+    "w": 1600,
+    "h": 666
+   },
+   "text": "The bandura has many strings and is played by plucking. The Canadian Bandurist Capella in Toronto combines male choral singing with bandura players. Ukrainian-Canadians kept their language and music alive in halls, churches and clubs after they settled in Manitoba, Saskatchewan and Alberta."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Katajjaq, the Inuit throat singing game",
+   "img": {
+    "src": "media/canada/throat-singing.webp",
+    "alt": "Two women in white Inuit parkas standing face to face and holding a microphone, in a wooden hall decorated with Canadian flags. Photographed in 1995; the Commons file is filed as throat singing. The place is not stated.",
+    "credit": {
+     "by": "Ansgar Walk",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Throat_singing_1995-06-18.jpg"
+    },
+    "w": 900,
+    "h": 1318
+   },
+   "text": "Katajjaq is usually a game between two women. They stand face to face, sometimes holding each other’s arms, and make quick breathing sounds in turns. The first to run out of breath or laugh loses, and a round lasts about one to three minutes. Different places have different names: katajjaq in Nunavik, piqqusiraarniq in Igloolik and qiarvaaqtuq in Arviat. Today, some artists, like Tanya Tagaq, also perform it on stage."
+  },
+  {
+   "name": "Drum dancing and community halls",
+   "img": {
+    "src": "media/canada/meliadine-drumdance.webp",
+    "alt": "Two Inuit elders in traditional clothes standing outdoors on the tundra, one holding a large black drum. Photographed in 1995 near the Meliadine River; the Commons categories list Inuit drum dancing and singing, but nobody is shown drumming here.",
+    "credit": {
+     "by": "Ansgar Walk",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drumdance_Meliadine_3_1995-06-22.jpg"
+    },
+    "w": 900,
+    "h": 1386
+   },
+   "text": "Inuit drum dances are shared at community gatherings, festivals and halls. The qilaut is struck on its edge, and the singer-drummer often dances at the same time. Each drummer has a style. Many drum songs are personal songs, so ask first before sharing them. Gjoa Haven in Nunavut holds a Drum Dance Festival."
+  },
+  {
+   "name": "Powwows: drum groups and singing",
+   "img": {
+    "src": "media/canada/wendake.webp",
+    "alt": "A pow-wow in Wendake near Quebec City, where the Huron-Wendat Nation lives.",
+    "credit": {
+     "by": "Marc-Lautenbacher",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pow-Wow_in_Wendake_Canada.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A powwow is a gathering with dancing, singing and drumming. Many First Nations in Canada hold them, and some are public so that visitors can watch and listen. Drum groups often have their own names. The dancers follow the beat of the drum. Powwows grew from gatherings of Plains nations, and many other nations hold them now. Some parts, such as the Grand Entry, are sacred, and some powwows ask visitors not to film them. This page shows only public powwows in Wendake and Manawan, Quebec. Many songs and ceremonies are private, so they are left out."
+  },
+  {
+   "name": "Young Dene Drummers",
+   "img": {
+    "src": "media/canada/dene-drummers.webp",
+    "alt": "The Young Dene Drummers performing in Yellowknife, Northwest Territories, on 5 July 2011.",
+    "credit": {
+     "by": "Madereugeneandrew",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Young_Dene_Drummers.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "The Dene are First Nations peoples of the north of Canada. The Young Dene Drummers performed in Yellowknife, Northwest Territories, on 5 July 2011, when Prince William and Kate visited. It was a public welcome. It shows that young people are carrying drumming forward in the North."
+  },
+  {
+   "name": "Métis fiddle, jigging and the Red River Jig",
+   "img": {
+    "src": "media/canada/metis-sash.webp",
+    "alt": "A Métis beaded sash on the left and a ceinture fléchée, a woven sash worn by the Métis, on the right, in a museum in 2024.",
+    "credit": {
+     "by": "Fungus Guy",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Métis_sash,_clay_pipe_fragments_and_ceinture_fléchée_Sault_Museum.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The Métis are a distinct Indigenous people whose culture grew up in the fur trade, mixing First Nations, French and Scottish roots. Their language is Michif, a mix of Cree and French. Métis fiddling has a sharp, percussive bow and foot-tapping, and people dance \"jigging\". The Red River Jig is a dance and fiddle tune. The tune is really a reel. Fiddler Sierra Noble plays in a modern Métis style (see People). We could not find an open photo of Métis jigging, so the picture shows sashes."
+  },
+  {
+   "name": "Cape Breton: fiddles, step dancing and the ceilidh",
+   "img": {
+    "src": "media/canada/rankin.webp",
+    "alt": "The Rankin Family, a Cape Breton family group, performing in Boston on 18 April 1990.",
+    "credit": {
+     "by": "Rob McCausland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Rankin_Family,_1990.png"
+    },
+    "w": 1200,
+    "h": 888
+   },
+   "text": "On Cape Breton Island, Nova Scotia, Scottish Gaelic settlers kept fiddle music alive. A ceilidh is a party with music and dancing. The Rankin Family come from Mabou and grew up in a family of 12 children who entertained the neighbours at a ceilidh every third weekend. Cape Breton fiddle music goes with step dancing and square dancing, and the fiddler’s heel taps the floor."
+  },
+  {
+   "name": "Newfoundland: kitchen parties and Great Big Sea",
+   "img": {
+    "src": "media/canada/great-big-sea.webp",
+    "alt": "Great Big Sea, a band from Newfoundland and Labrador, at Byron Bay Bluesfest in Australia in 2012. Not photographed in Canada.",
+    "credit": {
+     "by": "Steve Ford",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Great_Big_Sea.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Newfoundland and Labrador are famous for kitchen parties, where neighbours gather to play accordion, fiddle and ugly stick and sing. The band Great Big Sea was very successful in Canada by playing traditional Newfoundland songs, including sea shanties, with rock-band energy. These songs draw on Irish, Scottish and Cornish heritage."
+  },
+  {
+   "name": "Québec: la veillée, foot tapping and jaw harp",
+   "img": {
+    "src": "media/canada/charbonniers.webp",
+    "alt": "A white-haired man with glasses singing into a microphone on a stage with red light. The Commons file is filed under Les Charbonniers de l’Enfer, a singing group from Quebec, at the Festival en chanson de Petite-Vallée on 1 July 2026; only one singer is in the picture.",
+    "credit": {
+     "by": "Pierre5018",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2026-07-01_Les_Charbonniers_de_l'Enfer_au_Festival_en_chanson_de_Petite-Vallée_04.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A \"veillée\" is an evening gathering in French. Quebec’s traditional music is still played at Christmas and New Year’s parties, on the Quebec National Holiday and at local festivals. Quebec fiddlers and singers tap their feet in a way called \"podorythmie\". Les Charbonniers de l’Enfer sing old folk songs with only a jaw harp and their feet for instruments. La Bolduc was a star on records in the 1930s. In Acadian communities on the east coast, the Festival acadien de Caraquet is one of the main music events."
+  },
+  {
+   "name": "Folk festivals",
+   "img": {
+    "src": "media/canada/wff.webp",
+    "alt": "Winnipeg Folk Festival in 2019. The Commons file gives only the title.",
+    "credit": {
+     "by": "Winnipegfolkfest",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:WinnipegFolkFest2019.jpg"
+    },
+    "w": 1200,
+    "h": 672
+   },
+   "text": "The Winnipeg Folk Festival began in 1974 in Birds Hill Provincial Park and now has more than 70,000 visitors a year. Singers and bands from Canada and around the world play on many small stages. The music includes bluegrass, blues, Celtic, French-Canadian and many other styles."
+  },
+  {
+   "name": "Ukrainian-Canadian music",
+   "img": {
+    "src": "media/canada/shumka-bandurists.webp",
+    "alt": "A stage in Toronto in March 2017: about forty men in blue and gold coats sit and stand holding banduras, while Ukrainian dancers in embroidered costumes dance in front of them. The Commons title names the Ukrainian Shumka Dancers and the Ukrainian Bandurist Chorus, a different ensemble from the Canadian Bandurist Capella.",
+    "credit": {
+     "by": "Mykola Swarnyk",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_Shumka_Dancers_Ukrainian_Bandurist_Chorus_combined_performance_Toronto_March_2017.jpg"
+    },
+    "w": 1200,
+    "h": 802
+   },
+   "text": "Many Ukrainian immigrants came to the prairies and built churches and halls. The Canadian Bandurist Capella in Toronto began in 2001 as a male bandura chorus. Music, dance and choirs helped communities keep their traditions."
+  }
+ ],
+ "people": [
+  {
+   "name": "Tanya Tagaq",
+   "role": "Inuk throat singer, songwriter and artist",
+   "years": "born 1975",
+   "text": "From Cambridge Bay (Iqaluktuuttiaq), Nunavut. Traditional katajjaq is a duet by two women, but she developed a solo form of it. Her 2014 album Animism won the Polaris Music Prize.",
+   "img": {
+    "src": "media/canada/p-tagaq.webp",
+    "alt": "Tanya Tagaq in 2021.",
+    "credit": {
+     "by": "Mike Clark",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tagaq_2021.jpeg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Susan Aglukark",
+   "role": "Inuk singer-songwriter",
+   "years": "born 1967",
+   "text": "Born in Churchill, Manitoba, and raised in Arviat, now in Nunavut. She blends Inuit folk traditions with country and pop. In 1995 her song \"O Siem\" reached number 1 on the Canadian country and adult contemporary charts.",
+   "img": {
+    "src": "media/canada/p-aglukark.webp",
+    "alt": "Susan Aglukark at the Prairie Arts Festival in Moose Jaw, Saskatchewan, in 2007.",
+    "credit": {
+     "by": "Dean Shareski",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Susan_Aglukark_2007.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Natalie MacMaster",
+   "role": "Cape Breton fiddler",
+   "years": "born 1972",
+   "text": "From Troy, Nova Scotia. She started fiddling at nine and made her debut that year at a square dance. She is the niece of the fiddler Buddy MacMaster and plays with her husband, the fiddler Donnell Leahy. Their children play fiddle too.",
+   "img": {
+    "src": "media/canada/p-macmaster.webp",
+    "alt": "Natalie MacMaster and Donnell Leahy performing together at the 2018 Sound of Music Festival in Burlington, Ontario.",
+    "credit": {
+     "by": "Tabercil",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Natalie_McMaster_&_Donnell_Leahy_at_SoM2018.jpg"
+    },
+    "w": 900,
+    "h": 696
+   }
+  },
+  {
+   "name": "La Bolduc (Mary Travers)",
+   "role": "Singer and fiddler, \"Queen of Canadian Folk Singers\"",
+   "years": "1894–1941",
+   "text": "Born in Newport, in the Gaspé region of Quebec. Her father taught her fiddle, accordion, harmonica, spoons and jaw harp. In the 1930s she was a star with funny songs, using turlutage mouth music. She is often called Quebec’s first singer-songwriter.",
+   "img": {
+    "src": "media/canada/bolduc-troupe.webp",
+    "alt": "La Bolduc’s touring troupe in 1936.",
+    "credit": {
+     "by": "Musée de la Gaspésie",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Troupe_Bolduc_-_1936.jpg"
+    },
+    "w": 900,
+    "h": 1280
+   }
+  },
+  {
+   "name": "Sierra Noble",
+   "role": "Fiddler and singer-songwriter (they/them)",
+   "years": "born 1990",
+   "text": "Noble is Métis and plays fiddle in a modernized Métis style that mixes Celtic and country-pop. Noble uses \"they\". Noble has opened for rock stars such as Bon Jovi.",
+   "img": {
+    "src": "media/canada/p-sierra.webp",
+    "alt": "Sierra Noble at Lottes Musiknacht in Elmshorn, Germany, in 2017.",
+    "credit": {
+     "by": "Frank Schwichtenberg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sierra_Noble_-_Lottes_Musiknacht_Industriemuseum_Elmshorn_07.jpg"
+    },
+    "w": 900,
+    "h": 644
+   }
+  },
+  {
+   "name": "Oscar Peterson",
+   "role": "Jazz pianist and composer",
+   "years": "1925–2007",
+   "text": "Born in the Saint-Henri neighbourhood of Montreal. He recorded more than 200 albums, won eight Grammy Awards and played concerts for over 60 years. Duke Ellington called him the \"Maharaja of the keyboard\".",
+   "img": {
+    "src": "media/canada/p-peterson.webp",
+    "alt": "Oscar Peterson, with bassist Niels-Henning Ørsted Pedersen, at the Montreux Jazz Festival in July 1979.",
+    "credit": {
+     "by": "Claude Truong-Ngoc",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oscar_Peterson_et_Niels-Henning_Ørsted_Pedersen_par_Claude_Truong-Ngoc_1979.jpg"
+    },
+    "w": 900,
+    "h": 594
+   }
+  },
+  {
+   "name": "Glenn Gould",
+   "role": "Pianist and broadcaster",
+   "years": "1932–1982",
+   "text": "Born in Toronto. He is regarded as one of the greatest pianists of the 20th century and was famous for playing the keyboard works of J. S. Bach.",
+   "img": {
+    "src": "media/canada/p-gould.webp",
+    "alt": "Glenn Gould in a studio portrait from 1961, wearing a dark jacket and a white bow tie. The Commons file credits the photographer Richard Avedon and is a crop of a record cover that also showed Leonard Bernstein.",
+    "credit": {
+     "by": "Richard Avedon",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Glenn_Gould_1961_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1214
+   }
+  }
+ ],
+ "facts": [
+  "Canada has three Indigenous groups in its constitution: First Nations, Inuit and Métis. They are different peoples, each with its own languages and music. First Nations include many nations, such as the Coast Salish and Haida, the Haudenosaunee, Blackfoot and Huron-Wendat, the Atikamekw, the Dene, the Innu, the Mi’kmaq and the Cree.",
+  "From 1885 until 1951 a Canadian law, the Indian Act, banned the potlatch, and later other ceremonies and dances too. The government also sent many Indigenous children to residential schools, away from their families. That is one reason why some songs were hidden or lost, and why much music is private. Today many communities are teaching their languages and songs to young people.",
+  "Inuit throat singing, katajjaq, is traditionally a duet by two women who stand face to face. The first to run out of breath or laugh loses, and a round lasts about one to three minutes.",
+  "The main Inuit percussion instrument is a wooden frame drum called a qilaut. It is struck on its edge with a beater called a qatuk.",
+  "A powwow is a gathering with dances held by many First Nations and Native American communities. Host drum groups lead the songs at the start and end of each session.",
+  "Métis fiddle music is known for its percussive bow and foot tapping, and it blends First Nations, Scottish and French-Canadian rhythms.",
+  "The Red River Jig is both a dance and a fiddle tune. The tune is really a reel, and the first published account of it was written in 1867.",
+  "Michif, a language of the Métis, mixes Cree and French.",
+  "Cape Breton fiddling came with Scottish Gaelic-speaking immigrants. The fiddler’s heel drives the beat, and a giant fiddle stands on the Sydney waterfront.",
+  "The ugly stick is a Newfoundland instrument made from a mop handle with bottle caps, tin cans and small bells.",
+  "Les Charbonniers de l’Enfer sing with only a jaw harp and foot tapping. Foot tapping in Quebec and Acadian music is called podorythmie.",
+  "La Bolduc is often called Quebec’s first singer-songwriter, and in the 1930s she was known as the Queen of Canadian Folk Singers.",
+  "The Winnipeg Folk Festival started in 1974 and now draws more than 70,000 people."
+ ],
+ "sources": [
+  {
+   "label": "Indigenous music of Canada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Indigenous_music_of_Canada"
+  },
+  {
+   "label": "Inuit throat singing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Inuit_throat_singing"
+  },
+  {
+   "label": "Inuit music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Inuit_music"
+  },
+  {
+   "label": "Powwow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Powwow"
+  },
+  {
+   "label": "The Indian Act (The Canadian Encyclopedia)",
+   "url": "https://thecanadianencyclopedia.ca/en/timeline/the-indian-act"
+  },
+  {
+   "label": "Potlatch ban (The Canadian Encyclopedia)",
+   "url": "https://www.thecanadianencyclopedia.ca/en/article/potlatch-ban"
+  },
+  {
+   "label": "Métis fiddle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C3%A9tis_fiddle"
+  },
+  {
+   "label": "Red River Jig (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Red_River_Jig"
+  },
+  {
+   "label": "Michif (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Michif"
+  },
+  {
+   "label": "Cape Breton fiddling (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cape_Breton_fiddling"
+  },
+  {
+   "label": "The Rankin Family (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Rankin_Family"
+  },
+  {
+   "label": "Ugly stick (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ugly_stick"
+  },
+  {
+   "label": "Great Big Sea (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Great_Big_Sea"
+  },
+  {
+   "label": "Les Charbonniers de l’Enfer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Les_Charbonniers_de_l%27enfer"
+  },
+  {
+   "label": "Le Vent du Nord (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Le_Vent_du_Nord"
+  },
+  {
+   "label": "La Bolduc (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/La_Bolduc"
+  },
+  {
+   "label": "Winnipeg Folk Festival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Winnipeg_Folk_Festival"
+  },
+  {
+   "label": "Ukrainian Canadians (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ukrainian_Canadians"
+  },
+  {
+   "label": "Canadian Bandurist Capella (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Canadian_Bandurist_Capella"
+  },
+  {
+   "label": "Acadian culture (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Acadian_culture"
+  },
+  {
+   "label": "Podorythmie (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Podorythmie"
+  },
+  {
+   "label": "Music of Quebec (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Quebec"
+  },
+  {
+   "label": "veillée (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/veill%C3%A9e"
+  },
+  {
+   "label": "Tanya Tagaq (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tanya_Tagaq"
+  },
+  {
+   "label": "Susan Aglukark (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Susan_Aglukark"
+  },
+  {
+   "label": "Natalie MacMaster (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Natalie_MacMaster"
+  },
+  {
+   "label": "Oscar Peterson (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oscar_Peterson"
+  },
+  {
+   "label": "Glenn Gould (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Glenn_Gould"
+  },
+  {
+   "label": "Inuktitut phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Inuktitut_phrasebook"
+  },
+  {
+   "label": "tânisi (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/t%C3%A2nisi"
+  }
+ ]
+}

@@ -1,0 +1,706 @@
+{
+ "id": "portugal",
+ "name": "Portugal",
+ "tagline": "Fado and the Portuguese guitar, the singing of the Alentejo, stick dances and student tunas",
+ "region": "Europe",
+ "where": "Portugal in south-west Europe: Lisbon and Coimbra (fado), the Alentejo in the south, Trás-os-Montes and the Minho in the north, and the islands of Madeira and the Azores",
+ "intro": "Portugal is a small country with a very rich musical life. Fado, the song of Lisbon, is sung by one voice with a Portuguese guitar and a guitar, and UNESCO has listed it as world heritage. In the Alentejo, choirs sing cante alentejano with no instruments at all. In the north, dancers called pauliteiros clack sticks to the music of bagpipes and drums, and students in black capes called tunas serenade the streets with guitars and mandolins. Almost every village has a folk group, a wind band and a favourite dance.",
+ "hello": "Say hello in Portuguese: \"Olá!\" (oh-LAH). In the morning say \"Bom dia!\" (bohm DEE-ah)",
+ "hero": {
+  "src": "media/portugal/hero-tuna-porto.webp",
+  "alt": "A group of university students in a Portuguese tuna perform in front of the town hall in Porto, in November 2015.",
+  "credit": {
+   "by": "69joehawkins",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Tuna_no_Porto_dia_28_de_novembro_de_2015.JPG"
+  },
+  "wide": true,
+  "w": 1600,
+  "h": 900
+ },
+ "listen": [
+  {
+   "title": "Fado sung by a woman in a Lisbon restaurant",
+   "performer": "An unnamed fadista in a small restaurant in Lisbon, recorded in 2019 by kevp888",
+   "instrument": "Fado voice",
+   "src": "media/portugal/fado-woman-lisbon.mp3",
+   "listenFor": "A woman sings fado in a small restaurant while people chat and eat around her. That is how fado is often heard in Lisbon. Listen for long, held notes and the feeling of saudade, which means longing.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/494992/"
+   },
+   "img": {
+    "src": "media/portugal/fado-woman-linares.webp",
+    "alt": "A woman sings fado with her head tilted back and one hand raised, in a black-and-white photo. Behind her, in stone alcoves, a man on the left plays a Portuguese guitar and a man on the right plays a classical guitar. It was taken in 2016 at the Casa de Linares, a fado house in Lisbon, and the file title names the singer as Fábia Rebordão. It is not the recording.",
+    "credit": {
+     "by": "Jimmy Baikovicius from Montevideo, Uruguay",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:F%C3%A1bia_Rebord%C3%A3o_-_Fados_-_160421-7551-jikatu_(26507013141).jpg"
+    },
+    "w": 1200,
+    "h": 802
+   }
+  },
+  {
+   "title": "Fado sung by a man in a Lisbon restaurant",
+   "performer": "An unnamed fadista in a small restaurant in Lisbon, recorded in 2019 by kevp888",
+   "instrument": "Fado voice",
+   "src": "media/portugal/fado-man-lisbon.mp3",
+   "listenFor": "The same kind of evening, with a man singing. Compare his voice with the woman in the first recording. Fado is sung by men and women, and each singer makes the song their own.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/494991/"
+   },
+   "img": {
+    "src": "media/portugal/casa-de-fado.webp",
+    "alt": "A casa de fado, a fado house, in a photo titled Casa de Fado. It is not the restaurant in the recording.",
+    "credit": {
+     "by": "Simon Lee",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Fado_(Simon_Lee).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Portuguese guitars in the streets of Porto",
+   "performer": "Fado guitar players in the streets of Porto, recorded by lmartins",
+   "instrument": "Guitarra portuguesa (Portuguese guitar)",
+   "src": "media/portugal/guitars-porto.mp3",
+   "listenFor": "Listen for the bright, ringing sound of the Portuguese guitar. It has twelve steel strings in six pairs, so every note shimmers. You can also hear the street around the players.",
+   "credit": {
+    "by": "lmartins",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/lmartins/sounds/544006/"
+   },
+   "img": {
+    "src": "media/portugal/guitarra-porto-calem.webp",
+    "alt": "A man in a brown jacket sits and plays a Portuguese guitar, looking down, in front of big wine barrels marked CALEM, with two glasses of red wine and a bottle on a small barrel beside him. It is a fado show in a port wine cellar in Porto in 2016: a stage player, not one of the street players in the recording.",
+    "credit": {
+     "by": "Alain Rouiller",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Porto_et_fado_11_(33219888366).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Fado vadio in an Alfama tavern",
+   "performer": "Singers and players in a tasca (tavern) in Alfama, Lisbon, recorded by mmiron",
+   "instrument": "Fado vadio (informal fado)",
+   "src": "media/portugal/fado-vadio-alfama.mp3",
+   "listenFor": "Fado vadio means “wandering” or informal fado. Anyone in the room can take a turn to sing, so the sound is warm and close. Listen to the room as well as to the singers.",
+   "credit": {
+    "by": "mmiron",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/mmiron/sounds/173895/"
+   },
+   "img": {
+    "src": "media/portugal/fado-baiuca-street.webp",
+    "alt": "A small, authentic fado place in the maze-like streets of Alfama in Lisbon, as the photographer describes it. It is not the tavern in the recording.",
+    "credit": {
+     "by": "ricardo from London",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fado,_no_O_Baiuca_(2615634375).jpg"
+    },
+    "w": 900,
+    "h": 1600
+   }
+  },
+  {
+   "title": "A brass band in the Chiado, Lisbon",
+   "performer": "A brass band playing live in the street, recorded in June 2013 by sonosferapt",
+   "instrument": "Brass band",
+   "src": "media/portugal/brass-band-chiado.mp3",
+   "listenFor": "Not every Portuguese street sound is fado. Many towns and villages have their own wind band, and this one played for free in a Lisbon neighbourhood.",
+   "credit": {
+    "by": "sonosferapt",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/sonosferapt/sounds/194334/"
+   },
+   "img": {
+    "src": "media/portugal/banda-calvos.webp",
+    "alt": "The Banda Musical de Calvos, a Portuguese wind band, in 2025. It is not the band in the recording.",
+    "credit": {
+     "by": "Joseolgon",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Banda_de_Calvos_2025_03.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Aldina Duarte sings fado",
+   "src": "media/portugal/aldina-duarte.mp4",
+   "poster": "media/portugal/aldina-duarte.poster.webp",
+   "watchFor": "Aldina Duarte is a fado singer who also writes lyrics. In this short clip from the Folio Festival in Óbidos in 2017 she sings “Antes de quê”. Notice how still she stands and how the voice does all the work.",
+   "credit": {
+    "by": "Câmara Municipal de Óbidos",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aldina_Duarte_%E2%80%A2_Folio_Festival_2017.webm"
+   }
+  },
+  {
+   "title": "Pauliteiros de Miranda dance with sticks",
+   "src": "media/portugal/pauliteiros.mp4",
+   "poster": "media/portugal/pauliteiros.poster.webp",
+   "watchFor": "A stick dance from Miranda do Douro in the north-east. The Commons description calls it a warrior dance that acts out the attack on a castle. Watch the dancers hit their sticks together in time. They dance to a bagpipe, a snare drum and a bass drum.",
+   "credit": {
+    "by": "Xicodaponte",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pauliteiros_Mirandeses_de_Pala%C3%A7oulo.ogv"
+   }
+  },
+  {
+   "title": "Cante alentejano: the miners’ choir of Aljustrel",
+   "src": "media/portugal/cante-aljustrel.mp4",
+   "poster": "media/portugal/cante-aljustrel.poster.webp",
+   "watchFor": "A Portuguese news report about the first cante alentejano choir, formed by miners in Aljustrel. The singers wear miners’ uniforms and helmets, link arms and sway together. The words you hear around the singing are Portuguese news narration.",
+   "credit": {
+    "by": "Agencia LUSA",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cante_alentejano-_Primeiro_grupo_coral_criado_h%C3%A1_88_anos_por_mineiros_de_Aljustrel.webm"
+   }
+  },
+  {
+   "title": "Saving the viola amarantina",
+   "src": "media/portugal/viola-amarantina-video.mp4",
+   "poster": "media/portugal/viola-amarantina-video.poster.webp",
+   "watchFor": "A news report about a regional guitar from Amarante, the viola amarantina, which almost disappeared. A teacher and a craftsman have taught dozens of young people to play it. Look at the shape of the instrument and the young players.",
+   "credit": {
+    "by": "Agencia LUSA",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Professor_e_artes%C3%A3o_unem_esfor%C3%A7os_para_salvar_a_viola_amarantina_da_extin%C3%A7%C3%A3o.webm"
+   }
+  },
+  {
+   "title": "Fado on the stage of the Alive festival",
+   "src": "media/portugal/fado-alive.mp4",
+   "poster": "media/portugal/fado-alive.poster.webp",
+   "watchFor": "A news report from the Alive festival in Algés, five years after UNESCO listed fado. Fado shares the stage with rock and pop. The voices you hear around the music are Portuguese narration.",
+   "credit": {
+    "by": "Agencia LUSA",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alive-_Um_palco_para_o_patrim%C3%B3nio_da_Humanidade,_lado_a_lado_com_o_rock_e_a_pop.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Guitarra portuguesa",
+   "local": "(Portuguese guitar; say \"gee-TAH-rah por-too-GAY-zah\")",
+   "family": "String · plucked, twelve steel strings",
+   "img": {
+    "src": "media/portugal/guitarras-two.webp",
+    "alt": "Two Portuguese guitars side by side. The Coimbra guitar is on the left and the Lisbon guitar is on the right.",
+    "caption": "A Coimbra guitar (left) and a Lisbon guitar (right).",
+    "credit": {
+     "by": "TenIslands",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2_Portuguese_guitars.jpg"
+    },
+    "w": 900,
+    "h": 1188
+   },
+   "text": "A pear-shaped guitar with twelve steel strings in six pairs, found only in Portugal. It is tuned with small watch-key tuners. The Lisbon model is tuned in D, and the longer Coimbra model is tuned in C. It plays the bright, ringing answers between the lines of a fado. Carlos Paredes made it famous as a solo instrument."
+  },
+  {
+   "name": "Viola",
+   "local": "(a family of Portuguese guitars; say \"vee-OH-lah\")",
+   "family": "String · plucked guitars",
+   "img": {
+    "src": "media/portugal/viola-amarantina.webp",
+    "alt": "A viola amarantina, a regional Portuguese guitar, at the Festival Cordofonias 2026 exhibition of string instruments.",
+    "caption": "A viola amarantina, from Amarante.",
+    "credit": {
+     "by": "Joseolgon",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Viola_Amarantina.jpg"
+    },
+    "w": 900,
+    "h": 1942
+   },
+   "text": "In Portuguese, a viola is a guitar. In fado, the viola is the ordinary acoustic guitar that plays chords beside the Portuguese guitar. Portugal also has regional violas, like the viola amarantina from Amarante and the viola braguesa from Braga. This photo shows a viola amarantina, not the fado guitar."
+  },
+  {
+   "name": "Cavaquinho",
+   "local": "(say \"kah-vah-KEEN-yoh\")",
+   "family": "String · plucked, four strings",
+   "img": {
+    "src": "media/portugal/cavaquinho.webp",
+    "alt": "A display in the Stringed Instruments Museum in Tebosa, Braga, showing one step of building a cavaquinho: the unfinished wooden body tied with rope and held with wedges. It is not a finished cavaquinho.",
+    "caption": "One step of making a cavaquinho, in a museum in Braga.",
+    "credit": {
+     "by": "Joseolgon",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Museu_dos_Cordofones-Cavaquinho_(7).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A small four-string guitar that is strummed in folk groups and dance bands. It travelled with Portuguese people to Brazil, where it is central to samba and choro, and to Cape Verde. Settlers from Madeira took related instruments, the braguinha and rajão, to Hawaii in the late 1800s, and the ukulele grew from them."
+  },
+  {
+   "name": "Gaita-de-foles",
+   "local": "(Portuguese bagpipe; say \"GUY-tah de FOH-lesh\")",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/portugal/gaita-minho.webp",
+    "alt": "A gaita-de-foles (bagpipe), model Minho 1937, made in the Jorge Lira workshop in December 2017.",
+    "caption": "A gaita-de-foles made in a workshop in 2017.",
+    "credit": {
+     "by": "Jorge Lira - Gaitas de Fole",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gaita_de_Foles_%22Minho_1937%22.jpg"
+    },
+    "w": 1200,
+    "h": 458
+   },
+   "text": "The bagpipe of northern Portugal. A bag holds air, a melody pipe plays the tune, and drone pipes hum one steady note underneath. The gaita is part of the music of Trás-os-Montes, and it plays for the pauliteiros together with a snare drum (caixa) and a bass drum (bombo). Makers like Vitor Felix in Torres Vedras still build new ones."
+  },
+  {
+   "name": "Adufe",
+   "local": "(say \"ah-DOO-fe\")",
+   "family": "Percussion · square frame drum",
+   "img": {
+    "src": "media/portugal/adufe.webp",
+    "alt": "An adufe, a square Portuguese frame drum, photographed at the Lisbon University Botanical Garden.",
+    "caption": "An adufe at the Lisbon University Botanical Garden.",
+    "credit": {
+     "by": "Londonjackbooks",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Adufe,_Botanical_Garden_of_Lisbon,_Portugal_01.jpg"
+    },
+    "w": 900,
+    "h": 900
+   },
+   "text": "A square frame drum made of a pine frame with goat skin stretched over it. Small seeds or stones rattle inside. Traditionally women played it, at festivals, in processions and to keep the rhythm in farm work. It is linked to the Beira region around Castelo Branco."
+  },
+  {
+   "name": "Concertina",
+   "local": "(a small button accordion)",
+   "family": "Free reed · button accordion",
+   "img": {
+    "src": "media/portugal/concertina-statue.webp",
+    "alt": "A colourful painted statue of a man in a wide hat with a moustache, holding a small concertina, in Barcelos in northern Portugal. It is a cartoon-style figure, not a real player.",
+    "caption": "A statue of a concertina player in Barcelos.",
+    "credit": {
+     "by": "Vitor Oliveira",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_do_Senhor_Que_Toca_Concertina_-_Barcelos_-_Portugal_(52504256265).jpg"
+    },
+    "w": 900,
+    "h": 1754
+   },
+   "text": "In northern Portugal a concertina often leads the music for dances and for desgarradas, sung duels. This photo shows a statue, not a real player. To see a button accordion at work, look at the desgarrada photo in the Arts section."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Fado: the song of Lisbon",
+   "img": {
+    "src": "media/portugal/fado-baiuca.webp",
+    "alt": "Fado at A Baiuca, a small fado house in the Alfama district of Lisbon.",
+    "credit": {
+     "by": "Vernaccia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lisbon._Fado_at_A_Baiuca._(41223895034).jpg"
+    },
+    "w": 1200,
+    "h": 1008
+   },
+   "text": "Fado started in Lisbon in the 1820s. The word means fate or destiny. A singer, a man or a woman, tells a story of love, loss or the city, and the Portuguese guitar answers between the lines. People hear fado in small fado houses and neighbourhood clubs. Fado vadio, informal fado, lets amateurs sing. UNESCO listed fado in 2011."
+  },
+  {
+   "name": "Coimbra fado and the tunas",
+   "img": {
+    "src": "media/portugal/tuna-feminina.webp",
+    "alt": "A female university tuna performs at the Casa da Música metro station in Porto.",
+    "credit": {
+     "by": "Joehawkins",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tuna_acad%C3%A9mica_feminina_no_Metro_do_Porto_02.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "Coimbra fado is linked to the old university. It is sung by men in academic dress, often as serenades at night, with the longer Coimbra guitar. Tunas are student groups in black capes decorated with ribbons. Portuguese tunas play mandolin, guitar and tambourine and sing serenades. The photo shows a women’s tuna in Porto."
+  },
+  {
+   "name": "Cante alentejano",
+   "img": {
+    "src": "media/portugal/cante-baleizao.webp",
+    "alt": "The Grupo Coral de Baleizão, an amateur choir that sings cante alentejano.",
+    "credit": {
+     "by": "PolifoniaAlentejana",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cante_Alentejano_-_Grupo_Coral_de_Baleiz%C3%A3o.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Choirs in the Alentejo sing with no instruments at all. One voice, the ponto, starts, and the alto joins above it. Then the whole group sings in parallel thirds. Groups have up to about thirty amateur singers, often from the same village, and the songs are about rural life, love and nature. UNESCO listed cante alentejano in 2014."
+  },
+  {
+   "name": "Pauliteiros de Miranda",
+   "img": {
+    "src": "media/portugal/pauliteiros-frauga.webp",
+    "alt": "Pauliteiros de Miranda of the Frauga association in the village of Picote.",
+    "credit": {
+     "by": "Haaiah007",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pauliteiros_-_Frauga.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "In Miranda do Douro, in the north-east, groups of eight dancers called pauliteiros strike sticks together in a stick dance. The name comes from paulito, the stick. They wear an embroidered skirt, a linen shirt, a brown waistcoat and a flowered hat, and they dance to a bagpipe, a snare drum and a bass drum. Women dance in some groups now. People of the area also speak Mirandese, a language with its own history."
+  },
+  {
+   "name": "Folk groups and the São João festival",
+   "img": {
+    "src": "media/portugal/rancho-minho.webp",
+    "alt": "The Grupo Folclórico da Universidade do Minho dancing at the São João festival in Braga.",
+    "credit": {
+     "by": "Joseolgon",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Grupo_Folcl%C3%B3rico_da_Universidade_do_Minho.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A grupo folclórico or rancho is a folk group of dancers and musicians in the costume of one place. The vira, a lively three-step dance, is most popular in the Minho. Its name comes from virar, which means “to turn”. The photo shows a university group dancing at the São João festival in Braga."
+  },
+  {
+   "name": "Desgarradas: sung duels",
+   "img": {
+    "src": "media/portugal/desgarrada.webp",
+    "alt": "A desgarrada in Savariz in 2011: two singers and an accordion player.",
+    "credit": {
+     "by": "NelsonCM",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Desgarradas_em_Savariz_2011-08-28.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "In a desgarrada two singers make up verses and answer each other, usually to a concertina. The photo from Savariz in 2011 shows singers Américo Silva and Maria do Carmo with the accordion player Joel Gonçalves, according to the Commons description. The tradition is strongest in the north: Trás-os-Montes, Minho, Douro Litoral and Beira Alta."
+  },
+  {
+   "name": "Village wind bands",
+   "img": {
+    "src": "media/portugal/filarmonicas.webp",
+    "alt": "A concert of bandas filarmónicas, Portuguese wind bands, in Póvoa de Lanhoso.",
+    "credit": {
+     "by": "Joseolgon",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_04.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Many Portuguese places have their own banda filarmónica, a wind band that plays for local festivals and concerts. This photo from Póvoa de Lanhoso in 2026 is filed under bandas filarmónicas. A band from a place like Calvos can be heard in the last recording above."
+  },
+  {
+   "name": "Making a bagpipe",
+   "img": {
+    "src": "media/portugal/gaita-makers.webp",
+    "alt": "Bagpipe maker Vitor Felix and João Pimentel in the Oficina de Música workshop in Torres Vedras.",
+    "credit": {
+     "by": "Jaime Pereira",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vitor_Felix_e_Jo%C3%A3o_Pimentel_na_Oficina_de_M%C3%BAsica.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   },
+   "text": "Gaitas-de-foles are still built by hand. The Commons photo shows the bagpipe maker Vitor Felix and João Pimentel in the Oficina de Música workshop in Torres Vedras. Learning to build and play the instrument helps keep northern traditions alive for young people."
+  },
+  {
+   "name": "Madeira: the Bailinho",
+   "img": {
+    "src": "media/portugal/bailinho-madeira.webp",
+    "alt": "A bronze sculpture honouring the Bailinho da Madeira dance, shown in Machico on Madeira.",
+    "credit": {
+     "by": "José Lemos Silva",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bailinho_da_Madeira_-_2010-06-05_-_Image_105866.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The Bailinho da Madeira is a folk dance of the island of Madeira, and this bronze sculpture in Machico was made in its honour in 1972. Madeira has small string instruments like the machete, the rajão and the cavaquinho. Settlers from Madeira took such instruments to Hawaii, and the ukulele grew from them."
+  },
+  {
+   "name": "The Azores: folk dances in Angra",
+   "img": {
+    "src": "media/portugal/angra-folclore.webp",
+    "alt": "Folk dances in the Praça Velha in front of the town hall of Angra do Heroísmo, during the Azores international folklore festival.",
+    "credit": {
+     "by": "Concierge.2C",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pa%C3%A7os_do_Concelho_de_Angra_do_Hero%C3%ADsmo_-_Folclore.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "In the Azores, nine islands in the Atlantic, folk groups dance in town squares at festivals. In this photo they dance in front of the town hall of Angra do Heroísmo during the 26th International Folklore Festival of the Azores. The chamarrita, traditionally a fiddle-led dance, is one the Azoreans keep as their own."
+  },
+  {
+   "name": "Fado and the Portuguese-speaking world",
+   "img": {
+    "src": "media/portugal/mariza-mexico.webp",
+    "alt": "The fado singer Mariza, with short silver hair and a sparkling silver dress, holds a microphone on a dark stage and gestures with one hand. She is performing at the Fado Mexico Festival in Mexico City in November 2022, which shows how far fado has travelled.",
+    "credit": {
+     "by": "Secretaría de Cultura de la Ciudad de México",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mariza,_Fado_singer_(November_2022).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Portuguese is spoken in many countries around the world, and music travelled with it. Mariza, a star of fado, was born in Mozambique and grew up in Lisbon. The cavaquinho went to Brazil and Cape Verde. Cape Verde has its own music, such as morna, coladeira and funaná, which is a story for another page."
+  }
+ ],
+ "people": [
+  {
+   "name": "Amália Rodrigues",
+   "role": "Fado singer, the “Queen of Fado”",
+   "years": "1920–1999",
+   "text": "Born in Lisbon. She did the most to make fado famous around the world and is called the Rainha do Fado. When she died there were three days of national mourning, and in 2001 she was moved to the National Pantheon, the first woman laid among Portugal’s greatest figures.",
+   "img": {
+    "src": "media/portugal/p-amalia.webp",
+    "alt": "Amália Rodrigues at Schiphol airport in the Netherlands on 8 October 1964, in a black-and-white photo.",
+    "credit": {
+     "by": "Harry Pot / Anefo (Nationaal Archief)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Amalia_Rodrigues_Portugese_fado-zangeres_op_Schiphol,_Bestanddeelnr_916-9841.jpg"
+    },
+    "w": 900,
+    "h": 1364
+   }
+  },
+  {
+   "name": "Carlos do Carmo",
+   "role": "Fado singer",
+   "years": "1939–2021",
+   "text": "Born in Lisbon. After his father died in 1962 he helped his mother, the fadista Lucília do Carmo, run the family fado house, the Faia. He sang for Portugal at Eurovision in 1976, and in 2014 became the first Portuguese artist to win a Latin Grammy. “Lisboa, menina e moça” is one of his best-known songs.",
+   "img": {
+    "src": "media/portugal/p-carlos-do-carmo.webp",
+    "alt": "Carlos do Carmo at the Eurovision Song Contest in The Hague on 3 April 1976.",
+    "credit": {
+     "by": "Rob Mieremet / Anefo (Nationaal Archief)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Eurovisie_Songfestival_76_Den_Haag_Carlos_de_Carmo_(Portugal),_Bestanddeelnr_928-5019.jpg"
+    },
+    "w": 900,
+    "h": 1356
+   }
+  },
+  {
+   "name": "Mariza",
+   "role": "Fado singer",
+   "years": "born 1973",
+   "text": "Born Marisa dos Reis Nunes in Lourenço Marques, Mozambique (now Maputo). Her family moved to Portugal when she was three and she grew up in Lisbon’s old quarters, Mouraria and Alfama. She has sung fado since 1997 and has sold over a million records.",
+   "img": {
+    "src": "media/portugal/p-mariza.webp",
+    "alt": "Mariza at her concert at the Torre de Belém in Lisbon on 9 May 2008.",
+    "credit": {
+     "by": "Nafaziram",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mariza(3).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Ana Moura",
+   "role": "Fado singer",
+   "years": "born 1979",
+   "text": "Born in Santarém. In 2007 she sang “No Expectations” on stage with the Rolling Stones in Lisbon. Her albums Desfado (2012) and Moura (2015) both reached number 1 in Portugal.",
+   "img": {
+    "src": "media/portugal/p-ana-moura.webp",
+    "alt": "Ana Moura in July 2013.",
+    "credit": {
+     "by": "Oona Patrick",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ana_Moura_in_July_2013_(2).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Carlos Paredes",
+   "role": "Portuguese guitar player",
+   "years": "1925–2004",
+   "text": "Born in Coimbra and taught by his father, the guitarist Artur Paredes. He is seen as one of the greatest Portuguese guitar players of all time. His piece “Canção Verde Anos” comes from the 1963 film Os Verdes Anos.",
+   "img": {
+    "src": "media/portugal/p-carlos-paredes.webp",
+    "alt": "A digitally painted close-up portrait of a man with glasses. The Commons file names it as Carlos Paredes.",
+    "credit": {
+     "by": "Bottelho",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carlos_Paredes.jpg"
+    },
+    "w": 800,
+    "h": 600
+   }
+  },
+  {
+   "name": "Aldina Duarte",
+   "role": "Fado singer and lyricist",
+   "years": "born 1967",
+   "text": "Born in Lisbon and raised in the Chelas neighbourhood. She became interested in fado at 24 and is known for her love of the traditional repertoire. Other fadistas, including Camané and Mariza, have sung her words. You can watch her in the video above.",
+   "img": {
+    "src": "media/portugal/p-aldina.webp",
+    "alt": "A woman with dark shoulder-length hair, wearing a black leather jacket over a white blouse, sitting in front of a grey wall during a video interview. The Commons file says this screenshot is of Aldina Duarte; part of a news agency logo shows at the right edge.",
+    "credit": {
+     "by": "Agência Lusa",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aldina_Duarte_interview_screenshot_(cropped).jpg"
+    },
+    "w": 866,
+    "h": 940
+   }
+  }
+ ],
+ "facts": [
+  "Fado began in Lisbon in the 1820s. UNESCO added it to its Intangible Cultural Heritage list on 27 November 2011.",
+  "The word fado is Portuguese for destiny or fate. Fado songs are often about saudade, a feeling of longing or loss.",
+  "The Portuguese guitar has twelve steel strings in six pairs. The Lisbon model is tuned in D and the longer Coimbra model in C.",
+  "Coimbra fado is linked to the university. It is sung only by men in academic dress, often as serenades at night.",
+  "Cante alentejano is unaccompanied two-part singing. The ponto starts, the alto joins above it, and then the whole group sings in parallel thirds. UNESCO listed it in 2014.",
+  "Eight dancers make up a group of pauliteiros. They strike sticks (paulitos) together and dance to a gaita-de-foles, a caixa (snare drum) and a bombo (bass drum).",
+  "The adufe is a square frame drum of pine and goat skin with seeds or small stones inside. Traditionally women played it.",
+  "The cavaquinho has four strings. The ukulele grew from the braguinha and rajão that settlers from Madeira brought to Hawaii in the late 1800s.",
+  "The vira dance gets its name from virar, “to turn”. It is most popular in the Minho region.",
+  "A desgarrada is an improvised sung duel, usually to the sound of a concertina.",
+  "Mirandese has been co-official with Portuguese for local matters in the Miranda do Douro area since 1999."
+ ],
+ "sources": [
+  {
+   "label": "Fado (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fado"
+  },
+  {
+   "label": "Fado, urban popular song of Portugal (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563"
+  },
+  {
+   "label": "Cante Alentejano (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/cante-alentejano-polyphonic-singing-from-alentejo-southern-portugal-01007"
+  },
+  {
+   "label": "Cante Alentejano (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cante_Alentejano"
+  },
+  {
+   "label": "Portuguese guitar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_guitar"
+  },
+  {
+   "label": "Pauliteiros de Miranda (Portuguese Wikipedia)",
+   "url": "https://pt.wikipedia.org/wiki/Pauliteiros_de_Miranda"
+  },
+  {
+   "label": "Adufe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Adufe"
+  },
+  {
+   "label": "Cavaquinho (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cavaquinho"
+  },
+  {
+   "label": "Vira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vira_(dance)"
+  },
+  {
+   "label": "Tuna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tuna_(music)"
+  },
+  {
+   "label": "Desgarrada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Desgarrada"
+  },
+  {
+   "label": "Music of Portugal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Portugal"
+  },
+  {
+   "label": "Miranda do Douro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Miranda_do_Douro"
+  },
+  {
+   "label": "Amália Rodrigues (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues"
+  },
+  {
+   "label": "Carlos do Carmo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carlos_do_Carmo"
+  },
+  {
+   "label": "Mariza (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mariza"
+  },
+  {
+   "label": "Ana Moura (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ana_Moura"
+  },
+  {
+   "label": "Carlos Paredes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Paredes"
+  },
+  {
+   "label": "Aldina Duarte (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aldina_Duarte"
+  }
+ ]
+}

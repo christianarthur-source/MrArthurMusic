@@ -1,0 +1,423 @@
+{
+ "id": "westafrica",
+ "name": "West Africa",
+ "tagline": "Griots, kora, balafon and djembe",
+ "region": "Africa",
+ "where": "Mali · Guinea · Senegal · The Gambia: the lands of the old Mali Empire",
+ "intro": "In West Africa, some families have been musicians for hundreds of years. They are called griots, or jeli (say \"JEH-lee\"). A jeli sings the history of families and kings, plays the kora, the balafon or the ngoni, and keeps old stories alive without writing them down. Drums like the djembe and dunun bring everyone together to dance.",
+ "hello": "Say hello in Bambara (Mali): \"I ni ce!\" (ee nee CHEH)",
+ "hero": {
+  "src": "media/westafrica/hero-griotte.webp",
+  "alt": "A woman griot from Mali sings into a microphone on stage.",
+  "credit": {
+   "by": "Celic Valdez / Secretaría de Cultura CDMX",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Malian_Griotte.jpg"
+  },
+  "w": 1600,
+  "h": 1064
+ },
+ "listen": [
+  {
+   "title": "A griot sings at a wedding",
+   "performer": "A jelimuso (woman griot), Diafarabé, Mali, 2005",
+   "instrument": "Voice",
+   "src": "media/westafrica/griot-wedding.mp3",
+   "listenFor": "Her strong, ringing voice. At a wedding a jeli sings praise for the families. That is a griot’s job: remembering names and honouring people in song. You can hear the guests react.",
+   "credit": {
+    "by": "Félix Blume",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/felix.blume/sounds/172773/"
+   },
+   "img": {
+    "src": "media/westafrica/griotte-burkina.webp",
+    "alt": "A griotte singing at an engagement celebration in Burkina Faso, with a bright head wrap and gold earrings. A different singer and country from the Mali wedding in the recording.",
+    "credit": {
+     "by": "Roman Bonnefoy",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Griotte_lors_de_fiancailles_burkinabe.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "Kora and djembe",
+   "performer": "A kora player and a djembe player from The Gambia, 2011",
+   "instrument": "Kora, djembe",
+   "src": "media/westafrica/kora-djembe.mp3",
+   "listenFor": "The kora repeats a rippling pattern (the kumbengo) and adds fast runs on top (the birimintingo), while the djembe keeps the groove.",
+   "credit": {
+    "by": "reinsamba",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/reinsamba/sounds/135811/"
+   },
+   "img": {
+    "src": "media/westafrica/kora-fily-cissokho.webp",
+    "alt": "Jali Fily Cissokho, a Mandinka kora player from Senegal, in a red robe with his kora and a microphone. Not the Gambian player in the recording, and no djembe in this picture.",
+    "credit": {
+     "by": "kevinzim",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jali_Fily_Cissokho_-_Kora-Player.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The three sounds of the djembe",
+   "performer": "Michi Henning",
+   "instrument": "Djembe",
+   "src": "media/westafrica/djembe-three-sounds.mp3",
+   "listenFor": "A call to start, then a pattern made from just three sounds: the low bass, the middle tone and the sharp slap.",
+   "credit": {
+    "by": "Michi Henning",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Djembe_accompaniment.ogg"
+   },
+   "img": {
+    "src": "media/westafrica/djembe-bolokada-conde.webp",
+    "alt": "Bolokada Conde, a djembe master drummer from Guinea, smiling and holding a djembe on a strap. Not the player in the recording.",
+    "credit": {
+     "by": "Daniel Schwen",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bolokada_Conde.jpg"
+    },
+    "w": 1200,
+    "h": 2092
+   }
+  },
+  {
+   "title": "Drums at a wrestling match",
+   "performer": "Drummers at Sanyang beach, The Gambia",
+   "instrument": "Drums",
+   "src": "media/westafrica/wrestling-drums.mp3",
+   "listenFor": "Wrestling is a big sport in The Gambia and Senegal. Drummers hype up the wrestlers with loud, interlocking rhythms, and the crowd joins in.",
+   "credit": {
+    "by": "lindacass",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/lindacass/sounds/456940/"
+   },
+   "img": {
+    "src": "media/westafrica/lutte-lebou.webp",
+    "alt": "Two wrestlers on a beach at the Dialaw Festival in Senegal while a crowd watches and drums stand behind them. Drums at wrestling in Senegal, not the Gambian match in the recording.",
+    "credit": {
+     "by": "Lifelame44",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:FOCUS_CULTURE_LEBOU_LUTTE_17.png"
+    },
+    "w": 1200,
+    "h": 788
+   }
+  },
+  {
+   "title": "Balafon, live",
+   "performer": "Néba Solo and his group (Senufo balafon from southern Mali)",
+   "instrument": "Balafon",
+   "src": "media/westafrica/balafon-neba-solo.mp3",
+   "listenFor": "Fast, buzzing wooden notes. The Senufo people play their own style of balafon, a neighbour of the Mande griot balafon. The buzz comes from thin skins stretched over holes in the gourds.",
+   "credit": {
+    "by": "KONE IF",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_son_du_balafon_de_Neba_Solo.ogg"
+   },
+   "img": {
+    "src": "media/westafrica/balafon-aly-keita.webp",
+    "alt": "Aly Keita playing a balafon on stage at a concert in Munich. A different player and group from Néba Solo in the recording.",
+    "credit": {
+     "by": "OhWeh",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Balafon_(Aly_Keita)_Unterfahrt_2010-03-11-001.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "A village dance in Mali",
+   "src": "media/westafrica/village-dance.mp4",
+   "poster": "media/westafrica/village-dance.poster.webp",
+   "watchFor": "One dunun (bass drum) and two djembes drive a circle of dancers in Nafadié, Mali. Dancers take turns in the middle as the drum calls change.",
+   "credit": {
+    "by": "Michi Henning",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mali_Village_Dance.ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Kora",
+   "family": "String · harp-lute",
+   "img": {
+    "src": "media/westafrica/kora-cissoko.webp",
+    "alt": "Djélymady Cissoko holds a kora with a large round gourd body and a long neck.",
+    "caption": "Djélymady Cissoko, kora teacher in Bamako, Mali.",
+    "credit": {
+     "by": "Ursula Branscheid",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dj%C3%A9lymady_Cissoko_1.jpg"
+    },
+    "w": 1200,
+    "h": 1792
+   },
+   "text": "The kora usually has 21 strings. Its body is a big gourd cut in half and covered with cow skin. Players pluck with the thumbs and first fingers of both hands, so they can play a bass line and a melody at the same time."
+  },
+  {
+   "name": "Balafon",
+   "local": "(bala)",
+   "family": "Percussion · wooden xylophone",
+   "img": {
+    "src": "media/westafrica/bala-met.webp",
+    "alt": "A balafon: a row of wooden bars on a frame with round gourds hanging underneath.",
+    "caption": "A Malinke bala, 1800s.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, The Crosby Brown Collection of Musical Instruments, 1889",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501109"
+    },
+    "fit": "contain",
+    "w": 1400,
+    "h": 984
+   },
+   "text": "A balafon has about 17 to 21 wooden bars with gourds underneath to make them louder. Each gourd has a small hole covered by a thin skin, and that is what makes the buzzing sound.",
+   "play": "balafon"
+  },
+  {
+   "name": "Djembe",
+   "family": "Percussion · hand drum",
+   "img": {
+    "src": "media/westafrica/djembe-guinea.webp",
+    "alt": "A goblet-shaped djembe drum with a goatskin head and rope tuning.",
+    "caption": "A djembe from Guinea, carved from lenke wood.",
+    "credit": {
+     "by": "Arnoldmm at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wiki_Lenke-Djembe-Conakry-Guinea.JPG"
+    },
+    "w": 795,
+    "h": 1410
+   },
+   "text": "The djembe is shaped like a goblet and carved from one log of hardwood, with a goatskin head held tight by ropes. It is always played with the dunun, a family of three bass drums played with sticks: kenkeni, sangban and dundunba.",
+   "play": "djembe"
+  },
+  {
+   "name": "Ngoni",
+   "family": "String · lute",
+   "img": {
+    "src": "media/westafrica/ngoni-kouyate.webp",
+    "alt": "Bassekou Kouyaté and his band play ngonis on stage.",
+    "caption": "Bassekou Kouyaté and his band Ngoni Ba (Mali), 2014.",
+    "credit": {
+     "by": "Rs-foto",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Horizonte_2014_So_0848.JPG"
+    },
+    "w": 1600,
+    "h": 1062
+   },
+   "text": "The ngoni is a small lute with a long wooden body and a skin top. Griots have played it for centuries, alongside the kora and the balafon. Bassekou Kouyaté’s band plays ngonis of different sizes, from tiny to bass."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Dancing in the circle",
+   "img": {
+    "src": "media/westafrica/village-dance.webp",
+    "alt": "Villagers gather in a circle while drummers play in Nafadié, Mali.",
+    "credit": {
+     "by": "Michi Henning",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mali_village_dance.jpg"
+    },
+    "w": 640,
+    "h": 480
+   },
+   "text": "In village celebrations, people form a circle around the drummers. One by one, dancers step into the middle, and the lead djembe player answers their moves."
+  },
+  {
+   "name": "Making a kora",
+   "img": {
+    "src": "media/westafrica/kora-making.webp",
+    "alt": "Kora parts, gourds and wooden necks, lie in the sun at a kora-making workshop in Senegal.",
+    "credit": {
+     "by": "Graphps",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fabrication_de_kora.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Instrument makers still build koras by hand: cutting the gourd, stretching the skin and fitting the neck and strings. This workshop was part of a kora festival in Senegal in 2024."
+  },
+  {
+   "name": "Stories without writing",
+   "img": {
+    "src": "media/westafrica/balafon-kindia-1902.webp",
+    "alt": "An old black-and-white photo of balafon players in Kindia, Guinea.",
+    "caption": "Balafon players in Kindia, Guinea, about 1902.",
+    "credit": {
+     "by": "Eugène Salesses (1858-1931)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Joueurs_de_balafon_%C3%A0_Kindia_(Guin%C3%A9e).jpg"
+    },
+    "w": 1600,
+    "h": 1020
+   },
+   "text": "Griots remember history in their heads and pass it to their children. One of the most famous stories they tell is the Epic of Sundiata, about Sundiata Keita, who founded the Mali Empire about 800 years ago."
+  }
+ ],
+ "people": [
+  {
+   "name": "Toumani Diabaté",
+   "role": "Kora master, Mali",
+   "years": "1965–2024",
+   "text": "Came from a griot family that remembers about 70 generations of musicians before him. He shared a Grammy in 2006 with guitarist Ali Farka Touré.",
+   "img": {
+    "src": "media/westafrica/p-toumani.webp",
+    "alt": "Toumani Diabaté playing kora.",
+    "credit": {
+     "by": "nathalie_r",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Toumani_Diabat%C3%A9_-_2009.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Sona Jobarteh",
+   "role": "Kora player, singer and composer, The Gambia",
+   "years": "born 1983",
+   "text": "Described as the first woman from a griot family to become a professional kora player. Her grandfather was the kora master Amadu Bansang Jobarteh.",
+   "img": {
+    "src": "media/westafrica/p-sona.webp",
+    "alt": "Sona Jobarteh playing kora on stage.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sona_Jobarteh_TFF_01.JPG"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Oumou Sangaré",
+   "role": "Singer, Mali",
+   "years": "born 1968",
+   "text": "Called “the Songbird of Wassoulou”. She won a Grammy in 2011 and sings about women’s lives and rights.",
+   "img": {
+    "src": "media/westafrica/p-oumou.webp",
+    "alt": "Oumou Sangaré singing in concert.",
+    "credit": {
+     "by": "Zen 38",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oumou_Sangar%C3%A9.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Salif Keita",
+   "role": "Singer, Mali",
+   "years": "born 1949",
+   "text": "Known as “the Golden Voice of Africa”. He is descended from Sundiata Keita, and because his family were nobles, not griots, becoming a singer broke the old rules.",
+   "img": {
+    "src": "media/westafrica/p-salif.webp",
+    "alt": "Salif Keita and his band on stage at the Toronto Jazz Festival, 2008.",
+    "credit": {
+     "by": "John Leeson",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Salif_Keita_at_Toronto_Jazz_Festival_2008.jpg"
+    },
+    "w": 900,
+    "h": 694
+   }
+  },
+  {
+   "name": "Mory Kanté",
+   "role": "Kora player and singer, Guinea",
+   "years": "1950–2020",
+   "text": "A griot whose 1987 song “Yé ké yé ké” went to number one in several European countries.",
+   "img": {
+    "src": "media/westafrica/p-mory.webp",
+    "alt": "Mory Kanté at an awards ceremony.",
+    "credit": {
+     "by": "Aboubacarkhoraa",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mory_Kant%C3%A9.jpg"
+    },
+    "w": 900,
+    "h": 1104
+   }
+  },
+  {
+   "name": "Balla Fasséké Kouyaté",
+   "role": "Griot in the Epic of Sundiata",
+   "years": "1200s (from oral history)",
+   "text": "In the Epic of Sundiata he is Sundiata’s griot and the guardian of a sacred balafon. Griots of the Kouyaté family today trace their line back to him."
+  }
+ ],
+ "facts": [
+  "Many musicians prefer the word jali or jeli to the French word “griot”.",
+  "Being a jeli runs in families. Famous griot family names include Kouyaté, Diabaté and Cissoko.",
+  "Kora players play two patterns at once: the thumbs play the bass and the first fingers play the melody.",
+  "The Sosso-Bala, a sacred balafon kept by the Kouyaté family in Niagassola, Guinea, is on UNESCO’s list of Intangible Cultural Heritage: traditions the whole world should help protect. It is said to be about 800 years old.",
+  "The djembe has three basic sounds: bass, tone and slap. Expert players can make many more.",
+  "Griots keep history alive without writing it down. They learn it by heart from their parents and grandparents."
+ ],
+ "sources": [
+  {
+   "label": "Griot (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Griot"
+  },
+  {
+   "label": "Kora (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kora_(instrument)"
+  },
+  {
+   "label": "Balafon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Balafon"
+  },
+  {
+   "label": "Djembe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Djembe"
+  },
+  {
+   "label": "Cultural Space of Sosso-Bala (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
+  },
+  {
+   "label": "Balafon tuning measurements (Qehn: tuning systems)",
+   "url": "https://members.efn.org/~qehn/global/tuning/"
+  }
+ ]
+}

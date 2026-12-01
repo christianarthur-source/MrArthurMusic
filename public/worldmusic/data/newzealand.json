@@ -1,0 +1,958 @@
+{
+ "id": "newzealand",
+ "name": "New Zealand (Aotearoa)",
+ "tagline": "Kapa haka and haka, waiata and poi, taonga pūoro, Pasifika dance, brass bands and choirs",
+ "region": "Oceania",
+ "where": "Aotearoa New Zealand in the south-west Pacific: the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu), with big Pasifika communities in Auckland and Wellington",
+ "intro": "Aotearoa is the Māori name for New Zealand. Māori, the tangata whenua (\"people of the land\"), have their own language, te reo Māori, and their own music. Groups called kapa haka perform waiata (songs), haka (powerful chants with dance), poi and action songs, often with the voices of the whole group together. Haka are not only for war: they also welcome guests and celebrate happy days. Old instruments called taonga pūoro are being brought back by players and makers. Many Pacific peoples live in Aotearoa too, and settlers from Britain and Ireland added brass bands and choirs. This page shares only what is made public. Some knowledge, like karakia (prayers) and funeral customs, belongs to each iwi (tribe) and is private, so it is not here.",
+ "hello": "Say hello in te reo Māori: \"Kia ora!\" (KEE-ah OH-rah) to anyone, or \"Tēnā koe\" (TEH-nah KOH-eh) when you speak to one person",
+ "hero": {
+  "src": "media/newzealand/hero.webp",
+  "alt": "A large group of performers in traditional dress, some holding long carved wooden paddles, performing a pōwhiri (welcome) at the Waitangi Treaty Grounds in 2019.",
+  "credit": {
+   "by": "Office of the Governor-General of New Zealand",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Powhiri_at_the_Waitangi_Treaty_Grounds.jpg"
+  },
+  "w": 1600,
+  "h": 1060
+ },
+ "listen": [
+  {
+   "title": "Seven waiata by the Waiheke Kapa Haka group",
+   "performer": "The Waiheke Kapa Haka group led by Jan Newton, at the Kia Piritahi marae on Waiheke Island, recorded in 2018",
+   "instrument": "Voices (waiata in te reo Māori)",
+   "src": "media/newzealand/waiheke-waiata.mp3",
+   "listenFor": "A whole kapa haka group singing waiata together on a marae. Listen for the unison voices and the harmonies, and how the group stays together with no instruments. The clip is a short piece of a longer recording of seven songs.",
+   "credit": {
+    "by": "Countrymike",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C4%81ori_waiata_from_Waiheke_Island.ogg"
+   },
+   "img": {
+    "src": "media/newzealand/hakari-kapa.webp",
+    "alt": "Young people from Te Haeata Awatea performing kapa haka on a staircase in 2024. This is a different group from the one in the recording.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hākari_Fusion_in_New_Zealand_-_2024_-_05.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A school kapa haka routine at Matariki",
+   "performer": "Ponui house of Waiheke High School at the Matariki celebration, 2016, recorded by Brent Simpson",
+   "instrument": "Kapa haka by secondary school students",
+   "src": "media/newzealand/ponui-kapa-haka.mp3",
+   "listenFor": "Students from one school house perform their routine in a friendly competition. Ponui won on the day. Listen for the strong haka, the singing and the calls between the leaders and the group.",
+   "credit": {
+    "by": "Brent Simpson, via Internet Archive",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/ponui-kapa-haka"
+   },
+   "img": {
+    "src": "media/newzealand/zayed-kapa.webp",
+    "alt": "Students of Zayed College performing kapa haka in 2021, with arm movements and headbands. This is a different school from the recording.",
+    "credit": {
+     "by": "New Zealand Government, Office of the Governor-General",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zayed_College_04.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The Piringakau group at Matariki",
+   "performer": "The Piringakau kapa haka group of Waiheke High School, July 2015, recorded for Waiheke Radio",
+   "instrument": "Kapa haka and waiata by a school group",
+   "src": "media/newzealand/matariki-waiheke-high.mp3",
+   "listenFor": "The school group tells the legends of Māui in song and movement. Matariki is the Māori New Year, a time to learn new waiata, so the whole school takes part.",
+   "credit": {
+    "by": "Waiheke Radio (recorded by Brent Simpson), via Internet Archive",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/matariki-waiheke-high-2015"
+   },
+   "img": {
+    "src": "media/newzealand/putatara-matariki.webp",
+    "alt": "A shell trumpet (pūtātara) on a table at a Matariki celebration in Auckland in 2015. It is not from the recording.",
+    "credit": {
+     "by": "Ле Лой",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pūtātara.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "Three schools perform at the opening of a wharenui",
+   "performer": "Waiheke Primary, Te Huruhi School Ngā Purapura and the Piringakau group, at Kia Piritahi marae, 5 June 2016",
+   "instrument": "Kapa haka and waiata by school groups",
+   "src": "media/newzealand/ngahau-schools.mp3",
+   "listenFor": "Children and teenagers from three schools perform for their community when a wharenui (meeting house) is opened. Listen to how the voices change between the younger and older groups.",
+   "credit": {
+    "by": "Brent Simpson, via Internet Archive",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/NgahauEntertainment"
+   },
+   "img": {
+    "src": "media/newzealand/longburn-waiata.webp",
+    "alt": "About thirty primary school children in red jackets stand in rows on a school playground and sing, while adults watch from the front and sides. The Commons description says they are children from Longburn School singing a waiata (a Māori song), at an event whose Commons title says “opening”, in 2015. A different school and occasion from the recording, and not a wharenui.",
+    "credit": {
+     "by": "Axel Wilke",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Longburn_opening_469_(19316496356).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A Matariki celebration in Golden Bay",
+   "performer": "The Collingwood Area School community with drummers and singers, Matariki 2017, recorded by simongray",
+   "instrument": "Drums, singing and a crowd",
+   "src": "media/newzealand/collingwood-matariki.mp3",
+   "listenFor": "A school community greets the Māori New Year with drumming, singing and a bonfire. This is a field recording, so you can hear the crowd and the night around the music.",
+   "credit": {
+    "by": "simongray",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/simongray/sounds/400069/"
+   },
+   "img": {
+    "src": "media/newzealand/ahi-ka-matariki.webp",
+    "alt": "A crowd at night watches a Matariki street festival of fire and light in Wellington in 2018. Beams of blue light cross the sky above a glowing float with a tall figure in gold, and lit sea-creature shapes sit in front of it. A different place and kind of event from the school gathering in the recording.",
+    "credit": {
+     "by": "Kristina D.C. Hoeppner",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ahi_K%C4%81_(8).jpg"
+    },
+    "w": 1200,
+    "h": 876
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "A haka flash mob on Queen Street",
+   "src": "media/newzealand/flashmob-haka.mp4",
+   "poster": "media/newzealand/flashmob-haka.poster.webp",
+   "watchFor": "About 50 young Māori performing one haka together at a street crossing in Auckland during the 2011 Rugby World Cup. Watch how the group moves and calls as one. The video is small and not very sharp.",
+   "credit": {
+    "by": "kash1n21",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:RWC_flash_mob_Maori_Haka_-_queen_street_intersection.webm"
+   }
+  },
+  {
+   "title": "The All Blacks perform a haka in Dunedin",
+   "src": "media/newzealand/allblacks-haka.mp4",
+   "poster": "media/newzealand/allblacks-haka.poster.webp",
+   "watchFor": "The national rugby team, the All Blacks, perform a haka before a match in 2014. The haka they are best known for is Ka Mate, which was composed by Te Rauparaha of Ngāti Toa. Listen for the crowd thumping their seats to join in.",
+   "credit": {
+    "by": "Sarah Bennett",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Blacks_Haka_-_Dunedin,_14-06-2014.webm"
+   }
+  },
+  {
+   "title": "A haka at a wedding",
+   "src": "media/newzealand/wedding-haka.mp4",
+   "poster": "media/newzealand/wedding-haka.poster.webp",
+   "watchFor": "A haka is performed at a wedding. This shows that haka are also used to welcome and to celebrate. The filmmaker does not say which iwi the performers belong to.",
+   "credit": {
+    "by": "Westone Productions",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:B&A_HAKA.webm"
+   }
+  },
+  {
+   "title": "Students perform a haka to show respect",
+   "src": "media/newzealand/students-haka.mp4",
+   "poster": "media/newzealand/students-haka.poster.webp",
+   "watchFor": "Students at a school in Auckland performed a haka at an assembly in March 2019 to show respect after the attacks on two mosques in Christchurch. It is a serious moment, and it shows that a haka can express sadness and care as well as strength. Teachers may want to preview it.",
+   "credit": {
+    "by": "Voice of America",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Muslim_Students_Perform_Emotionally-Charged_Haka_in_New_Zealand_to_Commemorate_Christchurch_Victims.webm"
+   }
+  },
+  {
+   "title": "A pepeha in te reo Māori",
+   "src": "media/newzealand/pepeha.mp4",
+   "poster": "media/newzealand/pepeha.poster.webp",
+   "watchFor": "A pepeha is a way to say who you are: your mountain, your river, your tribe and your family. Here a person gives her pepeha in te reo Māori. Listen to the sounds of the language.",
+   "credit": {
+    "by": "Frank Productions for Science for Technological Innovation National Science Challenge",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Leonie_Jones_pepeha.webm"
+   }
+  },
+  {
+   "title": "Why Māori place names matter",
+   "src": "media/newzealand/place-names.mp4",
+   "poster": "media/newzealand/place-names.poster.webp",
+   "watchFor": "Shane Te Ruki talks about how places got their names and what the names teach us about who we are. You will hear te reo Māori spoken and explained.",
+   "credit": {
+    "by": "Learnz Field Trips",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_significance_of_Māori_place_names.webm"
+   }
+  },
+  {
+   "title": "Aotearoa Pasifika performance",
+   "src": "media/newzealand/pasifika-performance.mp4",
+   "poster": "media/newzealand/pasifika-performance.poster.webp",
+   "watchFor": "Young artists from Aotearoa bring several Pacific arts together in one show. It was filmed for a conference in Singapore, not in New Zealand.",
+   "credit": {
+    "by": "Lisa Maule, Kasi Valu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aotearoa_Pasifika_Performance.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Pūtātara",
+   "local": "(conch shell trumpet; say \"POO-tah-tah-rah\")",
+   "family": "Wind · shell trumpet",
+   "img": {
+    "src": "media/newzealand/putatara-museum.webp",
+    "alt": "A pūtātara, a conch shell trumpet of the Māori people, in the Auckland War Memorial Museum.",
+    "caption": "A pūtātara in the Auckland Museum.",
+    "credit": {
+     "by": "Szilas",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Auckland_War_Memorial_Museum,_Maori_shell_trumpet_2016-01-21.jpg"
+    },
+    "w": 900,
+    "h": 1598
+   },
+   "text": "A trumpet made from a shell, usually with a carved wooden mouthpiece. Large shells were prized because they were hard to find. It is often blown to welcome guests, and it is still heard at public events such as Matariki celebrations."
+  },
+  {
+   "name": "Pūkaea",
+   "local": "(wooden trumpet; say \"POO-kah-eh-ah\")",
+   "family": "Wind · wooden trumpet",
+   "img": {
+    "src": "media/newzealand/pukaea-nunns.webp",
+    "alt": "Richard Nunns in 2011 holding a pūkaea, a long wooden Māori trumpet.",
+    "caption": "Richard Nunns holding a pūkaea.",
+    "credit": {
+     "by": "Schwede66",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Nunns_97.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A long wooden trumpet, one of the wooden trumpets among the taonga pūoro. In this photo Richard Nunns, who shared the sounds of these instruments, holds one at a talk in 2011."
+  },
+  {
+   "name": "Kōauau",
+   "local": "(small flute; say \"KOH-ow-ow\")",
+   "family": "Wind · small flute",
+   "img": {
+    "src": "media/newzealand/koauau.webp",
+    "alt": "A small carved wooden kōauau flute from 1800 to 1850, shown in a museum exhibition.",
+    "caption": "A kōauau made of wood, 1800-1850.",
+    "credit": {
+     "by": "Vassil",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MAP_Expo_Maori_Flute_30_12_2011_1.jpg"
+    },
+    "w": 900,
+    "h": 1466
+   },
+   "text": "A small flute, only 10 to 20 centimetres long, open at both ends with three to six finger holes. It is made of wood or bone. A famous love story tells how Tūtānekai played his kōauau across Lake Rotorua for Hinemoa."
+  },
+  {
+   "name": "Pūtōrino",
+   "local": "(say \"POO-toh-ree-noh\")",
+   "family": "Wind · flute and trumpet",
+   "img": {
+    "src": "media/newzealand/putorino.webp",
+    "alt": "A large wooden pūtōrino made in the 21st century, long and thin with a wide middle.",
+    "caption": "A pūtōrino made in the 21st century.",
+    "credit": {
+     "by": "Tohunga puoro",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pūtōrino.jpg"
+    },
+    "w": 1200,
+    "h": 806
+   },
+   "text": "An instrument that can be played as both a flute and a trumpet. It is wide in the middle, and the shape is like the cocoon of a native bag moth. The player covers and uncovers the opening in the middle to change the sound. Makers today are carving new ones."
+  },
+  {
+   "name": "Nguru",
+   "local": "(small flute, say \"NGOO-roo\")",
+   "family": "Wind · small nose flute",
+   "img": {
+    "src": "media/newzealand/nguru.webp",
+    "alt": "A nguru flute made of wood and paua shell, from the early 19th century.",
+    "caption": "A nguru of wood and paua shell, early 19th century.",
+    "credit": {
+     "by": "Unknown artist, photo by Jen",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nguru.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A small flute that is played with the breath from the nose. This one is made of wood with paua shell, which is the shiny shell of a New Zealand sea snail."
+  },
+  {
+   "name": "Poi āwhiowhio",
+   "local": "(say \"poy AH-fee-oh-fee-oh\")",
+   "family": "Gourd · whirled instrument",
+   "img": {
+    "src": "media/newzealand/poi-awhiowhio.webp",
+    "alt": "A round carved gourd and a long carved wooden object in a museum case; the Commons title names a poi āwhiowhio and a pahu (a wooden gong) from the Te Papa collection, but which object is which is not labelled here.",
+    "caption": "A poi āwhiowhio and a pahu in Te Papa.",
+    "credit": {
+     "by": "Rudolph89",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Poi_awhiowhio_pahu_11.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "The taonga pūoro include wind, percussion and whirled instruments. This museum photo shows a poi āwhiowhio, a gourd instrument, with a pahu, a wooden gong. We show them only as objects, because some uses of these instruments are private to iwi."
+  },
+  {
+   "name": "Hue puruhau",
+   "local": "(gourd instrument)",
+   "family": "Gourd · blown",
+   "img": {
+    "src": "media/newzealand/hue-puruhau-nunns.webp",
+    "alt": "Richard Nunns in 2011 playing a hue puruhau, an instrument made from a hollowed gourd.",
+    "caption": "Richard Nunns playing a hue puruhau.",
+    "credit": {
+     "by": "Schwede66",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Nunns_16.jpg"
+    },
+    "w": 1200,
+    "h": 1002
+   },
+   "text": "An instrument made from a hollowed gourd. Taonga pūoro make many sounds that copy nature, such as wind, the sea, birds and insects."
+  },
+  {
+   "name": "Guitar and ukulele",
+   "local": "(not Māori instruments by origin, but loved)",
+   "family": "String · strummed",
+   "img": {
+    "src": "media/newzealand/hakari-guitar.webp",
+    "alt": "A man plays an acoustic guitar as a waiata is led at the Hākari Fusion event in 2024.",
+    "caption": "A guitar used to lead a waiata, 2024.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hākari_Fusion_in_New_Zealand_-_2024_-_08.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The guitar is now almost always used to accompany Māori performances, but only since the middle of the 20th century. Before that, singers used the piano or violin. Travelling Hawaiian musicians in the 1900s to 1920s introduced steel guitars and the ʻukulele, and Māori players adopted them in their own way."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Kapa haka and Te Matatini",
+   "img": {
+    "src": "media/newzealand/matatini-2015.webp",
+    "alt": "A kapa haka group on the main stage at Te Matatini 2015 in Hagley Park, Christchurch, with a large crowd watching.",
+    "credit": {
+     "by": "Schwede66",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Te_Matatini_2015_028.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Kapa haka means \"group dance\". A group performs together: they sing, they use their hands, feet and faces, and they often swing poi or use weapons in the dance (mau rākau). Te Matatini, \"the many faces\", is the national festival and competition, held every two years. This photo is from 2015 in Christchurch. A full performance usually has a sung entrance, poi, haka, action songs, and a sung exit."
+  },
+  {
+   "name": "Haka are for welcome, too",
+   "img": {
+    "src": "media/newzealand/haka-welcome.webp",
+    "alt": "Performers shouting and moving together in a haka of welcome during a pōwhiri in Auckland in 2012.",
+    "credit": {
+     "by": "DoD photo by Erin A. Kirk-Cuomo",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Haka_performed_during_US_Defense_Secretary's_visit_to_New_Zealand_(1).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Haka are danced by men and women, and by whole groups, for many reasons: to welcome guests, to honour achievements and occasions, to celebrate, or to show respect. Māori scholars say that calling every haka a \"war dance\" is wrong. This photo shows a haka of welcome during a pōwhiri for a visiting official in 2012. The movements and the words matter, so haka should be learned from Māori teachers."
+  },
+  {
+   "name": "Ka Mate, Ngāti Toa and the All Blacks",
+   "img": {
+    "src": "media/newzealand/haka-group.webp",
+    "alt": "A large group performing a haka at the 2010 World Rowing Championships.",
+    "credit": {
+     "by": "Joanne from London, UK",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Haka_(5178327129).jpg"
+    },
+    "w": 1200,
+    "h": 698
+   },
+   "text": "Ka Mate is a haka that Te Rauparaha, a leader of Ngāti Toa, composed around 1820. It tells of coming through danger to life. It is the haka the All Blacks rugby team made famous, and the team now also performs others, like Kapa o Pango. In 2014 a law recorded that Ngāti Toa is the author of Ka Mate and why it matters to them. The All Blacks are only one small part of what haka mean."
+  },
+  {
+   "name": "Waiata and action songs",
+   "img": {
+    "src": "media/newzealand/action-song-1940s.webp",
+    "alt": "Schoolgirls in white blouses and dark skirts stand in lines and raise one hand in wiri, a shaking of the wrist, as they sing an action song in the 1940s.",
+    "credit": {
+     "by": "Tudor Washington Collins, via Auckland War Memorial Museum",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Young_women's_cultural_performance_group_(AM_78258-1).jpg"
+    },
+    "w": 1200,
+    "h": 892
+   },
+   "text": "Waiata means \"song\". There are lullabies (oriori), love songs, laments and many more, and after a speech on a marae the speaker's group often sings a waiata. In the early 1900s Sir Āpirana Ngata helped to develop the action song, waiata-ā-ringa, where the hands and body move with the words. In the photo, schoolgirls raise one hand in wiri, a shaking of the wrist. Old chants called mōteatea sound very different: they use tiny steps between notes and one melody line."
+  },
+  {
+   "name": "Poi",
+   "img": {
+    "src": "media/newzealand/poi-mitai.webp",
+    "alt": "Women twirling poi on a stage in Rotorua, with musicians playing guitars behind them.",
+    "credit": {
+     "by": "Sassyangelkiwi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:PoiIMG_2536.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A poi is a soft ball on a cord, traditionally made from flax and raupō. In kapa haka today, poi is usually performed by women, who swing the poi in time while they sing and tell a story. In the past men also used poi, and some men perform poi today. Poi come in a short and a long form. In the 1980s the song \"Poi E\" by the Pātea Māori Club, produced by Dalvanius Prime with words by Ngoi Pēwhairangi, was a number-one hit. This photo is from a cultural show in Rotorua, which is a tourist experience, not a marae gathering."
+  },
+  {
+   "name": "The marae and the pōwhiri",
+   "img": {
+    "src": "media/newzealand/wharenui-interior.webp",
+    "alt": "Inside a Māori wharenui at Waitangi: a carved figure stands at the centre under painted rafters and woven wall panels.",
+    "credit": {
+     "by": "lumoplank",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Waitangi_-_Waitangi8942.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "The marae is the meeting place of a community, and its wharenui is the meeting house, covered in carvings, painted rafters (kōwhaiwhai) and woven panels (tukutuku). A pōwhiri is the formal welcome: a call from the women (karanga), speeches, waiata and finally the hongi, the pressing of noses. A pōwhiri shows visitors that they are welcome. Many things on a marae, such as prayers and funeral customs, are private to the people there, so we do not show them."
+  },
+  {
+   "name": "The Māori Battalion and songs of the war years",
+   "img": {
+    "src": "media/newzealand/maori-battalion-haka.webp",
+    "alt": "Māori Battalion men performing a haka in Helwan, Egypt, in 1941, with soldiers watching.",
+    "credit": {
+     "by": "Unidentified New Zealand official photographer, via National Library of New Zealand",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:E_003261_E_Maoris_in_North_Africa_July_1941.jpg"
+    },
+    "w": 1200,
+    "h": 1184
+   },
+   "text": "The 28th Māori Battalion served in the Second World War. In this 1941 photo, survivors of the fighting in Greece perform a haka in Egypt for the King of Greece. From 1939 Āpirana Ngata and Tuini Ngāwai wrote new words to well-known tunes to keep up the spirits of Māori at home and overseas. \"E te Hokowhitu-a-Tū\" was sung to the tune of \"In the Mood\", and these songs are still sung today."
+  },
+  {
+   "name": "Te reo Māori comes back",
+   "img": {
+    "src": "media/newzealand/newtown-kapa.webp",
+    "alt": "Girls in blue patterned tops and blue headbands, some with a drawn moko pattern on the chin, raising their hands as they perform. The Commons title names the kapa haka group of Te Kura o Ngā Puna at the Newtown Festival in Wellington in 2024.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Newtown_Festival_2024_(078).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "In the 1900s fewer and fewer children spoke te reo Māori. Leaders started the kōhanga reo (\"language nests\") in 1982, where little children spend their days in the language, and te reo became an official language in 1987. Songs helped too: \"Poi E\" was sung entirely in te reo and was the top-selling single of 1984. Today there is a Māori Language Week every September, and kapa haka groups are common in schools."
+  },
+  {
+   "name": "Matariki, the Māori New Year",
+   "img": {
+    "src": "media/newzealand/matariki-kites.webp",
+    "alt": "A kite festival for Matariki on the summit of Mt Roskill (Puketāpapa) in Auckland, 2015.",
+    "credit": {
+     "by": "Ле Лой",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Matariki_celebration_at_Mountain_Roskill_2015.jpg"
+    },
+    "w": 600,
+    "h": 338
+   },
+   "text": "Matariki is the Māori New Year, when a star cluster rises in the winter sky. Communities celebrate with kai (food), new waiata, drumming, kapa haka and, in Auckland, kite flying. Two of the recordings on this page come from school Matariki celebrations."
+  },
+  {
+   "name": "Today: Whirimako Black, Moana and Hinewehi",
+   "img": {
+    "src": "media/newzealand/whirimako-hayles.webp",
+    "alt": "Whirimako Black singing at a microphone with Daniel Hayles at a keyboard, at Government House in Wellington in 2024.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Whirimako_Black_and_Daniel_Hayles_2024.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Modern Māori musicians mix old and new. Whirimako Black sings mostly in te reo Māori and works with taonga pūoro. Moana Maniapoto mixes haka, chants and taonga pūoro with soul and reggae. Hinewehi Mohi sang the New Zealand anthem in te reo at the 1999 Rugby World Cup, and in 2019 she produced an album of famous songs sung in te reo. Their commercial records are not open, so we show photos only."
+  },
+  {
+   "name": "Te reo metal: Alien Weaponry",
+   "img": {
+    "src": "media/newzealand/alien-weaponry.webp",
+    "alt": "A bass player stands with his instrument raised and a drummer plays behind, on the stage of the band Alien Weaponry at Hellfest in France in 2024.",
+    "credit": {
+     "by": "Selbymay",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:HF2024AlienWeaponry_6.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Alien Weaponry is a heavy metal band from Waipū. All three members have Māori ancestry, and many of their songs are written and sung in te reo Māori. This photo was taken in France in 2024, because the band tours around the world."
+  },
+  {
+   "name": "Samoan music and dance: the siva",
+   "img": {
+    "src": "media/newzealand/siva-polyfest.webp",
+    "alt": "Kia Aroha College students performing a siva Samoa at ASB Polyfest in 2015.",
+    "credit": {
+     "by": "Smita Biswas, via Auckland Libraries",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kia_Aroha_College,_Siva_performance_at_ASB_Polyfest._(POLY-D-2015-103).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Many Samoan families live in Aotearoa. At Polyfest, the big school festival in Auckland founded in Ōtara in 1976, students perform a siva Samoa, a dance with graceful hand movements, in a lava-lava skirt, a tuiga headpiece and a necklace of pandanus keys (ʻulafala). Samoa has its own page on this map, so go there to hear more."
+  },
+  {
+   "name": "Cook Islands dance",
+   "img": {
+    "src": "media/newzealand/cook-islands-polyfest.webp",
+    "alt": "Students of Sir Edmund Hillary Collegiate performing the Cook Islands dance ura piani at ASB Polyfest in 2015, in grass skirts and headpieces.",
+    "credit": {
+     "by": "Smita Biswas, via Auckland Libraries",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cook_Islands_dance_performance,_ASB_Polyfest._(POLY-D-2015-072).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Students perform the Cook Islands dance ura piani at Polyfest in 2015, in grass (kikau) skirts and headpieces. Behind them hangs a tivaevae, a patchwork cloth. At Polyfest each of Niue, Samoa, Tonga, the Cook Islands and Māori groups has its own stage."
+  },
+  {
+   "name": "Tongan dance",
+   "img": {
+    "src": "media/newzealand/tongan-dance.webp",
+    "alt": "A group of people performing a Tongan dance with their arms in a hall in New Zealand, 2016.",
+    "credit": {
+     "by": "US Embassy New Zealand",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tongan_dance_2_(29148092954).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Tongan communities in Aotearoa also share their dances and music at festivals, schools and churches. This short note cannot tell the whole story of Tongan music. It is a good reminder that Aotearoa is home to many Pacific cultures, each with its own songs."
+  },
+  {
+   "name": "Brass bands on the march",
+   "img": {
+    "src": "media/newzealand/brass-1951.webp",
+    "alt": "A brass band marching down Willis Street in Wellington in 1951, with crowds watching from both sides.",
+    "credit": {
+     "by": "Evening Post photographer, via National Library of New Zealand",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Brass_band_marching_in_Willis_Street,_Wellington,_1951.jpg"
+    },
+    "w": 1200,
+    "h": 938
+   },
+   "text": "Settlers from Britain and Ireland brought brass bands. The first bands belonged to garrisons or churches, and then community bands grew, with bandstands built in towns. This photo shows a band marching in Wellington during the national band championships in 1951."
+  },
+  {
+   "name": "Bands at the contest",
+   "img": {
+    "src": "media/newzealand/woolston-brass.webp",
+    "alt": "The Skellerup-Woolston Band of Christchurch playing in the Wellington Town Hall in 1973.",
+    "credit": {
+     "by": "Archives New Zealand",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Woolston_Brass_playing_at_the_Town_Hall_Wellington.jpg"
+    },
+    "w": 900,
+    "h": 694
+   },
+   "text": "New Zealand has regular brass band contests. In 1973 the Skellerup-Woolston Band of Christchurch played at a brass band contest in the Wellington Town Hall. Pipe bands are loved too, and New Zealand is said to have more pipe bands per person than Scotland."
+  },
+  {
+   "name": "Choirs and folk songs",
+   "img": {
+    "src": "media/newzealand/messiah-choir.webp",
+    "alt": "A choir and orchestra performing Handel's Messiah at the Michael Fowler Centre in Wellington in December 2025.",
+    "credit": {
+     "by": "Heidi Meudt",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Performance_of_the_Messiah_at_Michael_Fowler_Centre_13_Dec_2025.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Choirs are a strong tradition too. This photo shows the Orpheus Choir and Orchestra Wellington performing Handel's Messiah in December 2025. New Zealand also has its own folk songs, like the sea shanty \"Wellerman\", which is about the supply ships of the Weller brothers who traded around Otago in the 1800s."
+  },
+  {
+   "name": "The taonga pūoro revival",
+   "img": {
+    "src": "media/newzealand/instruments-nunns.webp",
+    "alt": "Some of the Māori musical instruments from the collection of Richard Nunns, on a table, 2011.",
+    "credit": {
+     "by": "Schwede66",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maori_musical_instruments_01.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Taonga pūoro were once used to call people to action, to mark the start of the day, for stories, and in ceremonies. For many years they were played less and less. In the last decades Hirini Melbourne, Richard Nunns, Brian Flintoff and the carver Clem Mellish helped to bring back their sounds. Today Māori players and makers lead this work too, such as Horomona Horo, and groups like the Haumanu Collective keep it going. Some instruments have ritual uses that belong to iwi, so we do not show or explain them here."
+  }
+ ],
+ "people": [
+  {
+   "name": "Sir Āpirana Ngata",
+   "role": "Statesman, scholar and collector of song words",
+   "years": "1874-1950",
+   "text": "A leader who worked to protect Māori culture and language. He collected old song words in the book Ngā Mōteatea, and in the early 1900s he helped to develop the action song, waiata-ā-ringa, where hand and body movements match the words.",
+   "img": {
+    "src": "media/newzealand/p-ngata.webp",
+    "alt": "A formal portrait of Āpirana Ngata, about 1905.",
+    "credit": {
+     "by": "Unidentified photographer (c. 1905), Alexander Turnbull Library",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:ĀpiranaNgata1905.jpg"
+    },
+    "w": 900,
+    "h": 1208
+   }
+  },
+  {
+   "name": "Tuini Ngāwai",
+   "role": "Songwriter, performer and teacher",
+   "years": "1910-1965",
+   "text": "A Māori songwriter, performer, teacher and shearer. In the Second World War she wrote new waiata to lift people's spirits, and with Āpirana Ngata and the Rotorua concert parties she helped shape the kapa haka programme we know today. No openly licensed photo was found."
+  },
+  {
+   "name": "Te Rangi Pai (Fanny Howie)",
+   "role": "Singer and composer",
+   "years": "1868-1916",
+   "text": "A singer and composer who belonged to Ngāti Porou and Te Whānau-ā-Apanui. Her lullaby \"Hine E Hine\" is her best-known song. From 1901 to 1905 she sang in Britain. In the photo she is in the centre of a concert party in 1906.",
+   "img": {
+    "src": "media/newzealand/p-terangipai.webp",
+    "alt": "A concert party in 1906 including Princess Te Rangi Pai, in the centre.",
+    "credit": {
+     "by": "Unknown photographer, via National Library of New Zealand",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Concert_party_including_Princess_Te_Rangi_Pai,_6_October_1906.jpg"
+    },
+    "w": 900,
+    "h": 708
+   }
+  },
+  {
+   "name": "Hirini Melbourne",
+   "role": "Composer, singer and lecturer",
+   "years": "1949-2003",
+   "text": "A composer from Ngāi Tūhoe and Ngāti Kahungunu. He played taonga pūoro, wrote many songs in te reo Māori, and helped to revive Māori music and culture. No openly licensed photo was found."
+  },
+  {
+   "name": "Richard Nunns",
+   "role": "Player and teacher of taonga pūoro",
+   "years": "1945-2021",
+   "text": "A Pākehā who learned the sounds of taonga pūoro and worked with Hirini Melbourne. After Melbourne died he was regarded as the world's leading authority on Māori instruments. He is on this page because he helped bring these instruments back into public life.",
+   "img": {
+    "src": "media/newzealand/p-nunns.webp",
+    "alt": "Richard Nunns playing a traditional Māori flute in 2011.",
+    "credit": {
+     "by": "Schwede66",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Nunns_25.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Whirimako Black",
+   "role": "Singer and actress",
+   "years": "born around 1961",
+   "text": "Born in Whakatāne. She sings mostly in te reo Māori, uses traditional song forms and works with taonga pūoro. She wears a moko kauae (a traditional chin tattoo) and was made a Member of the New Zealand Order of Merit in 2006 for services to Māori music.",
+   "img": {
+    "src": "media/newzealand/p-whirimako.webp",
+    "alt": "Whirimako Black performing at Government House in Wellington in 2024.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Whirimako_Black_2024_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1126
+   }
+  },
+  {
+   "name": "Moana Maniapoto",
+   "role": "Singer, songwriter and documentary maker",
+   "years": "born 1961",
+   "text": "One of New Zealand's most successful Indigenous artists. Her music blends haka, chants and taonga pūoro with soul, reggae and classical styles. She was inducted into the New Zealand Music Hall of Fame in 2016.",
+   "img": {
+    "src": "media/newzealand/p-moana.webp",
+    "alt": "Moana Maniapoto at the Going West Writers Fest in 2018.",
+    "credit": {
+     "by": "The Cafe (Archive)",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Moana_Maniapoto_on_The_Cafe.jpg"
+    },
+    "w": 900,
+    "h": 822
+   }
+  },
+  {
+   "name": "Dame Hinewehi Mohi",
+   "role": "Musician and producer",
+   "years": "born 1964",
+   "text": "Best known for her album Oceania (1999) and for singing the national anthem in te reo Māori at the 1999 Rugby World Cup. In 2019 she produced Waiata / Anthems, an album of well-known songs sung in te reo Māori.",
+   "img": {
+    "src": "media/newzealand/p-hinewehi.webp",
+    "alt": "Dame Hinewehi Mohi, on the left, after receiving her honour at Government House in Wellington in 2021.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hinewehi_Mohi_DNZM_investiture.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Dame Kiri Te Kanawa",
+   "role": "Opera singer",
+   "years": "born 1944",
+   "text": "Born in Gisborne and of Māori descent. She became famous around the world in 1971 after singing the Countess in Mozart's opera Le nozze di Figaro at the Royal Opera House in London. Her voice has been called warm and full.",
+   "img": {
+    "src": "media/newzealand/p-kiri.webp",
+    "alt": "Dame Kiri Te Kanawa speaking at her 80th birthday function at Government House in Auckland in 2024.",
+    "credit": {
+     "by": "Office of the Governor-General of New Zealand",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kiri_Te_Kanawa_80th_birthday_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1126
+   }
+  }
+ ],
+ "facts": [
+  "Kapa haka means \"group dance\". It is the name of Māori action songs and of the groups that perform them.",
+  "Te Matatini, the national kapa haka festival, is held every two years. The name means \"the many faces\".",
+  "Haka are performed by men and women to welcome guests, to honour achievements and occasions, and to celebrate or show respect. Māori scholars say that the idea that haka are only war dances is wrong.",
+  "Ka Mate is a haka composed around 1820 by Te Rauparaha of Ngāti Toa. It celebrates coming through danger to life.",
+  "A pōwhiri is a formal Māori welcome onto a marae, with speeches, performance, singing and finally the hongi.",
+  "Taonga pūoro are the traditional Māori instruments. Hirini Melbourne, Richard Nunns, Brian Flintoff and Clem Mellish helped to revive their sounds.",
+  "In kapa haka today poi is usually performed by women, and men have also used poi in the past. A performance includes storytelling and singing along with the swinging.",
+  "The guitar has been the usual instrument for Māori performances only since the middle of the 20th century. Hawaiian musicians introduced the steel guitar and ʻukulele in the early 1900s.",
+  "Kōhanga reo (\"language nests\") started in 1982, and the Māori Language Act 1987 made te reo Māori an official language.",
+  "\"Poi E\" by the Pātea Māori Club, sung entirely in te reo Māori, was the top-selling single of 1984 in New Zealand.",
+  "\"Kia ora\" means literally \"have life\" or \"be healthy\". \"Tēnā koe\" is a greeting to one person that also means \"thank you\".",
+  "Polyfest, a school performing arts festival, was founded in Ōtara, Auckland, in 1976, with a stage for each of the Niue, Samoa, Tonga, Cook Islands and Māori groups."
+ ],
+ "sources": [
+  {
+   "label": "Māori music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81ori_music"
+  },
+  {
+   "label": "Kapa haka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kapa_haka"
+  },
+  {
+   "label": "Te Matatini (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Te_Matatini"
+  },
+  {
+   "label": "Haka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Haka"
+  },
+  {
+   "label": "Ka Mate (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ka_Mate"
+  },
+  {
+   "label": "Pōwhiri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/P%C5%8Dwhiri"
+  },
+  {
+   "label": "Taonga pūoro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taonga_p%C5%ABoro"
+  },
+  {
+   "label": "Māori musical instruments, decline and revival (Te Ara)",
+   "url": "https://teara.govt.nz/en/maori-musical-instruments-taonga-puoro/page-4"
+  },
+  {
+   "label": "Haumanu Collective",
+   "url": "https://www.haumanucollective.com/"
+  },
+  {
+   "label": "Kōauau (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/K%C5%8Dauau"
+  },
+  {
+   "label": "Pūtātara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/P%C5%ABt%C4%81tara"
+  },
+  {
+   "label": "Poi (performance art) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Poi_(performance_art)"
+  },
+  {
+   "label": "Poi E (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Poi_E"
+  },
+  {
+   "label": "Māori language (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81ori_language"
+  },
+  {
+   "label": "Te Wiki o te Reo Māori (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Te_Wiki_o_te_Reo_M%C4%81ori"
+  },
+  {
+   "label": "Kia ora (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kia_ora"
+  },
+  {
+   "label": "Tēnā koe (Te Aka Māori Dictionary)",
+   "url": "https://maoridictionary.co.nz/search?keywords=t%C4%93n%C4%81+koe"
+  },
+  {
+   "label": "Māori Battalion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81ori_Battalion"
+  },
+  {
+   "label": "Polyfest (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Polyfest"
+  },
+  {
+   "label": "Music of New Zealand (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_New_Zealand"
+  },
+  {
+   "label": "Wellerman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wellerman"
+  },
+  {
+   "label": "Āpirana Ngata (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C4%80pirana_Ngata"
+  },
+  {
+   "label": "Tuini Ngāwai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tuini_Ng%C4%81wai"
+  },
+  {
+   "label": "Fanny Howie / Te Rangi Pai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fanny_Howie"
+  },
+  {
+   "label": "Hirini Melbourne (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hirini_Melbourne"
+  },
+  {
+   "label": "Richard Nunns (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Richard_Nunns"
+  },
+  {
+   "label": "Whirimako Black (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Whirimako_Black"
+  },
+  {
+   "label": "Moana Maniapoto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Moana_(singer)"
+  },
+  {
+   "label": "Hinewehi Mohi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hinewehi_Mohi"
+  },
+  {
+   "label": "Kiri Te Kanawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kiri_Te_Kanawa"
+  },
+  {
+   "label": "Alien Weaponry (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alien_Weaponry"
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "id": "indonesia",
+ "name": "Indonesia",
+ "tagline": "Gamelan, angklung, kecak and shadow puppets",
+ "region": "Southeast Asia",
+ "where": "Indonesia: thousands of islands, with famous music traditions on Java and Bali",
+ "intro": "On the islands of Java and Bali the great musical tradition is the gamelan, an orchestra of gongs, metal-bar instruments and drums. Gamelan players hit the instruments with mallets, and the whole group plays one interlocking pattern, with a drummer leading the way. Bali also has kecak, where a big group of men make music with voices alone. Nearby, bamboo angklung are shaken by groups of players who each ring just one note. Gamelan music also goes with wayang kulit, the shadow puppet theatre. Some gamelan sets are sacred, so on this page we show only public performances and teaching.",
+ "hello": "Say good morning in Indonesian: \"Selamat pagi!\" (seh-LAH-maht PAH-gee). To say thank you, say \"Terima kasih\" (teh-REE-mah KAH-see).",
+ "hero": {
+  "src": "media/indonesia/hero-gender-yogyakarta.webp",
+  "alt": "Two gamelan players sit with their gender, a metal-bar instrument, in Yogyakarta.",
+  "credit": {
+   "by": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Gamelan-players-with-gend%C3%A8r-01.jpg"
+  },
+  "w": 1600,
+  "h": 984
+ },
+ "listen": [
+  {
+   "title": "A gamelan piece in slendro tuning",
+   "performer": "Karawitan Marta Yogiswara, recorded 2026",
+   "instrument": "Javanese gamelan ensemble",
+   "src": "media/indonesia/gamelan-slendro.mp3",
+   "listenFor": "Slendro has five notes to the octave, with big steps between them. Listen for the gong that marks the end of each long phrase, and for many instruments playing one melody together in different speeds.",
+   "credit": {
+    "by": "Dandung Adityo Argo Prasetyo, Karawitan Marta Yogiswara",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ketawang_Sekar_Teja_Slendro_Manyura.oga"
+   },
+   "img": {
+    "src": "media/indonesia/wayang-gamelan-yogya.webp",
+    "alt": "A small gamelan ensemble behind a shadow-puppet screen in Yogyakarta, Java: gongs hang at the back and a row of bronze pots sits in front. A different group from the recording.",
+    "credit": {
+     "by": "Michael Gunther",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wayang_Performance_in_Yogyakarta,_Java_1050.jpg"
+    },
+    "w": 1200,
+    "h": 954
+   }
+  },
+  {
+   "title": "A gamelan piece in pelog tuning",
+   "performer": "Karawitan Marta Yogiswara, recorded 2026",
+   "instrument": "Javanese gamelan ensemble",
+   "src": "media/indonesia/gamelan-pelog.mp3",
+   "listenFor": "The same kind of ensemble, but now in pelog, which has seven uneven notes (players usually use five of them). Does it feel different from the slendro piece? Pelog is not tuned like a piano, so some notes may sound “out of tune” to your ears. They are not. They are just another system.",
+   "credit": {
+    "by": "Dandung Adityo Argo Prasetyo, Karawitan Marta Yogiswara",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ketawang_Mijil_Wigaringtyas_Pelog_Nem.oga"
+   },
+   "img": {
+    "src": "media/indonesia/gamelan-omah-kendeng.webp",
+    "alt": "Children from a village school in Central Java sit on stage with a gamelan and sing along with it. A different group from the recording.",
+    "credit": {
+     "by": "Kurnia Yaumil Fajar",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_Performance_by_Pasinaon_Omah_Kendeng_03.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Gender wayang: music for shadow puppets",
+   "performer": "A gamelan gender wayang ensemble in Bali, recorded 2017",
+   "instrument": "Gender wayang (Balinese metal-bar instruments)",
+   "src": "media/indonesia/gender-wayang.mp3",
+   "listenFor": "Fast, glittering patterns played with both hands on thin metal bars. Balinese instruments come in pairs tuned slightly apart, so the sound shimmers like a wave.",
+   "credit": {
+    "by": "Prateek Pattanaik",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gamelan_gender_Wayang_ensemble_accompanying_Balinese_Wayang_puppetry.wav"
+   },
+   "img": {
+    "src": "media/indonesia/bali-musicians.webp",
+    "alt": "Balinese musicians in red jackets playing a gamelan with decorated metal-bar instruments and a drum. Bali, but not necessarily gender wayang or the same group.",
+    "credit": {
+     "by": "dboy",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bali_musicians.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  },
+  {
+   "title": "Kecak: the Monkey Chant",
+   "performer": "Indonesian performers at the Indonesia Pavilion, World Expo, Shanghai",
+   "instrument": "Voices only",
+   "src": "media/indonesia/kecak.mp3",
+   "listenFor": "There are no instruments! A large group chants “cak” in interlocking rhythms that rush ahead, slow down and stop all at once.",
+   "credit": {
+    "by": "RTB45",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/RTB45/sounds/191839/"
+   },
+   "img": {
+    "src": "media/indonesia/kecak-ubud2.webp",
+    "alt": "A night kecak performance in Ubud, Bali: men in checked cloths with their arms raised around a flame.",
+    "credit": {
+     "by": "Arian Zwegers",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ubud,_kecak_dance_(6843336498).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Angklung and singing in a Javanese village",
+   "performer": "Local musicians near Borobudur, Java",
+   "instrument": "Angklung (bamboo shakers) and voice",
+   "src": "media/indonesia/angklung-village.mp3",
+   "listenFor": "Bamboo tubes ringing with a soft, wooden shimmer. Each player rings only one note, so the tune moves from player to player.",
+   "credit": {
+    "by": "RTB45",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/RTB45/sounds/253962/"
+   },
+   "img": {
+    "src": "media/indonesia/angklung-westjava.webp",
+    "alt": "Young boys in West Java in the early 1900s, each holding a bamboo angklung. An old photo from a different place in Java.",
+    "credit": {
+     "by": "Unknown author (Tropenmuseum)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Jonge_angklungspelers_West-Java_TMnr_10017867.jpg"
+    },
+    "w": 700,
+    "h": 510
+   }
+  },
+  {
+   "title": "Suling, the bamboo flute of Bali",
+   "performer": "A suling player in the Neka garden, Bali",
+   "instrument": "Suling",
+   "src": "media/indonesia/suling.mp3",
+   "listenFor": "A soft, breathy tone, and a melody that bends and floats instead of marching along.",
+   "credit": {
+    "by": "RTB45",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/RTB45/sounds/203363/"
+   },
+   "img": {
+    "src": "media/indonesia/suling-gambuh-batuan.webp",
+    "alt": "Musicians of a gambuh ensemble in Batuan, Bali, playing long bamboo suling flutes, with a drummer in front.",
+    "credit": {
+     "by": "Ni Ketut Sri Laksmi",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:09_05_07_ngayah_GAMBUH_Batuan_(_2007_%E2%80%94_PICs_)_%E2%80%94_24_JEFF_tukang_suling.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Kendang and gamelan in Bandung",
+   "src": "media/indonesia/gendang-gamelan-bandung.mp4",
+   "poster": "media/indonesia/gendang-gamelan-bandung.poster.webp",
+   "watchFor": "The kendang player sits and plays the two-headed drum with both hands. In a gamelan, the drum leads when the music speeds up, slows down or ends.",
+   "credit": {
+    "by": "Willaadrian",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gendang_and_Gamelan_in_Bandung_City.webm"
+   }
+  },
+  {
+   "title": "Children practise gamelan in Yogyakarta",
+   "src": "media/indonesia/children-gamelan-yogyakarta.mp4",
+   "poster": "media/indonesia/children-gamelan-yogyakarta.poster.webp",
+   "watchFor": "Young players learning in a courtyard. Notice how many players share one tune, and the other sounds of the day around them.",
+   "credit": {
+    "by": "Joaquim Baeta",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Watching_the_Fish_in_Masjid_Gedhe_Mataram_while_Children_Practise_Gamelan.webm"
+   }
+  },
+  {
+   "title": "Angklung and Si Cepot",
+   "src": "media/indonesia/angklung-si-cepot.mp4",
+   "poster": "media/indonesia/angklung-si-cepot.poster.webp",
+   "watchFor": "Each angklung is shaken by one player to ring its note. Si Cepot is a favourite funny character from Sundanese puppet theatre in West Java.",
+   "credit": {
+    "by": "Willaadrian",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_sound_of_angklung_and_Si_Cepot.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Saron",
+   "family": "Percussion · metal-bar instrument",
+   "img": {
+    "src": "media/indonesia/saron-demung.webp",
+    "alt": "A saron demung from a Javanese gamelan, with thick metal bars on a wooden frame.",
+    "caption": "A saron demung.",
+    "credit": {
+     "by": "Culturehistory",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_Jawa_Saron_Demung_Anyar.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A saron has a row of thick bronze bars. A player hits the bars with a mallet. A gamelan has saron in three sizes: demung (big), barung (medium) and peking (small). The Play it! keys are real notes from a saron barung in slendro tuning. The keys are numbered the Javanese way: 1, 2, 3, 5, 6 (no 4!). They are not tuned like a piano.",
+   "play": "saron"
+  },
+  {
+   "name": "Bonang",
+   "family": "Gongs · row of small gongs",
+   "img": {
+    "src": "media/indonesia/bonang.webp",
+    "alt": "A bonang barung and bonang panerus, two racks of small tuned gongs.",
+    "caption": "Bonang barung and panerus at STSI Surakarta.",
+    "credit": {
+     "by": "Giovanni Sciarrino",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bonang_barung_and_panerus._STSI_Surakarta.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The bonang is a rack of tuned brass pots set in a frame. It comes in two sizes, barung (medium) and panerus (small), and is hit with sticks."
+  },
+  {
+   "name": "Gender",
+   "family": "Percussion · thin metal bars",
+   "img": {
+    "src": "media/indonesia/gender-wayang.webp",
+    "alt": "A gamelan gender wayang ensemble in Bali, with players sitting behind their metal-bar instruments.",
+    "caption": "A gender wayang ensemble.",
+    "credit": {
+     "by": "Andrea Tashik",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_gender_wayang%2C_Puri_Lumbung_Jan_2012_Made_Terip_and_Ketut_Mostal.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A gender has thin bronze bars. In Bali, a very small gamelan of gender, called gender wayang, plays for shadow-puppet plays. Balinese instruments are made in pairs and tuned a little apart, so the sound shimmers."
+  },
+  {
+   "name": "Kendang",
+   "family": "Percussion · two-headed drum",
+   "img": {
+    "src": "media/indonesia/kendang-ageng.webp",
+    "alt": "A big kendang ageng drum from a Javanese gamelan.",
+    "caption": "A kendang ageng.",
+    "credit": {
+     "by": "Culturehistory",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_Jawa_-_Kendang_Ageng_%282%29.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The kendang is a drum with a skin on each end. The player sits and plays it with the hands, and it leads the gamelan: it sets the speed and tells the others when to change or stop. Java has big (ageng), medium (ciblon) and small (ketipung) kendang. The Play it! pads are real strokes. Try “dha, tak, tak, dlang” and finish with the gong.",
+   "play": "kendang"
+  },
+  {
+   "name": "Gong ageng and kempul",
+   "family": "Gongs · hanging gongs",
+   "img": {
+    "src": "media/indonesia/gong-kempul.webp",
+    "alt": "A gong kempul hanging in a Javanese gamelan.",
+    "caption": "A gong kempul.",
+    "credit": {
+     "by": "Culturehistory",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_Jawa_Indonesia_Gong_Kempul.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The gong ageng is the biggest gong in the gamelan. When it sounds, a long musical phrase (a gongan) ends. Smaller hanging gongs, called kempul, play in the gamelan too."
+  },
+  {
+   "name": "Angklung",
+   "family": "Shaken bamboo",
+   "img": {
+    "src": "media/indonesia/angklung-g.webp",
+    "alt": "A single-note angklung, two bamboo tubes hanging in a bamboo frame.",
+    "caption": "A single-note angklung (G).",
+    "credit": {
+     "by": "Crisco 1492",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Single_note_angklung_%28%27G%27%29%2C_2015-05-21.jpg"
+    },
+    "w": 900,
+    "h": 1346
+   },
+   "text": "An angklung is a frame with bamboo tubes tuned to one note. You hold the frame and shake it, and the tubes ring. One player plays one note, so a tune needs a whole group. UNESCO listed angklung in 2010. It is a great one for a classroom: give out the notes and play a tune together!"
+  },
+  {
+   "name": "Suling",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/indonesia/suling-met.webp",
+    "alt": "An older man in a Balinese headcloth blowing a long bamboo suling in a Gambuh ensemble in Bali.",
+    "caption": "A suling played in a Gambuh performance in Bali.",
+    "credit": {
+     "by": "RaiyaniM",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Seruling_Gambuh_Bali.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "The suling is a bamboo flute found in Java and Bali, and it is heard with gamelan."
+  },
+  {
+   "name": "Rebab",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/indonesia/rebab-met.webp",
+    "alt": "A Javanese rebab, a two-stringed bowed instrument with a round body and a long neck, standing on a stand next to a gamelan in a museum.",
+    "caption": "A rebab beside a gamelan in a music museum.",
+    "credit": {
+     "by": "Malibugalz",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rebab_-_Museum_Musik_Dunia.jpg"
+    },
+    "w": 960,
+    "h": 1280
+   },
+   "text": "The rebab is a bowed string instrument. It is one of the instruments of the Javanese gamelan."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Gamelan",
+   "img": {
+    "src": "media/indonesia/gamelan-kraton.webp",
+    "alt": "A big gamelan at the Sultan’s Palace in Yogyakarta, with a rack of brass pots in front.",
+    "credit": {
+     "by": "Michael Gunther",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gamelan_in_the_Yogyakarta_Kraton%2C_Java_1124.jpg"
+    },
+    "w": 1600,
+    "h": 1200
+   },
+   "text": "A full gamelan is a set of instruments tuned together, so each set has its own sound. Many players share one tune, and the kendang drum leads. UNESCO added gamelan to its heritage list in 2021."
+  },
+  {
+   "name": "Kecak",
+   "img": {
+    "src": "media/indonesia/kecak-ubud.webp",
+    "alt": "Kecak performers seated in circles at an open stage in Ubud, Bali, acting a part of the Ramayana.",
+    "credit": {
+     "by": "Jakub Hałun",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Balinese_dance_in_Ubud%2C_Kecak%2C_20220822_1839_0179.jpg"
+    },
+    "w": 1600,
+    "h": 816
+   },
+   "text": "Kecak is a Balinese performance with no instruments. A large group of men chant “cak” and use their voices as the orchestra while dancers act out part of the Ramayana. It grew out of a ritual dance, and it became a stage show for audiences in the 1930s."
+  },
+  {
+   "name": "Wayang kulit",
+   "img": {
+    "src": "media/indonesia/wayang-kulit.webp",
+    "alt": "A wayang kulit shadow puppet show with a dalang and puppets in front of a screen.",
+    "credit": {
+     "by": "FaizAttariqi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pertunjukan_Wayang_Kulit.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Wayang kulit is theatre with flat leather puppets. A dalang (puppeteer) moves them in front of a lit screen while a gamelan and singers play. The stories often come from the Ramayana and Mahabharata. UNESCO named wayang a Masterpiece in 2003."
+  },
+  {
+   "name": "Angklung orchestras",
+   "img": {
+    "src": "media/indonesia/angklung-udjo.webp",
+    "alt": "An angklung performance at Saung Angklung Udjo in Bandung.",
+    "credit": {
+     "by": "Irhanz",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pertunjukan_Angklung_di_Saung_Angklung_Udjo.jpg"
+    },
+    "w": 1600,
+    "h": 988
+   },
+   "text": "Angklung groups can have dozens of players. Each section holds the same note and shakes it together. Saung Angklung Udjo in Bandung has regular shows and workshops."
+  }
+ ],
+ "people": [
+  {
+   "name": "Waldjinah",
+   "role": "Singer of Javanese keroncong",
+   "years": "born 1945",
+   "text": "From Surakarta (Solo). She won a radio singing contest in 1958 and went on to record hundreds of songs. Her hit “Walang Kekek” brought Javanese keroncong to listeners all over Indonesia.",
+   "img": {
+    "src": "media/indonesia/p-waldjinah.webp",
+    "alt": "Waldjinah on stage with the Orkes Keroncong Bintang Surakarta.",
+    "credit": {
+     "by": "Tong Tong Fair/Festival",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Waldjinah_met_Orkes_Keroncong_Bintang_Surakarta_Tong_Tong_Fair2.jpg"
+    },
+    "w": 800,
+    "h": 534
+   }
+  },
+  {
+   "name": "Anggun",
+   "role": "Singer and songwriter",
+   "years": "born 1974",
+   "text": "Born in Jakarta. She was a teenage rock star in Indonesia, then moved to Europe and sings in Indonesian, English and French. She represented France at Eurovision in 2012.",
+   "img": {
+    "src": "media/indonesia/p-anggun.webp",
+    "alt": "Anggun at a film festival in 2026.",
+    "credit": {
+     "by": "CaseyJNewell",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Anggun_at_Sundance_Film_Festival_2026-1_%28cropped%29.jpg"
+    },
+    "w": 900,
+    "h": 1128
+   }
+  },
+  {
+   "name": "Titiek Puspa",
+   "role": "Singer, songwriter and actress",
+   "years": "1937–2025",
+   "text": "She began singing on the radio in 1954 and kept writing songs and performing for more than 70 years. She won Indonesia’s National Pop Song Festival in 1974 with “Cinta”.",
+   "img": {
+    "src": "media/indonesia/p-titiek-puspa.webp",
+    "alt": "Titiek Puspa on the cover of a 1963 magazine.",
+    "credit": {
+     "by": "Unknown (Varia magazine staff)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Titiek_Puspa_Varia_cover_%E2%80%93_cropped.jpg"
+    },
+    "w": 900,
+    "h": 1292
+   }
+  },
+  {
+   "name": "Rahayu Supanggah",
+   "role": "Composer",
+   "years": "1949–2020",
+   "text": "From Boyolali, Java. He wrote more than 100 pieces, including the music for the stage work I La Galigo. He also won an Asian Film Award for the music of Opera Jawa.",
+   "img": {
+    "src": "media/indonesia/p-supanggah.webp",
+    "alt": "Rahayu Supanggah at a forum in Singapore in 2004.",
+    "credit": {
+     "by": "Meutia Chaerani / Indradi Soemardjan",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Supanggah_2004.JPG"
+    },
+    "w": 800,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Rhoma Irama",
+   "role": "Dangdut singer and guitarist",
+   "years": "born 1946",
+   "text": "Known as “Raja Dangdut”, the King of Dangdut. In 1970 he formed Orkes Melayu Soneta, called the first dangdut group. Dangdut is Indonesian pop with a driving drum beat and is loved all over the country.",
+   "img": {
+    "src": "media/indonesia/p-rhoma-irama.webp",
+    "alt": "Rhoma Irama.",
+    "credit": {
+     "by": "Arsip Film Indonesia",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rhoma_Irama.jpg"
+    },
+    "w": 520,
+    "h": 694
+   }
+  }
+ ],
+ "facts": [
+  "The word “gamelan” comes from the Javanese gamel, which means to strike or hit with a mallet.",
+  "Slendro has five notes to the octave. Pelog has seven uneven notes, usually played in sets of five. Each gamelan is tuned as its own set, so the notes do not match a piano.",
+  "Balinese instruments are built in pairs and tuned slightly apart. The two notes beat against each other, making a shimmering sound called ombak, “wave”.",
+  "The kendang drum sets the tempo of a gamelan piece and tells the players when to change sections or stop.",
+  "Angklung is played by groups: each player shakes one note. UNESCO listed it in 2010.",
+  "Kecak uses no instruments. Dozens of men make the rhythm with their voices, chanting “cak”.",
+  "The sasando, from the island of Rote, has 28 strings (56 in the double-string kind) inside a fan of dried palm leaves that makes it louder.",
+  "The name “dangdut” copies the sound of the drum: “dang” and “ndut”. Dangdut grew in Java in the late 1960s."
+ ],
+ "sources": [
+  {
+   "label": "Gamelan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gamelan"
+  },
+  {
+   "label": "Kendang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kendang"
+  },
+  {
+   "label": "Gong ageng (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gong_ageng"
+  },
+  {
+   "label": "Angklung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Angklung"
+  },
+  {
+   "label": "Kecak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kecak"
+  },
+  {
+   "label": "Wayang puppet theatre (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063"
+  },
+  {
+   "label": "Sasando (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sasando"
+  },
+  {
+   "label": "Dangdut (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dangdut"
+  },
+  {
+   "label": "Waldjinah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Waldjinah"
+  },
+  {
+   "label": "Anggun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Anggun"
+  },
+  {
+   "label": "Titiek Puspa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Titiek_Puspa"
+  },
+  {
+   "label": "Rahayu Supanggah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rahayu_Supanggah"
+  },
+  {
+   "label": "Rhoma Irama (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rhoma_Irama"
+  }
+ ]
+}

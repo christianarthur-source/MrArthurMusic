@@ -1,0 +1,518 @@
+{
+ "id": "iceland",
+ "name": "Iceland",
+ "tagline": "Chanted sagas, the one-string langspil, church choirs and a glass concert hall",
+ "region": "Europe",
+ "where": "Iceland: an island in the North Atlantic, with its capital Reykjavík in the south-west",
+ "intro": "Icelanders have told long stories in song for about 700 years. These chanted tales are called rímur (say “REE-mur”). A kvæðamaður (say “KVY-tha-mah-thur”) is someone who chants them, and they are usually sung without instruments. Iceland also has its own old string instruments, the langspil and the fiðla, and a long tradition of singing in two parts, called tvísöngur. People sing in church choirs, and the glass concert hall Harpa stands on the harbour in Reykjavík. Today Iceland is also known for groups such as Sigur Rós, Of Monsters and Men and Árstíðir, and for singers such as Björk.",
+ "hello": "Say hello in Icelandic: “Halló!” (say “hah-LOH”), or “Góðan daginn” (say “GOH-thahn DY-in”, “good day”)",
+ "hero": {
+  "src": "media/iceland/hero.webp",
+  "alt": "Members of the Icelandic group Árstíðir singing together on a stage at the TFF Rudolstadt festival in 2013. One person holds an acoustic guitar.",
+  "credit": {
+   "by": "Schorle",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Árstíðir_03.JPG"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Rímur af Göngu-Hrólfi, by Bólu-Hjálmar",
+   "performer": "A chanter not named on Wikimedia Commons (uploaded by Thorsteinn1996 in 2022)",
+   "instrument": "Rímur (chanted epic poem, voice)",
+   "src": "media/iceland/rimur-gongu-hrolfur.mp3",
+   "listenFor": "One voice chanting a long story, line after line. Listen for the tune that comes back again and again, and how each short line ends. The title names the epic hero Göngu-Hrólfur. The Commons page does not say who the chanter is.",
+   "credit": {
+    "by": "Thorsteinn1996",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:05_Rímur_Af_Göngu-Hrólfi_Eftir_Bólu-Hjálmar.ogg"
+   },
+   "img": {
+    "src": "media/iceland/bola-memorial.webp",
+    "alt": "A tall stone memorial column covered in orange lichen, topped by a small harp shape with strings, standing in a grassy field with spruce trees behind. The Commons file calls it the memorial for the poet Bólu-Hjálmar Jónsson at Bóla in Skagafjörður, northern Iceland. He wrote this ríma. The picture shows the poet’s memorial, not the chanter.",
+    "credit": {
+     "by": "Navaro",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:B%C3%B3lu-Hj%C3%A1lmar_minnismerki2.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "Andrarímur, chanted by Kjartan and Margrét",
+   "performer": "Kjartan and Margrét Hjálmars börn (the Commons description says “Kjartan og Margrét Hjálmars börn kveða”)",
+   "instrument": "Rímur (chanted epic poem, voice)",
+   "src": "media/iceland/andrarimur.mp3",
+   "listenFor": "Two people chanting the Rímur of Andri jarl (an earl), a poem by the priest Hannes Bjarnason and Gísli Konráðsson. Notice that rímur are chanted, not sung like a pop song. Rhymes and repeated sounds help the words stick together.",
+   "credit": {
+    "by": "Thorsteinn1996",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrarímur.ogg"
+   },
+   "img": {
+    "src": "media/iceland/huslestur.webp",
+    "alt": "A painting by August Schiøtt of a húslestur (house reading) in an Icelandic baðstofa, the farm living room. Rímur were regularly chanted in rooms like this in earlier centuries.",
+    "credit": {
+     "by": "Thorsteinn1996 (painting by August Schiøtt)",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Huslesturrimur2022.png"
+    },
+    "w": 1080,
+    "h": 886
+   }
+  },
+  {
+   "title": "Núma rímur, chanted by Þuríður Friðriksdóttir, 1930s",
+   "performer": "Þuríður Friðriksdóttir (1887–1954), recorded between 1934 and 1939",
+   "instrument": "Rímur (chanted epic poem, voice)",
+   "src": "media/iceland/numa-rimur-1930s.mp3",
+   "listenFor": "A woman chanting a piece of Núma rímur by the poet Sigurður Breiðfjörð. She brought this tune to the chanters’ society Iðunn. This is an old 1930s recording, so it sounds crackly, but you can hear a real chanter and a tune that is still used today.",
+   "credit": {
+    "by": "Þuríður Friðriksdóttir (chanter), recorded in the 1930s",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Numa_rimur_extract.ogg"
+   },
+   "img": {
+    "src": "media/iceland/leifs-recording.webp",
+    "alt": "A 1934 photo of Jón Leifs recording old folk songs in Iceland: a man in a suit works a recording machine with a horn while two older men sit beside it on a doorstep. The file names the two older men as Björn Friðriksson and Jósep Húnfjörð. Different singers from the recording, but the same time and the same kind of work.",
+    "credit": {
+     "by": "Willem van de Poll",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:De_musikoloog_Jón_Leifs_legt_oude_volksliedjes_vast._Twee_oudere_IJslandse_manne,_Bestanddeelnr_190-0303.jpg"
+    },
+    "w": 1200,
+    "h": 870
+   }
+  },
+  {
+   "title": "Björt mey og hrein (Bright maiden and pure), about 1903–1912",
+   "performer": "Bjarni Þorkelsson, recorded by Jón Pálsson on an Edison phonograph between 1903 and 1912",
+   "instrument": "Folk song (voice)",
+   "src": "media/iceland/bjort-mey-og-hrein.mp3",
+   "listenFor": "One of the oldest recordings of Icelandic singing. The words are by Stefán Ólafsson (1619–1688), and the tune came from an old Polish folk song. Expect lots of crackle, and listen through it for the tune and the old way of singing.",
+   "credit": {
+    "by": "Jón Pálsson (recordist), singer Bjarni Þorkelsson",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bjort_mey_og_hrein.ogg"
+   },
+   "img": {
+    "src": "media/iceland/p-bjarni.webp",
+    "alt": "Bjarni Þorsteinsson (1861–1938), the composer who collected Icelandic folk songs. He published the notes of this song in his book. He is not the singer on the recording.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:BjarniÞorsteinssonComposer.jpg"
+    },
+    "w": 600,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [],
+ "instruments": [
+  {
+   "name": "Langspil",
+   "local": "(say “LOWNG-spill”)",
+   "family": "String · drone zither",
+   "img": {
+    "src": "media/iceland/langspil-museum.webp",
+    "alt": "A langspil, a long narrow wooden string instrument, on display in the National Museum of Iceland in Reykjavík.",
+    "caption": "A langspil in the National Museum of Iceland.",
+    "credit": {
+     "by": "Jo Dusepo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Langspil.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "The langspil is a long, narrow Icelandic zither with one melody string and usually two drone strings. A player can pluck it, bow it or hammer it. Many were built from driftwood. A book about how to play it appeared in 1855. In the 1960s the singer Anna Þórhallsdóttir began a revival, and it is still going today."
+  },
+  {
+   "name": "Langspil (with a bow)",
+   "local": "(say “LOWNG-spill”)",
+   "family": "String · bowed drone zither",
+   "img": {
+    "src": "media/iceland/langspil-bow.webp",
+    "alt": "A langspil from Iceland with its bow. It has two strings: one for the melody and one drone string.",
+    "caption": "A langspil and its short bow: one melody string, one drone string.",
+    "credit": {
+     "by": "Neitram",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Langspil_with_bow.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A bow makes a long, singing note on the melody string while the drone string hums along. Here is a langspil with two strings and its short bow."
+  },
+  {
+   "name": "Fiðla",
+   "local": "(Icelandic fiddle, say “FITH-la”)",
+   "family": "String · bowed box fiddle",
+   "img": {
+    "src": "media/iceland/fidla.webp",
+    "alt": "A fiðla, an old Icelandic bowed instrument with a carved scroll and tuning pegs, lying in a glass case with its bow in the National Museum of Iceland.",
+    "caption": "A fiðla in the National Museum of Iceland.",
+    "credit": {
+     "by": "Jo Dusepo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fiðla.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The fiðla is a long, thin wooden box with two metal strings, played with a bow. It is not the same as a violin. It was described in the 1700s, and it was mostly out of use by the middle of the 1800s. Few fiðlur survive, so a museum is the best place to see one."
+  },
+  {
+   "name": "Church organ",
+   "local": "(Icelandic: orgel)",
+   "family": "Keyboard · pipe organ",
+   "img": {
+    "src": "media/iceland/organ.webp",
+    "alt": "The pipe organ of Hallgrímskirkja, a church in Reykjavík.",
+    "caption": "The organ of Hallgrímskirkja church, Reykjavík.",
+    "credit": {
+     "by": "Tony Hisgett",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_Organ_2_(25117542710).jpg"
+    },
+    "w": 1200,
+    "h": 818
+   },
+   "text": "Pipe organs came to Iceland in the 1800s, and reed organs (harmoniums) soon followed. Church music grew from there: hymns, choirs and organists. Hallgrímskirkja, the biggest church in Iceland, is named after the poet Hallgrímur Pétursson (1614–1674), who wrote many hymns."
+  },
+  {
+   "name": "Voice: rímur chanting",
+   "local": "(kvæðamaður: “KVY-tha-mah-thur”)",
+   "family": "Voice · chanted verse",
+   "img": {
+    "src": "media/iceland/badstofa-laugar.webp",
+    "alt": "Inside a baðstofa, the living and sleeping room of an old Icelandic farm, in the museum at Laugar in Sælingsdalur. It has wooden walls and a slanted wooden ceiling, a bed with a woollen blanket, a washbasin with a jug and a spinning wheel. No people are shown. Rímur were chanted in rooms like this in earlier centuries.",
+    "caption": "A baðstofa, the farm living room where rímur were chanted in earlier centuries.",
+    "credit": {
+     "by": "Christian Bickel fingalo",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Laugar_Museum_03.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The oldest “instrument” in Iceland is the voice. A kvæðamaður chants rímur, long poems made of four-line verses that rhyme and repeat sounds. Chanters often sing without instruments, and the tunes pass from person to person."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Rímur: stories in verse",
+   "img": {
+    "src": "media/iceland/flateyjarbok.webp",
+    "alt": "A page of the Flateyjarbók manuscript with Ólafs ríma Haraldssonar, a ríma about King Ólafr Haraldsson.",
+    "credit": {
+     "by": "Thorsteinn1996",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Flateyjarbokin_2022-06-15_at_22.30.38.png"
+    },
+    "w": 669,
+    "h": 910
+   },
+   "text": "Rímur are long poems that tell sagas as rhymed verse. The oldest ríma that survives in a manuscript is Ólafs ríma Haraldssonar, in the Flateyjarbók. Poets kept writing rímur for centuries, and chanters kept chanting them at home. In 1929 a society called Iðunn started a revival of the tradition."
+  },
+  {
+   "name": "Church choirs",
+   "img": {
+    "src": "media/iceland/choir-akureyri.webp",
+    "alt": "Kór Akureyrarkirkju, the choir of Akureyri Church, singing at a Christmas concert in December 2013.",
+    "credit": {
+     "by": "Daníel Starrason",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kor_Akureyrakirkju_2013.jpg"
+    },
+    "w": 800,
+    "h": 534
+   },
+   "text": "After Iceland became Christian about the year 1000, plainchant was sung in churches. Some of it was sung in two parts, called tvísöngur. Today choirs sing hymns in church, such as “Heyr himna smiður”, a hymn with words from 1208. This is the choir of Akureyri Church, in the north."
+  },
+  {
+   "name": "Árstíðir: harmony today",
+   "img": {
+    "src": "media/iceland/arstidir-cafe.webp",
+    "alt": "The group Árstíðir playing guitars and a keyboard in Café Rosenberg in 2020.",
+    "credit": {
+     "by": "Berserkur",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Árstíðir_2020.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Árstíðir (“Seasons”) is an Icelandic band from Reykjavík where every member sings. They became famous in 2013 for singing the hymn “Heyr himna smiður” without instruments in a German train station. They mix folk, classical music and pop."
+  },
+  {
+   "name": "Folk dance",
+   "img": {
+    "src": "media/iceland/folk-dancers.webp",
+    "alt": "Dancers in dark traditional dress with checked shawls and aprons holding hands in a circle on a lawn in front of old wooden buildings at the Westfjords Folk Museum in Ísafjörður, Iceland.",
+    "credit": {
+     "by": "David Stanley",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Folk_Dancers,_Isafjordur_(4899625494).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "In the early 1700s, dances such as the polka, waltz and reel came to Iceland from Denmark. They are now called gömlu dansarnir, “the old dances”. The photo shows dancers at the Westfjords Folk Museum in Ísafjörður, but it does not say which dance they are doing."
+  },
+  {
+   "name": "The langspil today",
+   "img": {
+    "src": "media/iceland/langspil-thordur.webp",
+    "alt": "Þórður Tómasson of Skógar, Iceland, playing the langspil.",
+    "credit": {
+     "by": "Neitram",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Thordur_playing_the_langspil.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Þórður Tómasson of Skógar is one of the players named for the langspil revival. Today a number of bands and players use it, and the yearly folk-song festival in Siglufjörður gives it an important place. Some schools teach children to build and play their own."
+  },
+  {
+   "name": "Harpa concert hall",
+   "img": {
+    "src": "media/iceland/harpa.webp",
+    "alt": "Inside a concert hall in Reykjavík, Harpa, with red-lined balconies, ceiling lights and a table set up on the floor.",
+    "credit": {
+     "by": "Manuelarosi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Harpa_(concert_hall).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Harpa opened with a concert on 4 May 2011. Its coloured glass front was inspired by the basalt rock of Iceland. The Iceland Symphony Orchestra has played there since 2011. Harpa also hosts festivals and many other kinds of music."
+  },
+  {
+   "name": "Þorrablót: a midwinter feast",
+   "img": {
+    "src": "media/iceland/thorrablot.webp",
+    "alt": "Stuðlabandið playing on a lit stage in front of a large crowd seated at tables at Kópavogsblótið 2023.",
+    "credit": {
+     "by": "Fannar182",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kopavogsblotid.jpg"
+    },
+    "w": 1200,
+    "h": 758
+   },
+   "text": "Þorrablót is a midwinter festival in the Icelandic month of Þorri, between mid-January and mid-February. People gather for a dinner, speeches, poems and songs, and often a band plays dance music. The modern festival began in the 1800s. The photo shows a band at Kópavogsblótið in 2023, which the description calls the biggest þorrablót in the world."
+  }
+ ],
+ "people": [
+  {
+   "name": "Anna Þórhallsdóttir",
+   "role": "Singer who revived the langspil",
+   "years": "active from the 1960s",
+   "text": "In the 1960s Anna Þórhallsdóttir saw that the langspil was disappearing from Icelandic music. She led a revival that is still going today."
+  },
+  {
+   "name": "Björk",
+   "role": "Singer, songwriter and composer",
+   "years": "born 1965",
+   "text": "Born in Reykjavík. She began her music career at age 11 and became lead singer of the Sugarcubes by 21. Her a cappella album Medúlla came out in 2004.",
+   "img": {
+    "src": "media/iceland/p-bjork.webp",
+    "alt": "Björk performing at Big Day Out in Melbourne in 2008.",
+    "credit": {
+     "by": "one_schism (Flickr)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Björk_-_BDA.jpg"
+    },
+    "w": 900,
+    "h": 638
+   }
+  },
+  {
+   "name": "Hildur Guðnadóttir",
+   "role": "Cellist and composer",
+   "years": "born 1982",
+   "text": "A classically trained cellist. Her music for the film Joker won an Academy Award. She was the first solo female composer to win the Oscar, the BAFTA and the Golden Globe for a score.",
+   "img": {
+    "src": "media/iceland/p-hildur.webp",
+    "alt": "Two women in dark clothes standing in front of a Zurich Film Festival sponsor wall in 2025. The Commons file is titled for Hildur Gudnadottir, so she is one of them; the page does not say which.",
+    "credit": {
+     "by": "Quejaytee",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hildur_Gudnadottir_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg"
+    },
+    "w": 900,
+    "h": 1126
+   }
+  },
+  {
+   "name": "Emilíana Torrini",
+   "role": "Singer and songwriter",
+   "years": "born 1977",
+   "text": "Her song “Jungle Drum” reached number one in Germany, Austria, Belgium and Iceland. She also sang “Gollum’s Song” for the film The Lord of the Rings: The Two Towers.",
+   "img": {
+    "src": "media/iceland/p-torrini.webp",
+    "alt": "Emiliana Torrini performing at the Stockholm jazz festival in 2009.",
+    "credit": {
+     "by": "Benoît Derrier",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Emiliana_Torrini_@_Stockholm_jazz_fest.jpg"
+    },
+    "w": 900,
+    "h": 598
+   }
+  },
+  {
+   "name": "Steindór Andersen",
+   "role": "Rímur chanter",
+   "years": "1954–2025",
+   "text": "Known for his rímur chanting. He worked with the band Sigur Rós on the 2001 EP Rímur, and with Hilmar Örn Hilmarsson on the 2013 album Stafnbúi.",
+   "img": {
+    "src": "media/iceland/p-andersen.webp",
+    "alt": "A bearded man in front of a microphone, named by the Commons file as Steindór Andersen at Iceland Airwaves in 2010.",
+    "credit": {
+     "by": "Janus Bahs Jacquet",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Steindór_Andersen.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "name": "Jón Leifs",
+   "role": "Composer and folk-song collector",
+   "years": "1899–1968",
+   "text": "Between 1925 and 1928 he travelled around Iceland three times to record folk songs, including in his home county of Húnavatnssýsla in the north.",
+   "img": {
+    "src": "media/iceland/p-leifs.webp",
+    "alt": "Jón Leifs in front of a microphone in 1934, in a photo from the Dutch National Archives.",
+    "credit": {
+     "by": "Willem van de Poll",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:IJslandse_componist,_musicoloog_en_dirigent_Jón_Leifs_voor_een_microfoon,_Bestanddeelnr_190-0311.jpg"
+    },
+    "w": 900,
+    "h": 1234
+   }
+  }
+ ],
+ "facts": [
+  "Rímur are epic tales sung as rhyming, alliterating ballads, usually without instruments. They go back to the 14th century and to the poetry of the Viking-Age skalds.",
+  "Rímur were the main epic poetry of Iceland for centuries: about 248 are known from the 1700s and 505 from the 1800s.",
+  "A modern revival of rímur began in 1929 with the founding of the society Iðunn.",
+  "The langspil is an Icelandic drone zither with one melody string and usually two drone strings. It can be plucked, bowed or hammered.",
+  "The langspil has an important place in the yearly folk-song festival in Siglufjörður, and some schools teach children to build their own.",
+  "Tvísöngur is plainchant sung in two parts. A bishop tried to ban it about 1220, but it appears in manuscripts from the 15th to the 18th centuries.",
+  "The hymn “Heyr himna smiður” has words from 1208 by Kolbeinn Tumason and music from 1973 by Þorkell Sigurbjörnsson.",
+  "Harpa concert hall in Reykjavík opened with a concert on 4 May 2011.",
+  "The Icelandic band Hatari took part in the Eurovision Song Contest in 2019 and came 10th in the final."
+ ],
+ "sources": [
+  {
+   "label": "Rímur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/R%C3%ADmur"
+  },
+  {
+   "label": "Music of Iceland (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Iceland"
+  },
+  {
+   "label": "Langspil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Langspil"
+  },
+  {
+   "label": "Icelandic fiddle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Icelandic_fiddle"
+  },
+  {
+   "label": "Árstíðir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C3%81rst%C3%AD%C3%B0ir"
+  },
+  {
+   "label": "Harpa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)"
+  },
+  {
+   "label": "Hallgrímskirkja (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja"
+  },
+  {
+   "label": "Þorrablót (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C3%9Eorrabl%C3%B3t"
+  },
+  {
+   "label": "Björk (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rk"
+  },
+  {
+   "label": "Hildur Guðnadóttir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hildur_Gu%C3%B0nad%C3%B3ttir"
+  },
+  {
+   "label": "Emilíana Torrini (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Emil%C3%ADana_Torrini"
+  },
+  {
+   "label": "Steindór Andersen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Steind%C3%B3r_Andersen"
+  },
+  {
+   "label": "Jón Leifs (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/J%C3%B3n_Leifs"
+  },
+  {
+   "label": "Sigur Rós (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sigur_R%C3%B3s"
+  },
+  {
+   "label": "Of Monsters and Men (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Of_Monsters_and_Men"
+  },
+  {
+   "label": "Iceland Symphony Orchestra (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Iceland_Symphony_Orchestra"
+  },
+  {
+   "label": "Rímur recordings and other Icelandic audio (Wikimedia Commons, Category: Rímur)",
+   "url": "https://commons.wikimedia.org/wiki/Category:R%C3%ADmur"
+  },
+  {
+   "label": "Musical instruments of Iceland (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Musical_instruments_of_Iceland"
+  }
+ ]
+}

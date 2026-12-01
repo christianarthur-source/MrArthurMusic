@@ -1,0 +1,1058 @@
+{
+ "id": "morocco",
+ "name": "Morocco",
+ "tagline": "Gnawa guembri and iron castanets, Andalusi orchestras, Amazigh ahidous circles and the great square of Marrakesh",
+ "region": "North Africa",
+ "where": "Morocco, in the north-west corner of Africa, between the Atlantic Ocean and the Mediterranean Sea. This page visits Essaouira and Marrakesh, Fez, Meknes and Tetouan, the Atlas Mountains and the Souss and the desert in the south",
+ "intro": "Morocco has many musical worlds side by side. The Amazigh (Berber) people, who are indigenous to North Africa, have their own languages and their own songs and dances, like ahidous in the Middle Atlas and ahwash in the south. Gnawa music grew from West African traditions brought to Morocco centuries ago, and it is built on the deep guembri and iron castanets called qraqeb. In cities like Fez and Tetouan, orchestras keep alive the Andalusi music of medieval Spain, and Chaabi, the “popular” music, comes from squares, cafes and weddings. Moroccan Jewish musicians have also been part of this story. Some music here belongs to religious ceremonies, and those are private. We show only what is shared in public.",
+ "hello": "Say hello in Moroccan Arabic (Darija): \"Salam!\" (sah-LAHM), then ask \"Labas?\" (lah-BAHSS), which means \"How are you?\". In Tamazight, the Amazigh language, you can say \"Azul!\" (ah-ZOOL)",
+ "hero": {
+  "src": "media/morocco/hero.webp",
+  "alt": "The musical group Izem Ifrane performing ahidous, a group song and dance of the Middle Atlas, in Ifrane, Morocco, in March 2023.",
+  "credit": {
+   "by": "Mounir Neddi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:The_musical_group_IZEM_IFRANE_for_Ahidous_art.jpg"
+  },
+  "wide": true,
+  "w": 1600,
+  "h": 766
+ },
+ "listen": [
+  {
+   "title": "Gnawa-style drums and singing in Marrakesh",
+   "performer": "Unnamed musicians playing live in Marrakesh, recorded with a phone by cartavetrata (2025)",
+   "instrument": "Drums and voices (the uploader’s title says Gnawa)",
+   "src": "media/morocco/gnawa-marrakesh-drums.mp3",
+   "listenFor": "Drums and voices play together, live in Marrakesh. The uploader labels it “Berber music (Gnawa)”. We know only that it was recorded live in Marrakesh and who recorded it, so we cannot name the group.",
+   "credit": {
+    "by": "cartavetrata",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/cartavetrata/sounds/832530/"
+   },
+   "img": {
+    "src": "media/morocco/gnawa-jemaa.webp",
+    "alt": "Black-and-white photo of Gnaoua musicians in the Jemaa el-Fnaa, the big square of Marrakesh: two men with large drums, one with iron castanets, and a dancer passing at left. They are not the musicians on this recording.",
+    "credit": {
+     "by": "Sunride1980",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jamaa-fna.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "title": "A band from the south: qraqeb, guembri and singing",
+   "performer": "An unnamed band playing for visitors in south Morocco, recorded by Laurence Luce (kevp888) in 2015",
+   "instrument": "Qraqeb, a guembri (the recordist “guesses”), drums and men singing",
+   "src": "media/morocco/sahara-band.mp3",
+   "listenFor": "Hear the ringing iron qraqeb, a deep plucked guembri and men singing and answering each other. This is a show for tourists, not a ritual night.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/515784/"
+   },
+   "img": {
+    "src": "media/morocco/gnawa-merzouga.webp",
+    "alt": "Gnaoua musicians in Merzouga, in the Sahara region of southern Morocco. They are not the band on this recording.",
+    "credit": {
+     "by": "Metalldinger0th",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gnaouas,_Merzouga.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  },
+  {
+   "title": "Men chanting with qraqeb",
+   "performer": "A group of Moroccan men (unnamed), recorded by ikbenraar in 2023",
+   "instrument": "Qraqeb (iron castanets) and chanting",
+   "src": "media/morocco/qraqeb-chant.mp3",
+   "listenFor": "Many qraqeb clack in a steady pattern while the men sing short phrases. Listen for how the metal rings, not just clicks. The place is not given in the description.",
+   "credit": {
+    "by": "ikbenraar",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/ikbenraar/sounds/700668/"
+   },
+   "img": {
+    "src": "media/morocco/gnawa-tangier.webp",
+    "alt": "Three musicians in blue robes in Tangier, two shaking qraqeb (iron castanets, one in each hand) and one holding a guembri. They are not the men on this recording.",
+    "credit": {
+     "by": "Jnpet",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gnawa_musicians_in_Tangier.jpg"
+    },
+    "w": 1074,
+    "h": 852
+   }
+  },
+  {
+   "title": "Guembri riffs",
+   "performer": "A guembri player (unnamed), recorded with a Zoom H6 by thomprim in 2017",
+   "instrument": "Guembri (bass lute)",
+   "src": "media/morocco/guembri-riffs.mp3",
+   "listenFor": "The deep, buzzing guembri repeats short bass patterns. The uploader calls these “loops” of the guembri. Players and place are not named.",
+   "credit": {
+    "by": "thomprim",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/thomprim/sounds/403969/"
+   },
+   "img": {
+    "src": "media/morocco/guembri-marrakech.webp",
+    "alt": "A street musician playing the guimbri in Marrakech in 2009. He is not the player on the recording.",
+    "credit": {
+     "by": "Ahron de Leeuw",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Guimbri_player,_Marrakech.jpg"
+    },
+    "w": 600,
+    "h": 428
+   }
+  },
+  {
+   "title": "A Gnawa band heard from a roof in Fez",
+   "performer": "A band of Gnawa musicians (unnamed), recorded from a roof of the Fez medina by hieronyme in February 2010",
+   "instrument": "Percussion and Gnawa band, with street sounds",
+   "src": "media/morocco/fez-gnawa-roof.mp3",
+   "listenFor": "Drums and clappers rise from the street into the old city of Fez. You hear the band as the people on the roofs do, with the city around it.",
+   "credit": {
+    "by": "hieronyme",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/hieronyme/sounds/162409/"
+   },
+   "img": {
+    "src": "media/morocco/gnawa-khamlia.webp",
+    "alt": "Musicians of the Bambara Khamlia Dar Gnawa group in Khamlia, southern Morocco, in 2023. They are not the band in Fez.",
+    "credit": {
+     "by": "Holger Uwe Schmitt",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:\"Bekannt_wurden_die_Gnawa_durch_ihre_rhythmusbetonte_Musik\"._08.jpg"
+    },
+    "w": 1200,
+    "h": 850
+   }
+  },
+  {
+   "title": "Jemaa el-Fnaa: ghaita and drums in the square",
+   "performer": "A group with a ghaita player (unnamed) in the Jemaa el-Fnaa, Marrakesh, recorded by blaukreuz in 2020",
+   "instrument": "Ghaita (double-reed horn) and drums, with a crowd",
+   "src": "media/morocco/jemaa-ghaita.mp3",
+   "listenFor": "The ghaita is bright and loud and it cuts through the noise of the square. The recordist describes a crowd gathered around a performer on a summer evening, so you also hear people close by.",
+   "credit": {
+    "by": "blaukreuz",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/blaukreuz/sounds/520229/"
+   },
+   "img": {
+    "src": "media/morocco/jemaa-musician.webp",
+    "alt": "A performer in a blue robe shaking iron castanets in the Jemaa el-Fnaa square in Marrakesh. This photo shows the place, not the ghaita players on this recording.",
+    "credit": {
+     "by": "Yastay",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Plaza_Jemma_El_Fna,_Marrakech_03.JPG"
+    },
+    "w": 797,
+    "h": 1200
+   }
+  },
+  {
+   "title": "A women’s orchestra plays and sings Andalusi music",
+   "performer": "Association Feminine Fassi, a female orchestra of Arab-Andalusian music, at the Andalusian Music Festival of Fez, 21 February 2013 (recorded by Xavier Serra)",
+   "instrument": "Orchestra and voices (al-Ala)",
+   "src": "media/morocco/andalusi-women-orchestra.mp3",
+   "listenFor": "Women singers and players share one melody and a steady rhythm. The recordist says they played and sang part of a nuba, in the mizan (rhythm section) called qayim wa-nisf.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/182375/"
+   },
+   "img": {
+    "src": "media/morocco/andalusi-casablanca.webp",
+    "alt": "A large orchestra in white robes playing on stage at the International Andalusian Music Festival in Casablanca in 2019, in front of a big audience. It is not the women’s orchestra on this recording.",
+    "credit": {
+     "by": "naoubaandaloussia.org",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_2019.jpg"
+    },
+    "w": 1024,
+    "h": 684
+   }
+  },
+  {
+   "title": "Amin Chaachoo plays the violin",
+   "performer": "Amin Chaachoo (violin) with the Orchestra Tetouan-Asmir, in Tetouan, 25 February 2013 (recorded by Xavier Serra)",
+   "instrument": "Violin in Andalusi music",
+   "src": "media/morocco/andalusi-violin.mp3",
+   "listenFor": "The violin sings the melody with slides and small ornaments. It sits in the middle of a tradition that goes back to medieval Spain.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/182731/"
+   },
+   "img": {
+    "src": "media/morocco/street-marrakech.webp",
+    "alt": "A street musician in Marrakesh playing a violin held upright on his knee, the way it is often played in Moroccan music. He is not Amin Chaachoo.",
+    "credit": {
+     "by": "Vincent van der Pas from Rotterdam, Netherlands",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Street_musician_Marrakech_MOROCCO_April_2010.jpg"
+    },
+    "w": 1176,
+    "h": 1776
+   }
+  },
+  {
+   "title": "An oud solo with the Tetouan-Asmir orchestra",
+   "performer": "The oud player of the Orchestra Tetouan-Asmir (not named), Tetouan, 25 February 2013 (recorded by Xavier Serra)",
+   "instrument": "Oud (fretless lute)",
+   "src": "media/morocco/andalusi-oud.mp3",
+   "listenFor": "The oud has a warm, round sound. It has no frets, so the player can slide between notes. Listen for the plucked melody played alone.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/182730/"
+   },
+   "img": {
+    "src": "media/morocco/oud-menara.webp",
+    "alt": "A man in a blue robe and a red fez playing an oud while sitting on a low wall in the Menara Gardens in Marrakesh, in 2016. He is not the oud player on this recording.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oudspieler_im_Menaragarten.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "The btayhi rhythm on the darbuka with the orchestra",
+   "performer": "Amin Chaachoo and orchestra, with darbuka (derbouka) (CompMusic recording)",
+   "instrument": "Darbuka and Andalusi orchestra",
+   "src": "media/morocco/andalusi-darbuka-btayhi.mp3",
+   "listenFor": "The uploader says this is the light btayhi msarref rhythm played on the darbuka, with the orchestra playing a melody on top. Every part of a nuba has its own rhythm like this one.",
+   "credit": {
+    "by": "neomoha",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/people/neomoha/sounds/189261/"
+   },
+   "img": {
+    "src": "media/morocco/meknes-orchestra.webp",
+    "alt": "An old black-and-white photo of the Jewish Andalusi orchestra of Meknes: six men with ouds and violins. No darbuka can be seen, and they are not the orchestra on this recording.",
+    "credit": {
+     "by": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Meknes_Jewish_Orchestra.jpg"
+    },
+    "w": 1200,
+    "h": 858
+   }
+  },
+  {
+   "title": "A Berber song from southern Morocco about a bride",
+   "performer": "Unnamed singers of a Berber group in southern Morocco, recorded by jensfelger in 2018",
+   "instrument": "Amazigh (Berber) voices",
+   "src": "media/morocco/berber-bride-song.mp3",
+   "listenFor": "The uploader says the song tells a sad story about a bride who must leave her family and go to another village to marry. Even without knowing the words, listen to how the voices carry the feeling.",
+   "credit": {
+    "by": "jensfelger",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/jensfelger/sounds/424258/"
+   },
+   "img": {
+    "src": "media/morocco/imilchil-music.webp",
+    "alt": "Women dancers and men playing frame drums on stage at the Imilchil Wedding Festival, an Amazigh (Berber) festival in the Atlas Mountains. They are not the singers on this recording.",
+    "credit": {
+     "by": "Twentydays",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Imilchil_Wedding_Festival_-_dancers_and_Music_Makers.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "A poem in Tashelhit",
+   "performer": "Taieb Amegroud Ihihi, speaking a poem in the Chelha (Tashelhit) dialect of the Souss",
+   "instrument": "Spoken poem (not music)",
+   "src": "media/morocco/tashelhit-poem.mp3",
+   "listenFor": "This is a spoken poem, not a song. Tashelhit is one of the Amazigh languages of Morocco. Amazigh poetry and song are closely linked, so hearing the language helps you hear the songs.",
+   "credit": {
+    "by": "Taieb Amegroud Ihihi",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamazightchelha.ogg"
+   },
+   "img": {
+    "src": "media/morocco/chleuh-dance.webp",
+    "alt": "A row of men in white robes holding frame drums in the Jemaa el-Fnaa, Marrakesh, at night, in 2014. The file is titled as Chleuh (Tashelhit-speaking Amazigh) dance. They are not the speaker.",
+    "credit": {
+     "by": "Sunride1980",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dance-chleuhs2.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "Aissawa play in the street in Meknes",
+   "performer": "An Aissawa group in the city centre of Meknes on an evening of Ramadan, 9 April 2023 (recorded by Anass Sedrati)",
+   "instrument": "Aissawa public performance (group chanting and percussion)",
+   "src": "media/morocco/aissawa-meknes.mp3",
+   "listenFor": "The Aissawa are a Sufi brotherhood founded in Meknes. Their private ceremonies are not shown here. This is a public street performance. The Aissawa are known for the ghaita and many drums. The description does not name the instruments, so listen and decide what you hear.",
+   "credit": {
+    "by": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aissawa_Meknes_-_9_April_2023.ogg"
+   },
+   "img": {
+    "src": "media/morocco/aissawa-meknes.webp",
+    "alt": "An embroidered cloth with Arabic calligraphy, on display at the Dar Jamai museum in Meknes (the file title links it to the Aissawa). No musicians are in this photo; it is not from the recording.",
+    "credit": {
+     "by": "Anass Sedrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Issawa_-_Dar_Jamai.jpg"
+    },
+    "w": 600,
+    "h": 450
+   }
+  },
+  {
+   "title": "Darbuka, bendir and tambourine at a wedding in Tangier",
+   "performer": "Musicians at a traditional wedding in Tangier (unnamed), recorded by Xavier Serra in July 2011",
+   "instrument": "Darbuka, bendir and tambourine",
+   "src": "media/morocco/wedding-tangier-drums.mp3",
+   "listenFor": "Three kinds of drum talk to each other at a wedding: the dry darbuka, the buzzing bendir (a frame drum with a string snare) and the jingling tambourine.",
+   "credit": {
+    "by": "xserra",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/xserra/sounds/140136/"
+   },
+   "img": {
+    "src": "media/morocco/midelt-dance.webp",
+    "alt": "A dance troupe in Midelt, Morocco: two men with frame drums, a violinist and a woman in a turquoise outfit. They are not the wedding musicians in Tangier on this recording.",
+    "credit": {
+     "by": "Jasminediep",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Moroccan_Dance_in_Auberge_Jafar_Dance_Troupe,_Midelt,_Morocco.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   }
+  },
+  {
+   "title": "A Moroccan wedding in a park near Paris",
+   "performer": "Men drumming and dancing at a Moroccan wedding in Nanterre, France, recorded by Laurence Luce (kevp888) in May 2022",
+   "instrument": "Drums and voices at a wedding (recorded in France)",
+   "src": "media/morocco/wedding-nanterre.mp3",
+   "listenFor": "This was recorded in France, not in Morocco. It shows that Moroccan families keep their wedding music alive wherever they live. Listen for the drums, the voices and the dancing.",
+   "credit": {
+    "by": "kevp888",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/kevp888/sounds/635418/"
+   },
+   "img": {
+    "src": "media/morocco/rose-festival.webp",
+    "alt": "Men with frame drums and women in bright dresses and headscarves walking together in a folk dance group at the Rose Festival in Morocco. They are not the people on this recording.",
+    "credit": {
+     "by": "مصطفى ملو",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Folk_dance_group_from_the_Rose_Festival_(Morocco).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Chad Gadya in Hebrew and Moroccan Arabic",
+   "performer": "Yosef Elbaz, recorded in Jerusalem on 19 April 1973 (National Library of Israel)",
+   "instrument": "Voice (a Passover song)",
+   "src": "media/morocco/chad-gadya.mp3",
+   "listenFor": "A voice sings a Passover song in two languages, Hebrew and Moroccan Arabic. This tape is older and quieter than the other recordings. It is a small example of Moroccan Jewish musical heritage.",
+   "credit": {
+    "by": "Yosef Elbaz (The National Library of Israel)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_National_Library_of_Israel_-_Chad_Gadya_931083_478490_yc-00467-rel_a_01.ogg"
+   },
+   "img": {
+    "src": "media/morocco/cantor-louk.webp",
+    "alt": "Cantor Haim Louk singing with the Hadj Abdelkrim Raiss orchestra on the stage at Essaouira, Morocco. This is a different singer and occasion, shown for the Moroccan Jewish musical tradition.",
+    "credit": {
+     "by": "Magharebia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rencontre_des_cultures_arabe_et_juive_au_Maroc_-_Cantor_Haim_Louk_(5201888462).jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Ahidous by the group Izem n Ifrane",
+   "src": "media/morocco/ahidous-izem.mp4",
+   "poster": "media/morocco/ahidous-izem.poster.webp",
+   "watchFor": "Ahidous is a group song and dance of the Amazigh tribes of the Middle and High Atlas. This is the group Izem n Ifrane at a social event of Wikicamp Morocco in 2023. Watch how the voices and drums move as one.",
+   "credit": {
+    "by": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Video_1_-_Ahidous_-_Wikicamp_Morocco_2023.webm"
+   }
+  },
+  {
+   "title": "Gnawa street music in Rabat",
+   "src": "media/morocco/gnawa-rabat.mp4",
+   "poster": "media/morocco/gnawa-rabat.poster.webp",
+   "watchFor": "A Gnawa group plays in the street at Bab El Had in Rabat. This is a public performance, not a ritual night. Watch the players of the qraqeb and the guembri, and listen to how the beat stays steady.",
+   "credit": {
+    "by": "RACHID BAYA",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:وصلة_من_فن_كناوة_باب_الاحد_الرباط.webm"
+   }
+  },
+  {
+   "title": "Ghaita at a wedding in Salé",
+   "src": "media/morocco/ghaita-wedding.mp4",
+   "poster": "media/morocco/ghaita-wedding.poster.webp",
+   "watchFor": "The ghaita is a double-reed horn that is loud on purpose. The filmer says this is a wedding in Salé in November 2025.",
+   "credit": {
+    "by": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:غياطة_ف_عرس.webm"
+   }
+  },
+  {
+   "title": "Aissawa music at a wedding in Salé",
+   "src": "media/morocco/aissawa-wedding.mp4",
+   "poster": "media/morocco/aissawa-wedding.poster.webp",
+   "watchFor": "Aissawa music is also part of weddings and public festivals, not only private ceremonies. This clip is from a wedding in Salé in November 2025.",
+   "credit": {
+    "by": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:عيساوا_ف_عرس.webm"
+   }
+  },
+  {
+   "title": "Malhun song at a wedding",
+   "src": "media/morocco/malhun-wedding.mp4",
+   "poster": "media/morocco/malhun-wedding.poster.webp",
+   "watchFor": "Malhun is sung poetry in Moroccan Arabic. In this clip Adnane Sefiani sings part of “Lalla Ghita Moulati” at a wedding in Salé. Watch how the audience shares the song.",
+   "credit": {
+    "by": "Anass Sedrati",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:الملحون_-_لالا_غيثة_مولاتي_-_عدنان_السفياني.webm"
+   }
+  },
+  {
+   "title": "Frame drums and violin in Midelt",
+   "src": "media/morocco/midelt-troupe.mp4",
+   "poster": "media/morocco/midelt-troupe.poster.webp",
+   "watchFor": "A dance troupe at a guest lodge in Midelt. The filmer notes that frame drums give the groove and the violin carries the pitch for the singer-dancer. This is a show for visitors.",
+   "credit": {
+    "by": "Jasminediep",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Moroccan_Dance_in_Auberge_Jafar_Dance_Troupe,_Midelt,_Morocco.ogv"
+   }
+  },
+  {
+   "title": "Jemaa el-Fnaa in the late afternoon",
+   "src": "media/morocco/jemaa-square.mp4",
+   "poster": "media/morocco/jemaa-square.poster.webp",
+   "watchFor": "This is not a music clip. It shows the size of the Jemaa el-Fnaa, the square in Marrakesh where storytellers, musicians and performers gather every day. UNESCO recognises it as living heritage.",
+   "credit": {
+    "by": "Boris Macek",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna_Marrakech_Morocco.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Guembri",
+   "local": "(also sintir or gimbri; say \"GEM-bree\")",
+   "family": "String · plucked bass lute, three strings",
+   "img": {
+    "src": "media/morocco/guembri-barcelona.webp",
+    "alt": "A guinbri from Morocco, made in the 19th century, in the Museu de la Música de Barcelona.",
+    "caption": "A guinbri from the 19th century in a Barcelona museum.",
+    "credit": {
+     "by": "Sguastevi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Guinbri,_Marroc,_s._XIX.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "The main instrument of Gnawa music. It has three strings made of goat gut, a body carved from a log and a camel-skin top that works like the skin of a banjo. The player plucks and slaps it to make a deep, buzzing, drum-like bass. The Gnawa master, the maalem, plays it and leads the singing."
+  },
+  {
+   "name": "Qraqeb",
+   "local": "(also krakeb or karkabou; say \"krah-KEB\")",
+   "family": "Percussion · iron castanets",
+   "img": {
+    "src": "media/morocco/qraqeb.webp",
+    "alt": "A pair of qraqeb, iron castanets.",
+    "caption": "Qraqeb, iron castanets.",
+    "credit": {
+     "by": "Anass Sedrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Qraqeb.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Large, heavy iron castanets made of four metal discs, two on each side, joined with a string. A player holds one in each hand and keeps the sound steady and loud. Gnawa groups play many qraqeb at once, and their ringing is the sound of Gnawa music."
+  },
+  {
+   "name": "Oud",
+   "local": "(say \"OOD\")",
+   "family": "String · fretless lute",
+   "img": {
+    "src": "media/morocco/oud-tangier.webp",
+    "alt": "An oud from Tangier, Morocco, made in the late 1800s from wood and ivory.",
+    "caption": "An oud from Tangier, late 1800s (National Museum of Natural History, Washington DC).",
+    "credit": {
+     "by": "Daderot",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oudh,_Tangier,_Morocco,_late_1800s,_wood,_ivory_-_National_Museum_of_Natural_History,_United_States_-_DSC00420.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "A pear-shaped lute with no frets and a short neck, usually with eleven strings in six pairs. You can hear one in an Andalusi orchestra on this page. Because it has no frets, the player can slide between notes. This photo shows an oud made in Tangier more than a hundred years ago."
+  },
+  {
+   "name": "Rabab",
+   "local": "(also rebab or ribab; say \"rah-BAHB\")",
+   "family": "String · usually bowed",
+   "img": {
+    "src": "media/morocco/rabab-osaka.webp",
+    "alt": "A rabab andalusiyyah, the Andalusi rabab, made in Morocco around 1991.",
+    "caption": "A rabab andalusiyyah made in Morocco about 1991 (Osaka museum).",
+    "credit": {
+     "by": "Yanajin33",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Ethnology,_Osaka_-_Rabab_Andalusiyyah_-_Morocco_-_Made_around_1991.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "The rabab is among the oldest bowed instruments in the world, and it has many forms. This one is the Andalusi rabab of Morocco’s classical orchestras. The Amazigh also have a ribab in the south, used by travelling poet-singers."
+  },
+  {
+   "name": "Loutar",
+   "local": "(also lotar; say \"loo-TAR\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/morocco/loutar.webp",
+    "alt": "A loutar, a lute of the Amazigh people, in the Dar El Jamai museum in Meknes.",
+    "caption": "A loutar at Dar El Jamai, Meknes.",
+    "credit": {
+     "by": "Anass Sedrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Loutar_-_Dar_El_Jamai.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A plucked lute of the Amazigh in the Middle Atlas, played to accompany singing. The singer Mohamed Rouicha was called the greatest master of the loutar. He added a fourth string so he could play higher notes."
+  },
+  {
+   "name": "Tarija",
+   "local": "(also taarija or ta‘rija; a goblet drum related to the darbuka)",
+   "family": "Percussion · single-skin goblet drum",
+   "img": {
+    "src": "media/morocco/tarija-fes.webp",
+    "alt": "Musical instruments in a place in Fes. The file title names the ta’rija drum.",
+    "caption": "Musical instruments in Fes, with the ta’rija named in the file title.",
+    "credit": {
+     "by": "Souad EL OUAFI",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:أدوات_موسيقية_-_طعريجة).jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "A Moroccan drum with one skin and a tube that is usually made of baked clay (sometimes metal). It is played on its own, not in a pair like the tabla, and it is related to the darbuka. In some places children get painted ta’arij for the holiday of Ashura."
+  },
+  {
+   "name": "Ghaita",
+   "local": "(also rhaita; say \"GAY-tah\")",
+   "family": "Wind · double-reed horn",
+   "img": {
+    "src": "media/morocco/ghaita-attar.webp",
+    "alt": "Bachir Attar playing the ghaita at a festival in Rudolstadt, Germany.",
+    "caption": "Bachir Attar playing the ghaita.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rhaita_or_ghaita.jpg"
+    },
+    "w": 600,
+    "h": 826
+   },
+   "text": "A loud, bright double-reed horn, much like the mizmar of Egypt and the zurna of Turkey. It is played at weddings, in festival processions and by the Aissawa brotherhood."
+  },
+  {
+   "name": "Nafir",
+   "local": "(also nfir; say \"nah-FEER\")",
+   "family": "Brass · long straight trumpet",
+   "img": {
+    "src": "media/morocco/nafir.webp",
+    "alt": "A nfir, a long straight trumpet, next to a mezoued bagpipe, in a museum in Meknes.",
+    "caption": "A nfir (and a mezoued) at Dar El Jamai.",
+    "credit": {
+     "by": "Anass Sedrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Nfir_and_Mezoued.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A long, thin straight trumpet with a metal bell that plays one or two notes. In Morocco the nafir averages about 150 cm long, and it is played during Ramadan. Straight trumpets like it came to medieval Spain as the añafil."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Gnawa music and the Gnaoua festival",
+   "img": {
+    "src": "media/morocco/gnawa-festival.webp",
+    "alt": "Musicians at the 15th Gnaoua World Music Festival in Essaouira, 2012.",
+    "credit": {
+     "by": "Magharebia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_festival_gnaoui_favorise_louverture_et_la_tolérance_(7851916574).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Gnawa music grew from the traditions of West Africans (Hausa, Fulani, Bambara and others) who were brought to Morocco centuries ago. Its heart is the lila, an all-night ceremony of prayer and healing led by a maalem. Lilas are private and sacred, so we do not show them. Gnawa musicians also play in public, in squares, at weddings and at the Gnaoua World Music Festival in Essaouira, held every June since 1998. UNESCO added Gnawa to its list of living heritage in 2019."
+  },
+  {
+   "name": "Ahidous: the Amazigh circle",
+   "img": {
+    "src": "media/morocco/ahidous-izem.webp",
+    "alt": "The ahidous group Izem n Ifrane performing at Wikicamp Morocco 2023.",
+    "credit": {
+     "by": "Anass Sedrati",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ahidous_-_Wikicamp_Morocco_2023_-_6.jpg"
+    },
+    "w": 1200,
+    "h": 904
+   },
+   "text": "Ahidous is a group dance and song of the Amazigh tribes of the Middle and Eastern High Atlas. Many people take part: they stand or move in lines or circles and answer each other in song. Frame drums keep the beat. The Amazigh are the first people of North Africa, and each region has its own style. The group on this page, Izem n Ifrane, is from Ifrane in the Middle Atlas."
+  },
+  {
+   "name": "Ahwash in the south",
+   "img": {
+    "src": "media/morocco/ahwach-band.webp",
+    "alt": "A band for the folk art called Ahwach at a folk festival in Morocco.",
+    "credit": {
+     "by": "مصطفى ملو",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_band_for_the_folk_art_called_\"Ahwach\"_in_a_folk_festival.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Ahwash is the southern counterpart of ahidous. It is a group art of Amazigh communities near Ouarzazate, the Draa Valley and the Souss, and it joins dance, singing, poetry and percussion. Amazigh singers like Fatima Tabaamrant sing in Tashelhit, and poet-singers called rrways travel with the ribab."
+  },
+  {
+   "name": "Andalusi music (al-Ala)",
+   "img": {
+    "src": "media/morocco/andalusi-instruments.webp",
+    "alt": "Andalusian musical instruments in a museum in Fez.",
+    "credit": {
+     "by": "Xavier Serra",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Andalusian_musical_instruments,_museum_in_Fez,_Morrocco_(by_Xavier_Serra).jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "When Muslim rule ended in Spain, musicians brought Andalusi music to North Africa. In Morocco the orchestra version is called al-Ala. It is built from suites called nubas, and eleven nubas survive. Each nuba has five parts, and each part has its own rhythm. Fez, Tetouan, Rabat and Meknes are well-known centres, and an Andalusian Music Festival was held in Fez in 2013. Women’s orchestras play too, like the Association Feminine Fassi on this page."
+  },
+  {
+   "name": "The Aissawa (public performances only)",
+   "img": {
+    "src": "media/morocco/aissawa-fes.webp",
+    "alt": "Men in striped cloaks and white headbands standing in a big circle in front of a city wall at a moussem (festival) of Moulay Driss Zerhoun, near Fez. No instruments can be seen.",
+    "credit": {
+     "by": "Hakim-agh",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aissawa_Festival_Fes_Moroccan.jpg"
+    },
+    "w": 1200,
+    "h": 490
+   },
+   "text": "The Aissawa are a Sufi brotherhood founded in Meknes about five hundred years ago. They are known for group chanting with the ghaita and many drums. Their ceremonies are held privately at home, and in public at festivals called moussems. The Hamadsha is another brotherhood with its own healing rites. Those rites are private, and we show only public performances."
+  },
+  {
+   "name": "Jemaa el-Fnaa, the square of storytellers",
+   "img": {
+    "src": "media/morocco/storytellers-jemaa.webp",
+    "alt": "A big crowd at dusk in Jemaa el-Fnaa, Marrakech, standing in a circle around a performer (a halqa, a street circle).",
+    "credit": {
+     "by": "Carlos ZGZ",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Storytellers_in_Jemaa_el-Fnaa_(Marrakech,_Morocco)_(15722800436).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "In the old city of Marrakesh, this big square fills every evening with storytellers, musicians, dancers and food stalls. UNESCO named it a masterpiece of oral and intangible heritage in 2001, and added it to its list of living heritage in 2008. Gnawa and Amazigh groups play here, and so do ghaita players."
+  },
+  {
+   "name": "The halqa: a circle around the artist",
+   "img": {
+    "src": "media/morocco/halqa-fes.webp",
+    "alt": "A street musician with a banjo-like instrument and a helper with a frame drum, playing to a big crowd by an old city wall in Fes, in the halqa (street circle) style.",
+    "credit": {
+     "by": "AdilElouarti",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_street_music_group_performing_Nass_El_Ghiwane_songs_with_a_dancer_and_percussionist_in_Fes..jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Halqa means “circle”. A crowd makes a ring and the artist stands in the middle to sing, play, dance or tell a story. This street theatre is deeply rooted in Moroccan culture. In Fes, on Bab Boujloud Square, street groups play songs of the band Nass El Ghiwane for people standing around them."
+  },
+  {
+   "name": "Chaabi, rai and Nass El Ghiwane",
+   "img": {
+    "src": "media/morocco/nass-mawazine.webp",
+    "alt": "The Moroccan band Nass El Ghiwane on stage at the Mawazine Festival in 2011.",
+    "credit": {
+     "by": "Magharebia",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mawazine_célèbre_la_confluence_des_cultures_(5793143185).jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Chaabi means “popular”. It began as street music in squares and souks and is now heard at cafes and weddings. The band Nass El Ghiwane, formed in Casablanca in 1969, drew on Gnawa trance sounds and Sufi poetry, used the banjo, and it helped shape modern Chaabi. Rai began in Algeria, and it is popular in Morocco too, with its own stars like Mimoun El Oujdi and Hanino."
+  },
+  {
+   "name": "Moroccan Jewish musical heritage",
+   "img": {
+    "src": "media/morocco/bayt-dakira.webp",
+    "alt": "The Bayt Dakira museum in Essaouira, Morocco, a place that keeps Judeo-Moroccan memory.",
+    "credit": {
+     "by": "Nassima Chahboun",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bayt_Dakira_Essaouira_07.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Essaouira’s old city has a mellah, a Jewish quarter, and Bayt Dakira, the “House of Memory”, a place that keeps Judeo-Moroccan memory. In the recording section you can hear “Chad Gadya”, a Passover song sung in Hebrew and Moroccan Arabic by Yosef Elbaz in 1973. This page can show only a small part of this story."
+  }
+ ],
+ "people": [
+  {
+   "name": "Hamid El Kasri",
+   "role": "Gnawa maalem (master musician)",
+   "years": "born 1961",
+   "text": "Born in Ksar El Kebir and now living in Rabat. He began training at age seven with Tangier maalems and learned the northern (Chemeli) Gnawa style. He is famous for his deep, intense voice and is invited to play in Morocco and abroad.",
+   "img": {
+    "src": "media/morocco/p-hamid.webp",
+    "alt": "Hamid El Kasri performing in Adelaide, Australia.",
+    "credit": {
+     "by": "Michael Coghlan",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hamid_el_Kasri.jpg"
+    },
+    "w": 900,
+    "h": 612
+   }
+  },
+  {
+   "name": "Oum",
+   "role": "Singer-songwriter",
+   "years": "born 1978",
+   "text": "Oum El Ghait Benessahraoui was born in Casablanca and raised in Marrakesh. She mixes Hassani (desert) poetry, jazz, gospel, soul, afrobeat and Sufi influences. In 2013 she was invited to the Gnaoua World Music Festival in Essaouira, and her 2015 album Zarabi is a tribute to the carpet weavers of M’Hamid El Ghizlane.",
+   "img": {
+    "src": "media/morocco/p-oum.webp",
+    "alt": "Oum on stage at the Palmengarten in Frankfurt, Germany.",
+    "credit": {
+     "by": "Frank C. Müller",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Oum_01_(fcm).jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Najat Aatabou",
+   "role": "Chaabi singer and songwriter",
+   "years": "born 1960",
+   "text": "Born in Khemisset. At thirteen she sang at local weddings and school parties. She sings in Moroccan Arabic, Berber and French, and she has told stories about Moroccan women in her songs. Her song “Goul El Hak El Mout Kaina” was sampled by the Chemical Brothers in 2004.",
+   "img": {
+    "src": "media/morocco/p-najat.webp",
+    "alt": "A portrait of Najat Aatabou.",
+    "credit": {
+     "by": "Mnissar Tarik",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:NajatAatabou.official.jpg"
+    },
+    "w": 635,
+    "h": 640
+   }
+  },
+  {
+   "name": "Haja El Hamdaouia",
+   "role": "Singer of Chaabi and aita",
+   "years": "1930–2021",
+   "text": "Born in Casablanca, where she grew up in Derb Sultan. She began her career in the 1950s with the aita style, a song of “the call” or “the cry”. She was known on stage for her bendir, her classic hairstyles and her colourful caftans, and many pop singers have adapted her songs."
+  },
+  {
+   "name": "Fatima Tabaamrant",
+   "role": "Amazigh singer-songwriter and actress",
+   "years": "born 1962",
+   "text": "Born in Boughafar in the Souss region and raised among the Ait Baamrane. She sings in her native Tashelhit. In 1994 she played a singer in the film Tihya, and she sang at the Timitar Festival in Agadir in 2007.",
+   "img": {
+    "src": "media/morocco/p-fatima.webp",
+    "alt": "A portrait of Fatima Tabaamrant, 2020.",
+    "credit": {
+     "by": "Dounia Benjelloun-Mezian",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:فاطمة_تبعمرانت.jpg"
+    },
+    "w": 779,
+    "h": 546
+   }
+  },
+  {
+   "name": "Mohamed Rouicha",
+   "role": "Amazigh singer and loutar master",
+   "years": "1950–2012",
+   "text": "From Khenifra in central Morocco. “Rouicha” was a nickname that meant “mix something for us” in Tamazight. He began playing the loutar in 1964 and added a fourth string to reach higher notes. Moroccans who do not speak Tamazight loved his warm singing too.",
+   "img": {
+    "src": "media/morocco/p-rouicha.webp",
+    "alt": "Mohamed Rouicha, photographed in Khenifra.",
+    "credit": {
+     "by": "Hadrajsaid",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rouichamoh.JPG"
+    },
+    "w": 415,
+    "h": 560
+   }
+  },
+  {
+   "name": "Majid Bekkas",
+   "role": "Guembri, oud and guitar player, singer",
+   "years": "born 1957",
+   "text": "Trained in Gnawa music by maalem Ba Houmane, with the guembri as his main instrument. In 1990 he founded the Gnaoua Blues Band, a mix of blues and Gnawa music. He also plays oud and guitar, and he is known for folk-rock and ethno-jazz with North African roots.",
+   "img": {
+    "src": "media/morocco/p-majid.webp",
+    "alt": "Majid Bekkas, a musician from Morocco.",
+    "credit": {
+     "by": "Octagon",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Majid_Bekkas.jpg"
+    },
+    "w": 900,
+    "h": 882
+   }
+  }
+ ],
+ "facts": [
+  "Gnawa music grew in the 16th and 17th centuries from the cultures of West Africans who were brought to Morocco. The iron castanets (qraqeb) and the three-string guembri are central to it.",
+  "UNESCO added Gnawa to its list of the Intangible Cultural Heritage of Humanity on 12 December 2019.",
+  "The Gnaoua Festival of World Music has been held in Essaouira since 1998, normally in the last week of June.",
+  "The guembri has three goat-gut strings, a body carved from a log and a camel-skin top that works like the skin of a banjo.",
+  "Jemaa el-Fnaa in Marrakesh was proclaimed a Masterpiece of Oral and Intangible Heritage by UNESCO in 2001, and was added to UNESCO’s List of Intangible Cultural Heritage in 2008.",
+  "In Morocco the instrumental version of Andalusi classical music is called al-Ala. Eleven suites (nubas) survive, and each one has five parts (mizan), each with its own rhythm.",
+  "Ahidus is a group dance and song of the Middle and Eastern High Atlas. Its southern counterpart is Ahwash, from the Souss, Draa and Ouarzazate area.",
+  "The Aissawa Sufi brotherhood was founded in Meknes by Sheikh Mohamed al-Hadi ben Issa (1465–1526). Its ceremonies are private at home and public at festivals.",
+  "Chaabi means “popular”. It began as street music in squares and souks and is sung in Moroccan Arabic.",
+  "The Moroccan nafir trumpet is about 150 cm long and is played during Ramadan.",
+  "Halqa means “circle”: an audience ring with an artist in the middle, a kind of people’s theatre.",
+  "In Moroccan Arabic “salam” is an informal hello and “la bas” means “how are you?”. In Central Atlas Tamazight, “azul” means “hello”."
+ ],
+ "sources": [
+  {
+   "label": "Berbers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Berbers"
+  },
+  {
+   "label": "Music of Morocco (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Morocco"
+  },
+  {
+   "label": "Gnawa music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gnawa_music"
+  },
+  {
+   "label": "Guembri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Guembri"
+  },
+  {
+   "label": "Krakebs (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Krakebs"
+  },
+  {
+   "label": "Essaouira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Essaouira"
+  },
+  {
+   "label": "Jemaa el-Fnaa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+  },
+  {
+   "label": "Halqa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Halqa"
+  },
+  {
+   "label": "Andalusi classical music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Andalusi_classical_music"
+  },
+  {
+   "label": "Ahidus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahidus"
+  },
+  {
+   "label": "Aissawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aissawa"
+  },
+  {
+   "label": "Hamadsha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hamadsha"
+  },
+  {
+   "label": "Chaabi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chaabi_(Morocco)"
+  },
+  {
+   "label": "Nass El Ghiwane (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nass_El_Ghiwane"
+  },
+  {
+   "label": "Ghaita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ghaita"
+  },
+  {
+   "label": "Nafir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nafir"
+  },
+  {
+   "label": "Taarija (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Taarija"
+  },
+  {
+   "label": "Rebab (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rebab"
+  },
+  {
+   "label": "Oud (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oud"
+  },
+  {
+   "label": "Hamid El Kasri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hamid_El_Kasri"
+  },
+  {
+   "label": "Oum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oum_(singer)"
+  },
+  {
+   "label": "Najat Aatabou (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Najat_Aatabou"
+  },
+  {
+   "label": "Haja El Hamdaouia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Haja_El_Hamdaouia"
+  },
+  {
+   "label": "Fatima Tabaamrant (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fatima_Tabaamrant"
+  },
+  {
+   "label": "Mohamed Rouicha (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Rouicha"
+  },
+  {
+   "label": "Majid Bekkas (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Majid_Bekkas"
+  },
+  {
+   "label": "Moroccan Arabic phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Moroccan_Arabic_phrasebook"
+  },
+  {
+   "label": "la bas (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7_%D8%A8%D8%A7%D8%B3"
+  },
+  {
+   "label": "azul, Central Atlas Tamazight (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/%E2%B4%B0%E2%B5%A3%E2%B5%93%E2%B5%8D"
+  }
+ ]
+}

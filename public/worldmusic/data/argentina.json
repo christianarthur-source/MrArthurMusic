@@ -1,0 +1,764 @@
+{
+ "id": "argentina",
+ "name": "Argentina",
+ "tagline": "Tango and bandoneon, chamamé accordions, bombo drums, sikuri panpipes and the songs of the provinces",
+ "region": "Americas",
+ "where": "Argentina in South America: Buenos Aires and the Río de la Plata, Corrientes in the northeast, Córdoba and Santiago del Estero in the centre, and Salta and Jujuy in the Andean northwest",
+ "intro": "Argentina is a very long country, and its music changes as you travel. In Buenos Aires, on the Río de la Plata, tango was born in the 1880s, and the bandoneon, a small button instrument from Germany, became its voice. In the northeast, chamamé is played on accordion and guitar. In the centre and north, folk dances like the chacarera and the zamba go with guitar and the deep bombo legüero drum. In the Andean northwest, bands of sikuri panpipe players walk with pilgrims, and women sing coplas to the beat of the caja drum at Carnival. Many people came from Spain and Italy, and their dance bands shaped music such as cuarteto in Córdoba.",
+ "hello": "Say hello in Spanish: \"¡Hola!\" (OH-lah), or \"Buen día\" (bwen DEE-ah) in the morning",
+ "hero": {
+  "src": "media/argentina/hero-orquesta-invisible.webp",
+  "alt": "Orquesta Invisible, a Buenos Aires tango orchestra, playing at the Otoño Tango festival on 30 May 2026 (from the Commons title and date).",
+  "credit": {
+   "by": "Cari Aimé",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Orquesta_Invisible_en_Otoño_Tango_2026_CCK_-_foto_de_Cari_Aimé.jpg"
+  },
+  "w": 1600,
+  "h": 1064
+ },
+ "listen": [
+  {
+   "title": "Tango piano and bandoneon at the San Telmo market",
+   "performer": "Street musicians (a piano and a bandoneon) at the San Telmo market, Buenos Aires, recorded by dorhel. The players are not named.",
+   "instrument": "Bandoneon and piano",
+   "src": "media/argentina/san-telmo-tango.mp3",
+   "listenFor": "Tango played live in a Buenos Aires market. The bandoneon breathes in and out like an accordion, and you can hear people walking by. San Telmo is an old neighbourhood famous for tango.",
+   "credit": {
+    "by": "Freesound user dorhel",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/dorhel/sounds/90033/"
+   },
+   "img": {
+    "src": "media/argentina/street-tango-caminito.webp",
+    "alt": "Street tango at Caminito, a different Buenos Aires neighbourhood, in 2005. Not the same place as the recording.",
+    "credit": {
+     "by": "padrei",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Caminito_-_Straßentango_-_28.04.2005_-_panoramio.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "The sound of the bandoneon",
+   "performer": "A bandoneon player, not named (uploaded to Wikimedia Commons by Poniol60, 2011)",
+   "instrument": "Bandoneon",
+   "src": "media/argentina/bandoneon-solo.mp3",
+   "listenFor": "A short bandoneon passage. Listen to how the sound swells and fades as the bellows move. Tango players hold the instrument on their knees.",
+   "credit": {
+    "by": "Poniol60",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandoneón.ogg"
+   },
+   "img": {
+    "src": "media/argentina/bandoneon-rubino.webp",
+    "alt": "Matías Rubino, a bandoneon tango player in Buenos Aires, in 2006. He is not necessarily the player in the recording.",
+    "credit": {
+     "by": "Jorge Royan",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Bandoneon_tango_player_-_7435.jpg"
+    },
+    "w": 900,
+    "h": 1232
+   }
+  },
+  {
+   "title": "A siku in a natural amphitheatre in Salta",
+   "performer": "A siku (panpipe) player, not named, in the Anfiteatro near Cafayate, Salta, recorded by Elmer_Tom",
+   "instrument": "Siku (panpipes)",
+   "src": "media/argentina/siku-salta.mp3",
+   "listenFor": "Panpipes from the Andean northwest with a big natural echo from the rock walls. Notice how the notes ring and overlap.",
+   "credit": {
+    "by": "Elmer_Tom",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Elmer_Tom/sounds/787582/"
+   },
+   "img": {
+    "src": "media/argentina/anfiteatro-cafayate.webp",
+    "alt": "El Anfiteatro, a huge curved wall of red rock in the Quebrada de las Conchas near Cafayate, Salta, with small groups of visitors standing and sitting at its foot. It is the kind of place where the recording was made (the recording says Cafayate), but no musician is in the photo.",
+    "credit": {
+     "by": "CarlosA.Barrio",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:El_Anfiteatro_Quebrada_de_las_Conchas_Cafayate_Salta.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Charango open strings",
+   "performer": "A charango in Richter tuning, played by Ferbr1 (Wikimedia Commons, 2010). The country of the player is not stated.",
+   "instrument": "Charango",
+   "src": "media/argentina/charango-strings.mp3",
+   "listenFor": "The charango is a small Andean string instrument with five pairs of strings. Here the open strings are played one pair after another, so you can hear its tuning.",
+   "credit": {
+    "by": "Ferbr1",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Charango_-_cuerdas_al_aire.ogg"
+   },
+   "img": {
+    "src": "media/argentina/charango-goldman.webp",
+    "alt": "A bearded man looking down at the neck of a ten-string charango while his left hand presses the strings; the Commons description names him as the Argentine charango player Rolando Goldman. He is a different player from the recording, whose player is not stated.",
+    "credit": {
+     "by": "Ministerio de Cultura de la Nación",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Rolando_Goldman.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Candombe drums from Montevideo (recorded in Uruguay)",
+   "performer": "La Melaza, a women’s candombe comparsa, rehearsing in Montevideo, recorded by Nelson Tirelli. This is Uruguay, across the river from Buenos Aires.",
+   "instrument": "Candombe drums (tamboriles) and voices",
+   "src": "media/argentina/candombe-melaza.mp3",
+   "listenFor": "Candombe began in Uruguay and is also found in Buenos Aires. It is one of the ingredients of tango. Listen for several drums playing different parts together.",
+   "credit": {
+    "by": "Nelson Tirelli (Remezcla Tu Ciudad)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/_RemezclaTuCiudad_/sounds/831537/"
+   },
+   "img": {
+    "src": "media/argentina/candombe-melaza-8m.webp",
+    "alt": "Women playing tamboriles, candombe drums, with sticks and hands in a street in Montevideo, Uruguay. The Commons description says this is La Melaza, the all-women comparsa of the recording, drumming at the 8 March 2019 march.",
+    "credit": {
+     "by": "MediaReduy",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Afrogama_y_La_Melaza_8M2019_(32395560527).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Carlos Gardel sings “Mi noche triste” (a record from 1917)",
+   "performer": "Carlos Gardel, singer. Music by Samuel Castriota, words by Pascual Contursi. This is a very old disc, so it crackles.",
+   "instrument": "Voice (early tango song)",
+   "src": "media/argentina/gardel-mi-noche-triste.mp3",
+   "listenFor": "This is a historic record, not a modern recording. It is here because Carlos Gardel is the most famous tango singer ever. Listen for how a tango can tell a story like a song.",
+   "credit": {
+    "by": "Carlos Gardel",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:CarlosGardel-MiNocheTriste(1917).ogg"
+   },
+   "img": {
+    "src": "media/argentina/mi-noche-triste-score.webp",
+    "alt": "The colour-printed sheet-music cover of “Mi noche triste” (a tango for piano and voice, second edition, Buenos Aires). A drawing shows a man in a dark suit leaning on a table beside a glass, with a woman’s portrait on the wall. It is a picture of the printed song, not a photo of the 1917 record or of Gardel.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mi_noche_triste_gro%C3%9F.JPG"
+    },
+    "w": 1200,
+    "h": 1676
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Coplas and cajas at the Jueves de Comadres, Jujuy",
+   "src": "media/argentina/jueves-comadres.mp4",
+   "poster": "media/argentina/jueves-comadres.poster.webp",
+   "watchFor": "Before Carnival in Jujuy, women celebrate the “Jueves de Comadres” (Thursday of the comadres). Listen for the coplas, short sung verses, and the beat of the cajas, small drums. Filmed by Somos Jujuy in 2019.",
+   "credit": {
+    "by": "Somos Jujuy",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Con_ecos_de_cajas_y_coplas,_se_celebra_hoy_el_“Jueves_de_Comadres”,_Jujuy,_Argentina.webm"
+   }
+  },
+  {
+   "title": "Sikuri bands at the Punta Corral pilgrimage",
+   "src": "media/argentina/punta-corral.mp4",
+   "poster": "media/argentina/punta-corral.poster.webp",
+   "watchFor": "A public pilgrimage in Jujuy, where thousands of people walk with an image of the Virgin. Bands of sikuris, panpipe players, play as the crowd moves. Please watch respectfully: it is a religious occasion.",
+   "credit": {
+    "by": "Canal 4 Jujuy",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Peregrinación_a_Punta_Corral,_Jujuy,_Argentina_(2026).webm"
+   }
+  },
+  {
+   "title": "Malambo, a gaucho dance, in a film from 1929",
+   "src": "media/argentina/malambo-1929.mp4",
+   "poster": "media/argentina/malambo-1929.poster.webp",
+   "watchFor": "Two men, Giménez and Suárez, dance the malambo in a very old silent film. They take turns with fast stamping steps. There is no sound because films were silent then.",
+   "credit": {
+    "by": "Eleuterio Iribarren and Enrique Pedro Maroni (film Mosaico criollo)",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Malambo_-_Mosaico_criollo_(1929).webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Bandoneón",
+   "local": "(say \"ban-doh-neh-ON\")",
+   "family": "Free-reed · button bellows instrument",
+   "img": {
+    "src": "media/argentina/bandoneon-piazzolla.webp",
+    "alt": "The bandoneon of Astor Piazzolla, shown at the Centro Cultural Néstor Kirchner in Buenos Aires.",
+    "caption": "Astor Piazzolla’s bandoneon, Buenos Aires.",
+    "credit": {
+     "by": "ProtoplasmaKid",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bandoneón_de_Astor_Piazzolla.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A kind of concertina with buttons on both ends, played by opening and closing the bellows. It is used in most tango groups in Argentina and Uruguay. Unlike most accordions, it uses the same reeds for both pushing and pulling air."
+  },
+  {
+   "name": "Bombo legüero",
+   "local": "(say \"BOM-bo leh-GWEH-ro\")",
+   "family": "Percussion · double-headed drum",
+   "img": {
+    "src": "media/argentina/bombo-santiago.webp",
+    "alt": "A drum (bombo) of Santiago del Estero province, shown at Playa Grande.",
+    "caption": "A bombo of Santiago del Estero.",
+    "credit": {
+     "by": "Ezarate",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:BomboSantiagodelEstero.jpg"
+    },
+    "w": 1200,
+    "h": 1142
+   },
+   "text": "A big drum made from a hollowed tree trunk, with animal skins that keep their fur, which gives it a deep, dark sound. “Legüero” means you could supposedly hear it a league away. It drives zambas and chacareras. Try the Play it! pads for two real hits.",
+   "play": "argentina-bombo"
+  },
+  {
+   "name": "Acordeón de botones",
+   "local": "(button accordion)",
+   "family": "Free-reed · accordion",
+   "img": {
+    "src": "media/argentina/chamame-nini-flores.webp",
+    "alt": "Nini Flores playing a button accordion at the Fiesta Nacional del Chamamé in Corrientes in January 2015.",
+    "caption": "Nini Flores at the Fiesta Nacional del Chamamé.",
+    "credit": {
+     "by": "Romina Santarelli / Ministerio de Cultura de la Nación Argentina",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2015-01-24,_Corrientes._Nini_Flores_en_la_25.ª_Fiesta_Nacional_del_Chamamé.jpg"
+    },
+    "w": 1200,
+    "h": 794
+   },
+   "text": "Chamamé is played in the northeast with accordion and guitar. This photo, from the Commons categories, shows a chromatic button accordion at the big chamamé festival in Corrientes."
+  },
+  {
+   "name": "Guitarra",
+   "local": "(guitar)",
+   "family": "String · plucked",
+   "img": {
+    "src": "media/argentina/payador.webp",
+    "alt": "A payador, a singer who improvises verses, with his guitar on the Argentine pampas, in an old photograph from about 1886.",
+    "caption": "A payador with his guitar, about 1886.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Payador_rancho.jpg"
+    },
+    "w": 1200,
+    "h": 986
+   },
+   "text": "The guitar goes with tango, chamamé, zamba, chacarera and payada. In a payada, two singers called payadores make up ten-line verses and answer each other in a friendly contest."
+  },
+  {
+   "name": "Charango",
+   "local": "(say \"chah-RAHN-go\")",
+   "family": "String · small Andean lute",
+   "img": {
+    "src": "media/argentina/charango-detail.webp",
+    "alt": "The armadillo-shell back of a charango, on display in Tokyo.",
+    "caption": "A charango on display in Tokyo (not Argentine-made as far as we know).",
+    "credit": {
+     "by": "KQuhen",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Andes_no_Ie_Bolivia_armadillo_shell_charango_detail.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A small string instrument of the Andes with five pairs of strings. The one in the photo has a back made from armadillo shell. It is played in the Andean northwest of Argentina and in Bolivia and Peru."
+  },
+  {
+   "name": "Siku",
+   "local": "(also called zampoña; sikuri players are sikuris)",
+   "family": "Wind · panpipes",
+   "img": {
+    "src": "media/argentina/siku-punta-corral.webp",
+    "alt": "A person in a green jacket and cap playing a siku (panpipe) at the Punta Corral pilgrimage in Tilcara, Jujuy.",
+    "caption": "A siku at Abra de Punta Corral, Tilcara.",
+    "credit": {
+     "by": "Fede Tolay",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Santuario_del_Abra_de_Punta_Corral_en_Tilcara,_Jujuy._Argentina.14.jpg"
+    },
+    "w": 900,
+    "h": 1236
+   },
+   "text": "A set of pipes tied together. Sikuri bands play in pairs and share the tune, with big bass drums. In Jujuy they walk with pilgrims, as you can see in the video."
+  },
+  {
+   "name": "Kultrún",
+   "local": "(Mapuche drum; say \"kool-TROON\")",
+   "family": "Percussion · single-headed drum",
+   "img": {
+    "src": "media/argentina/kultrun.webp",
+    "alt": "A kultrun, the Mapuche ceremonial drum.",
+    "caption": "A kultrun.",
+    "credit": {
+     "by": "Cosmosanchez",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kultrun.jpg"
+    },
+    "w": 1200,
+    "h": 1266
+   },
+   "text": "The kultrun is a drum of the Mapuche people in Chile and Argentina. The Commons description says it is a ceremonial drum used by healers called machi. Because it belongs to ceremonies, we show only a photo here, with no recording and no game."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Tango and the orquesta típica",
+   "img": {
+    "src": "media/argentina/orquesta-tipica-greco.webp",
+    "alt": "The orquesta típica of the bandoneonist Vicente Greco, in an old photograph from about 1915.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Orquesta_tipica_greco.jpg"
+    },
+    "w": 1200,
+    "h": 920
+   },
+   "text": "A tango group called an orquesta típica grew from small trios into big orchestras with bandoneons, violins, piano and double bass. This old photo shows Vicente Greco’s group from about 1915. Aníbal Troilo’s orquesta típica was a favourite with dancers in the 1940s and 1950s, and Astor Piazzolla later brought in jazz and classical ideas with his “nuevo tango”."
+  },
+  {
+   "name": "The milonga, where people dance tango",
+   "img": {
+    "src": "media/argentina/milonga-viruta.webp",
+    "alt": "La Viruta Tango Club, a milonga hall in Buenos Aires.",
+    "credit": {
+     "by": "La Viruta Tango Club",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:La_Viruta_Tango_Club.jpg"
+    },
+    "w": 1200,
+    "h": 696
+   },
+   "text": "A milonga is a dance evening where couples dance tango to recorded or live music, and it is also the name of a lively tango rhythm. This photo is from La Viruta in Buenos Aires. Tango dancers María Nieves Rego and Juan Carlos Copes helped bring tango back into the spotlight from the 1970s. On the street you can also see tango shows, for example at Caminito."
+  },
+  {
+   "name": "Chamamé and the Fiesta Nacional del Chamamé",
+   "img": {
+    "src": "media/argentina/chamame-fiesta.webp",
+    "alt": "The Fiesta Nacional del Chamamé, the big chamamé festival in Corrientes.",
+    "credit": {
+     "by": "Ministerio de Cultura de la Nación",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fiesta_nacional_del_chamamé.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Chamamé is a folk music of northeast Argentina. UNESCO listed it in 2020. Its name is a Guaraní word for “party”, and each January the city of Corrientes hosts a national festival. Tránsito Cocomarola, from Corrientes, wrote about 400 chamamés."
+  },
+  {
+   "name": "Folk dances: chacarera, zamba and malambo",
+   "img": {
+    "src": "media/argentina/chacarera-dance.webp",
+    "alt": "People dancing the chacarera, a traditional Argentine dance (from the Commons title).",
+    "credit": {
+     "by": "MIKEMDP",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bailando_chacarera..JPG"
+    },
+    "w": 1200,
+    "h": 802
+   },
+   "text": "The chacarera comes from rural Santiago del Estero and La Rioja. In the zamba, couples wave white handkerchiefs. The malambo is a gaucho dance, usually two men taking turns with fast stamping steps. Guitar and bombo legüero are the usual instruments. Many provinces hold folk festivals every year."
+  },
+  {
+   "name": "Sikuri bands of the Andean northwest",
+   "img": {
+    "src": "media/argentina/sikuri-band.webp",
+    "alt": "A large group in matching green outfits with two big bass drums, posing during the Easter-week pilgrimage to Abra de Punta Corral, in Tilcara, Jujuy (a sikuri band, from the Commons title).",
+    "credit": {
+     "by": "Ceciliatilcara",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Banda_de_sikuri_Juvenil_San_Cayetano.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "In Jujuy and Salta, the Andes shape the music: sikuri panpipes, charango and big drums. This photo shows a large sikuri band posing at Semana Santa (Easter week) on the pilgrimage to Abra de Punta Corral. At Carnival, women sing coplas with cajas, as in the video."
+  },
+  {
+   "name": "Candombe, a neighbour across the river",
+   "img": {
+    "src": "media/argentina/candombe-llamadas.webp",
+    "alt": "Candombe drummers at the Llamadas parade in Montevideo, Uruguay, in 2023.",
+    "credit": {
+     "by": "Manzanita2203",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cuerda_de_tambores_Desfile_de_Llamadas_2023_Comparsa_ECMA.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Candombe began in Uruguay among descendants of African people, and it is also found in Argentina, in Buenos Aires, Santa Fe, Paraná and Corrientes. It is one of the roots of tango. This photo and the drum recording are from Montevideo in Uruguay, not Argentina."
+  },
+  {
+   "name": "Teatro Colón",
+   "img": {
+    "src": "media/argentina/teatro-colon.webp",
+    "alt": "The Teatro Colón opera house in Buenos Aires.",
+    "credit": {
+     "by": "Andrzej Otrębski",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_Teatro_Colon_3.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The Teatro Colón is a big opera house in Buenos Aires. National Geographic called it one of the ten best opera houses in the world. Piazzolla and Troilo played tango there too, in a famous concert in 1972, according to a Commons photo description."
+  }
+ ],
+ "people": [
+  {
+   "name": "Carlos Gardel",
+   "role": "Tango singer and actor",
+   "years": "1890–1935",
+   "text": "Born Charles Romuald Gardès in France and raised in Argentina. He is the most famous tango singer of all time. He died in a plane crash in 1935.",
+   "img": {
+    "src": "media/argentina/p-gardel.webp",
+    "alt": "Carlos Gardel in Paris in 1923.",
+    "credit": {
+     "by": "Unidentified photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel_en_París,_año_1923.jpg"
+    },
+    "w": 900,
+    "h": 1268
+   }
+  },
+  {
+   "name": "Astor Piazzolla",
+   "role": "Bandoneonist and composer",
+   "years": "1921–1992",
+   "text": "Born in Mar del Plata. His “nuevo tango” mixed tango with jazz and classical music, and he played his own pieces with many kinds of group.",
+   "img": {
+    "src": "media/argentina/p-piazzolla.webp",
+    "alt": "Astor Piazzolla, composer and bandoneonist.",
+    "credit": {
+     "by": "Carlos Ebert",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Astor_Piazzola_-_Composer_&_Bandoneonist_(60228686).jpg"
+    },
+    "w": 900,
+    "h": 1296
+   }
+  },
+  {
+   "name": "Aníbal Troilo",
+   "role": "Bandoneonist and bandleader",
+   "years": "1914–1975",
+   "text": "Nicknamed “Pichuco”. His orquesta típica was one of the favourites of dancers during the golden age of tango, 1940–1955.",
+   "img": {
+    "src": "media/argentina/p-troilo.webp",
+    "alt": "Aníbal Troilo, photographed in 1969.",
+    "credit": {
+     "by": "Eduardo Comesaña",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Anibal_Troilo_by_Eduardo_Comesaña,_1969.jpg"
+    },
+    "w": 900,
+    "h": 1250
+   }
+  },
+  {
+   "name": "Mercedes Sosa",
+   "role": "Folk singer",
+   "years": "1935–2009",
+   "text": "Born in Tucumán. Rooted in Argentine folk music, she was a leading voice of the “nuevo cancionero” (new songbook) and was called the “voice of the voiceless ones”.",
+   "img": {
+    "src": "media/argentina/p-sosa.webp",
+    "alt": "Mercedes Sosa, in a photograph from one of her albums.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Sosa.jpg"
+    },
+    "w": 900,
+    "h": 916
+   }
+  },
+  {
+   "name": "Eladia Blázquez",
+   "role": "Tango singer and composer",
+   "years": "1931–2005",
+   "text": "Born in Gerli, Buenos Aires Province. Her song “El corazón al sur” is considered her most popular tango.",
+   "img": {
+    "src": "media/argentina/p-blazquez.webp",
+    "alt": "Eladia Blázquez, composer.",
+    "credit": {
+     "by": "ANÓNIMA",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:EladiaBlazquez.jpg"
+    },
+    "w": 600,
+    "h": 666
+   }
+  },
+  {
+   "name": "Susana Rinaldi",
+   "role": "Tango singer",
+   "years": "born 1935",
+   "text": "Born on 25 December 1935 in Buenos Aires. She is known as “La Tana” and has also worked in films, television and theatre.",
+   "img": {
+    "src": "media/argentina/p-rinaldi.webp",
+    "alt": "Susana Rinaldi singing into a handheld microphone during a show about Julio Cortázar at the Paris Book Fair in 2014.",
+    "credit": {
+     "by": "Secretaría de Cultura de la Presidencia de la Nación",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Susana_Rinaldi,_espect%C3%A1culo_sobre_Julio_Cort%C3%A1zar,_en_el_Sal%C3%B3n_del_Libro_de_Par%C3%ADs_2014_(13351343405).jpg"
+    },
+    "w": 1200,
+    "h": 794
+   }
+  },
+  {
+   "name": "Aimé Painé",
+   "role": "Mapuche and Tehuelche singer",
+   "years": "1943–1987",
+   "text": "Born Olga Elisa Painé. She dedicated her life to saving and sharing the folk music of her people.",
+   "img": {
+    "src": "media/argentina/p-paine.webp",
+    "alt": "Aimé Painé, Mapuche singer.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aimé_Painé.jpg"
+    },
+    "w": 900,
+    "h": 1138
+   }
+  },
+  {
+   "name": "Atahualpa Yupanqui",
+   "role": "Guitarist, singer and writer",
+   "years": "1908–1992",
+   "text": "Born Héctor Roberto Chavero Aramburu. He is considered one of the most important Argentine folk musicians of the 20th century.",
+   "img": {
+    "src": "media/argentina/p-yupanqui.webp",
+    "alt": "Atahualpa Yupanqui posing with a guitar in 1934.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Atahualpa_yupanqui_1934.jpg"
+    },
+    "w": 900,
+    "h": 1664
+   }
+  },
+  {
+   "name": "Tránsito Cocomarola",
+   "role": "Chamamé musician and composer",
+   "years": "1918–1974",
+   "text": "Born in San Cosme, Corrientes. He wrote about 400 pieces, including “Kilómetro 11” and “Puente Pexoa”, and is called the “Taita del Chamamé” (an honour title on his statue).",
+   "img": {
+    "src": "media/argentina/p-cocomarola.webp",
+    "alt": "Trío Cocomarola in 1950: Tránsito Cocomarola, Emilio Chamorro and Samuel Claus.",
+    "credit": {
+     "by": "EMI - Odeón",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tránsito_Cocomarola_-_Emilio_Chamorro_-_Samuel_Claus_-_1950.jpg"
+    },
+    "w": 700,
+    "h": 538
+   }
+  },
+  {
+   "name": "Juan Carlos Copes and María Nieves Rego",
+   "role": "Tango dancers",
+   "years": "Copes 1931–2021",
+   "text": "Juan Carlos Copes began dancing with María Nieves when he was 17 and she was 14. Together they led the revival of tango dancing from the 1970s.",
+   "img": {
+    "src": "media/argentina/p-copes-rego.webp",
+    "alt": "María Nieves Rego and Juan Carlos Copes, tango dancers, photographed on a television set in the 1960s.",
+    "credit": {
+     "by": "Unknown photographer",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:María_Nieves_Rego_y_Juan_Carlos_Copes.jpg"
+    },
+    "w": 900,
+    "h": 1364
+   }
+  },
+  {
+   "name": "Charly García",
+   "role": "Singer-songwriter",
+   "years": "born 1951",
+   "text": "Called “the father of rock nacional”, which means Argentine rock in Spanish. He writes songs, sings, plays several instruments and produces records.",
+   "img": {
+    "src": "media/argentina/p-garcia.webp",
+    "alt": "Charly García at a microphone, wearing glasses and headphones, at a tribute concert for Gustavo Cerati in 2014.",
+    "credit": {
+     "by": "Prensa TV Pública from Buenos Aires, Argentina",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Charly_Garc%C3%ADa_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  }
+ ],
+ "facts": [
+  "Tango began in the 1880s along the Río de la Plata, the river between Argentina and Uruguay. UNESCO listed it on 31 August 2009 on a joint request from both countries.",
+  "Tango grew from the milonga, the Cuban habanera and Uruguayan candombe.",
+  "The bandoneon is a kind of concertina used in most tango groups in Argentina and Uruguay.",
+  "Chamamé comes from northeast Argentina. Its name is a Guaraní word meaning “party”, and UNESCO listed it in 2020.",
+  "The bombo legüero is made from a hollowed tree trunk, and “legüero” means you could supposedly hear it a league away.",
+  "Zamba developed in Salta from the Peruvian zamacueca around 1824. Dancers wave white handkerchiefs.",
+  "Malambo is a gaucho dance, usually two men taking turns with fast stamping steps called zapateo.",
+  "In a payada, singers improvise ten-line verses called décimas with a guitar, sometimes in a friendly duel.",
+  "Cuarteto was born in Córdoba. Early dance halls had four-piece bands of violin, piano, accordion and bass, with roots in Italian and Spanish dance groups.",
+  "Candombe began in Uruguay. In Argentina it can be found in Buenos Aires, Santa Fe, Paraná and Corrientes.",
+  "The Teatro Colón in Buenos Aires is called one of the ten best opera houses in the world by National Geographic."
+ ],
+ "sources": [
+  {
+   "label": "Tango (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tango"
+  },
+  {
+   "label": "Bandoneon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bandoneon"
+  },
+  {
+   "label": "Chamamé (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chamam%C3%A9"
+  },
+  {
+   "label": "Bombo legüero (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bombo_leg%C3%BCero"
+  },
+  {
+   "label": "Zamba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zamba_(artform)"
+  },
+  {
+   "label": "Malambo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+  },
+  {
+   "label": "Payada (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Payada"
+  },
+  {
+   "label": "Cuarteto (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cuarteto"
+  },
+  {
+   "label": "Candombe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Candombe"
+  },
+  {
+   "label": "Teatro Colón (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Teatro_Col%C3%B3n"
+  },
+  {
+   "label": "Cultrun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cultrun"
+  },
+  {
+   "label": "Carlos Gardel (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Gardel"
+  },
+  {
+   "label": "Astor Piazzolla (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Astor_Piazzolla"
+  },
+  {
+   "label": "Aníbal Troilo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/An%C3%ADbal_Troilo"
+  },
+  {
+   "label": "Mercedes Sosa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mercedes_Sosa"
+  },
+  {
+   "label": "Eladia Blázquez (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eladia_Bl%C3%A1zquez"
+  },
+  {
+   "label": "Susana Rinaldi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Susana_Rinaldi"
+  },
+  {
+   "label": "Aimé Painé (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aim%C3%A9_Pain%C3%A9"
+  },
+  {
+   "label": "Atahualpa Yupanqui (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Atahualpa_Yupanqui"
+  },
+  {
+   "label": "Tránsito Cocomarola (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tr%C3%A1nsito_Cocomarola"
+  },
+  {
+   "label": "Juan Carlos Copes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Juan_Carlos_Copes"
+  },
+  {
+   "label": "Charly García (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charly_Garc%C3%ADa"
+  }
+ ]
+}

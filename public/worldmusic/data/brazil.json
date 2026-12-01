@@ -1,0 +1,508 @@
+{
+ "id": "brazil",
+ "name": "Brazil",
+ "tagline": "Samba, capoeira, forró and Carnival",
+ "region": "South America",
+ "where": "Brazil: from Rio de Janeiro and Bahia in the east to the Northeast, and Brazilian communities all over the world",
+ "intro": "Brazil is a huge country where music and movement go together. Samba grew from Afro-Brazilian communities in Bahia and Rio, and today a samba school’s drum section can have hundreds of players. In capoeira, a circle of people plays berimbaus, pandeiros and drums while two players move in the middle. In the Northeast, people dance forró to accordion, zabumba and triangle. Bossa nova turned samba into something soft and cool.",
+ "hello": "Say hello in Portuguese: \"Olá!\" (oh-LAH)",
+ "hero": {
+  "src": "media/brazil/capoeira-roda-rio.webp",
+  "alt": "People stand in a circle around two capoeira players at a traditional roda in Engenho da Rainha, Rio de Janeiro.",
+  "credit": {
+   "by": "Estela Neto",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Roda_de_Capoeira_tradicional_do_Engenho_da_Rainha_5.jpg"
+  },
+  "w": 1600,
+  "h": 1064
+ },
+ "listen": [
+  {
+   "title": "End of Carnival in Rio",
+   "performer": "A street bateria in Rio de Janeiro (recorded by dacarpe)",
+   "instrument": "Surdo, cuíca, tamborim",
+   "src": "media/brazil/carnival-rio-bateria.mp3",
+   "listenFor": "The deep surdos keep the beat, the tamborims play fast patterns on top, and the cuíca squeaks like a laughing voice.",
+   "credit": {
+    "by": "dacarpe",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/dacarpe/sounds/334469/"
+   },
+   "img": {
+    "src": "media/brazil/monobloco-sp.webp",
+    "alt": "Two costumed players of the street-carnival band Monobloco in matching yellow shirts, with a big metal surdo and a small tamborim, at Carnaval 2016 in São Paulo. A different band from the one in the recording.",
+    "credit": {
+     "by": "Carlos Varela",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Monobloco_Carnaval_São_Paulo_2016_(29175345313).jpg"
+    },
+    "w": 1200,
+    "h": 2132
+   }
+  },
+  {
+   "title": "Samba batucada",
+   "performer": "A bateria rehearsing in Cologne, Germany",
+   "instrument": "Samba drum section",
+   "src": "media/brazil/samba-batucada-bateria.mp3",
+   "listenFor": "Many drums lock together. This group plays batucada the way the big Rio samba schools do. Samba is played all around the world, not only in Brazil.",
+   "credit": {
+    "by": "reinsamba",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:53704_reinsamba_samba-batucada1.wav"
+   },
+   "img": {
+    "src": "media/brazil/bateria-jucutuquara.webp",
+    "alt": "Members of the bateria of the samba school Unidos de Jucutuquara in Vitória, Espírito Santo, Brazil, smiling for a group photo with small tamborim drums and long jingle shakers. It is a different group from the one in the recording, which was made in Cologne, Germany.",
+    "credit": {
+     "by": "Eughoost",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Integrantes_da_Bateria_da_Unidos_de_Jucutuquara.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   }
+  },
+  {
+   "title": "A master plays the berimbau",
+   "performer": "A capoeira master (recorded by brfindla)",
+   "instrument": "Berimbau",
+   "src": "media/brazil/berimbau-master.mp3",
+   "listenFor": "The wire twangs. When the player presses a coin or stone (the dobrão) on the wire, the note changes. A little basket shaker, the caxixi, rattles with each stroke.",
+   "credit": {
+    "by": "brfindla",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/brfindla/sounds/26394/"
+   },
+   "img": {
+    "src": "media/brazil/berimbau-gunga.webp",
+    "alt": "Close-up of a player holding a berimbau: one hand presses a small stone or coin, the dobrão, against the wire, and the round gourd rests against the body. A different player from the one in the recording.",
+    "credit": {
+     "by": "Ayres Alves de Lima Sales",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Berimbau_Gunga.jpg"
+    },
+    "w": 1200,
+    "h": 1792
+   }
+  },
+  {
+   "title": "Santa Maria: three berimbaus",
+   "performer": "Three berimbaus (recording credited to Djino; source: Mestre Tucano Preto)",
+   "instrument": "Berimbaus",
+   "src": "media/brazil/berimbau-santa-maria.mp3",
+   "listenFor": "Each berimbau has its own pitch and pattern: one low, one medium, one high. In capoeira the berimbaus tell the players how fast and how big to play.",
+   "credit": {
+    "by": "Djino",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_maria.ogg"
+   },
+   "img": {
+    "src": "media/brazil/capoeira-angola-bateria.webp",
+    "alt": "Capoeira instruments lying together: painted berimbau bows with bright ribbons, a round gourd and a pandeiro. The photo shows instruments, not the players in the recording.",
+    "credit": {
+     "by": "virtual comandante",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Capoeira_Angola_instruments.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "A capoeira roda in the street",
+   "performer": "Capoeira players in Coyoacán, Mexico City",
+   "instrument": "Capoeira roda",
+   "src": "media/brazil/capoeira-roda-mexico.mp3",
+   "listenFor": "The players sing a call and the circle answers, with clapping and percussion. This roda was in Mexico City: capoeira travels the world.",
+   "credit": {
+    "by": "luis_audp",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/luis_audp/sounds/195685/"
+   },
+   "img": {
+    "src": "media/brazil/mestre-pandeiros.webp",
+    "alt": "A capoeira player in white trousers and a braided belt holds a pandeiro, a hand drum with metal jingles, and pats the skin with one hand. A different player and place from the recording, which was made in Mexico City.",
+    "credit": {
+     "by": "Rafael Deminicis",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:MESTRE_RAFAEL_AKYNO_(FOTOS_AUTORIZADAS)_2.jpg"
+    },
+    "w": 1052,
+    "h": 794
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Capoeira at the Terreiro de Jesus, Salvador",
+   "src": "media/brazil/capoeira-salvador.mp4",
+   "poster": "media/brazil/capoeira-salvador.poster.webp",
+   "watchFor": "Watch the players’ feet and hands, and notice they stay close to each other but rarely touch. It is a game, a dance and a martial art in one, in Pelourinho, the old centre of Salvador, Bahia.",
+   "credit": {
+    "by": "Lucas Teles",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Capoeiristas_no_Terreiro_de_Jesus_4.webm"
+   }
+  },
+  {
+   "title": "Samba from a Rio street-carnival bloco",
+   "src": "media/brazil/bola-club-samba.mp4",
+   "poster": "media/brazil/bola-club-samba.poster.webp",
+   "watchFor": "A bloco is a neighbourhood Carnival group. Listen for a singer leading and the band answering with the group’s own samba for Carnaval 2023.",
+   "credit": {
+    "by": "Leandro Rocha",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bola_Club_-_samba_2023_-_Salve_a_natureza,_salve_os_animais.webm"
+   }
+  },
+  {
+   "title": "Forró",
+   "src": "media/brazil/forro-sao-paulo.mp4",
+   "poster": "media/brazil/forro-sao-paulo.poster.webp",
+   "watchFor": "Forró has a bouncy, danceable beat from the Northeast of Brazil. This short clip was filmed in São Paulo in 2006 as part of the Global Lives Project.",
+   "credit": {
+    "by": "Global Lives Project (Maria Laura Vilela Cesar, Ana Leo and team)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Forro.theora.ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Surdo and tamborim",
+   "local": "(say \"SOOR-doo\" and \"tam-boo-REEM\")",
+   "family": "Percussion · bass drum and small frame drum",
+   "img": {
+    "src": "media/brazil/surdo-tamborim.webp",
+    "alt": "A surdo, a big bass drum, and a tamborim, a small hand drum, used in samba.",
+    "credit": {
+     "by": "Lgjunior",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Surdo_e_tamborim.jpg"
+    },
+    "w": 1200,
+    "h": 930
+   },
+   "text": "The surdo is the big bass drum of samba. Its deep boom keeps the beat for the whole bateria. The tamborim is a small drum held in one hand and hit with a stick. It plays the quick, bright patterns."
+  },
+  {
+   "name": "Berimbau",
+   "local": "(say \"beh-rim-BOW\")",
+   "family": "String · musical bow",
+   "img": {
+    "src": "media/brazil/berimbau.webp",
+    "alt": "A berimbau: a long wooden bow with a wire and a round gourd at the bottom.",
+    "credit": {
+     "by": "Alexandre Cardoso",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Berimbau_1.jpg"
+    },
+    "w": 998,
+    "h": 650
+   },
+   "text": "A berimbau is a bow with one steel wire and a gourd that makes the sound louder. The player hits the wire with a thin stick while holding a coin or stone (the dobrão) against it to change the note. It came to Brazil from Angola, and it leads the music in a capoeira roda."
+  },
+  {
+   "name": "Pandeiro",
+   "local": "(say \"pan-DAY-roo\")",
+   "family": "Percussion · frame drum with jingles",
+   "img": {
+    "src": "media/brazil/pandeiro.webp",
+    "alt": "A pandeiro, a round hand drum with metal jingles around the edge.",
+    "credit": {
+     "by": "Alno",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pandeiro.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A pandeiro is a hand drum with metal jingles called platinelas. Players hit it with the thumb, fingertips, heel and palm of the hand. It is used in samba, choro, capoeira and bossa nova. Try the samba percussion kit!",
+   "play": "samba-kit"
+  },
+  {
+   "name": "Cuíca",
+   "local": "(say \"KWEE-kah\")",
+   "family": "Percussion · friction drum",
+   "img": {
+    "src": "media/brazil/cuica.webp",
+    "alt": "A barrel-shaped wooden friction drum (a cuíca) with metal hoops and a knob on its lid, from a museum collection.",
+    "caption": "An older, wooden cuíca made before 1942, in the Smithsonian collection. Modern cuícas are usually metal.",
+    "credit": {
+     "by": "Anacostia Community Museum / Smithsonian Institution",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cuíca_friction_drum,_,Smithsonian,_made_before_1942.jpg"
+    },
+    "w": 1200,
+    "h": 1680
+   },
+   "text": "The cuíca makes a squeaky sound that people call a “laughing gourd”. A stick inside is rubbed with a damp cloth, while a finger presses the drum skin to bend the pitch. It is named after a small animal with a high squeaky cry."
+  }
+ ],
+ "arts": [
+  {
+   "name": "The capoeira roda",
+   "img": {
+    "src": "media/brazil/roda-mestres.webp",
+    "alt": "A roda of veteran capoeira mestres in Bahia in 2012, with players in the circle.",
+    "credit": {
+     "by": "Rita Barreto / Setur-BA (Turismo Bahia)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Roda_de_Capoeira_dos_Mestres_veteranos.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   },
+   "text": "Capoeira began among Black Brazilians and has African roots. It is a martial art, a game, a dance and music all in one. The roda is the circle where it happens, and the berimbaus lead it. UNESCO recognised the roda in 2014. Capoeira is taught by mestres (masters), so learn it from a teacher."
+  },
+  {
+   "name": "The samba school bateria",
+   "img": {
+    "src": "media/brazil/bateria-macapa.webp",
+    "alt": "A samba school drum section at a festival in Macapá, Amapá, Brazil.",
+    "credit": {
+     "by": "Maksuel Martins / Governo do Amapa",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:20230121_Festival_de_Samba_Enredo_e_Bateria_3.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Each samba school in Rio and other cities practises all year for the Carnival parade. Its drum section, the bateria, can have 250 to 300 musicians. Surdos, caixas (snare drums), tamborins, cuícas and agogôs all play together."
+  },
+  {
+   "name": "Maracatu in the Carnival parade",
+   "img": {
+    "src": "media/brazil/maracatu-fortaleza.webp",
+    "alt": "Maracatu parade with costumed performers during Carnival in Fortaleza, Ceará.",
+    "credit": {
+     "by": "Jarre Debson",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maracatu_parade.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "Maracatu is a Carnival tradition from the Northeast of Brazil, played on big, deep drums. This is a parade in Fortaleza, Ceará. Maracatu has also spread to other states."
+  },
+  {
+   "name": "Forró",
+   "img": {
+    "src": "media/brazil/forro-band.webp",
+    "alt": "The forró band Gel e seus Manos, formed by brothers in Pernambuco.",
+    "credit": {
+     "by": "Gel e seus Manos",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gel_e_seus_Manos.jpg"
+    },
+    "w": 711,
+    "h": 900
+   },
+   "text": "Forró is the music, dance and party of Brazil’s Northeast, especially at the June festivals. Bands often play accordion, zabumba (bass drum) and triangle. Brazil recognised forró as cultural heritage in 2021."
+  }
+ ],
+ "people": [
+  {
+   "name": "Cartola",
+   "role": "Samba composer and singer",
+   "years": "1908–1980",
+   "text": "He helped start the Mangueira samba school in 1928 and wrote more than 500 songs. He is one of the most important people in the history of samba.",
+   "img": {
+    "src": "media/brazil/p-cartola.webp",
+    "alt": "Cartola, the samba composer.",
+    "credit": {
+     "by": "José Vasco",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Músico_Cartola.jpg"
+    },
+    "w": 533,
+    "h": 800
+   }
+  },
+  {
+   "name": "Dona Ivone Lara",
+   "role": "Singer, composer and nurse",
+   "years": "1922–2018",
+   "text": "Called the Queen of Samba. She was the first woman to write a samba-enredo, the theme song of a samba school, and to join the composers of a school (Império Serrano).",
+   "img": {
+    "src": "media/brazil/p-ivone.webp",
+    "alt": "Dona Ivone Lara with the Quinteto em Branco e Preto.",
+    "credit": {
+     "by": "As fotos da Virada! (Natalia Bezerra)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Quinteto_em_Branco_e_Preto_e_D._Ivone_Lara_(2449338907).jpg"
+    },
+    "w": 768,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Elis Regina",
+   "role": "Singer",
+   "years": "1945–1982",
+   "text": "She became famous across Brazil in 1965 when she sang “Arrastão” on TV. She recorded bossa nova, MPB and jazz, including Tom Jobim’s “Águas de Março”.",
+   "img": {
+    "src": "media/brazil/p-elis.webp",
+    "alt": "Elis Regina in 1965.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_1965.jpg"
+    },
+    "w": 400,
+    "h": 600
+   }
+  },
+  {
+   "name": "Tom Jobim",
+   "role": "Composer, pianist and guitarist",
+   "years": "1927–1994",
+   "text": "One of the fathers of bossa nova. His song “Garota de Ipanema” (The Girl from Ipanema) has been recorded more than 240 times by other artists.",
+   "img": {
+    "src": "media/brazil/p-jobim.webp",
+    "alt": "Tom Jobim in 1965.",
+    "credit": {
+     "by": "Correio da Manha archive (unknown photographer)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Antônio_Carlos_Jobim_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1102
+   }
+  },
+  {
+   "name": "Naná Vasconcelos",
+   "role": "Percussionist and berimbau player",
+   "years": "1944–2016",
+   "text": "He made the berimbau a solo concert instrument. He made albums on his own and played with jazz and world musicians such as Pat Metheny and Milton Nascimento.",
+   "img": {
+    "src": "media/brazil/p-nana.webp",
+    "alt": "Naná Vasconcelos playing a berimbau.",
+    "credit": {
+     "by": "Maciej Jaros (Nux)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:File-Naná_Vasconcelos_playing_berimbau.jpg"
+    },
+    "w": 900,
+    "h": 1352
+   }
+  },
+  {
+   "name": "Gilberto Gil",
+   "role": "Singer-songwriter and former Minister of Culture",
+   "years": "born 1942",
+   "text": "A leader of the tropicália movement who mixes samba, rock, African music and reggae. He was Brazil’s Minister of Culture from 2003 to 2008.",
+   "img": {
+    "src": "media/brazil/p-gil.webp",
+    "alt": "Gilberto Gil in 2026.",
+    "credit": {
+     "by": "Ricardo Stuckert / PR",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:22.05.2026_-_Gilberto_Gil_(cropped).jpg"
+    },
+    "w": 900,
+    "h": 1252
+   }
+  }
+ ],
+ "facts": [
+  "Samba grew out of Afro-Brazilian communities in Bahia in the late 1800s and early 1900s, and has roots in West African musical traditions.",
+  "A samba school’s bateria (drum section) has about 250 to 300 musicians and sets the pace of the parade. It includes surdos, caixas, repiniques, tamborims, cuícas and agogôs.",
+  "The berimbau is a musical bow from Angola: one wire on a wooden bow, with a gourd for a resonator. Its name comes from the Kimbundu word “mbirimbau”.",
+  "Capoeira is an Afro-Brazilian martial art and game with dance, acrobatics and music. It was against the law for a long time, and became legal in 1937.",
+  "UNESCO added the capoeira circle (roda de capoeira) to its list of the world’s intangible cultural heritage in 2014. The master leads the songs and sets the rhythm with the berimbau.",
+  "Portuguese words: “roda” means circle, “mestre” means master, and “bateria” means the drum section. Bossa nova means “new trend”."
+ ],
+ "sources": [
+  {
+   "label": "Samba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Samba"
+  },
+  {
+   "label": "Samba school (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Samba_school"
+  },
+  {
+   "label": "Berimbau (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Berimbau"
+  },
+  {
+   "label": "Capoeira (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Capoeira"
+  },
+  {
+   "label": "Capoeira circle (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+  },
+  {
+   "label": "Pandeiro (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandeiro"
+  },
+  {
+   "label": "Cuíca (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cu%C3%ADca"
+  },
+  {
+   "label": "Forró (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+  },
+  {
+   "label": "Bossa nova (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bossa_nova"
+  },
+  {
+   "label": "Cartola (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cartola"
+  },
+  {
+   "label": "Dona Ivone Lara (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dona_Ivone_Lara"
+  },
+  {
+   "label": "Elis Regina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Elis_Regina"
+  },
+  {
+   "label": "Antônio Carlos Jobim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ant%C3%B4nio_Carlos_Jobim"
+  },
+  {
+   "label": "Naná Vasconcelos (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nan%C3%A1_Vasconcelos"
+  },
+  {
+   "label": "Gilberto Gil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gilberto_Gil"
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "australia",
+ "name": "Australia",
+ "tagline": "The world’s oldest living music, and a country of many songs",
+ "region": "Oceania",
+ "where": "Australia: the Country of hundreds of Aboriginal nations and the islands of the Torres Strait, now home to people from all over the world",
+ "intro": "Warning: this page has pictures and names of Aboriginal and Torres Strait Islander people who have died. In some communities, seeing the pictures or hearing the names of people who have passed away can cause sadness, so please take care. Aboriginal and Torres Strait Islander peoples have made music in Australia for tens of thousands of years, making these some of the oldest music traditions still alive. There is not one Aboriginal culture. There are many nations, each with its own languages, songs and dances, and Torres Strait Islanders are a different people again. Songs are tied to Country, the land and water a people belong to. Some songs map Country like a path, called a songline. Clapsticks keep the beat, and singing, dancing and storytelling go together. Some music belongs to particular people and is private. It is not shared with outsiders, so you will not find it here. This page shows only what people share in public. Today, First Nations artists play everything from traditional song to rock and hip-hop. Other music came to Australia too: bush ballads like “Waltzing Matilda”, bush bands, and the music of people from all over the world.",
+ "hello": "Say hello in Noongar, the language of the Noongar people of south-west Western Australia: “Kaya!” Many other First Nations languages have their own greetings. Or just say “G’day!”",
+ "hero": {
+  "src": "media/australia/hero-bangarra.webp",
+  "alt": "Dancers of Bangarra Dance Theatre, a professional Aboriginal and Torres Strait Islander dance company, perform on stage in woven costumes and white body paint under purple light, at Sydney Town Hall in 2011.",
+  "credit": {
+   "by": "Australian Human Rights Commission",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Bangarra_Dance_Theatre_at_Australian_Human_Rights_Commission_event.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Clapsticks and voices at a march in Sydney",
+   "performer": "People at a public march in Sydney, 26 January 2020 (recorded by AppleCorey)",
+   "instrument": "Clapsticks, drums and voices",
+   "src": "media/australia/march-clapsticks.mp3",
+   "listenFor": "Two sticks clapped together keep a steady beat under the chanting, with drums joining in. 26 January is Australia Day. Many First Nations people call it Invasion Day or Survival Day and gather in marches to remember, to protest and to celebrate that their cultures survive. This was a public march, recorded out in the street, so you can also hear the crowd. The picture shows an earlier march in Sydney, not this recording.",
+   "credit": {
+    "by": "AppleCorey",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/AppleCorey/sounds/689192/"
+   },
+   "img": {
+    "src": "media/australia/march-flag-redfern.webp",
+    "alt": "A large, worn Aboriginal flag (black above, red below, with a yellow circle) held up on two poles above the heads of a crowd, with trees behind. The source says it was carried in the Invasion Day march in Redfern, Sydney, on 26 January 2018, two years before the recording. No musicians are in the picture.",
+    "credit": {
+     "by": "Wikiain",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Aboriginal_Flag,_Invasion_Day_march,_Redfern,_26_January_2018.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "A pair of clapsticks",
+   "performer": "Recorded by Anton (the player is not named)",
+   "instrument": "Clapsticks (bilma)",
+   "src": "media/australia/clapsticks.mp3",
+   "listenFor": "The bright, dry crack of two hardwood sticks struck together. Yolngu people of Arnhem Land call them bilma or bimli. The picture shows two other pairs of clapsticks.",
+   "credit": {
+    "by": "Anton",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/Anton/sounds/6236/"
+   },
+   "img": {
+    "src": "media/australia/clapsticks-pairs.webp",
+    "alt": "Two pairs of wooden clapsticks lying on a white towel: a long pair carved with burnt-in stripes and a shorter, plain pair. The source says both were bought from a carver at Ernabella Mission in South Australia, so they are not the sticks in the recording.",
+    "credit": {
+     "by": "Andrewa",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Clapsticks.JPG"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "Didgeridoo and dance: opening the APRA AMCOS Awards",
+   "performer": "JahMarley Dawson of the Koomurri Dance Troupe, 2019",
+   "instrument": "Didgeridoo (yidaki) and dance",
+   "src": "media/australia/jahmarley-didgeridoo.mp3",
+   "listenFor": "The deep, steady drone of the didgeridoo. The player breathes in through the nose while the cheeks keep pushing air out, so the sound never stops. This is the audio from the second video below.",
+   "credit": {
+    "by": "Koomurri Aboriginal Cultural Workshops (YouTube)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:JahMarley_Dawson_opening_APRA_Awards.webm"
+   },
+   "img": {
+    "src": "media/australia/jahmarley.poster.webp",
+    "alt": "A still from the video: JahMarley Dawson of the Koomurri Dance Troupe performing at the APRA AMCOS Awards.",
+    "credit": {
+     "by": "Koomurri Aboriginal Cultural Workshops (YouTube)",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:JahMarley_Dawson_opening_APRA_Awards.webm"
+    },
+    "w": 1280,
+    "h": 720
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "The Bungaree Dancers",
+   "src": "media/australia/bungaree.mp4",
+   "poster": "media/australia/bungaree.poster.webp",
+   "watchFor": "These dancers are Aboriginal and Torres Strait Islander men and women who serve in the Royal Australian Navy. They perform on the deck of the ship HMAS Adelaide in 2019. The Navy describes the performance as a demonstration of the world’s oldest living cultures. The video does not say which nations the dancers come from.",
+   "credit": {
+    "by": "Royal Australian Navy (YouTube channel ausnavy)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Australian_Navy%E2%80%99s_Bungaree_Dancers_at_launch_of_Sea_Power_Conference_2019_onboard_HMAS_Adelaide.webm"
+   }
+  },
+  {
+   "title": "JahMarley Dawson opens the APRA AMCOS Awards",
+   "src": "media/australia/jahmarley.mp4",
+   "poster": "media/australia/jahmarley.poster.webp",
+   "watchFor": "JahMarley Dawson, of the Koomurri Dance Troupe, performs the opening of Australia’s music awards night in 2019. Watch how the music and the movement go together.",
+   "credit": {
+    "by": "Koomurri Aboriginal Cultural Workshops (YouTube)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:JahMarley_Dawson_opening_APRA_Awards.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Clapsticks",
+   "local": "(bilma or bimli in Yolngu Matha)",
+   "family": "Percussion · struck sticks",
+   "img": {
+    "src": "media/australia/hero-clapsticks.webp",
+    "alt": "Two men in body paint and red waist cloths stand together at a public festival. The source describes them as the didgeridoo and clapstick players of the One Mob Different Country dance troupe at the Nightcliff Seabreeze Festival in Darwin.",
+    "credit": {
+     "by": "Owen65 (Flickr)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Didgeridu_and_clap_sticks.jpg"
+    },
+    "caption": "Clapstick and didgeridoo players of a dance troupe in Darwin.",
+    "w": 1000,
+    "h": 1264
+   },
+   "text": "Two sticks struck together to keep the beat for singing. Yolngu people of north-east Arnhem Land call them bilma or bimli. Clapsticks keep the rhythm for a singer, and in northern Australia they traditionally go with the didgeridoo."
+  },
+  {
+   "name": "Yidaki (didgeridoo)",
+   "local": "(mako in West Arnhem Land)",
+   "family": "Wind · drone pipe",
+   "img": {
+    "src": "media/australia/yidaki-rockhampton.webp",
+    "alt": "An older man in a patterned shirt sits on a chair on a lawn and plays a long, painted didgeridoo, with a wooden stick in his other hand and people sitting around him. The source calls it a didgeridoo demonstration at the Rockhampton Cultural Festival, Queensland, in 2021 and does not say which nation he is from.",
+    "caption": "A didgeridoo player at the Rockhampton Cultural Festival, Queensland, 2021.",
+    "credit": {
+     "by": "RegionalQueenslander",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cultural2021gA.jpg"
+    },
+    "w": 1200,
+    "h": 938
+   },
+   "text": "Yidaki is the Yolngu name for this instrument, made and played in north-east Arnhem Land. “Didgeridoo” is an English word, not an Aboriginal one, and other peoples of northern Australia have their own names and ways of playing. It is usually made from a eucalyptus branch hollowed out by termites. The player uses circular breathing to make one long sound. The yidaki belongs to Yolngu law and ceremony. In ceremony it is traditionally played by men, and people ask others to respect that. That is why there is no “Play it!” for this instrument. If you would like to learn, ask an Aboriginal teacher or a community group."
+  },
+  {
+   "name": "Warup",
+   "local": "(a Torres Strait Islander drum)",
+   "family": "Percussion · single-headed drum",
+   "img": {
+    "src": "media/australia/warup-met.webp",
+    "alt": "A long, waisted drum with a skin head at one end and a tuft of black hair at the other, standing on a museum stand.",
+    "caption": "A warup (hand drum) from the Torres Strait Islands, made about 1850, in the Los Angeles County Museum of Art.",
+    "credit": {
+     "by": "Los Angeles County Museum of Art",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hand_Drum_(warup)_LACMA_M.2008.66.12_(1_of_2).jpg"
+    },
+    "w": 1200,
+    "h": 896
+   },
+   "text": "The warup is a drum from the Torres Strait, the islands between Australia and Papua New Guinea. It is shaped like an hourglass, with a skin stretched over one end. This one is about a metre long. Torres Strait Islander songs and dances carry the history and stories of each island group, and drums, hand clappers and dari headdresses go with them."
+  },
+  {
+   "name": "Gumleaf",
+   "family": "Wind · leaf",
+   "img": {
+    "src": "media/australia/gumleaf-band.webp",
+    "alt": "A newspaper clipping with a photo of four men in suits, each holding a leaf to his mouth. The article names the group as Bringa’s Gum Leaf Quartette and lists its members as Tom Foster, his son Fred, Bob Simms and Dick Petty. The photo is from 1932 and these men have died.",
+    "caption": "Bringa’s Gum Leaf Quartette, 1932.",
+    "credit": {
+     "by": "Unknown author (The Wireless Weekly, 1932)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tom_Foster_Gum_Leaf_Band.png"
+    },
+    "w": 385,
+    "h": 536
+   },
+   "text": "A gumleaf is a eucalyptus leaf held to the lips and blown to make a tune. Tom Foster, a Tharawal man from New South Wales, led a gumleaf band that was regarded as famous at the 1935 silver jubilee celebration of King George V."
+  },
+  {
+   "name": "Bush band instruments",
+   "local": "(lagerphone and friends)",
+   "family": "Folk band",
+   "img": {
+    "src": "media/australia/bush-band.webp",
+    "alt": "A bush band, the Wallaby Bush Band, performing in a community hall at Moore Park, Queensland.",
+    "caption": "The Wallaby Bush Band in a community hall in Queensland.",
+    "credit": {
+     "by": "John Robert McPherson",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wallaby_Bush_Band_Moore_Park_Community_Hall_Club_St_Moore_Park_Qld_P1140099.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Bush bands play Australian folk songs and dance tunes at bush dances. One favourite instrument is the lagerphone: a pole with beer-bottle tops loosely nailed along it, banged on the floor. It sounds like a bass drum and a tambourine together. We do not know which instruments the band in the picture is playing."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Yothu Yindi: Yolngu music for the world",
+   "img": {
+    "src": "media/australia/yothu-yindi.webp",
+    "alt": "Two singers, a man and a woman, on a big stage with a painted desert backdrop and a guitarist at the side. The source says this is Yothu Yindi at the opening ceremony of the Sydney 2000 Paralympic Games.",
+    "credit": {
+     "by": "Jeff Crow / Sport the library (Australian Paralympic Committee)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:201000_-_Opening_Ceremony_Yothu_Yindi_perform_3_-_3b_-_2000_Sydney_opening_ceremony_photo.jpg"
+    },
+    "w": 1200,
+    "h": 786
+   },
+   "text": "Yothu Yindi started in 1986 with Yolngu musicians from Arnhem Land. Their music mixes rock instruments with the yidaki and the bilma (clapsticks). The name is a Yolngu Matha kinship word meaning “child and mother”. Their song “Treaty” reached number 11 on the Australian singles chart in 1991."
+  },
+  {
+   "name": "Torres Strait Islander dance",
+   "img": {
+    "src": "media/australia/torres-strait-dancers.webp",
+    "alt": "An old black-and-white photo of men kneeling and sitting on the ground with their arms stretched out, dancing, while a crowd watches beside thatched houses. The source says this is Ugar Island in the Torres Strait in 1958. Some of the people shown have probably died.",
+    "caption": "Ugar Island, Torres Strait, 1958.",
+    "credit": {
+     "by": "Wilhelm Lorenz Rechnitz",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ugar_Island_dancers,_1958.jpg"
+    },
+    "w": 1200,
+    "h": 1212
+   },
+   "text": "In the Torres Strait, singing and dancing carry the history and stories of each island group, and every island group has its own performances. Torres Strait Islanders have their own languages, Kalaw Lagaw Ya and Meriam Mir, as well as Torres Strait Creole."
+  },
+  {
+   "name": "“Waltzing Matilda”",
+   "img": {
+    "src": "media/australia/waltzing-matilda-manuscript.webp",
+    "alt": "A handwritten page of music and words, the original Waltzing Matilda manuscript from about 1895.",
+    "credit": {
+     "by": "Christina Macpherson (c. 1895), National Library of Australia collection",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Original_Waltzing_Matilda_manuscript.jpg"
+    },
+    "w": 763,
+    "h": 946
+   },
+   "text": "Australia’s best-known bush ballad. Banjo Paterson wrote the words in 1895 in Queensland, to a tune that Christina Macpherson played on a zither. To go “waltzing Matilda” means to travel on foot carrying your swag, a bedroll. A swagman is a travelling worker, a billabong is a cut-off bend in a river, and a jumbuck is a sheep. The song is old enough that it is in the public domain in Australia."
+  },
+  {
+   "name": "Many cultures, one country",
+   "img": {
+    "src": "media/australia/multicultural.webp",
+    "alt": "Women and girls in embroidered folk costumes and flower crowns stand at a festival stall; one group holds a loaf of bread on a white cloth. The source says this is the folk group Bulgari from Melbourne at the National Multicultural Festival in Canberra in 2020.",
+    "credit": {
+     "by": "Aria Ozov",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Folk_Group_Bulgari,_Melbourne_at_the_National_Multicultural_Festival_in_Canberra_2020.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "People from all over the world have made their homes in Australia, and they brought their music with them. Every year Canberra holds the National Multicultural Festival, where communities share their songs and dances. This is a folk group from Melbourne performing music of Bulgaria."
+  }
+ ],
+ "people": [
+  {
+   "name": "Dr G Yunupingu",
+   "role": "Yolŋu singer and multi-instrumentalist",
+   "years": "1971–2017",
+   "text": "Born blind on Elcho Island, he sang in Yolŋu languages and in English. His first solo album came out in 2008. After he died, his family first asked people not to use his first name or picture, as is Yolŋu custom. In December 2017 they said his name and image could be used again, so his music can keep inspiring people.",
+   "img": {
+    "src": "media/australia/p-gurrumul.webp",
+    "alt": "Dr G Yunupingu performing at a festival in Fremantle in 2011. He has died.",
+    "credit": {
+     "by": "Stuart Sevastos (Flickr)",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gurrumul_Yunupingu_@_Fremantle_Park_(17_4_2011)_(5648205981).jpg"
+    },
+    "w": 430,
+    "h": 646
+   }
+  },
+  {
+   "name": "Archie Roach",
+   "role": "Singer-songwriter (Gunditjmara and Bundjalung)",
+   "years": "1956–2022",
+   "text": "Taken from his family as a small child, he wrote “Took the Children Away” about the Stolen Generations. It is on his first album, Charcoal Lane (1990), which won two ARIA Awards.",
+   "img": {
+    "src": "media/australia/p-roach.webp",
+    "alt": "Archie Roach performing on stage at WOMADelaide in 2011. He has died.",
+    "credit": {
+     "by": "Nik Harrison",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Archie_Roach.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Christine Anu",
+   "role": "Singer and actress (Torres Strait Islander)",
+   "years": "born 1970",
+   "text": "Her mother is from Saibai Island in the Torres Strait. Her 1995 version of “My Island Home” made her famous, and she sang it at the closing ceremony of the Sydney 2000 Olympics.",
+   "img": {
+    "src": "media/australia/p-anu.webp",
+    "alt": "Christine Anu smiling, in a denim jacket, in a decorated street (the source says Martin Place, Sydney, at Christmas 2007).",
+    "credit": {
+     "by": "City of Sydney Archives (A-01154970)",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Christine_Anu_-_City_of_Sydney_Archives_(A-01154970).jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Thelma Plum",
+   "role": "Singer-songwriter (Gamilaraay)",
+   "years": "born 1994",
+   "text": "A Gamilaraay woman who won a national competition for young Indigenous musicians in 2012. Her first album, Better in Blak (2019), reached number 4 on the Australian albums chart.",
+   "img": {
+    "src": "media/australia/p-plum.webp",
+    "alt": "Thelma Plum performing at Hyperfest in Midland, Western Australia, in 2023.",
+    "credit": {
+     "by": "Somno",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Thelma_Plum_April_2023.jpg"
+    },
+    "w": 900,
+    "h": 1056
+   }
+  },
+  {
+   "name": "Fanny Cochrane Smith",
+   "role": "Palawa singer and speaker of a Tasmanian Aboriginal language",
+   "years": "1834–1905",
+   "text": "In 1899 and 1903 she recorded her songs on wax cylinders. They are the only known recordings by a fluent speaker of a Tasmanian Aboriginal language. Today the Tasmanian Aboriginal community uses them to rebuild their languages, and many Tasmanian Aboriginal people trace their family to her.",
+   "img": {
+    "src": "media/australia/p-fanny.webp",
+    "alt": "An old photograph of Fanny Cochrane Smith, a Tasmanian Aboriginal woman, wearing a belt with wallaby pelts. She died in 1905.",
+    "credit": {
+     "by": "Allport Library and Museum of Fine Arts, State Library of Tasmania",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fanny_Cochrane_Smith.jpg"
+    },
+    "w": 600,
+    "h": 832
+   }
+  },
+  {
+   "name": "Christina Macpherson",
+   "role": "Musician: her tune became “Waltzing Matilda”",
+   "years": "1864–1936",
+   "text": "In 1894 she heard a brass band march called “Craigielee” at the Warrnambool races. In 1895 she played the tune by ear on a zither-type instrument, and Banjo Paterson wrote words to it. She later wrote her version down. Her manuscript is in the National Library of Australia."
+  }
+ ],
+ "facts": [
+  "Aboriginal and Torres Strait Islander music has been part of life for tens of thousands of years. That makes these some of the oldest music traditions still being played.",
+  "A songline is a path across the land, with songs that name the hills and waterholes along the way. Someone who knows the song can use it to find the way. Songlines are passed down in song, story, dance and art, usually within families.",
+  "Torres Strait Islanders are a different people from Aboriginal Australians. They have their own languages, Kalaw Lagaw Ya and Meriam Mir, and each island group has its own songs and dances.",
+  "The Yolngu people of north-east Arnhem Land call their didgeridoo yidaki. In West Arnhem Land it is called mako, and other peoples have other names. Traditional ones are usually made of eucalyptus hardwood that termites have hollowed out.",
+  "Clapsticks are called bilma or bimli by the Yolngu people of north-east Arnhem Land. In northern Australia they traditionally go with the didgeridoo.",
+  "“Waltzing Matilda” was written in 1895 and first published on 20 December 1902. Its tune is based on a march, and Christina Macpherson played it for Banjo Paterson."
+ ],
+ "sources": [
+  {
+   "label": "Music of Australia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Australia"
+  },
+  {
+   "label": "Songline (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Songline"
+  },
+  {
+   "label": "Torres Strait Islanders (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Torres_Strait_Islanders"
+  },
+  {
+   "label": "Didgeridoo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Didgeridoo"
+  },
+  {
+   "label": "Clapsticks (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Clapsticks"
+  },
+  {
+   "label": "Warup drum (The Met)",
+   "url": "https://www.metmuseum.org/art/collection/search/501854"
+  },
+  {
+   "label": "Waltzing Matilda (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Waltzing_Matilda"
+  },
+  {
+   "label": "Christina Macpherson (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Christina_Macpherson"
+  },
+  {
+   "label": "Yothu Yindi (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yothu_Yindi"
+  },
+  {
+   "label": "Dr G Yunupingu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Geoffrey_Gurrumul_Yunupingu"
+  },
+  {
+   "label": "Archie Roach (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Archie_Roach"
+  },
+  {
+   "label": "Christine Anu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Christine_Anu"
+  },
+  {
+   "label": "Thelma Plum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thelma_Plum"
+  },
+  {
+   "label": "Fanny Cochrane Smith (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fanny_Cochrane_Smith"
+  },
+  {
+   "label": "Tom Foster (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tom_Foster_(musician)"
+  },
+  {
+   "label": "Lagerphone (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lagerphone"
+  },
+  {
+   "label": "Dr G Yunupingu: family allows name and image again (SBS NITV)",
+   "url": "https://www.sbs.com.au/nitv/article/family-of-gurrumul-yunupingu-allows-use-of-name-and-image-to-preserve-legacy/nc3y7akle"
+  },
+  {
+   "label": "Didjeridu (AIATSIS)",
+   "url": "https://aiatsis.gov.au/explore/didjeridu"
+  },
+  {
+   "label": "Australia Day, Invasion Day, Survival Day (SBS NITV)",
+   "url": "https://www.sbs.com.au/nitv/article/australia-day-invasion-day-survival-day-whats-in-a-name/q71wyibeu"
+  },
+  {
+   "label": "Fanny Smith’s Tasmanian Aboriginal Songs (NFSA)",
+   "url": "https://www.nfsa.gov.au/collection/item/fanny-cochrane-smiths-tasmanian-aboriginal-songs"
+  },
+  {
+   "label": "Noongar language (Kaartdijin Noongar)",
+   "url": "https://www.noongarculture.org.au/language/"
+  }
+ ]
+}

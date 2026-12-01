@@ -1,0 +1,827 @@
+{
+ "id": "sweden",
+ "name": "Sweden",
+ "tagline": "Fiddle groups, the keyed nyckelharpa, herding calls and Midsummer dances",
+ "region": "Europe",
+ "where": "Sweden: Uppland and Dalarna in the middle, and Jokkmokk in Sápmi, the Sámi homeland, in the far north",
+ "intro": "Swedish folk musicians are called spelmän (say “SPAYL-men”), and they love to play together in a spelmanslag, a group of fiddlers. They play fiddles, the nyckelharpa (a fiddle with keys) and old bagpipes, mostly for polska dances. Long ago, women in Dalarna used kulning, a very high call, to bring cows home from summer farms. In the far north, the Sámi, the Indigenous people of Sápmi, sing joik (also spelled yoik in English). Swedes also sing a lot in choirs, dance round a pole at Midsummer, and welcome Lucia on 13 December.",
+ "hello": "Say hello in Swedish: “Hej!” (say “hey”)",
+ "hero": {
+  "src": "media/sweden/hero.webp",
+  "alt": "Skälby spelmanslag, a group of folk fiddlers, performs in the park at Görväln Castle in Järfälla, Sweden, in June 2016. A dog is part of the scene.",
+  "credit": {
+   "by": "Sniper Zeta",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Spelmanslag_med_hund.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Nyckelharpa made by Eric Sahlström (1)",
+   "performer": "Player not named. A sound example recorded by the Swedish Museum of Performing Arts on its nyckelharpa M3522",
+   "instrument": "Nyckelharpa (keyed fiddle)",
+   "src": "media/sweden/nyckelharpa-m3522.mp3",
+   "listenFor": "The bright, singing sound of a bowed instrument with keys. Under the melody, listen for a faint shimmer: the resonance strings ring along by themselves. This nyckelharpa was made by Eric Sahlström himself.",
+   "credit": {
+    "by": "National Collections of Music, Theatre and Dance (Statens musikverk)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_example_Nyckelharpa_-_SMV_-_M3522.wav"
+   },
+   "img": {
+    "src": "media/sweden/osterberg.webp",
+    "alt": "An old black-and-white photo of the fiddler Carl Österberg playing a nyckelharpa outdoors around 1900, with people standing around him. He is not the player on this recording.",
+    "credit": {
+     "by": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Spelman_p%C3%A5_nyckelharpa_Carl_%C3%96sterberg_(Salmakarkalle).jpg"
+    },
+    "w": 1200,
+    "h": 892
+   }
+  },
+  {
+   "title": "Nyckelharpa made by Eric Sahlström (2)",
+   "performer": "Player not named. A sound example recorded by the Swedish Museum of Performing Arts on its nyckelharpa X5624",
+   "instrument": "Nyckelharpa (keyed fiddle)",
+   "src": "media/sweden/nyckelharpa-x5624.mp3",
+   "listenFor": "A second nyckelharpa by the same maker, with a different tune. Does it sound the same as the first one? Listen for the buzzing drone and the shimmer from the resonance strings.",
+   "credit": {
+    "by": "National Collections of Music, Theatre and Dance (Statens musikverk)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sound_example_Nyckelharpa_-_SMV_-_X5624.wav"
+   },
+   "img": {
+    "src": "media/sweden/nyckelharpa-x5624.webp",
+    "alt": "Chromatic nyckelharpa X5624 in the Swedish Museum of Performing Arts, made by Eric Sahlström. This is the instrument in the recording.",
+    "credit": {
+     "by": "Mikael Bodner",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kromatisk_nyckelharpa_-_SMV_-_X5624_01_130122.tif"
+    },
+    "w": 600,
+    "h": 904
+   }
+  },
+  {
+   "title": "Polska “efter farsan” (after Dad), 1963",
+   "performer": "A nyckelharpa player recorded by Jan Ling in 1963 (the archive does not name the player)",
+   "instrument": "Nyckelharpa, polska",
+   "src": "media/sweden/nyckelharpa-polska-1963.mp3",
+   "listenFor": "A polska has three beats in a bar. Feel the lilt, and notice how the player leans on some beats more than others. Jan Ling recorded nyckelharpa players for his study of the instrument. This is an old field recording, so the sound is not studio quality. The Commons page files it under Eric Sahlström but does not say who is playing.",
+   "credit": {
+    "by": "Jan Ling / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Polska_efter_farsan_-_SMV_-_MMF7_0654_01.wav"
+   },
+   "img": {
+    "src": "media/sweden/nyckelharpa-visby.webp",
+    "alt": "A street musician in folk dress playing a nyckelharpa in Visby, on the island of Gotland, Sweden. He is not the player on this recording.",
+    "credit": {
+     "by": "Richardmaackphotography",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sweden,_Gotland,_Visby,_Street_Musicians,_Nyckelharpa_(Swedish_Keyed_Fiddle),_Fiddle_150628-5.jpg"
+    },
+    "w": 1200,
+    "h": 1800
+   }
+  },
+  {
+   "title": "Visa från Lillkyrka, played by a spelmanslag, 1960",
+   "performer": "Mjölby spelmanslag, a group of folk fiddlers, recorded at the Riksspelmansstämman’s 50th year, 1960",
+   "instrument": "Spelmanslag (fiddle group)",
+   "src": "media/sweden/mjolby-spelmanslag.mp3",
+   "listenFor": "A whole group playing one tune together, the way a spelmanslag does. Listen for how the players stay in time. This is an old Swedish Radio tape.",
+   "credit": {
+    "by": "Sveriges Radio / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Visa_från_Lillkyrka_-_SMV_-_SVA_BB_5305_07.wav"
+   },
+   "img": {
+    "src": "media/sweden/spelmanslag-skansen.webp",
+    "alt": "A spelmanslag, a group of fiddlers in folk dress, playing in front of an old log house at the Skansen open-air museum in Stockholm, in 1972. They are not the Mjölby group on this recording.",
+    "credit": {
+     "by": "Holger.Ellgaard",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Skansen_%C3%84lvrosg%C3%A5rden_1972.jpg"
+    },
+    "w": 1200,
+    "h": 854
+   }
+  },
+  {
+   "title": "Polska från Orsa, Leksand, 1951",
+   "performer": "Player not named. Recorded for Swedish Radio at the Spelmansstämma in Leksand, 1951",
+   "instrument": "Polska (folk dance tune)",
+   "src": "media/sweden/polska-orsa-1951.mp3",
+   "listenFor": "A polska from Orsa in Dalarna, recorded at a big gathering of folk musicians. Count three beats and listen for the way the tune keeps coming back. The archive does not name the player or the instrument.",
+   "credit": {
+    "by": "Sveriges Radio / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Polska_från_Orsa_-_SMV_-_SVA_BB_5328_17.wav"
+   },
+   "img": {
+    "src": "media/sweden/korro-allspel.webp",
+    "alt": "Fiddlers sitting in a circle on the grass and playing together at the Korrö folk music festival in Småland in 2009. They are not the players on this recording from Leksand in 1951.",
+    "credit": {
+     "by": "Gunnar Creutz",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Korr%C3%B6_2009_Allspel_vid_Kvarnen.jpg"
+    },
+    "w": 600,
+    "h": 450
+   }
+  },
+  {
+   "title": "Kulning for cows, Stina Olsson, 1954",
+   "performer": "Stina Olsson, recorded in Dalarna by Matts Arnberg for Swedish Radio, 1954",
+   "instrument": "Kulning (herding call, voice)",
+   "src": "media/sweden/kulning-stina-olsson.mp3",
+   "listenFor": "A very high, clear voice made to carry over hills and forest to cows far away. Notice the long held notes and the gentle slides. This is an old radio tape, and a real working call, not a concert song.",
+   "credit": {
+    "by": "Sveriges Radio (Matts Arnberg) / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kulning_för_kor_-_SMV_-_SVA_BB_5346_01.wav"
+   },
+   "img": {
+    "src": "media/sweden/yxskaftkalen.webp",
+    "alt": "An old log building at a summer farm (fäbod) in a flower meadow at Yxskaftkälen, photographed in the 1960s. Not the place of this recording, but the kind of farm where kulning was used.",
+    "credit": {
+     "by": "Sven Svensson",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yxskaftk%C3%A4len_f%C3%A4bod_1960-tal.jpg"
+    },
+    "w": 1200,
+    "h": 764
+   }
+  },
+  {
+   "title": "Kulning for cows, Anna Karlsson, 1954",
+   "performer": "Anna Karlsson, recorded in Dalarna by Matts Arnberg for Swedish Radio, 1954",
+   "instrument": "Kulning (herding call, voice)",
+   "src": "media/sweden/kulning-anna-karlsson.mp3",
+   "listenFor": "A second woman from Dalarna calling the herd. Compare her call with Stina Olsson’s: are the tunes the same? Where does each voice slide or hold a note?",
+   "credit": {
+    "by": "Sveriges Radio (Matts Arnberg) / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kulning_för_kor_-_SMV_-_SVA_BB_5346_02.wav"
+   },
+   "img": {
+    "src": "media/sweden/cows-sweden.webp",
+    "alt": "Cows resting in a green field in Gullmarsskogen in Sweden. Kulning was a call to bring cows home; these cows are not connected to the recording.",
+    "credit": {
+     "by": "W.carter",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cows_in_Gullmarsskogen_2.jpg"
+    },
+    "w": 1200,
+    "h": 790
+   }
+  },
+  {
+   "title": "Kulning by a young girl today",
+   "performer": "A young girl, recorded by her parent (Freesound user ZebNilsson); the place is not stated",
+   "instrument": "Kulning (herding call, voice)",
+   "src": "media/sweden/kulning-girl.mp3",
+   "listenFor": "A short call from a young person: the same kind of high, held sound that the Dalarna women used in 1954. Kulning is “still alive today, although waning,” according to Wikipedia.",
+   "credit": {
+    "by": "ZebNilsson",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/ZebNilsson/sounds/787732/"
+   },
+   "img": {
+    "src": "media/sweden/fabod-ovik.webp",
+    "alt": "Wooden buildings of a summer mountain-pasture farm (fäbod) in the Oviksfjällen mountains, Sweden. Not the place where the recording was made.",
+    "credit": {
+     "by": "The original uploader was Toggan at Swedish Wikipedia.",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:F%C3%A4bod_i_Oviksfj%C3%A4llen.JPG"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  },
+  {
+   "title": "Små grodorna (The Little Frogs), sung about 1960",
+   "performer": "Singers not named. Recorded by Matts Arnberg for Swedish Radio (production number MT 60, about 1960)",
+   "instrument": "Voices, Midsummer song",
+   "src": "media/sweden/smagrodorna-1960.mp3",
+   "listenFor": "The tune every Swedish child knows at Midsummer. Sing along, and think about the actions: the dancers show the ears and tails that frogs do not have.",
+   "credit": {
+    "by": "Sveriges Radio (Matts Arnberg) / Swedish Performing Arts Agency (Statens musikverk)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Små_grodorna,_små_grodorna_-_SMV_-_SVA_BB_5303_08.wav"
+   },
+   "img": {
+    "src": "media/sweden/maypole-ammeberg.webp",
+    "alt": "People dancing in a ring around the midsummer pole in Åmmeberg, Sweden. A different dance from the one on the recording, but the same kind of midsummer celebration.",
+    "credit": {
+     "by": "Wiglaf",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Maypole_Sweden.jpg"
+    },
+    "w": 447,
+    "h": 376
+   }
+  },
+  {
+   "title": "Uti vår hage, sung by a Swedish choir",
+   "performer": "Harmonica, a Swedish choir, recorded in 2018",
+   "instrument": "Choir",
+   "src": "media/sweden/uti-var-hage.mp3",
+   "listenFor": "A Swedish folk song sung by many voices in harmony. Sweden has a very strong amateur choir tradition. Listen for how the voices share the tune.",
+   "credit": {
+    "by": "Sofie Sigrinn / Harmonica",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Uti_vår_hage.ogg"
+   },
+   "img": {
+    "src": "media/sweden/lucia-stockholm.webp",
+    "alt": "A Lucia procession with children in white robes and candles, seen from above, at the Swedish Museum of Natural History in Stockholm in December 2022. It is a different choir from the one on the recording.",
+    "credit": {
+     "by": "IngimarE",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:20221213_Lucia_Stockholm_-1.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Polskor från Haverö, nyckelharpa and fiddle",
+   "src": "media/sweden/haveroe-polskor.mp4",
+   "poster": "media/sweden/haveroe-polskor.poster.webp",
+   "watchFor": "Two polskas from Haverö in Medelpad, after the fiddler Per Jonas Lång. The description lists Emelie Waldken as the nyckelharpa player, fiddle player, drummer and second singer, and she made the arrangement and the video. Watch the left hand pressing the keys on the nyckelharpa.",
+   "credit": {
+    "by": "Emelie Waldken",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Polskor_från_Haverö_-_Nyckelharpa_&_fiddle.webm"
+   }
+  },
+  {
+   "title": "Lucia carol by the choir Harmonica",
+   "src": "media/sweden/lucia-harmonica.mp4",
+   "poster": "media/sweden/lucia-harmonica.poster.webp",
+   "watchFor": "The Swedish choir Harmonica sings “För redeliga män”, a Christmas carol from Östergötland, on 13 December 2017. The singers are dressed for Saint Lucy’s Day. Listen to how the voices sing together.",
+   "credit": {
+    "by": "Sofie Sigrinn / Anders Ewaldz / Harmonica",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:För_redeliga_män_-_Harmonica_lussar_2017.webm"
+   }
+  },
+  {
+   "title": "Det brinner en eld, a song from Dalarna",
+   "src": "media/sweden/det-brinner-en-eld.mp4",
+   "poster": "media/sweden/det-brinner-en-eld.poster.webp",
+   "watchFor": "A traditional folk song from Dalarna, arranged and performed by Vilma and Sami Duo in 2018. The page says only that it was filmed in Sweden and does not say more about the players.",
+   "credit": {
+    "by": "Vilma and Sami Duo",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Det_brinner_en_eld.webm"
+   }
+  },
+  {
+   "title": "Sofia Jannok in Jokkmokk",
+   "src": "media/sweden/jannok-jokkmokk.mp4",
+   "poster": "media/sweden/jannok-jokkmokk.poster.webp",
+   "watchFor": "A short public moment with the Sámi artist Sofia Jannok in Jokkmokk, in northern Sweden, in 2018. Commons calls it a “mellansnack”, a short in-between bit, so it may not be a full song. Jannok’s music draws on joik.",
+   "credit": {
+    "by": "Jan Ainali",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sofia_Jannok_mellansnack.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Nyckelharpa",
+   "local": "(say “NEW-kel-har-pa”)",
+   "family": "String · bowed, with keys",
+   "img": {
+    "src": "media/sweden/nyckelharpa-m3522.webp",
+    "alt": "A chromatic nyckelharpa with a long wooden body and a row of wooden keys.",
+    "caption": "A chromatic nyckelharpa made by Eric Sahlström, in the Swedish Museum of Performing Arts.",
+    "credit": {
+     "by": "Mikael Bodner",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kromatisk_nyckelharpa_-_SMV_-_M3522_01_130122.tif"
+    },
+    "w": 1200,
+    "h": 1806
+   },
+   "text": "A Swedish “keyed fiddle”. The player bows the strings and presses wooden keys to change the notes. A common chromatic type has three melody strings, one drone and 12 resonance strings that ring along by themselves. It has been a favourite in Uppland since the early 1600s. In 2023 UNESCO added the Nyckelharpa network to its Register of Good Safeguarding Practices, for the way people share how to play and build it."
+  },
+  {
+   "name": "Fiddle",
+   "local": "(Swedish: fiol or fela)",
+   "family": "String · bowed",
+   "img": {
+    "src": "media/sweden/orsa-spelman.webp",
+    "alt": "The ensemble Orsa Spelmän, fiddlers and a guitarist, performing on a stage in Sandviken in 2010.",
+    "caption": "Orsa Spelmän, a folk group from Dalarna, at Melodifestivalen 2010.",
+    "credit": {
+     "by": "Armigo",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:OrsaSpelman.jpg"
+    },
+    "w": 900,
+    "h": 676
+   },
+   "text": "The fiddle is perhaps the most typical instrument of Swedish folk music. A player is called a spelman, and a group is a spelmanslag. The best players can earn the title riksspelman, which started in 1933 and comes with the silver or gold Zorn Badge."
+  },
+  {
+   "name": "Säckpipa",
+   "local": "(Swedish bagpipe, say “SECK-pee-pa”)",
+   "family": "Wind · bagpipe",
+   "img": {
+    "src": "media/sweden/sackpipa.webp",
+    "alt": "A säckpipa with a brown skin bag, a birch drone pipe, a spruce chanter and a turned birch mouth pipe.",
+    "caption": "A säckpipa of the western Dalarna model, in Dalarnas museum.",
+    "credit": {
+     "by": "Per Eriksson, Dalarnas museum",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Säckpipa_av_västerdalsmodell_(DM_18192).jpg"
+    },
+    "w": 1200,
+    "h": 1476
+   },
+   "text": "Old church paintings suggest that bagpipes were once common in Sweden. By the middle of the 1900s the instrument was almost gone. The modern Swedish bagpipe is based on pipes from western Dalarna, the only region where the tradition lived on. Its bag is smaller than on many other bagpipes, and in 1981 a woodworker began making a new model so that people could play it again."
+  },
+  {
+   "name": "Psalmodikon",
+   "local": "(say “sahl-moh-DEE-kon”)",
+   "family": "String · bowed, one string",
+   "img": {
+    "src": "media/sweden/psalmodikon.webp",
+    "alt": "A psalmodikon, a long wooden box with a string running along its length.",
+    "caption": "A psalmodikon in Smålands museum.",
+    "credit": {
+     "by": "Jörgen Ludwigsson",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Psalmodikon_(M_67535)_01.jpg"
+    },
+    "w": 1200,
+    "h": 1018
+   },
+   "text": "A simple instrument, usually with one string and a fingerboard marked with numbers or notes. It was made in the early 1800s to help people sing hymns in country churches and schools, because it was cheap, small and easy to learn."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Spelmanslag and spelmansstämma",
+   "img": {
+    "src": "media/sweden/stamma.webp",
+    "alt": "A dance and fiddlers’ gathering (spelmansstämma) on Karl XII:s torg in Stockholm during the Stockholm Culture Festival in 2022.",
+    "credit": {
+     "by": "Frankie Fouganthin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dans-_och_spelmansstämma.jpg"
+    },
+    "w": 1200,
+    "h": 802
+   },
+   "text": "A spelmansstämma is a gathering where folk musicians play together and dancers dance. Many fiddlers play the same tune at once in a spelmanslag. This one was held in Stockholm in 2022, with Svenska Folkdansringen, the national folk dance association."
+  },
+  {
+   "name": "Bingsjöstämman",
+   "img": {
+    "src": "media/sweden/bingsjo.webp",
+    "alt": "The Bingsjöstämman folk music festival in Dalarna in 2010, with Pekkos farm in the background.",
+    "credit": {
+     "by": "Torbjörn L",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bingsjostamman2010.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Bingsjöstämman is a folk music festival held on the first Wednesday in July in Dalarna. Folk musicians come to play and listen, and dancers join in."
+  },
+  {
+   "name": "Polska: music for a dance",
+   "img": {
+    "src": "media/sweden/dance.webp",
+    "alt": "An orchestra with violins, an accordion and a guitar plays Swedish folk music while dancers perform traditional folk dances at Stockholm City Hall on National Day in 2007.",
+    "credit": {
+     "by": "Peter Isotalo",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Swedish_folk_music_with_dancing.jpg"
+    },
+    "w": 1200,
+    "h": 848
+   },
+   "text": "The polska is a partner dance in three-beat time, shared across the Nordic countries. Every region has its own polska tunes, and many tunes carry the name of the fiddler they came from. Dancers turn in couples while the band plays. In the south, the slängpolska was a favourite."
+  },
+  {
+   "name": "Kulning on the summer farm",
+   "img": {
+    "src": "media/sweden/fabod.webp",
+    "alt": "Säterdalens fäbod, a mountain-pasture farm in Dalarna, in July 2017.",
+    "credit": {
+     "by": "Calle Eklund",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Säterdalens_fäbod_2017-07-10.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "In summer, cows and goats grazed in the forest around a fäbod, a mountain-pasture farm. Women and girls used kulning, a very high call, to bring the animals home and to talk to people on other farms. Kulning is still alive today, although it is less common. The singer Lena Willemark is one of the modern singers who use it."
+  },
+  {
+   "name": "Midsommar and the little frogs",
+   "img": {
+    "src": "media/sweden/grodor.webp",
+    "alt": "People dance round the midsummer pole to the song Små grodorna in 2009.",
+    "credit": {
+     "by": "Ahoff",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dans_runt_stången.JPG"
+    },
+    "w": 900,
+    "h": 676
+   },
+   "text": "Midsummer is a public holiday in Sweden. People raise a tall pole, the midsommarstång, and dance round it. A favourite is Små grodorna, “The Little Frogs”: the dancers act out the ears and tails that frogs do not have. The tune comes from an old French march, and nobody knows for sure how it reached Sweden."
+  },
+  {
+   "name": "Lucia, a festival of light and song",
+   "img": {
+    "src": "media/sweden/lucia.webp",
+    "alt": "Lucia in Vaxholm’s church, 13 December 2008.",
+    "credit": {
+     "by": "Bengt Nyman",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lucia_in_Vaxholm's_church.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "On 13 December, in the dark of winter, Swedes celebrate Lucia. A girl in a white dress with a crown of candles leads a procession, and choirs sing Christmas songs. Local Lucias are chosen in nearly every region and town. The tradition grew very popular again after a newspaper contest in 1927."
+  },
+  {
+   "name": "Nyckelharpa angels, 1503",
+   "img": {
+    "src": "media/sweden/tolfta.webp",
+    "alt": "Two angels playing nyckelharpas, painted in the ceiling of the church of Tolfta in Uppland.",
+    "credit": {
+     "by": "Karsten Evers",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sweden_tolfta_church_angels_with_nyckelharpa.jpg"
+    },
+    "w": 900,
+    "h": 1464
+   },
+   "text": "Two angels play nyckelharpas in a painting on the ceiling of Tolfta church in Uppland, made by an unknown painter in 1503. The nyckelharpa has been played in Sweden for more than 500 years."
+  },
+  {
+   "name": "Joik, the song of the Sámi",
+   "img": {
+    "src": "media/sweden/joik.webp",
+    "alt": "Inga Máret Gaup Juuso in Sámi dress, holding a microphone, at the opening of the Sámi Parliament in 2021 (the file title says she joiked; in this photo she is standing and listening).",
+    "credit": {
+     "by": "Vaino Rensberg / Sámediggi - Sametinget",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sametingsåpning._Joik_ved_Inga_Máret_Gaup_Juuso.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Joik (also yoik) is a traditional song of the Sámi, the Indigenous people of Sápmi, in northern Sweden, Norway, Finland and Russia. A joik is not “about” a person, an animal or a place: it evokes them, as if you joik the person. Some joiks belong to a family and some were part of old rituals, so on this page you see joik only in public performances, with the Sámi artist named. This photo shows Inga Máret Gaup Juuso joiking at the opening of the Sámi Parliament in 2021 (the Commons title is in Norwegian). The old Sámi drum, the goavddis in Northern Sámi, was the drum of the noaidi, a Sámi spiritual guide. It is sacred, so it is not shown or played here."
+  },
+  {
+   "name": "Jokkmokk Market",
+   "img": {
+    "src": "media/sweden/jokkmokk.webp",
+    "alt": "People in traditional Sámi dress walk in the reindeer parade at the Jokkmokk Market in February 2025.",
+    "credit": {
+     "by": "Vicharkness",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jokkmokk_Market_reindeer_parade.jpg"
+    },
+    "w": 1200,
+    "h": 758
+   },
+   "text": "Jokkmokk, in northern Sweden, holds a winter market with a parade of reindeer and people in traditional Sámi dress. It is a place where Sámi culture, music and crafts are shared with visitors."
+  },
+  {
+   "name": "Duodji, Sámi handicraft",
+   "img": {
+    "src": "media/sweden/duodji.webp",
+    "alt": "The house of Sameslöjdstiftelsen Sami Duodji, the Sámi handicraft foundation, on Porjusgatan in Jokkmokk.",
+    "credit": {
+     "by": "Bengt Oberger",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sameslöjdstiftelsen_Sami_duodji.JPG"
+    },
+    "w": 900,
+    "h": 592
+   },
+   "text": "Duodji is the Sámi word for handicraft, such as tools, cups, clothes and jewellery made with care and skill. This is the house of the Sameslöjdstiftelsen (Sámi Duodji foundation) in Jokkmokk."
+  },
+  {
+   "name": "Folk music today: Garmarna",
+   "img": {
+    "src": "media/sweden/garmarna.webp",
+    "alt": "The folk-rock band Garmarna with Johannes Geworkian Hellman playing in concert in Uppsala, July 2016. The members are Rickard Westman, Stefan Brisland-Ferner, Jens Höglin, Emma Härdelin, Johannes Geworkian Hellman and Gotte Ringqvist.",
+    "credit": {
+     "by": "Ignacio Fernández Galván",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Garmarna-160729.jpg"
+    },
+    "w": 1200,
+    "h": 742
+   },
+   "text": "In the 1960s young Swedes began a folk music revival, and bands such as Hedningarna, Väsen and Garmarna mixed old tunes with new sounds. At this 2016 concert in Uppsala, Garmarna had a hurdy-gurdy (played by Johannes Geworkian Hellman), two violins, two guitars and drums."
+  }
+ ],
+ "people": [
+  {
+   "name": "Eric Sahlström",
+   "role": "Nyckelharpa player and maker",
+   "years": "1912–1986",
+   "text": "From Tobo in northern Uppland. He refined the chromatic nyckelharpa, which can play in any key, and helped bring the instrument back to popularity. The Eric Sahlström Institute in Tobo is named after him.",
+   "img": {
+    "src": "media/sweden/p-sahlstrom.webp",
+    "alt": "Eric Sahlström, photographed by Jan Ling.",
+    "credit": {
+     "by": "Jan Ling",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Eric_Sahlström_-_SMV_-_Jan_Lings_arkiv_Vol_4_070.tif"
+    },
+    "w": 900,
+    "h": 914
+   }
+  },
+  {
+   "name": "Åsa Jinder",
+   "role": "Nyckelharpa player, composer and author",
+   "years": "born 1963",
+   "text": "Born in Upplands Väsby. She became the youngest person ever to receive the title riksspelman, in 1979, and has had hit albums in Sweden.",
+   "img": {
+    "src": "media/sweden/p-jinder.webp",
+    "alt": "Åsa Jinder in 2015.",
+    "credit": {
+     "by": "Frankie Fouganthin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Åsa_Jinder_in_2015.jpg"
+    },
+    "w": 900,
+    "h": 1214
+   }
+  },
+  {
+   "name": "Lena Willemark",
+   "role": "Fiddler, singer and composer",
+   "years": "born 1960",
+   "text": "Born in Älvdalen, Dalarna. She mixes folk and jazz, and won a Grammis in 1994 for the album Nordan, made with Ale Möller. She is one of the modern singers who use kulning.",
+   "img": {
+    "src": "media/sweden/p-willemark.webp",
+    "alt": "Lena Willemark in 2013.",
+    "credit": {
+     "by": "Johan Månsson",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Lena_Willemark.jpg"
+    },
+    "w": 900,
+    "h": 912
+   }
+  },
+  {
+   "name": "Sofia Karlsson",
+   "role": "Folk singer",
+   "years": "born 1975",
+   "text": "Born in Enskede, Stockholm. She sings poems and songs by writers such as Dan Andersson, Carl Michael Bellman and Evert Taube. She has won the Swedish Grammis prize four times.",
+   "img": {
+    "src": "media/sweden/p-karlsson.webp",
+    "alt": "Sofia Karlsson performing in Stockholm in 2018.",
+    "credit": {
+     "by": "Frankie Fouganthin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sofia_Karlsson_in_2018.jpg"
+    },
+    "w": 900,
+    "h": 710
+   }
+  },
+  {
+   "name": "Sofia Jannok",
+   "role": "Sámi singer and songwriter",
+   "years": "born 1982",
+   "text": "A Swedish Sámi artist who draws on joik, folk, pop and jazz. She sings mostly in Northern Sámi, and also in Swedish and English, and received the Áillohaš Music Award in 2014.",
+   "img": {
+    "src": "media/sweden/p-jannok.webp",
+    "alt": "Sofia Jannok in 2017.",
+    "credit": {
+     "by": "Bengt Nyman",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sofia_Jannok_EM1B1384_(35112111676).jpg"
+    },
+    "w": 900,
+    "h": 900
+   }
+  },
+  {
+   "name": "Jon Henrik Fjällgren",
+   "role": "Sámi singer and jojkare",
+   "years": "born 1987",
+   "text": "A Swedish Sámi singer and jojkare (joik singer). He was adopted into a Swedish Sámi family, grew up in a reindeer-herding community and has been a member of the Sámi Parliament of Sweden since 2021.",
+   "img": {
+    "src": "media/sweden/p-fjallgren.webp",
+    "alt": "Jon Henrik Fjällgren on stage at the Melodifestivalen final in 2019.",
+    "credit": {
+     "by": "Kim Metso",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jon_Henrik_Fjällgren,_Melodifestivalen_2019,_Final,_Friends_Arena,_Solna.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Mari Boine",
+   "role": "Sámi singer from Norway",
+   "years": "born 1956",
+   "text": "Born in Gámehisnjárga in Karasjok, Norway, to Sámi parents. Most of her songs are in Northern Sámi and use a style adapted from the joik voice. Sápmi spans four countries, so she is included here. She won the Nordic Council Music Prize in 2003.",
+   "img": {
+    "src": "media/sweden/p-boine.webp",
+    "alt": "Mari Boine performing in Kristiansand, Norway, in 2017.",
+    "credit": {
+     "by": "Jørund Føreland Pedersen",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mari_Boine_Ravnedalen_2017-1.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Väsen",
+   "role": "Folk group from Uppsala",
+   "years": "formed 1989",
+   "text": "A folk band from Uppsala. Today the duo is Olov Johansson on nyckelharpa and Mikael Marin on viola. Roger Tallroth, a founding member who played guitar, left in 2020.",
+   "img": {
+    "src": "media/sweden/p-vasen.webp",
+    "alt": "Roger Tallroth tunes a guitar on stage with Väsen at Korrö folk music festival in 2010. Olov Johansson stands behind him.",
+    "credit": {
+     "by": "Gunnar Creutz",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Väsen_på_Korrö_2010_-_6837.jpg"
+    },
+    "w": 900,
+    "h": 918
+   }
+  }
+ ],
+ "facts": [
+  "The nyckelharpa is a Swedish keyed fiddle. A common chromatic type has three melody strings, one drone and 12 resonance strings. In 2023 UNESCO added the “Nyckelharpa network” to its Register of Good Safeguarding Practices.",
+  "The polska is a Nordic family of dances, usually in 3/4 time and almost always danced by partners.",
+  "Kulning is a very high herding call. It is mostly used by women and girls, and it carries across wilderness to cows and between farms.",
+  "A joik (yoik) evokes a person, an animal or a place. The Sámi live in Sápmi, which stretches across northern Norway, Sweden and Finland and the Kola Peninsula in Russia.",
+  "Lucia is celebrated on 13 December. A national Lucia is crowned at Skansen after a tradition that began with a newspaper contest in 1927.",
+  "An estimated 500,000 to 600,000 Swedes sing in choirs, in a country of about 8.9 million people.",
+  "The title riksspelman started in 1933. Around 300 riksspelmän are alive today.",
+  "The Swedish bagpipe (säckpipa) was almost extinct by the middle of the 1900s. A new model was made in 1981, and people play it again today.",
+  "The psalmodikon was made in the early 1800s to help accompany hymns in churches and schools.",
+  "Midsummer is a public holiday in Sweden. It was traditionally on 24 June; since the 1950s it is on the Friday between 19 and 26 June."
+ ],
+ "sources": [
+  {
+   "label": "Nyckelharpa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nyckelharpa"
+  },
+  {
+   "label": "Nyckelharpa network (UNESCO)",
+   "url": "https://ich.unesco.org/en/BSP/nyckelharpa-network-an-innovative-dissemination-of-a-music-and-instrument-building-tradition-with-roots-in-sweden-01976"
+  },
+  {
+   "label": "Eric Sahlström (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eric_Sahlstr%C3%B6m"
+  },
+  {
+   "label": "Åsa Jinder (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/%C3%85sa_Jinder"
+  },
+  {
+   "label": "Lena Willemark (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lena_Willemark"
+  },
+  {
+   "label": "Sofia Karlsson (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sofia_Karlsson_(singer)"
+  },
+  {
+   "label": "Sofia Jannok (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sofia_Jannok"
+  },
+  {
+   "label": "Jon Henrik Fjällgren (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jon_Henrik_Fj%C3%A4llgren"
+  },
+  {
+   "label": "Mari Boine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mari_Boine"
+  },
+  {
+   "label": "Väsen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/V%C3%A4sen"
+  },
+  {
+   "label": "Polska (dance) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Polska_(dance)"
+  },
+  {
+   "label": "Kulning (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kulning"
+  },
+  {
+   "label": "Joik (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joik"
+  },
+  {
+   "label": "Sámi people (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/S%C3%A1mi_people"
+  },
+  {
+   "label": "Saint Lucy’s Day (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day"
+  },
+  {
+   "label": "Små grodorna (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sm%C3%A5_grodorna"
+  },
+  {
+   "label": "Music of Sweden (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Sweden"
+  },
+  {
+   "label": "Riksspelman (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Riksspelman"
+  },
+  {
+   "label": "Swedish bagpipes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Swedish_bagpipes"
+  },
+  {
+   "label": "Psalmodikon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Psalmodikon"
+  },
+  {
+   "label": "Midsummer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Midsummer"
+  },
+  {
+   "label": "Swedish Radio folk music recordings, released by the Swedish Performing Arts Agency (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_the_Swedish_Performing_Arts_Agency"
+  }
+ ]
+}

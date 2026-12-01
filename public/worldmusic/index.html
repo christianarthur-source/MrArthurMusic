@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f19">
+<title>World Music Map · Mr. Arthur's Music Lab</title>
+<meta name="description" content="Travel the world map and meet real music: listen to real recordings, see real instruments and play one yourself.">
+<link rel="icon" type="image/png" sizes="32x32" href="/mr-arthur-favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/suite/tokens.css">
+<link rel="stylesheet" href="/suite/suite-header.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="/suite/suite-header.js" data-name="World Music Map" data-icon="🌍" data-help="Click a glowing place on the map to visit it. Listen to real music, see real instruments and press Play it! to play one."></script>
+
+<main id="app">
+  <!-- Map view: the whole screen is the map -->
+  <section id="mapView" class="view" aria-labelledby="mapHeading">
+    <div class="map-wrap" id="mapWrap">
+      <button type="button" class="skip-link" id="skipPins">Skip the places and go to the map controls</button>
+      <div class="map-stage" id="mapStage"></div>
+      <div class="map-tip" id="mapTip" hidden></div>
+      <div class="map-badge">
+        <h1 id="mapHeading" class="title">World Music <b>Map</b></h1>
+        <p class="lead">Tap a glowing place. Every sound and picture is real.</p>
+      </div>
+      <label class="map-styles">Map
+        <select id="mapStyle" aria-label="Map style">
+          <option value="continents">Colours by continent</option>
+          <option value="political">Countries and borders</option>
+          <option value="terrain">Terrain: land, deserts, mountains, ocean</option>
+          <option value="night">Night</option>
+        </select>
+      </label>
+      <p class="map-hint" id="mapHint">Drag, pinch or scroll to explore</p>
+      <div class="map-zoom" role="group" aria-label="Zoom the map">
+        <button type="button" class="zbtn" id="zoomIn" aria-label="Zoom in">+</button>
+        <button type="button" class="zbtn" id="zoomOut" aria-label="Zoom out">−</button>
+        <button type="button" class="zbtn" id="zoomReset" aria-label="Show the whole world">⟲</button>
+      </div>
+      <a class="map-credits" href="#/credits">Photo, sound and map credits</a>
+    </div>
+    <!-- the same places as plain links, kept in the source only (inert): the map pins are the keyboard and screen-reader menu -->
+    <nav class="sr" aria-label="Places to visit" inert>
+      <h2>Places to visit</h2>
+      <ul id="placeList"></ul>
+    </nav>
+  </section>
+
+  <!-- Place view -->
+  <article id="placeView" class="view" hidden aria-live="polite"></article>
+
+  <!-- Credits view -->
+  <section id="creditsView" class="view" hidden></section>
+</main>
+<!-- shows "Loading…" only when a page takes more than a moment -->
+<p id="appStatus" class="app-status" role="status" hidden></p>
+
+<!-- Click a picture to see it bigger; click again (or press Esc) to close -->
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged picture">
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+    <div id="lbCredit"></div>
+  </figure>
+  <button type="button" class="lb-x" id="lbClose" aria-label="Close picture">✕</button>
+</div>
+
+<!-- Play it! -->
+<dialog id="playDialog" class="play-dialog" aria-labelledby="playTitle">
+  <div class="play-inner">
+    <header class="play-head">
+      <h2 id="playTitle">Play it!</h2>
+      <button type="button" class="x" id="playClose" aria-label="Close">✕</button>
+    </header>
+    <p class="play-hint" id="playHint"></p>
+    <div class="play-board" id="playBoard"></div>
+    <p class="play-status" id="playStatus" role="status"></p>
+    <p class="credit" id="playCredit"></p>
+  </div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

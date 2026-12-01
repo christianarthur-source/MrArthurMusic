@@ -1,0 +1,564 @@
+{
+ "id": "ghana",
+ "name": "Ghana",
+ "tagline": "Drums that talk, bells that lead and highlife guitars",
+ "region": "Africa",
+ "where": "Ghana, on the Gulf of Guinea in West Africa, home of the Ewe, Akan (Asante), Ga, Dagbamba, Dagara and many other peoples",
+ "intro": "Ghana is full of music and dance. In the south, Ewe drummers play together in a team: a bell keeps the pattern, rattles shake, and a master drum leads the dancers. The Akan and Ga peoples have their own drum music too, and talking drums can copy the tones of speech. In the north, the Dagbamba have drummers and fiddlers, and the Dagara play the gyil, a wooden xylophone. In the cities, highlife bands mix guitars and horns, and today singers blend highlife, R&B and hip-hop. Most Ghanaian music is made to be danced to.",
+ "hello": "Say welcome in Twi: \"Akwaaba!\" (ah-KWAH-bah)",
+ "hero": {
+  "src": "media/ghana/hero-batakari.webp",
+  "alt": "Dancers in red-and-blue striped clothes with cowrie-shell belts step together on a sandy village square in Northern Ghana, while drummers in green-and-red striped smocks play large drums and a crowd watches.",
+  "credit": {
+   "by": "Kofiarkohbaidoo",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Traditional_dancers_and_drummers_in_Northern_Ghana_performing_in_batakari.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Kpanlogo rhythm",
+   "performer": "Players not named (a layered recording on Wikimedia Commons)",
+   "instrument": "Kpanlogo drums, bell, rattle, clapping",
+   "src": "media/ghana/kpanlogo.mp3",
+   "listenFor": "Kpanlogo is dance music that began with young people in Accra in the 1960s. Find the bell first: it keeps the same pattern the whole time. Then hear two drums, a rattle and hand claps all fit around it. This recording is made of separate parts, and we do not know who played it or where.",
+   "credit": {
+    "by": "UserMartin",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kpanlogo_Rhythmus.wav"
+   },
+   "img": {
+    "src": "media/ghana/kpanlogo-drummer.webp",
+    "alt": "A young man in a white T-shirt and black cap sits on a bench and hits a tall carved kpanlogo drum with a stick, with two more drums beside him and paintings hanging behind. The Commons description names him as the drummer Daladi Eliyasu, playing kpanlogo drums in Ghana (a 2007 photo). He is not the player on this recording, whose players are not named.",
+    "credit": {
+     "by": "Allan Fraser (Strobilus)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kpanlogo_drum.JPG"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  },
+  {
+   "title": "Drumming and singing in Northern Ghana",
+   "performer": "Performers in Northern Ghana (not named)",
+   "instrument": "Drums and voices",
+   "src": "media/ghana/drumming-singing-north.mp3",
+   "listenFor": "Listen for the drums keeping a strong beat and for singers who call and answer each other. We do not know the group or the occasion.",
+   "credit": {
+    "by": "Ibn Shiraz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Drumming_and_Singing_in_Northern_Ghana.ogg"
+   },
+   "img": {
+    "src": "media/ghana/tibung-drummers.webp",
+    "alt": "Drummers playing hourglass-shaped and round drums with curved sticks while a man in a blue-and-white striped smock dances beside them, with onlookers behind, at the annual cultural display of Tibung Junior High School in Kumbungu, Northern Region, in 2023. A public school event, not the group or occasion of the recording.",
+    "credit": {
+     "by": "OJjnr",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tibung_Cultural_Display_2023_022.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Jara dance tune",
+   "performer": "Musicians in Northern Ghana (not named)",
+   "instrument": "Dance music",
+   "src": "media/ghana/jara-dance.mp3",
+   "listenFor": "This tune is for a dance. Tap along and listen for the pattern that comes round again and again, because dancers need to know where they are in the music.",
+   "credit": {
+    "by": "Ibn Shiraz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Tune_of_Jara_Dance_In_Northern_Ghana.ogg"
+   },
+   "img": {
+    "src": "media/ghana/takai-dance.poster.webp",
+    "alt": "Dancers in blue-and-white striped smocks dance on bare ground under trees while men with drums play beside them, in Northern Ghana. It shows the Takai dance of Dagbon, a different dance from the Jara tune.",
+    "credit": {
+     "by": "Sir Amugi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dagb%C9%94%C5%8B_Takai_dance_in_Northern_Ghana_01.webm"
+    },
+    "w": 640,
+    "h": 352
+   }
+  },
+  {
+   "title": "A dance tune of the Dagomba",
+   "performer": "Musicians in Northern Ghana (not named)",
+   "instrument": "Dance music",
+   "src": "media/ghana/warriors-dance-dagomba.mp3",
+   "listenFor": "The Dagomba (or Dagbamba) are a people of northern Ghana. Notice how the rhythm stays steady while the tune repeats.",
+   "credit": {
+    "by": "Ibn Shiraz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Warriors_Dance_Tune_of_Dagombas_in_Northern_Ghana.ogg"
+   },
+   "img": {
+    "src": "media/ghana/takai-dance.poster.webp",
+    "alt": "Dancers in blue-and-white striped smocks dance on bare ground under trees while men with drums play beside them, in Northern Ghana. It shows the Takai dance of Dagbon, a different dance from the one on this recording.",
+    "credit": {
+     "by": "Sir Amugi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Dagb%C9%94%C5%8B_Takai_dance_in_Northern_Ghana_01.webm"
+    },
+    "w": 640,
+    "h": 352
+   }
+  },
+  {
+   "title": "A fiddle from Northern Ghana",
+   "performer": "A fiddle player in Northern Ghana (not named)",
+   "instrument": "Goje fiddle",
+   "src": "media/ghana/goje-fiddle.mp3",
+   "listenFor": "A bowed fiddle plays a short tune again and again. The uploader calls it a Dagomba violin; in Northern Ghana this kind of fiddle is called a goje.",
+   "credit": {
+    "by": "Ibn Shiraz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagomba_Violin_In_Northern_Ghana.ogg"
+   },
+   "img": {
+    "src": "media/ghana/gonje-player.webp",
+    "alt": "An older man in a striped smock and knitted cap holds a gonje, as the goje is also spelled, with its round gourd body and curved neck against his side and the long bow in his other hand, in Northern Ghana. He is not necessarily the player on the recording.",
+    "credit": {
+     "by": "Araphat Abass",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gonje.1.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "How the gyil is played",
+   "src": "media/ghana/gyil-played.mp4",
+   "poster": "media/ghana/gyil-played.poster.webp",
+   "watchFor": "A very short clip, only about 3 seconds. Watch the two mallets strike the wooden keys. Under each key is a hollow gourd that makes the sound bigger. It is tall and thin because it was filmed on a phone held upright.",
+   "credit": {
+    "by": "MohammedT10",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gyil_musical_instrument_12.webm"
+   }
+  },
+  {
+   "title": "Takai dance",
+   "src": "media/ghana/takai-dance.mp4",
+   "poster": "media/ghana/takai-dance.poster.webp",
+   "watchFor": "A dance from Dagbon, in Northern Ghana. Watch how the dancers move together with the drums. The picture is small because the file is small.",
+   "credit": {
+    "by": "Sir Amugi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagb%C9%94%C5%8B_Takai_dance_in_Northern_Ghana_01.webm"
+   }
+  },
+  {
+   "title": "Batakari festival in Accra",
+   "src": "media/ghana/batakari-festival.mp4",
+   "poster": "media/ghana/batakari-festival.poster.webp",
+   "watchFor": "Live music at a festival in Osu, in the capital city Accra, in 2020. Look for the instruments and how the crowd joins in.",
+   "credit": {
+    "by": "Warmglow",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Batakari_festival.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Double bell",
+   "local": "(Ewe: gankogui)",
+   "family": "Percussion · iron bell",
+   "img": {
+    "src": "media/ghana/double-bell.webp",
+    "alt": "A man playing a local double bell.",
+    "caption": "A man playing a double bell in Ghana.",
+    "credit": {
+     "by": "Shafik Omar",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_man_playing_a_a_local_bell.jpg"
+    },
+    "w": 1200,
+    "h": 804
+   },
+   "text": "A double bell has two iron bells joined together: a lower one and a higher one. In Ewe music the double bell, called a gankogui, plays the key pattern that the whole group builds on. The Play it! pads use real double bells from Ghana. We do not know which group made them.",
+   "play": "ghana-bell"
+  },
+  {
+   "name": "Axatse",
+   "local": "(say \"ah-HAT-seh\")",
+   "family": "Percussion · rattle",
+   "img": {
+    "src": "media/ghana/axatse.webp",
+    "alt": "An axatse, a gourd rattle covered with a net of beads.",
+    "caption": "An axatse from Ghana.",
+    "credit": {
+     "by": "Take A Look In The Mirror",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Axatse_Ghana.jpg"
+    },
+    "w": 1200,
+    "h": 1600
+   },
+   "text": "The axatse is a dried gourd with a net of beads around it. In Ewe music it plays along with the bell and the drums."
+  },
+  {
+   "name": "Ewe drums",
+   "family": "Percussion · membrane drum",
+   "img": {
+    "src": "media/ghana/ewe-drum.webp",
+    "alt": "An Ewe drum.",
+    "caption": "An Ewe drum.",
+    "credit": {
+     "by": "Celestinesucess",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ewe_Drum.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Ewe drumming works like a team. The master drum leads the dancers, and supporting drums play their own parts. In the dance Agbadza the supporting drums are called sogo, kidi and kagan. Players also hand-clap and sing."
+  },
+  {
+   "name": "Djembe-style drum",
+   "family": "Percussion · hand drum",
+   "img": {
+    "src": "media/ghana/djembe.webp",
+    "alt": "A djembe drum photographed in Ghana.",
+    "caption": "A djembe, photographed in Ghana.",
+    "credit": {
+     "by": "ZSM",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Djembe,_Ghana.jpg"
+    },
+    "w": 1200,
+    "h": 1864
+   },
+   "text": "The djembe is a goblet-shaped hand drum played all over West Africa, including Ghana. The Play it! drum is a real Ghanaian drum of this type. The person who recorded it says it is narrower than a djembe and made from heavier wood. We do not know its name in a Ghanaian language.",
+   "play": "ghana-drum"
+  },
+  {
+   "name": "Atumpan",
+   "local": "(Asante talking drums)",
+   "family": "Percussion · drum",
+   "img": {
+    "src": "media/ghana/atumpan-met.webp",
+    "alt": "An atumpan, a tall barrel-shaped drum made of wood and hide.",
+    "caption": "An atumpan from the Asante people, 19th century, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Crosby Brown Collection of Musical Instruments, 1889 (Open Access)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/501976"
+    },
+    "fit": "contain",
+    "w": 1200,
+    "h": 1500
+   },
+   "text": "The atumpan is a talking drum of the Asante people. A talking drum can copy the rise and fall of speech, so the drummer can send a message that people can understand."
+  },
+  {
+   "name": "Dondo",
+   "local": "(hourglass talking drum)",
+   "family": "Percussion · hourglass drum",
+   "img": {
+    "src": "media/ghana/talking-drum-funsi.webp",
+    "alt": "A talking drum from Funsi in Northern Ghana.",
+    "caption": "A talking drum from Funsi, Northern Ghana.",
+    "credit": {
+     "by": "Shahadusadik",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_talking_drum_from_Funsi.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The dondo is an hourglass-shaped drum with cords running down its sides. The player tucks it under one arm and squeezes the cords to make the pitch go up. Then it can copy the tones of speech. It captures pitch, loudness and rhythm, but not the vowels and consonants."
+  },
+  {
+   "name": "Gyil",
+   "local": "(say \"JEE-lee\")",
+   "family": "Percussion · xylophone",
+   "img": {
+    "src": "media/ghana/gyil-xylophone.webp",
+    "alt": "A wooden xylophone in the Upper West Region of Ghana.",
+    "caption": "A xylophone in the Upper West Region of Ghana.",
+    "credit": {
+     "by": "Sir Amugi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_xylophone_in_upper_west_region_of_Ghana_01.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   },
+   "text": "The gyil is a wooden xylophone of the Dagara and Birifor peoples of northern Ghana. It has seventeen wooden keys over gourds, and players hit them with rubber-headed mallets, often in pairs. The player Bernard Woma (1966 to 2018), from the Upper West Region, taught it to students around the world. Some gyil music has special meaning for communities, so here we show only public playing."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Drumming at a festival",
+   "img": {
+    "src": "media/ghana/hero-drummers.webp",
+    "alt": "Drummers play large drums under bright umbrellas at a festival in Ghana, with a crowd around them.",
+    "credit": {
+     "by": "Theblueberet",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drummers_at_a_festival.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Drums are at the heart of festivals in Ghana. Drummers play for the dancers and for the whole crowd."
+  },
+  {
+   "name": "Kente cloth",
+   "img": {
+    "src": "media/ghana/kente-met.webp",
+    "alt": "A man’s kente cloth woven in bright strips of colour.",
+    "caption": "A man’s kente cloth, Asante, 19th century, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art, Purchase, Irene Lewisohn Bequest, 1972 (Open Access)",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/85576"
+    },
+    "fit": "contain",
+    "w": 298,
+    "h": 728
+   },
+   "text": "Kente is a cloth woven by hand from silk and cotton in narrow strips, then sewn together. The Asante and Ewe peoples weave it. Each pattern has a name, and the names often come from proverbs, history or plants."
+  },
+  {
+   "name": "Highlife",
+   "img": {
+    "src": "media/ghana/highlife-invitation.webp",
+    "alt": "An old invitation to a concert by E. T. Mensah with Louis Armstrong in 1956.",
+    "caption": "An invitation to E. T. Mensah’s concert with Louis Armstrong, May 1956.",
+    "credit": {
+     "by": "E.T. Mensah's Paramount / David Hagen",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Armstrong-Mensahinvitation.jpg"
+    },
+    "w": 500,
+    "h": 378
+   },
+   "text": "Highlife grew up in the coastal cities, mixing local rhythms with guitars and horns. Palm-wine music was played in port bars, and by the 1920s dance bands were playing highlife in clubs near Accra. After the Second World War, E. T. Mensah and The Tempos made the dance-band style famous across West Africa."
+  },
+  {
+   "name": "Dancing together",
+   "img": {
+    "src": "media/ghana/dancers.webp",
+    "alt": "Cultural dancers performing to traditional music in Ghana.",
+    "credit": {
+     "by": "Uprising Man",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Cultural_dancers_performing_to_traditional_music_in_Ghana_1.jpg"
+    },
+    "w": 1600,
+    "h": 1066
+   },
+   "text": "Music and dance go together in Ghana. Agbadza, an Ewe dance, was once a warriors’ dance. Around the 1920s people began to dance it for fun, and anyone may join in. Kpanlogo began in Accra in the 1960s and young people took it up."
+  },
+  {
+   "name": "The goje fiddle",
+   "img": {
+    "src": "media/ghana/goje.webp",
+    "alt": "A goje, a fiddle from Northern Ghana.",
+    "caption": "Goje (also spelled goonji), a fiddle of Northern Ghana.",
+    "credit": {
+     "by": "Shahadusadik",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Goonji.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Not all Ghanaian music is drums. In the north, players of the goje bow a fiddle to play short tunes that repeat. Listen to the Dagomba fiddle recording above."
+  }
+ ],
+ "people": [
+  {
+   "name": "E. T. Mensah",
+   "role": "Highlife bandleader",
+   "years": "1919–1996",
+   "text": "Born in Accra, he joined the dance band The Tempos in 1947 and later led it. People called him the King of Highlife. He played flute, piccolo and alto saxophone."
+  },
+  {
+   "name": "Ephraim Amu",
+   "role": "Composer and teacher",
+   "years": "1899–1995",
+   "text": "He wrote the patriotic song “Yen Ara Asaase Ni”, which is still sung at national events. He taught music at Akropong and brought the bamboo flute (atenteben) and African styles into church music."
+  },
+  {
+   "name": "Koo Nimo",
+   "role": "Palm-wine and highlife guitarist",
+   "years": "born 1931",
+   "text": "A guitarist, singer and bandleader from Kumasi. He plays palm-wine music with guitar and percussion, and sings in Twi. His 1990 album Osabarima was reportedly the first CD by a Ghanaian artist. Some sources give his birth year as 1934.",
+   "img": {
+    "src": "media/ghana/p-koo-nimo.webp",
+    "alt": "Portrait of Agya Koo Nimo at an event in Accra.",
+    "credit": {
+     "by": "Samuel Kweku Johnson",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Agya_Koo_Nimo.jpg"
+    },
+    "w": 900,
+    "h": 1264
+   }
+  },
+  {
+   "name": "Mustapha Tettey Addy",
+   "role": "Master drummer and teacher",
+   "years": "born 1942",
+   "text": "Born in a Ga village near Accra. His family named him master drummer in 1963, and he toured abroad from 1964. In 1998 he started the Academy of African Music and Arts at Kokrobite.",
+   "img": {
+    "src": "media/ghana/p-addy.webp",
+    "alt": "Obonu Drummers at Kokrobite, with Mustapha Tettey Addy.",
+    "credit": {
+     "by": "Manu Herbstein",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Mustapha_Tettey_Addy%27s_Obonu_Drummers_at_Kokrobite.jpg"
+    },
+    "w": 900,
+    "h": 750
+   }
+  },
+  {
+   "name": "Wiyaala",
+   "role": "Singer and songwriter",
+   "years": "born 1986",
+   "text": "Born in Wa in the Upper West Region. She sings in Sissala, Waala and English. In 2014 she won Most Promising Artiste in Africa at the All Africa Music Awards.",
+   "img": {
+    "src": "media/ghana/p-wiyaala.webp",
+    "alt": "Wiyaala performing at the US Embassy in Accra.",
+    "credit": {
+     "by": "U.S. Embassy Ghana",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wiyaala_1.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Efya",
+   "role": "Singer, songwriter and actress",
+   "years": "born 1987",
+   "text": "Born in Kumasi. She sings R&B, soul, jazz and Afropop in English and Twi, and has won Best Female Vocal Performance at the Ghana Music Awards several times.",
+   "img": {
+    "src": "media/ghana/p-efya.webp",
+    "alt": "Efya singing at a concert in 2013.",
+    "credit": {
+     "by": "Kwabena Akuamoah-Boateng",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Efya.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  }
+ ],
+ "facts": [
+  "In Ewe music the gankogui double bell plays the key pattern, and every other player builds on it. The master drum leads, and the axatse is a beaded rattle.",
+  "Agbadza is an Ewe dance from the Volta Region of Ghana and southern Togo. It grew out of an older warriors’ dance, and around the 1920s it became a dance for fun that anyone can join.",
+  "Kpanlogo began in the early 1960s with young people in Accra. It uses a bell, a rattle and usually three drums.",
+  "A talking drum can copy the tones and rhythm of speech. The dondo changes pitch when the player squeezes its cords. The atumpan is an Asante talking drum.",
+  "The gyil has seventeen wooden keys over gourds and is played with rubber-headed mallets, often by two players at once.",
+  "Highlife started in coastal cities. Hiplife, which mixes hip-hop with Ghanaian languages, arrived in the late 1990s."
+ ],
+ "sources": [
+  {
+   "label": "Music of Ghana (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Ghana"
+  },
+  {
+   "label": "Ewe music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ewe_music"
+  },
+  {
+   "label": "Agbadza (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Agbadza"
+  },
+  {
+   "label": "Kpanlogo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kpanlogo"
+  },
+  {
+   "label": "Talking drum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Talking_drum"
+  },
+  {
+   "label": "Gyil (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gyil"
+  },
+  {
+   "label": "Highlife (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Highlife"
+  },
+  {
+   "label": "Kente cloth (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kente_cloth"
+  },
+  {
+   "label": "Akwaaba (Wiktionary)",
+   "url": "https://en.wiktionary.org/wiki/akwaaba"
+  },
+  {
+   "label": "E. T. Mensah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/E._T._Mensah"
+  },
+  {
+   "label": "Ephraim Amu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ephraim_Amu"
+  },
+  {
+   "label": "Koo Nimo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Koo_Nimo"
+  },
+  {
+   "label": "Mustapha Tettey Addy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mustapha_Tettey_Addy"
+  },
+  {
+   "label": "Wiyaala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wiyaala"
+  },
+  {
+   "label": "Efya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Efya"
+  }
+ ]
+}

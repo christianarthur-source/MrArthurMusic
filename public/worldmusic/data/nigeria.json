@@ -1,0 +1,969 @@
+{
+ "id": "nigeria",
+ "name": "Nigeria",
+ "tagline": "Talking drums, ogene bells, royal trumpets, highlife and Afrobeat from more than 250 peoples",
+ "region": "Africa",
+ "where": "Nigeria in West Africa: the Yoruba southwest (Lagos, Ibadan, Abeokuta, Ile-Ife), the Igbo southeast, the Hausa and Kanuri north (Kano, Katsina, Maiduguri), the Niger Delta (Ijaw, Opobo), Benin City, Calabar and the Middle Belt",
+ "intro": "Nigeria has more than 250 ethnic groups, and each has its own songs, instruments and dances. The three largest are the Igbo, the Hausa and the Yoruba, but this page also visits the Ijaw, the Opobo kingdom, the Edo, the Efik and Ibibio, the Tiv and the Kanuri. Traditional music is usually made for an occasion, such as a wedding, a title ceremony or a festival. Yoruba talking drums copy the tones of speech. Igbo groups play the ogene iron bell and the ekwe slit drum. Hausa emirates have royal trumpets and the algaita. In the 1900s, new styles such as jùjú, fújì, highlife and Afrobeat grew from these roots. Some drumming belongs to private religious rites, so we show only public festivals and performances.",
+ "hello": "Say hello in three languages: Yoruba \"Ẹ kú àárọ̀\" (eh KOO ah-ROH, good morning), Igbo \"Nnọọ\" (NNOH, welcome) and Hausa \"Sannu\" (SAHN-noo, hello). Some sources write the Yoruba greeting in its short form, \"Ẹ káàrọ̀\".",
+ "hero": {
+  "src": "media/nigeria/hero.webp",
+  "alt": "A group of Yoruba drummers performing at an event, according to the Commons title.",
+  "credit": {
+   "by": "Tunde Akangbe",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:A_group_of_skilled_Yoruba_drummers_performing_at_an_event.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "A talking drum (gángan) from western Nigeria",
+   "performer": "Bamidele S. Ajayi, who says he is the player, recorded in 2017",
+   "instrument": "Talking drum (gángan, dùndún family)",
+   "src": "media/nigeria/talking-drum.mp3",
+   "listenFor": "One talking drum, played with the hand and a curved stick. Listen for the pitch gliding up and down as the player squeezes the cords. That is how the drum can copy the tones of Yoruba speech.",
+   "credit": {
+    "by": "Bamidele S. Ajayi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_sound_of_the_talking_drum_when_its_been_played.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/talking-drum-stick.webp",
+    "alt": "A talking drum and its curved stick from western Nigeria, photographed by the same person who made the recording.",
+    "credit": {
+     "by": "Bamidele S. Ajayi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Talking_drum_with_the_stick_from_western_part_of_Nigeria,_West_Africa.jpg"
+    },
+    "w": 600,
+    "h": 450
+   }
+  },
+  {
+   "title": "Hausa festival music for Hawan Sallah",
+   "performer": "A royal music group recorded by Anasskoko in northern Nigeria, 2021 (group and place not named)",
+   "instrument": "Hausa royal festival music (Durbar)",
+   "src": "media/nigeria/hausa-durbar-music.mp3",
+   "listenFor": "Music for the Emir’s procession at Sallah. Listen for the drums keeping a steady, driving beat. The uploader does not name the instruments.",
+   "credit": {
+    "by": "Anasskoko",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hausa_Durba_festival_Music.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/drummers-eid.webp",
+    "alt": "Drummers in the Durbar parade after the Eid period in northern Nigeria. Not the same group as the recording.",
+    "credit": {
+     "by": "Ummigarba",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Drummers_eid.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "Emirate music at a turbaning",
+   "performer": "A Hausa music group recorded by Anasskoko in 2022 (clip 3 of 5)",
+   "instrument": "Hausa traditional emirate music",
+   "src": "media/nigeria/hausa-turbaning-music.mp3",
+   "listenFor": "Music played at an emirate when a title holder is turbaned. Listen for the call of the drums and how the pattern repeats and builds.",
+   "credit": {
+    "by": "Anasskoko",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hausa_traditional_emirate_turbening_music_03.wav"
+   },
+   "img": {
+    "src": "media/nigeria/hausa-turbaning.webp",
+    "alt": "Hausa drummers beating drums during a turbaning, photographed in 2020 by the same uploader. Not necessarily the group in the recording.",
+    "credit": {
+     "by": "Anasskoko",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hausa_drummers.jpg"
+    },
+    "w": 600,
+    "h": 800
+   }
+  },
+  {
+   "title": "The kakaki, the long royal trumpet",
+   "performer": "A kakaki player recorded by Baban Asiya in northern Nigeria, 2026 (player not named)",
+   "instrument": "Kakaki (long metal trumpet)",
+   "src": "media/nigeria/kakaki-sound.mp3",
+   "listenFor": "A very long metal trumpet with a deep, strong voice. In Hausa emirates it is a sign of royalty, so listen for how it announces someone important.",
+   "credit": {
+    "by": "Baban Asiya",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kakaki_Sound.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/kakaki-baban.webp",
+    "alt": "A kakaki being played at a cultural event in northern Nigeria, photographed by the same uploader. Not necessarily the same player.",
+    "credit": {
+     "by": "Baban Asiya",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_kakaki_trumpet_performance_in_Northern_Nigeria_Nigeria._01.jpg"
+    },
+    "w": 482,
+    "h": 1080
+   }
+  },
+  {
+   "title": "Trumpet blowers greet the Emir of Gombe",
+   "performer": "Traditional trumpet blowers recorded by Bembety on Da’abar day in Gombe State, 2026",
+   "instrument": "Hausa royal trumpets",
+   "src": "media/nigeria/daabar-trumpets.mp3",
+   "listenFor": "Trumpet blowers on their way to greet the Emir of Gombe on Da’abar celebration day. Listen for the calls and answers between the horns.",
+   "credit": {
+    "by": "Bembety",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural_trumpet_blowers_on_Da'abar_celebration_day_in_gombe_State_02.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/daabar.webp",
+    "alt": "A photo of Da’abar celebration day in Gombe State, taken by the same uploader.",
+    "credit": {
+     "by": "Bembety",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Da'abar_celebration_day_in_gombe_State.jpg"
+    },
+    "w": 600,
+    "h": 398
+   }
+  },
+  {
+   "title": "Ogene, the Igbo iron bell",
+   "performer": "Recorded by Dagentle in 2026 (the players are not named)",
+   "instrument": "Ogene (Igbo iron bell music)",
+   "src": "media/nigeria/ogene-ndi-igbo.mp3",
+   "listenFor": "The uploader says this music starts quietly and grows to full power. Listen for the clear metal bell notes and how the layers build up.",
+   "credit": {
+    "by": "Dagentle",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ogene_ndi_igbo.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/ogene-igba.webp",
+    "alt": "A stone-grey relief carving of a bell and several drums (no players). The Commons description in Igbo names ogene bells and igba drums. Not the players in the recording.",
+    "credit": {
+     "by": "Onyinyeonuoha",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Igbo_Traditional_Musical_Instruments.jpg"
+    },
+    "w": 600,
+    "h": 366
+   }
+  },
+  {
+   "title": "Ngelenge fari, a xylophone beat from Opobo",
+   "performer": "Recorded by Dappasolomon001 in the Opobo Kingdom, Rivers State, 2026",
+   "instrument": "Xylophone (Ngelenge)",
+   "src": "media/nigeria/opobo-ngelenge.mp3",
+   "listenFor": "The uploader says this xylophone beat is played at festivals, coronations and royal funerals in Opobo, mostly around 25 December. Listen for the repeating pattern.",
+   "credit": {
+    "by": "Dappasolomon001",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngelenge_fari.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/opobo-xylophone-kids.webp",
+    "alt": "Two boys on a tiled porch in Opobo with a wooden xylophone: long wooden bars laid across a wooden box, with a stick in one boy’s hand. The Commons description says xylophones in Opobo are brought out every 24 December. The photo is by the same person who made the recording, but these boys are not the players you hear.",
+    "credit": {
+     "by": "Dappasolomon001",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Xylophone_kids.jpg"
+    },
+    "w": 1200,
+    "h": 802
+   }
+  },
+  {
+   "title": "Ngunume, music for the Opobo council of chiefs",
+   "performer": "Recorded by Dappasolomon001 in the Opobo Kingdom, Rivers State, 2026",
+   "instrument": "Songs and drum beats",
+   "src": "media/nigeria/opobo-ngunume.mp3",
+   "listenFor": "The uploader says these songs and beats entertain the council of chiefs while they relax or eat. Listen for the singers and how the drums answer them.",
+   "credit": {
+    "by": "Dappasolomon001",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngunume.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/opobo-instrumentalists.webp",
+    "alt": "Three men in wrapped cloths and striped caps stand and sit on a green lawn at an outdoor event in Opobo, with a crowd in the background. One sits playing a small hand drum, and the two standing men hold wooden sticks or clappers. A banner behind them reads “Folk Tales in Honor of” a woman, so this looks like a public tribute event. The Commons title says they are traditional instrumentalists performing for Ohafia war dancers, a dance tradition of the Igbo. It is a different occasion from the recording.",
+    "credit": {
+     "by": "TopmanJnr1",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Traditional_instrumentalists_performing_for_Ohafia_war_dancers_in_Opobo_Rivers_State_Nigeria_2026.jpg"
+    },
+    "w": 1200,
+    "h": 1500
+   }
+  },
+  {
+   "title": "A Yoruba wedding song",
+   "performer": "Children singing in Yoruba, recorded by Royalesignature in 2026",
+   "instrument": "Voices",
+   "src": "media/nigeria/ekun-iyawo.mp3",
+   "listenFor": "Children sing in Yoruba about parts of a wedding. Yoruba is a tonal language, so listen to how the voices rise and fall.",
+   "credit": {
+    "by": "Royalesignature",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ẹkùn_Ìyàwó_01.ogg"
+   },
+   "img": {
+    "src": "media/nigeria/wedding-musicians.webp",
+    "alt": "Traditional musicians performing at a wedding in Ilara-Mokin, 2017. Not the singers in the recording.",
+    "credit": {
+     "by": "Oshhhh",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ilara-Mokin_Traditional_Musicians.jpg"
+    },
+    "w": 600,
+    "h": 800
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Palace drummers welcome guests in Ile-Ife",
+   "src": "media/nigeria/ooni-drummers.mp4",
+   "poster": "media/nigeria/ooni-drummers.poster.webp",
+   "watchFor": "A band of skilled drummers at the Ooni of Ife’s palace welcomes guests with a performance. Count the drummers and watch how they play together.",
+   "credit": {
+    "by": "Dotun55",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Drummers_at_the_Ooni's_Palace.ogv"
+   }
+  },
+  {
+   "title": "Rasheed Apala band at the Ọlọ́fà palace",
+   "src": "media/nigeria/rasheed-apala.mp4",
+   "poster": "media/nigeria/rasheed-apala.poster.webp",
+   "watchFor": "An apala band playing at the Ọlọ́fà palace during the Ijakadi Festival in 2025. Apala is a Yoruba percussion music. Look for the drums, rattles and singers.",
+   "credit": {
+    "by": "Royalesignature",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rasheed_Apala_music_band_at_the_Palace_2025.webm"
+   }
+  },
+  {
+   "title": "A drum display at the African Drum Festival, Olumo Rock",
+   "src": "media/nigeria/drum-festival-olumo.mp4",
+   "poster": "media/nigeria/drum-festival-olumo.poster.webp",
+   "watchFor": "One group shows its drumming at the African Drum Festival at Olumo Rock, a public festival.",
+   "credit": {
+    "by": "Enitanade",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:African_Drum_Festival_2.webm"
+   }
+  },
+  {
+   "title": "Durbar festival in Katsina",
+   "src": "media/nigeria/durbar-katsina.mp4",
+   "poster": "media/nigeria/durbar-katsina.poster.webp",
+   "watchFor": "The Durbar is a festival of the Hausa emirates, usually at the Eid holidays after Ramadan, with horsemen, musicians and crowds. Listen for the drums and trumpets as the parade passes.",
+   "credit": {
+    "by": "Uncle Bash007",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Durbar_Festival_Katsina_Emirate.webm"
+   }
+  },
+  {
+   "title": "Igbo schoolgirls dance to traditional music, Enugu State",
+   "src": "media/nigeria/igbo-nike-dancers.mp4",
+   "poster": "media/nigeria/igbo-nike-dancers.poster.webp",
+   "watchFor": "An all-girls cultural dance troupe from a secondary school in Nike, Enugu State, dances to traditional Igbo music at a sports competition.",
+   "credit": {
+    "by": "Arch-Angel Raphael the Artist",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nike_Traditional_Dancers,_from_Annunciation_Secondary_School,_Nkwo,_Nike,_Enugu_State,_Nigeria.webm"
+   }
+  },
+  {
+   "title": "Ogbongelenge, an Igbo dance",
+   "src": "media/nigeria/ogbongelenge.mp4",
+   "poster": "media/nigeria/ogbongelenge.poster.webp",
+   "watchFor": "Ogbongelenge is an Igbo dance from Mpam Ekwerazu in Imo State. The xylophone and metal gongs belong to this dance. The full film also has a spoken story, so you may hear some talking.",
+   "credit": {
+    "by": "AID Project",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OGBONGELENGE_DANCE.webm"
+   }
+  },
+  {
+   "title": "Ijaw dance and music from the Niger Delta",
+   "src": "media/nigeria/ijaw-dance.mp4",
+   "poster": "media/nigeria/ijaw-dance.poster.webp",
+   "watchFor": "A dancer and drummers perform traditional Ijaw music from the Niger Delta.",
+   "credit": {
+    "by": "ABORISADEADETONA",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ijaw_dance_and_music.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Dùndún and gángan",
+   "local": "(Yoruba talking drums; say \"doon-DOON\" and \"GAHN-gahn\")",
+   "family": "Percussion · hourglass drum",
+   "img": {
+    "src": "media/nigeria/dundun-performer.webp",
+    "alt": "A traditional musician playing a talking drum in a rural setting in Nigeria.",
+    "caption": "A talking drum player, according to the Commons description.",
+    "credit": {
+     "by": "Tijani Taofeek Bamidele",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yoruba_Talking_Drum_Performer_in_Nigeria.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   },
+   "text": "An hourglass-shaped drum with two heads joined by leather cords. The player holds it under the arm and squeezes the cords to change the pitch. A skilled player can copy the tones of Yoruba speech, so the drum can \"say\" praises and greetings. In the west of Nigeria it is used at weddings, naming ceremonies and coronations."
+  },
+  {
+   "name": "Bàtá",
+   "local": "(say \"bah-TAH\")",
+   "family": "Percussion · double-headed drums",
+   "img": {
+    "src": "media/nigeria/bata-ibadan.webp",
+    "alt": "Bata drums on display at a cultural festival in Ibadan.",
+    "caption": "Bàtá drums displayed at a cultural festival in Ibadan.",
+    "credit": {
+     "by": "Posh Photography",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Display_of_Bata_Drum_at_Ibadan_Cultural_festival.jpg"
+    },
+    "w": 1200,
+    "h": 904
+   },
+   "text": "A double-headed drum with one end larger than the other, carved from a log and covered with goatskin. Bàtá drums are important in Yoruba life, and today they are also played for entertainment. Some bàtá playing is part of private religious rites. We do not show those, and there is no Play it! for this drum."
+  },
+  {
+   "name": "Sẹ̀kẹ̀rẹ̀",
+   "local": "(shekere; say \"SHEH-keh-reh\")",
+   "family": "Percussion · gourd shaker",
+   "img": {
+    "src": "media/nigeria/shekere.webp",
+    "alt": "A shekere, a dried gourd covered in a net of beads.",
+    "caption": "A shekere.",
+    "credit": {
+     "by": "Comradeayobami",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Shekere-min.jpg"
+    },
+    "w": 1200,
+    "h": 1128
+   },
+   "text": "A dried gourd covered with a net of beads or cowrie shells. It can be shaken, struck against the hand, or twisted so the beads rub on the gourd. It started with the Yoruba and is used in apala music."
+  },
+  {
+   "name": "Ogene",
+   "local": "(say \"oh-GEH-neh\")",
+   "family": "Percussion · iron bell",
+   "img": {
+    "src": "media/nigeria/ogene-making.webp",
+    "alt": "A blacksmith building a traditional Igbo ogene.",
+    "caption": "A blacksmith making an ogene.",
+    "credit": {
+     "by": "Johnnybam",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Local_Blacksmiths_at_Work_constructing_traditional_Igbo_Ogene.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A large iron bell of the Igbo, struck to make clear, ringing notes. Ogene music takes its name from the instrument. It is made by blacksmiths, who shape and heat the metal by hand."
+  },
+  {
+   "name": "Ekwe",
+   "local": "(say \"EH-kweh\")",
+   "family": "Percussion · slit drum",
+   "img": {
+    "src": "media/nigeria/ekwe.webp",
+    "alt": "An ekwe, the Igbo wooden slit drum.",
+    "caption": "An ekwe, photographed for the Audiovisuals of Igbo Dances Project.",
+    "credit": {
+     "by": "AID Project",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Wooden_gong.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A hollow log with slits cut in the top, played with sticks. It comes in many sizes, and big ones were once used to send messages far away. It is used in many Igbo dances."
+  },
+  {
+   "name": "Kakaki",
+   "local": "(say \"kah-KAH-kee\")",
+   "family": "Wind · long trumpet",
+   "img": {
+    "src": "media/nigeria/kakaki-players.webp",
+    "alt": "Kakaki players from northern Nigeria.",
+    "caption": "Kakaki players from northern Nigeria (the photographer says \"presumably kakaki\").",
+    "credit": {
+     "by": "Gogeafrica",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kakaki_musical_instruments_players_from_Northern_Nigeria.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "A metal trumpet three to four metres long, used in Hausa, Yoruba and Nupe ceremonial music. Its sound is linked to royalty and it is played only by men. Even the Alafin of Oyo, a Yoruba king, has a kakaki bearer."
+  },
+  {
+   "name": "Algaita",
+   "local": "(say \"al-GUY-tah\")",
+   "family": "Wind · double reed",
+   "img": {
+    "src": "media/nigeria/algaita.webp",
+    "alt": "An algaita, a double-reed instrument with a flared bell.",
+    "caption": "An algaita in Nigeria.",
+    "credit": {
+     "by": "Eieke Bolaji",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Algaita_in_Nigeria.jpg"
+    },
+    "w": 1200,
+    "h": 820
+   },
+   "text": "A double-reed instrument of the Hausa and Kanuri peoples. It is related to the oboe-like rhaita and the zurna, but it has a larger, trumpet-like bell. It has open finger holes, not keys."
+  },
+  {
+   "name": "Goje and garaya",
+   "local": "(a fiddle and a lute of the north)",
+   "family": "String · fiddle and lutes",
+   "img": {
+    "src": "media/nigeria/goje-garaya.webp",
+    "alt": "Musicians from northern Nigeria with a one-string fiddle and large lutes.",
+    "caption": "A goje (fiddle) and probably babbar garaya (lutes), according to the Commons description.",
+    "credit": {
+     "by": "Gogeafrica",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Goje_players_from_Northen_Nigeria.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The goje is a one-string fiddle with a gourd body covered in skin and a horsehair string. The garaya is a lute made from a gourd. The goje is also played by the Yoruba in sakara music."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Talking drums at festivals",
+   "img": {
+    "src": "media/nigeria/three-talking-drummers.webp",
+    "alt": "A smiling talking drummer with a curved stick and a drum at his side, with a second drum beside him and two women greeting him; filed under the Osun-Osogbo Festival.",
+    "credit": {
+     "by": "Amogunla Femi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Three_Talking_Drummers,_One_Dancer.jpg"
+    },
+    "w": 1200,
+    "h": 876
+   },
+   "text": "Yoruba talking drum groups often have a lead drum, called ìyá ìlù, and smaller drums that answer it. This photo from the Osun-Osogbo Festival, a yearly public Yoruba festival for the river goddess Osun, shows three drummers playing for a woman at the festival. The photographer says it shows how performer, dancer and audience work together."
+  },
+  {
+   "name": "The Durbar of the Hausa emirates",
+   "img": {
+    "src": "media/nigeria/durbar-katsina.webp",
+    "alt": "A Hausa Sallah Durbar procession in Katsina.",
+    "credit": {
+     "by": "Pharouqenr",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Hausa_Sallah_Durbar_Procession_in_Katsina,_Nigeria_17.jpg"
+    },
+    "w": 1200,
+    "h": 660
+   },
+   "text": "The Durbar is held in Hausa emirates such as Kano and Katsina, usually after Ramadan and at the Eid festivals. The Emir rides out in a parade with horsemen and musicians, and the royal drums and kakaki trumpets play. Hausa royal music also includes the kalangu talking drum and the algaita."
+  },
+  {
+   "name": "Jùjú, fújì and apala",
+   "img": {
+    "src": "media/nigeria/tapes.webp",
+    "alt": "A pile of old cassette tapes of Nigerian musicians from the 1990s.",
+    "credit": {
+     "by": "Olasunkanmiariyo",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Old_musical_tapes.jpg"
+    },
+    "w": 1000,
+    "h": 746
+   },
+   "text": "These Yoruba popular styles grew in the 1900s. Jùjú began in Lagos in the 1920s, and King Sunny Adé made it famous around the world. Fújì grew out of wéré music, which was played to wake people before dawn in Ramadan. Apala uses a rattle, a bell and talking drums. No open-licence recordings of these styles were found, so look them up with your teacher."
+  },
+  {
+   "name": "Afrobeat and Afrobeats",
+   "img": {
+    "src": "media/nigeria/egypt80.webp",
+    "alt": "Seun Kuti and the band Egypt 80 on stage at the Rudolstadt Festival in Germany.",
+    "credit": {
+     "by": "Schorle",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Seun_Kuti_&_Egypt_80_Rudolstadt_(15).jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Afrobeat, with no s, was created by Fela Kuti and Tony Allen in the 1960s and 1970s. It mixes Yoruba music and highlife with funk and jazz. Fela’s sons Femi and Seun lead bands today. Afrobeats, with an s, is a different, newer pop sound by artists such as Burna Boy and Wizkid. That music is commercial, so we link no recordings here."
+  },
+  {
+   "name": "Igbo drums and highlife",
+   "img": {
+    "src": "media/nigeria/ikolo.webp",
+    "alt": "Four men in festive dress posing with a large wooden ikolo drum in the foreground, at an event in Nimo. They are not shown playing it.",
+    "credit": {
+     "by": "Devoice2017",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:NIMO_Traditional_Ikolo_beaters.jpg"
+    },
+    "w": 1200,
+    "h": 806
+   },
+   "text": "The Igbo have many drums and dances. In Nimo, dancers beat the ikolo, a wooden drum. After the Second World War, highlife became popular among the Igbo, and musicians such as Osita Osadebe made it Nigeria’s favourite music of the 1960s. Masquerade music is part of Igbo life too, but it can be restricted, so we leave it out."
+  },
+  {
+   "name": "Hired drummers in Benin City",
+   "img": {
+    "src": "media/nigeria/edo-drummers.webp",
+    "alt": "Hired drummers in Benin City, Edo State.",
+    "credit": {
+     "by": "oboro oizamisi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Working_as_entertainers_for_events.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "In Benin City, in Edo State, groups of drummers are hired for events. The photographer says these ones play at funerals. Edo court music has its own history, but no open recordings of it were found."
+  },
+  {
+   "name": "Tiv drumming and dance",
+   "img": {
+    "src": "media/nigeria/tiv-drumming.webp",
+    "alt": "Tiv men drumming and dancing.",
+    "credit": {
+     "by": "Zasan Doshiyak",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Tiv_men_drumming_and_dancing.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The Tiv live in the Middle Belt of Nigeria. Their dance groups play drums and move together. This photo shows Tiv men drumming and dancing."
+  },
+  {
+   "name": "Efik and Ibibio dance",
+   "img": {
+    "src": "media/nigeria/ibibio-dancers.webp",
+    "alt": "Ibibio dancers in costume.",
+    "credit": {
+     "by": "Akum20",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Ibibio_dancers.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The Efik and Ibibio live in the southeast, in Cross River and Akwa Ibom States. Christy Essien-Igbokwe, a famous singer, grew up speaking Ibibio. This photo shows Ibibio dancers."
+  },
+  {
+   "name": "Kanuri dance with the algaita",
+   "img": {
+    "src": "media/nigeria/kanuri-algaita.webp",
+    "alt": "A man in a red cap blowing a small trumpet-like horn with a round disc at the mouthpiece, at a Kanuri cultural performance in Maiduguri (the file title names it; the photo shows only the player, no dancers).",
+    "credit": {
+     "by": "Zaynab05",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_Cultural_Kanuri_Dance_Performance_-_Algaita.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "The Kanuri live in the northeast, around Maiduguri. They play the algaita, the double-reed instrument they share with the Hausa. The Commons title of this photo says the performance includes the algaita."
+  },
+  {
+   "name": "Opobo and the Niger Delta",
+   "img": {
+    "src": "media/nigeria/opobo-festival.webp",
+    "alt": "A street scene in Opobo with a statue on a tall monument and old cannons (no musicians); filed under the Opobo Nwaotam Festival.",
+    "credit": {
+     "by": "ABORISADEADETONA",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Opobo_Nwaotam_Festival_13.jpg"
+    },
+    "w": 900,
+    "h": 416
+   },
+   "text": "The Opobo Kingdom is in Rivers State in the Niger Delta. Its people speak Ibani, a language closely related to Ijaw, and some sources describe them as a mix of Ibani and Igbo ancestry. Its music includes xylophone beats and songs for the council of chiefs, which you can hear above. Other Ijaw communities also have their own drumming, shown in the video."
+  },
+  {
+   "name": "The kakaki in Oyo",
+   "img": {
+    "src": "media/nigeria/kakaki-oyo.webp",
+    "alt": "The kakaki bearer of the Alafin of Oyo, with a crowd.",
+    "credit": {
+     "by": "ABORISADEADETONA",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kakaki_Bearer_and_Cheerful_Crowd_of_the_Alafin_of_Oyo_Town_08.jpg"
+    },
+    "w": 1200,
+    "h": 622
+   },
+   "text": "The kakaki is best known in Hausa emirates, but Yoruba kings use it too. This is the kakaki bearer of the Alafin, the traditional ruler of Oyo. The photographer says the trumpet is a symbol of power, authority and communication."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fela Kuti",
+   "role": "Bandleader and multi-instrumentalist, creator of Afrobeat",
+   "years": "1938–1997",
+   "text": "Born Olufela Olusegun Oludotun Ransome-Kuti. He is regarded as the main innovator of Afrobeat, which combines West African music with American funk and jazz. His band Africa ’70 had the drummer Tony Allen. He founded the Kalakuta Republic commune in 1970 and spoke out against Nigeria’s military governments.",
+   "img": {
+    "src": "media/nigeria/p-fela.webp",
+    "alt": "Fela Kuti on stage, in a promotional photo from 1986.",
+    "credit": {
+     "by": "Distributed by Celluloid Records",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg"
+    },
+    "w": 836,
+    "h": 1218
+   }
+  },
+  {
+   "name": "Tony Allen",
+   "role": "Drummer and composer, co-founder of Afrobeat",
+   "years": "1940–2020",
+   "text": "Drummer and musical director of Fela Kuti’s band Africa ’70 from 1968 to 1979. Fela said that without Tony Allen there would be no Afrobeat. Later he worked with Damon Albarn on several projects.",
+   "img": {
+    "src": "media/nigeria/p-tonyallen.webp",
+    "alt": "Tony Allen at Patronaat in Haarlem in 1988.",
+    "credit": {
+     "by": "Fotoburo De Boer",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:TonyAllen1988.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  },
+  {
+   "name": "Femi Kuti",
+   "role": "Musician and bandleader",
+   "years": "born 1962",
+   "text": "Born in London and raised in Lagos. He is the eldest son of Fela Kuti. He began in his father’s band Egypt 80 and in 1986 started his own band, Positive Force. His brother Seun Kuti, born in 1983, now leads Egypt 80.",
+   "img": {
+    "src": "media/nigeria/p-femi.webp",
+    "alt": "Femi Kuti performing at the Guilfest festival in 2004.",
+    "credit": {
+     "by": "Drew de F Fawkes",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Femi_Kuti,_Guilfest_2004_(11860847895).jpg"
+    },
+    "w": 900,
+    "h": 660
+   }
+  },
+  {
+   "name": "King Sunny Adé",
+   "role": "Jùjú singer, songwriter and bandleader",
+   "years": "born 1946",
+   "text": "Chief Sunday Adeniyi Adegeye formed his band in 1967, later called the African Beats. His 1982 album Juju Music brought him world fame, and Synchro System (1983) was the first Grammy nomination for a Nigerian artist.",
+   "img": {
+    "src": "media/nigeria/p-sunnyade.webp",
+    "alt": "A portrait of King Sunny Adé, according to the Commons title.",
+    "credit": {
+     "by": "Oladipomoses",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:A_portrait_picture_of_king_sunny_ade.jpg"
+    },
+    "w": 900,
+    "h": 900
+   }
+  },
+  {
+   "name": "Osita Osadebe",
+   "role": "Igbo highlife musician",
+   "years": "1936–2007",
+   "text": "Chief Stephen Osita Osadebe was from Atani. He became one of the best-known Igbo highlife musicians in a career of more than forty years. His 1984 single “Osondi Owendi” was one of Nigeria’s most popular records."
+  },
+  {
+   "name": "Victor Olaiya",
+   "role": "Highlife trumpeter",
+   "years": "1930–2020",
+   "text": "Dr Victor Abimbola Olaiya played highlife on the trumpet. He was famous in Nigeria in the 1950s and early 1960s. One newspaper writer called him “The Evil Genius of Highlife”."
+  },
+  {
+   "name": "Onyeka Onwenu",
+   "role": "Singer-songwriter, actress and activist",
+   "years": "1952–2024",
+   "text": "Known as the “Elegant Stallion”. She was a singer-songwriter, actress, journalist and social activist. She chaired the Imo State Council for Arts and Culture, and in 2013 she became head of the National Centre for Women Development.",
+   "img": {
+    "src": "media/nigeria/p-onyeka.webp",
+    "alt": "Onyeka Onwenu speaking at a summit in 2022.",
+    "credit": {
+     "by": "Plus TV Africa",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Onyeka_Onwenu.jpg"
+    },
+    "w": 701,
+    "h": 532
+   }
+  },
+  {
+   "name": "Christy Essien-Igbokwe",
+   "role": "Singer and actress, “Nigeria’s Lady of Songs”",
+   "years": "1960–2011",
+   "text": "Known for hits such as “Seun Rere” and “Ife”. She was the first woman to be president of the Performing Musicians Association of Nigeria. She sang in Igbo, Ibibio, Efik, Hausa, Yoruba and English, and Ibibio was her own language.",
+   "img": {
+    "src": "media/nigeria/p-christy.webp",
+    "alt": "A portrait of Christy Essien-Igbokwe.",
+    "credit": {
+     "by": "Naija kaka",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Christy_Essien_Igbokwe.jpg"
+    },
+    "w": 900,
+    "h": 1246
+   }
+  },
+  {
+   "name": "Yemi Alade",
+   "role": "Afropop singer and songwriter",
+   "years": "born 1989",
+   "text": "From Akoko in Ondo State. Her music mixes Afropop, highlife, dancehall, pop and R&B, and she sings in English, Igbo, Pidgin, Yoruba, French, Swahili and Portuguese. She won Best Female at the MTV Africa Music Awards in 2015 and 2016.",
+   "img": {
+    "src": "media/nigeria/p-yemialade.webp",
+    "alt": "Yemi Alade performing at the FEMUA festival in 2024.",
+    "credit": {
+     "by": "Aman ADO",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:YEMI_ALADE_IN_FEMUA_12.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Aṣa",
+   "role": "Singer-songwriter",
+   "years": "born 1982",
+   "text": "Born Bukola Elemide. She is a French-Nigerian singer and songwriter who performs under the name Aṣa.",
+   "img": {
+    "src": "media/nigeria/p-asa.webp",
+    "alt": "Aṣa photographed in Paris in 2010.",
+    "credit": {
+     "by": "Nicolas Esposito",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Asa_by_Nicolas_Esposito.jpg"
+    },
+    "w": 900,
+    "h": 1350
+   }
+  }
+ ],
+ "facts": [
+  "Nigeria has more than 250 ethnic groups, each with its own instruments, songs and techniques. The largest are the Igbo, Hausa and Yoruba.",
+  "The talking drum is an hourglass-shaped drum whose pitch changes when the player squeezes the leather cords. It can copy the tones and rhythm of human speech. The dùndún is the Yoruba kind.",
+  "Apala is a Yoruba percussion music from the late 1930s. It uses a rattle (sẹ̀kẹ̀rẹ̀), a thumb piano (agidigbo), a bell (agogô) and two or three talking drums.",
+  "Jùjú began in Lagos in the 1920s with Tunde King. Early jùjú used banjo or acoustic guitar, drums, a gourd rattle, a tambourine and singing.",
+  "Fújì grew out of wéré music, which was played to wake Muslims before dawn in Ramadan. Sikiru Ayinde Barrister is called its pioneer.",
+  "The ogene is a large metal bell. It gives its name to ogene music and is one of the most important metal instruments of the Igbo people.",
+  "An ekwe is an Igbo slit drum made from a log. It can also be used like a talking drum to send messages over long distances.",
+  "In Igbo, ùdù means “vessel” or “pot”. The udu is a clay pot drum and one of the most important instruments in Igbo music.",
+  "The kakaki is a metal trumpet three to four metres long, used in Hausa, Yoruba and Nupe ceremonial music. It is linked to royalty and played only by men.",
+  "The algaita is a double-reed instrument used by the Hausa and Kanuri peoples. It has a larger, trumpet-like bell than the rhaita and the zurna.",
+  "The Durbar is a festival of the Hausa emirates, usually held at the Eid holidays after Ramadan. The Emir leads a parade of horsemen and musicians.",
+  "Afrobeat was pioneered in the 1960s by Fela Kuti. It mixes Yoruba and highlife music with funk, jazz and soul. Afrobeats, with an s, is a different, newer pop sound.",
+  "After the Second World War, highlife became popular among the Igbo, and Igbo highlife was Nigeria’s most popular music in the 1960s."
+ ],
+ "sources": [
+  {
+   "label": "Music of Nigeria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Nigeria"
+  },
+  {
+   "label": "Talking drum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Talking_drum"
+  },
+  {
+   "label": "Batá drum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/B%C3%A1t%C3%A1_drum"
+  },
+  {
+   "label": "Shekere (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shekere"
+  },
+  {
+   "label": "Apala (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Apala"
+  },
+  {
+   "label": "Jùjú music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/J%C3%B9j%C3%BA_music"
+  },
+  {
+   "label": "Fuji music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fuji_music"
+  },
+  {
+   "label": "Sakara music (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sakara_music"
+  },
+  {
+   "label": "Ogene (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ogene"
+  },
+  {
+   "label": "Ekwe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ekwe"
+  },
+  {
+   "label": "Udu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Udu"
+  },
+  {
+   "label": "Kakaki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kakaki"
+  },
+  {
+   "label": "Algaita (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Algaita"
+  },
+  {
+   "label": "Goje (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Goje"
+  },
+  {
+   "label": "Durbar festival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Durbar_festival"
+  },
+  {
+   "label": "Afrobeat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Afrobeat"
+  },
+  {
+   "label": "Afrobeats (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Afrobeats"
+  },
+  {
+   "label": "Highlife (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Highlife"
+  },
+  {
+   "label": "Fela Kuti (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fela_Kuti"
+  },
+  {
+   "label": "Femi Kuti (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Femi_Kuti"
+  },
+  {
+   "label": "Seun Kuti (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Seun_Kuti"
+  },
+  {
+   "label": "Tony Allen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tony_Allen_(musician)"
+  },
+  {
+   "label": "King Sunny Adé (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9"
+  },
+  {
+   "label": "Osita Osadebe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Osita_Osadebe"
+  },
+  {
+   "label": "Victor Olaiya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Victor_Olaiya"
+  },
+  {
+   "label": "Onyeka Onwenu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Onyeka_Onwenu"
+  },
+  {
+   "label": "Christy Essien-Igbokwe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Christy_Essien-Igbokwe"
+  },
+  {
+   "label": "Yemi Alade (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yemi_Alade"
+  },
+  {
+   "label": "Aṣa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Asa_(singer)"
+  },
+  {
+   "label": "Yoruba phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+  },
+  {
+   "label": "Igbo phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+  },
+  {
+   "label": "Hausa phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+  }
+ ]
+}

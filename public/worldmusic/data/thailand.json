@@ -1,0 +1,597 @@
+{
+ "id": "thailand",
+ "name": "Thailand",
+ "tagline": "Piphat bands with xylophones and gongs, masked dance, mor lam, luk thung and festival drums",
+ "region": "Asia",
+ "where": "Thailand in Southeast Asia: the central plains and Bangkok, the north (Chiang Mai and the Lanna region), and Isan in the north-east",
+ "intro": "Thailand has royal court music, village music and pop music, and often you can hear all three in one week. Classical Thai music is played by a band called a piphat: a ranat (xylophone), a circle of gongs, drums, and a pi, which is a kind of oboe. The same band plays for khon, a masked dance-drama. In the north-east, called Isan, singers perform mor lam and luk thung, songs about country life. Festivals such as Loy Krathong and Songkran bring long drums, parades and dancing into the streets.",
+ "hello": "Say hello in Thai: \"Sawasdee\" (sah-wah-DEE). Add \"kha\" (kah) if you are a woman, or \"khrap\" (krahp) if you are a man",
+ "hero": {
+  "src": "media/thailand/hero.webp",
+  "alt": "Thai classical musicians playing at Wat Doi Suthep, Chiang Mai, according to the Commons description.",
+  "credit": {
+   "by": "Rlevse",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Musicians_at_Wat_Doi_Suthep.jpg"
+  },
+  "w": 1600,
+  "h": 1200
+ },
+ "listen": [
+  {
+   "title": "A village piphat band at its temple",
+   "performer": "A piphat band at Wat Khung Taphao, Uttaradit province, recorded in 2007 and shared by Tevaprapas",
+   "instrument": "Piphat: xylophone, gongs, drums and pi (oboe)",
+   "src": "media/thailand/piphat-khung-taphao.mp3",
+   "listenFor": "A real piphat at a village temple. Try to pick out the ranat (wooden xylophone), the ring of gongs, the drums and the high, buzzing pi. The players are not named in the source.",
+   "credit": {
+    "by": "Tevaprapas",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Piphat_in_Wat_Khung_Taphao.ogg"
+   },
+   "img": {
+    "src": "media/thailand/piphat-mon.webp",
+    "alt": "The Mon pi phat band of Rayong Witthayakhom School, according to the Commons description. A different band from the recording.",
+    "credit": {
+     "by": "Mahatee",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Piphat_Mon.jpg"
+    },
+    "w": 600,
+    "h": 450
+   }
+  },
+  {
+   "title": "Traditional music in Chiang Mai, part 1",
+   "performer": "Musicians in Chiang Mai, recorded by marc.om on 5 March 2019",
+   "instrument": "Traditional Thai instruments (not named by the recordist)",
+   "src": "media/thailand/chiangmai-1.mp3",
+   "listenFor": "The recordist calls this a calm, melodic live performance with local instruments. Listen and decide which instruments you hear.",
+   "credit": {
+    "by": "marc.om",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/marc.om/sounds/806533/"
+   },
+   "img": {
+    "src": "media/thailand/chiangmai-band.webp",
+    "alt": "A man in glasses playing a ranat (wooden xylophone) with two mallets in front of a red curtain, with a young man and two young women seated behind him, in a band that accompanies dancers in Chiang Mai. A slide photograph from 1996. A different band and day from the recording.",
+    "credit": {
+     "by": "Ziegler175",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:ThaiChiangMaiOrchester.jpg"
+    },
+    "w": 1200,
+    "h": 808
+   }
+  },
+  {
+   "title": "Traditional music in Chiang Mai, part 2",
+   "performer": "The same session in Chiang Mai, recorded by marc.om",
+   "instrument": "Traditional Thai instruments, with a clapping crowd",
+   "src": "media/thailand/chiangmai-2.mp3",
+   "listenFor": "More of the same session. At the end you can hear the audience clap, so you know it is a live show.",
+   "credit": {
+    "by": "marc.om",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/marc.om/sounds/806534/"
+   },
+   "img": {
+    "src": "media/thailand/khantoke-dance.webp",
+    "alt": "Three young musicians in cream-coloured costumes seated on a stage in front of a red wall hung with three Thai lutes, playing a boat-shaped xylophone and other instruments. Photographed at a khantoke dinner show in Chiang Mai in 2016. A different occasion from the recording.",
+    "credit": {
+     "by": "Shesmax",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chiang_Mai._Benjarong_Khantoke._Traditional_Thai_dance._2016-10-14_20-38-03.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "Music for traditional Thai dancers",
+   "performer": "Musicians playing for traditional Thai dancers in an alley (the file title says \"alley 43\"), recorded by dustinsteichmann",
+   "instrument": "Traditional Thai music for dance",
+   "src": "media/thailand/dancers-alley.mp3",
+   "listenFor": "An outdoor performance. Street sounds mix with the music, so you hear the place as well as the players. Listen for the steady drum beat that the dancers follow.",
+   "credit": {
+    "by": "dustinsteichmann",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/dustinsteichmann/sounds/667159/"
+   },
+   "img": {
+    "src": "media/thailand/fan-dancers.webp",
+    "alt": "Two traditional Thai dancers with red fans on a stage in Pattaya. A different performance from the recording.",
+    "credit": {
+     "by": "PattayaPatrol",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:DZ3_0768_Traditional_Thai_dancers_perform_with_vibrant_red_fans_on_stage_in_Pattaya_City_Chon_Buri_Province.jpg"
+    },
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "title": "A song about a village, from Ban Khung Taphao",
+   "performer": "Village musicians and a singer from Ban Khung Taphao, Uttaradit province, 2005 (credited to Wichian Khrutthong)",
+   "instrument": "Thai country song with a band",
+   "src": "media/thailand/khung-taphao-song.mp3",
+   "listenFor": "The Commons description says the songs of Ban Khung Taphao tell the history of the village, in Thai. Listen to how a community can sing about its own story.",
+   "credit": {
+    "by": "Wichian Khrutthong",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Khung_Taphao_folk_song.ogg"
+   },
+   "img": {
+    "src": "media/thailand/klong-yao-parade.webp",
+    "alt": "A group of children in matching turquoise shirts walking past a temple gate, playing long drums on straps and a hanging gong in a klong yao parade at a Buddhist temple in Sattahip District, Thailand. Different players and a different place from the recording.",
+    "credit": {
+     "by": "B20180",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Klong_Yao_Parade_2.jpg"
+    },
+    "w": 1077,
+    "h": 808
+   }
+  },
+  {
+   "title": "The seven-note scale on a ranat ek",
+   "performer": "Paul_012, playing a ranat ek (2009)",
+   "instrument": "Ranat ek (xylophone)",
+   "src": "media/thailand/ranat-scale.mp3",
+   "listenFor": "Thai classical music uses seven notes that are all about the same distance apart. That is not the same as the white keys of a piano, so the tune will sound different from what you expect.",
+   "credit": {
+    "by": "Paul_012",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Thai_classical_music_scale.ogg"
+   },
+   "img": {
+    "src": "media/thailand/ranat-sirindhorn.webp",
+    "alt": "A woman in a pale blue top playing a ranat ek, the boat-shaped Thai xylophone, with band members in red and pale costumes around her. A still from a 2018 video that Commons titles \"Princess Sirindhorn playing Ranat ek\". A different player from the recording.",
+    "credit": {
+     "by": "NBT",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Princess_Sirindhorn_playing_Ranat_ek,_May_1,_2018.jpg"
+    },
+    "w": 1200,
+    "h": 676
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "The Thai Royal Anthem played by a piphat band",
+   "src": "media/thailand/royal-anthem-piphat.mp4",
+   "poster": "media/thailand/royal-anthem-piphat.poster.webp",
+   "watchFor": "A piphat band of the Fine Arts Department in Bangkok plays after a khon performance at a royal ceremony in April 2012. Thais stand when they hear this anthem. Watch how the whole band plays together.",
+   "credit": {
+    "by": "Xiengyod",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Thai_Royal_Anthem_-_Pi_Pat_Band_of_Thai_Fine_Art_Department_-_2012-04-10.webm"
+   }
+  },
+  {
+   "title": "Piphat in the sala of Wat Khung Taphao",
+   "src": "media/thailand/piphat-sala.mp4",
+   "poster": "media/thailand/piphat-sala.poster.webp",
+   "watchFor": "A short clip of a village piphat band at a temple in Uttaradit province. Look at who uses mallets, who blows, and who plays the drums.",
+   "credit": {
+    "by": "Tevaprapas",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Piphat_in_Sala_of_Wat_Kung_Taphao.ogv"
+   }
+  },
+  {
+   "title": "Another piphat clip from Wat Khung Taphao",
+   "src": "media/thailand/piphat-temple.mp4",
+   "poster": "media/thailand/piphat-temple.poster.webp",
+   "watchFor": "A very short clip of the same temple band, filmed a year earlier.",
+   "credit": {
+    "by": "Tevaprapas",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ปี่พาทย์.ogv"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Ranat ek",
+   "local": "(say \"rah-NAHT ayk\")",
+   "family": "Percussion · xylophone",
+   "img": {
+    "src": "media/thailand/ranat-ek.webp",
+    "alt": "A ranat ek, a Thai xylophone of wooden bars over a boat-shaped box.",
+    "caption": "A ranat ek.",
+    "credit": {
+     "by": "Paul_012",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ranat_ek.jpg"
+    },
+    "w": 1200,
+    "h": 674
+   },
+   "text": "It has 22 wooden bars, often made of rosewood, hung over a boat-shaped box. The player strikes them with two mallets. Hard mallets give a bright sound for fast tunes, and soft mallets give a mellow sound for slow ones. It is the leading instrument of the piphat."
+  },
+  {
+   "name": "Khong wong yai",
+   "local": "(say \"kong wong yie\")",
+   "family": "Percussion · circle of gongs",
+   "img": {
+    "src": "media/thailand/khong-wong-yai.webp",
+    "alt": "A khong wong yai, a circle of gongs in a rattan frame.",
+    "caption": "A khong wong yai.",
+    "credit": {
+     "by": "Paul_012",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Khong_wong_yai.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "Sixteen tuned gongs sit in a rattan frame, and the player sits in the middle of the circle with two beaters. In the piphat it plays the main, skeleton tune that the other instruments decorate. Players tune the gongs with beeswax stuck under them."
+  },
+  {
+   "name": "Taphon",
+   "local": "(say \"tah-PONE\")",
+   "family": "Percussion · two-headed drum",
+   "img": {
+    "src": "media/thailand/taphon.webp",
+    "alt": "A taphon, a barrel-shaped two-headed drum, with a khong wong yai behind it.",
+    "caption": "A taphon, with a khong wong yai behind.",
+    "credit": {
+     "by": "Tangmo",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Thai_taphon.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A barrel-shaped drum with two heads, played with the hands and fingers, a little like a conga. In the piphat the taphon player helps keep the rhythm. Some people treat the taphon as a special, respected instrument, so musicians handle it with care."
+  },
+  {
+   "name": "Khlui",
+   "local": "(say \"KLOO-ee\")",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/thailand/khlui-player.webp",
+    "alt": "A young Thai musician playing a khlui, a vertical bamboo flute, in Bangkok.",
+    "caption": "A young musician playing the khlui in Bangkok (2023).",
+    "credit": {
+     "by": "Sigma elephant",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Assawongrat_Assarangchai_playing_khlui_bangkok_2023.jpg..jpg"
+    },
+    "w": 900,
+    "h": 1154
+   },
+   "text": "A bamboo flute that is held straight down in front of the player and blown through a duct, like a recorder. The Commons description says it is a vertical bamboo flute. Young Thai musicians play it today, as in this 2023 photo."
+  },
+  {
+   "name": "Sueng",
+   "local": "(say \"sung\", with a sound like the \"u\" in \"put\")",
+   "family": "String · plucked lute",
+   "img": {
+    "src": "media/thailand/sueng.webp",
+    "alt": "A traditional music teacher and instrument maker near Chiang Mai playing a sueng.",
+    "caption": "A teacher and instrument maker near Chiang Mai plays the sueng.",
+    "credit": {
+     "by": "Takeaway",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vatch_music_teacher_02.jpg"
+    },
+    "w": 1200,
+    "h": 950
+   },
+   "text": "A plucked lute from northern (Lanna) Thailand. It has four or six steel strings in pairs and nine bamboo frets. It usually plays with the salo (a spike fiddle) and a pi so in a northern band. The man in the photo makes all of his own instruments."
+  },
+  {
+   "name": "So u",
+   "local": "(say \"saw OO\")",
+   "family": "String · bowed fiddle",
+   "img": {
+    "src": "media/thailand/so-u.webp",
+    "alt": "A traditional music teacher and instrument maker near Chiang Mai playing a so u.",
+    "caption": "The same teacher plays a so u, a low-voiced fiddle.",
+    "credit": {
+     "by": "Takeaway",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Vatch_music_teacher_01.jpg"
+    },
+    "w": 1200,
+    "h": 1202
+   },
+   "text": "A bowed fiddle, one of the Thai bowed instruments along with the so duang and so sam sai. The teacher in the photo, near Chiang Mai, makes his own instruments as well as teaching music."
+  },
+  {
+   "name": "Khaen",
+   "local": "(say \"ken\"; it is a Lao instrument)",
+   "family": "Wind · bamboo mouth organ",
+   "img": {
+    "src": "media/thailand/khaen.webp",
+    "alt": "A khaen, a mouth organ of bamboo pipes, on display in a museum.",
+    "caption": "A khaen in a museum.",
+    "credit": {
+     "by": "Kittipong Nasaiya (Kito)",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:แคน.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "The khaen is a mouth organ made of bamboo pipes joined to a small wooden chamber. It was added in 2017 to UNESCO’s list of intangible cultural heritage. It is the national instrument of Laos. In Thailand it is played by the ethnic Lao people of Isan, and it accompanies mor lam singing."
+  },
+  {
+   "name": "Klong yao",
+   "local": "(say \"klawng yow\", \"long drum\")",
+   "family": "Percussion · long drum",
+   "img": {
+    "src": "media/thailand/long-drum.webp",
+    "alt": "A man in a straw hat playing a drum slung on a strap, with a woman beside him holding small cymbals, at a celebration in Ban Khung Taphao (a klong yao, according to the Commons title).",
+    "caption": "A klong yao at a village celebration.",
+    "credit": {
+     "by": "Tevaprapas",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ban_Khung_Taphao06.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "A long drum slung over the shoulder and played with the hands. It has a wooden body, a water buffalo skin head, and often a colourful skirt. It leads many festival parades in Thailand, and some are so big they ride on trucks."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Khon, the masked dance-drama",
+   "img": {
+    "src": "media/thailand/khon-monkey.webp",
+    "alt": "An actor in a monkey mask in the khon play The Battle of Maiyarap, at the Thailand Cultural Centre in 2011.",
+    "credit": {
+     "by": "Saerin",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Actor_Monkey_The_Masked_Play.jpg"
+    },
+    "w": 900,
+    "h": 1204
+   },
+   "text": "Khon began in the royal court. Dancers in masks act out stories while narrators tell the story and a piphat band plays. Long ago only men danced, but there is also a version with women. This photo shows a monkey character from a show in Bangkok in 2011."
+  },
+  {
+   "name": "Likay, the folk opera",
+   "img": {
+    "src": "media/thailand/likay.webp",
+    "alt": "Likay performers in bright costumes, photographed in 2010.",
+    "credit": {
+     "by": "Siriwatv",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Thai-Likae.JPG"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Likay is a lively folk opera that started in the late 1800s. It has very colourful costumes, simple stages, and a story that the actors make up as they go. Many people say it began among Malay people in southern Thailand."
+  },
+  {
+   "name": "Mor lam in Isan",
+   "img": {
+    "src": "media/thailand/mor-lam-band.webp",
+    "alt": "An old sepia photograph from 1980 of a local mor lam group of Ban Bua Ngam village, Ubon Ratchathani: young women in matching blue uniforms dancing in front of a banner, with a drum kit and a few other people behind them.",
+    "credit": {
+     "by": "Miss Grand Inter",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Local_Mor_Lum_band_of_Bua_Ngam_Village_in_1980.jpg"
+    },
+    "w": 720,
+    "h": 510
+   },
+   "text": "In Isan, mor lam singers tell stories and jokes about love and village life, with a mouth organ (khaen) or, today, electric instruments. Most people in Isan are ethnic Lao, and mor lam comes from Laos too. This photo shows a village group from 1980, with dancers and a drum kit."
+  },
+  {
+   "name": "Loy Krathong",
+   "img": {
+    "src": "media/thailand/loy-krathong.webp",
+    "alt": "Lanterns at the Loy Krathong festival, called Yee Peng in the north, in Chiang Mai in 2010.",
+    "credit": {
+     "by": "Vyacheslav Argenberg",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Chiang_Mai,_Krathong_Festival,_Thailand.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "On the night of the full moon of the twelfth month, people float little baskets with candles on rivers and lakes. In Chiang Mai it is also called Yee Peng, and the photo shows lanterns lit for the festival."
+  }
+ ],
+ "people": [
+  {
+   "name": "Pumpuang Duangjan",
+   "role": "Luk thung singer, “Queen of Luk Thung”",
+   "years": "1961–1992",
+   "text": "Born to poor farmers, she worked cutting sugar cane. At 15 a visiting band noticed her singing, and by the late 1970s she was famous. She made luk thung into a dance style called electronic luk thung. Her songs often spoke about the rural poor. She died at 30."
+  },
+  {
+   "name": "Siriporn Ampaipong",
+   "role": "Mor lam and luk thung singer",
+   "years": "born 1964",
+   "text": "Born into a family of mor lam singers in Udon Thani province, in Isan. Most of her songs are sentimental ballads. She released eight hit albums between 2001 and 2004 and is one of Thailand’s most popular folk singers."
+  },
+  {
+   "name": "Jintara Poonlarp",
+   "role": "Mor lam, luk thung and pop singer",
+   "years": "born 1969",
+   "text": "Born in Roi Et province in Isan. She has made 50 original albums of mor lam and luk thung. Her nickname “sao siang pin” means “lute-voiced girl”.",
+   "img": {
+    "src": "media/thailand/p-jintara.webp",
+    "alt": "Jintara Poonlarb singing at a concert in Helsinki, Finland, in May 2007.",
+    "credit": {
+     "by": "Mika Toropainen",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jintara_Poonlarb_Kaapelitehdas_Helsinki_Finland_26_05_2007.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   }
+  },
+  {
+   "name": "Suraphol Sombatcharoen",
+   "role": "Luk thung singer, “King of Luk Thung”",
+   "years": "1930–1968",
+   "text": "A former Air Force officer who became one of the first and most important stars of luk thung. He was nicknamed the “King of Luk Thung”.",
+   "img": {
+    "src": "media/thailand/p-suraphol.webp",
+    "alt": "A smiling man in a dark suit and bow tie standing at a microphone on a stage, with a second man behind him. The Commons file is named for Suraphol Sombatcharoen and dated to the 1960s.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B8%E0%B8%A3%E0%B8%9E%E0%B8%A5_%E0%B8%AA%E0%B8%A1%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%8D.webp"
+    },
+    "w": 400,
+    "h": 598
+   }
+  },
+  {
+   "name": "King Bhumibol Adulyadej (Rama IX)",
+   "role": "King of Thailand, jazz saxophonist and composer",
+   "years": "1927–2016",
+   "text": "He became a jazz fan in 1942 and played the saxophone all his life. He was also a composer, and he played Dixieland and New Orleans jazz, and clarinet, trumpet, guitar and piano.",
+   "img": {
+    "src": "media/thailand/p-bhumibol.webp",
+    "alt": "Official portrait of King Bhumibol Adulyadej in 1975, wearing a gold embroidered robe with royal decorations.",
+    "credit": {
+     "by": "Office of the Prime Minister",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bhumibol_Adulyadej.jpg"
+    },
+    "w": 900,
+    "h": 1236
+   }
+  },
+  {
+   "name": "Yuenyong Opakul (“Aed”)",
+   "role": "Singer and leader of the band Carabao",
+   "years": "band formed 1980",
+   "text": "He and two friends started the band Carabao in 1980. They play Thai rock in a style called “songs for life”, which grew from the protest songs of the 1970s. “Carabao” means water buffalo.",
+   "img": {
+    "src": "media/thailand/p-aed.webp",
+    "alt": "Yuenyong Opakul (Aed) of Carabao on stage at The Green Mango Club, Koh Samui, in May 2022.",
+    "credit": {
+     "by": "Per Meistrup",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Carabao_(Thai-band)_2022_IMG_IMG_1708.jpg"
+    },
+    "w": 900,
+    "h": 1056
+   }
+  }
+ ],
+ "facts": [
+  "Thai classical music grew up in the royal centres of central Thailand about 800 years ago. The three main classical bands are the piphat, the khrueang sai and the mahori.",
+  "The smallest piphat has six instruments: pi nai (oboe), ranat ek (xylophone), khong wong yai (gong circle), taphon (drum), glong that (two big barrel drums) and ching (small cymbals).",
+  "The piphat also plays for khon (masked dance-drama), lakhon (classical dance) and shadow puppet theatre.",
+  "The ranat ek has 22 wooden bars, struck with two mallets. The khong wong yai has 16 tuned gongs, and the player sits inside the circle.",
+  "Mor lam is a style of song from Laos that is also popular in Isan, in north-east Thailand, where most people are ethnic Lao. It is often sung with the khaen, a mouth organ.",
+  "Luk thung means “child of the field”. It began after World War II, and its songs are about country life.",
+  "The sueng is a plucked lute from the north of Thailand. It has nine bamboo frets and plays with a fiddle called the salo.",
+  "The klong yao, or long drum, leads many festival parades in Thailand."
+ ],
+ "sources": [
+  {
+   "label": "Music of Thailand (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Thailand"
+  },
+  {
+   "label": "Piphat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Piphat"
+  },
+  {
+   "label": "Ranat ek (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ranat_ek"
+  },
+  {
+   "label": "Khong wong yai (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khong_wong_yai"
+  },
+  {
+   "label": "Mor lam (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mor_lam"
+  },
+  {
+   "label": "Luk thung (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Luk_thung"
+  },
+  {
+   "label": "Sueng (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sueng"
+  },
+  {
+   "label": "Klong yao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Klong_yao"
+  },
+  {
+   "label": "Khon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Khon"
+  },
+  {
+   "label": "Likay (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Likay"
+  },
+  {
+   "label": "Loy Krathong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Loy_Krathong"
+  },
+  {
+   "label": "Pumpuang Duangjan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pumpuang_Duangjan"
+  },
+  {
+   "label": "Siriporn Ampaipong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siriporn_Ampaipong"
+  },
+  {
+   "label": "Jintara Poonlarp (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jintara_Poonlarp"
+  },
+  {
+   "label": "Suraphol Sombatcharoen (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Suraphol_Sombatcharoen"
+  },
+  {
+   "label": "Bhumibol Adulyadej (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej"
+  },
+  {
+   "label": "Carabao (band) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carabao_(band)"
+  }
+ ]
+}

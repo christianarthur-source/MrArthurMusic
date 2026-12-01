@@ -1,0 +1,713 @@
+{
+ "id": "bulgaria",
+ "name": "Bulgaria",
+ "tagline": "Bagpipes, shepherd flutes, women's choirs, masked dancers and rhythms in sevens, nines and elevens",
+ "region": "Europe",
+ "where": "Bulgaria in southeastern Europe: the Rhodope Mountains in the south, the Shopluk region around Sofia, Thrace, Strandzha near the Black Sea, the Rose Valley around Kazanlak, and Pernik, home of the Surva festival",
+ "intro": "Bulgarian folk music is famous for rhythms that do not fit the usual beats of two, three or four. Dancers count in 5, 7, 9 or 11, grouped in short and long steps, and a dance can feel like it is \"limping\" in a good way. The sounds come from the gaida (bagpipe), the kaval (shepherd's flute), the gadulka (a bowed instrument held on the knee) and the tupan (a big double-headed drum). Women's choirs sing close, bright harmonies that surprised the world in the 1970s and 1980s. Many villages still mark New Year with kukeri, masked dancers who ring big bells to chase away bad luck.",
+ "hello": "Say hello in Bulgarian: \"Zdravey!\" (zdrah-VEY, Здравей) with friends, or \"Zdraveyte!\" (zdrah-VEY-teh, Здравейте) to be polite or to a group",
+ "hero": {
+  "src": "media/bulgaria/hero.webp",
+  "alt": "The folk orchestra \"100 Kaba Gaidi\", a large group of bagpipe players from the Rhodope Mountains, performing at a benefit event in Sofia in 2016.",
+  "credit": {
+   "by": "Biser Todorov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:100_Kaba_Gaydi.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Survakari dance a horo in a circle",
+   "performer": "Masked Survakari dancers and a tupan drum at the Surva festival in Pernik, recorded by zamoranqk in 2025",
+   "instrument": "Tupan (drum), bells and stamping feet",
+   "src": "media/bulgaria/surva-circle.mp3",
+   "listenFor": "A real festival field recording, not a studio. Listen for the deep tupan beat, the jingle of the big bells and the stamping feet of dancers moving in a circle. The recording has no melody instrument, only rhythm, bells and crowd.",
+   "credit": {
+    "by": "zamoranqk",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/zamoranqk/sounds/808402/"
+   },
+   "img": {
+    "src": "media/bulgaria/surva-horo-2023.webp",
+    "alt": "Young women in black embroidered folk dress with red flowers in their hair hold hands and dance a line dance (a horo) along a street, with crowds behind a barrier. The file is from the Surva festival in 2023. These are not the masked Survakari in the recording, but they show the kind of horo danced at the festival.",
+    "credit": {
+     "by": "Sjordanov",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Surva_festival_Bulgaria_2023_09.jpg"
+    },
+    "w": 1200,
+    "h": 790
+   }
+  },
+  {
+   "title": "Surva dancers, drum and shouts",
+   "performer": "Survakari with a tupan drum at Surva in Pernik, recorded by zamoranqk in 2025",
+   "instrument": "Tupan (drum), bells and traditional shouts",
+   "src": "media/bulgaria/surva-shouts.mp3",
+   "listenFor": "The steady drum and the bells, then the crowd starts shouting near the end. The recordist says the shouts are traditional. At a real festival, people talk and cheer too.",
+   "credit": {
+    "by": "zamoranqk",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/zamoranqk/sounds/808394/"
+   },
+   "img": {
+    "src": "media/bulgaria/surva-drummers-night.webp",
+    "alt": "A night-time procession lit by flaming torches in the snow. In the middle a man and a woman wear thick fur costumes, one with a horned mask and a belt of large bells, with a small child in fur beside them. Drummers with big drums stand on both sides. The Commons description says Surva; the people are not the ones in the recording.",
+    "credit": {
+     "by": "Ivanka Iantcheva",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%B5%D0%B4%D0%BD%D0%BE_%D1%81%D1%80%D0%B5%D1%89%D1%83_%D0%B7%D0%BB%D0%BE%D1%82%D0%BE_-_Together_against_evil.jpg"
+    },
+    "w": 1200,
+    "h": 1080
+   }
+  },
+  {
+   "title": "\"Tsafnalo tsveke sharano\" for three women's voices",
+   "performer": "The vocal trio Evridika, singing a folk song arranged by Georgi Petkov (recording made by the trio, 2014)",
+   "instrument": "Three women's voices (an arranged folk song)",
+   "src": "media/bulgaria/evridika-trio.mp3",
+   "listenFor": "Three voices singing very close together. Listen for the bright, strong tone and for notes that rub against each other. That close, sharp harmony is a famous sound of Bulgarian singing. This is an arranged folk song, not a village field recording.",
+   "credit": {
+    "by": "Vocal trio Evridika (arr. Georgi Petkov)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BA%D0%B0%D0%BB%D0%BD%D0%BE_%D1%82%D1%80%D0%B8%D0%BE_%D0%95%D0%B2%D1%80%D0%B8%D0%B4%D0%B8%D0%BA%D0%B0_-_%D0%A6%D1%8A%D1%84%D0%BD%D0%B0%D0%BB%D0%BE_%D1%86%D0%B2%D0%B5%D0%BA%D0%B5.ogg"
+   },
+   "img": {
+    "src": "media/bulgaria/women-singing-shopski.webp",
+    "alt": "About ten women in black, gold and white folk dress with red flowers stand in a row singing into microphones on an open-air stage at a festival, with an accordion player at the right. The Commons description says a female singing group from the Shopski folklore region. It is a larger group than the trio on the recording.",
+    "credit": {
+     "by": "Biser Todorov",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Female_Singing_Group_from_Bulgaria.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "\"Lale li si\": a Bulgarian women's choir meets flamenco",
+   "performer": "The New Bulgarian Voices (women's choir) with the Spanish flamenco singer Arcángel, live in Sofia, 2015",
+   "instrument": "Women's choir in the loud \"white voice\" style, with a flamenco singer",
+   "src": "media/bulgaria/estruna-lale.mp3",
+   "listenFor": "Only the choir is Bulgarian. The male singer is a flamenco singer from Spain, so two traditions meet in one song. Listen for the big women's choir and then the flamenco-style voice joining in.",
+   "credit": {
+    "by": "Estruna (ЕСТРУНА)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Estruna_Lale_li_si_%28Martinete%29_Live_in_Sofia_2015_%28sample%29.ogg"
+   },
+   "img": {
+    "src": "media/bulgaria/voices-choir-concert.webp",
+    "alt": "A large women’s choir in embroidered red, green and white folk dress and headscarves, standing in rows at microphones on a stage under bright lights, with a conductor at the right. The Commons description says the Bulgarian State Television Female Vocal Choir. This is a different choir from the one on the recording, but it shows the same kind of big women’s choir.",
+    "credit": {
+     "by": "Daznaempoveche",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Misteriata-na-balgarskite-glasove.jpg"
+    },
+    "w": 1200,
+    "h": 798
+   }
+  },
+  {
+   "title": "A kaval improvisation (a Macedonian kaval)",
+   "performer": "An unnamed player of a \"Macedonian kaval\", uploaded by cms4f (2012). This is not a Bulgarian recording.",
+   "instrument": "Kaval (rim-blown flute)",
+   "src": "media/bulgaria/kaval-macedonian.mp3",
+   "listenFor": "We could not find an open recording by a named Bulgarian kaval player, so this one comes from a neighbour. The kaval is played all over the Balkans. Listen for the soft, breathy tone: the player blows across the sharp edge of the pipe, and you can hear the air.",
+   "credit": {
+    "by": "cms4f",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/cms4f/sounds/159152/"
+   },
+   "img": {
+    "src": "media/bulgaria/kaval-zhivko.webp",
+    "alt": "A man in a dark blue shirt plays a long, dark wooden kaval, an end-blown flute, with his eyes closed. The Commons description says he is Zhivko Vasilev, a Bulgarian kaval player. He is not the unnamed player on the recording, who plays a Macedonian kaval.",
+    "credit": {
+     "by": "Agata Sandecor",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Zhivko_Vasilev_playing_the_kaval.jpg"
+    },
+    "w": 1200,
+    "h": 802
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Gaida players compete in Gela",
+   "src": "media/bulgaria/gaida-gela.mp4",
+   "poster": "media/bulgaria/gaida-gela.poster.webp",
+   "watchFor": "A gaida playing contest in the village of Gela in the Rhodope Mountains, 2013. Watch how the player squeezes the bag under the arm while the fingers move on the pipe. Listen for the drone, the steady note under the tune.",
+   "credit": {
+    "by": "dr1ve0rd1e",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B9%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%BE_%D0%BD%D0%B0%D0%B4%D1%81%D0%B2%D0%B8%D1%80%D0%B2%D0%B0%D0%BD%D0%B5_-_%D1%81._%D0%93%D0%B5%D0%BB%D0%B0%2C_03.08.2013.webm"
+   }
+  },
+  {
+   "title": "Kukeri in Varvara on New Year's Day",
+   "src": "media/bulgaria/kukeri-varvara.mp4",
+   "poster": "media/bulgaria/kukeri-varvara.poster.webp",
+   "watchFor": "Kukeri in the village of Varvara on 1 January 2013. Look at the masks and the heavy bells on the belts. The loud clanging is the music: it is meant to scare away bad luck for the new year.",
+   "credit": {
+    "by": "Спасимир (Spasimir Pilev)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kukeri_in_Varvara%2C_Bulgaria_2013_video_04.webm"
+   }
+  },
+  {
+   "title": "Surva festival, Pernik 2017",
+   "src": "media/bulgaria/surva-2017.mp4",
+   "poster": "media/bulgaria/surva-2017.poster.webp",
+   "watchFor": "Groups at the Surva festival of masquerade games in Pernik, January 2017. Look at the costumes, masks and bells. Groups come from all over Bulgaria and from other countries.",
+   "credit": {
+    "by": "Спасимир (Spasimir Pilev)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Surva_2017_08.webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Gaida",
+   "local": "(Гайда; say \"GUY-da\"; the big Rhodope one is the kaba gaida)",
+   "family": "Wind · bagpipe, one drone",
+   "img": {
+    "src": "media/bulgaria/gaida-kaba.webp",
+    "alt": "A Bulgarian kaba gaida player with the bag under the arm and the long pipe in front.",
+    "caption": "A kaba gaida player.",
+    "credit": {
+     "by": "Flowerlin",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:BulgarianKabaGaidaPlayer.jpg"
+    },
+    "w": 900,
+    "h": 1340
+   },
+   "text": "The gaida is a bagpipe. The player fills a bag made of animal skin with air and squeezes it to keep the sound going. The big kaba gaida of the Rhodope Mountains is lower in pitch than the usual gaida, and its most common drone note is E. In 2025 UNESCO listed Bulgaria's bagpipe tradition as world heritage."
+  },
+  {
+   "name": "Kaval",
+   "local": "(Кавал; say \"kah-VAHL\")",
+   "family": "Wind · rim-blown flute",
+   "img": {
+    "src": "media/bulgaria/kaval-player.webp",
+    "alt": "Vladimir Velichkov, a Bulgarian kaval player, with the long wooden flute.",
+    "caption": "Vladimir Velichkov playing the kaval.",
+    "credit": {
+     "by": "Jubiso",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kaval_player.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A long wooden flute that is open at both ends. The player blows across the sharp edge of one end, so there is no mouthpiece to blow into. It has eight playing holes, seven on the front and one for the thumb at the back. Shepherds have played it in the mountains for a long time, and today Theodosii Spassov plays it in jazz too."
+  },
+  {
+   "name": "Gadulka",
+   "local": "(Гъдулка; say \"guh-DOOL-kah\")",
+   "family": "String · bowed, held upright",
+   "img": {
+    "src": "media/bulgaria/gadulka.webp",
+    "alt": "A gadulka, a pear-shaped Bulgarian bowed instrument, with its bow.",
+    "caption": "A gadulka with its bow.",
+    "credit": {
+     "by": "Arent",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gdulka-bow_copy.jpg"
+    },
+    "w": 900,
+    "h": 1506
+   },
+   "text": "The gadulka is held upright on the knee and played with a bow. It usually has three main strings that the player touches with the fingers, and up to sixteen more strings underneath that hum along by themselves. It is an important part of Bulgarian ensembles for dance music."
+  },
+  {
+   "name": "Tupan",
+   "local": "(Тъпан, also tapan; say \"too-PAHN\")",
+   "family": "Percussion · double-headed drum",
+   "img": {
+    "src": "media/bulgaria/tapan-mk.webp",
+    "alt": "A young man seated behind a large double-headed drum (a davul or tapan) in North Macedonia, with a double bass behind him.",
+    "caption": "The same kind of drum (a tapan) photographed in North Macedonia.",
+    "credit": {
+     "by": "Milica Buha",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Davul_%28Tapan%29_in_North_Macedonia_02.jpg"
+    },
+    "w": 900,
+    "h": 1448
+   },
+   "text": "A big drum with a skin on each end. A thick stick hits the low head for the strong beats and a thin switch hits the high head for the lighter ones. It comes in two sizes in Bulgaria and the neighbouring countries: the large golem, about 50-55 cm wide, and the smaller mal, about 30-35 cm. In Bulgaria it usually goes with the gaida and the gadulka. You can hear tupans on the Surva recordings above."
+  },
+  {
+   "name": "Tambura",
+   "local": "(Тамбура; say \"tahm-BOO-rah\")",
+   "family": "String · plucked, long-necked lute",
+   "img": {
+    "src": "media/bulgaria/tambura.webp",
+    "alt": "A Bulgarian tambura, a long-necked lute with pairs of strings, lying on a surface.",
+    "caption": "A Bulgarian tambura made by Svetoslav Mitev of Gabrovo.",
+    "credit": {
+     "by": "Arent",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_Tambura.png"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "A long-necked lute with four pairs of strings, tuned D, G, B and E. This one was made by Svetoslav Nikolaev Mitev in Gabrovo. Tamburas of several kinds are played in the Balkans, and the pairs of strings give a bright, ringing sound."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Horo, the Bulgarian line dance",
+   "img": {
+    "src": "media/bulgaria/horo-sliven.webp",
+    "alt": "Two young women in Bulgarian traditional dress, holding hands, at a festival in Sliven in 2022 (the pose of a horo line dance).",
+    "credit": {
+     "by": "Spc. Dean Johnson, U.S. Army 105th MPAD",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Sliven_Strong_Man_Competition_%287191711%29.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "\"Horo\" is a word for dance. Many horos are line dances: dancers hold hands or belts, and the leader at the head of the line guides the steps. Circles and snake-like chains are common too. This photo from Sliven in 2022 shows locals in traditional dress dancing a horo."
+  },
+  {
+   "name": "Counting in fives, sevens, nines and elevens",
+   "img": {
+    "src": "media/bulgaria/horo-shopski.webp",
+    "alt": "A dance from the Shopski region performed on a stage in Sofia in 2016.",
+    "credit": {
+     "by": "Biser Todorov",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_folk_dance.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Bulgarian rhythms are built from short beats of two and long beats of three. The paidushko is in 5 (2+3). The ruchenitsa is in 7 (2+2+3), the daychovo horo in 9 (2+2+2+3) and the kopanitsa in 11 (2+2+3+2+2). Try it: clap \"1-2, 1-2, 1-2-3\" and step on each group. The Shopski dance in this photo is from the region around Sofia."
+  },
+  {
+   "name": "Surva and the kukeri",
+   "img": {
+    "src": "media/bulgaria/surva-2024.webp",
+    "alt": "A line of costumed performers with tall feathered and masked headdresses walking down a street between crowds at the Surva festival in Pernik in 2024.",
+    "credit": {
+     "by": "Edwardvenev",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Scaring_the_evil_spirits_away_-_Surva_2024.jpg"
+    },
+    "w": 900,
+    "h": 1200
+   },
+   "text": "Kukeri are costumed men in wooden masks and big belt bells. Around New Year and before Lent they walk and dance through villages to scare away evil spirits and bring a good harvest and good health. Each January, groups from all over Bulgaria gather at the Surva festival in Pernik, which UNESCO listed in 2015."
+  },
+  {
+   "name": "Women's choirs and the Bistritsa Grannies",
+   "img": {
+    "src": "media/bulgaria/kiselovo.webp",
+    "alt": "A women's folklore group from the village of General Kiselovo, Bulgaria, in folk dress.",
+    "credit": {
+     "by": "Serjo",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kiselovo-folk.jpg"
+    },
+    "w": 1200,
+    "h": 594
+   },
+   "text": "Bulgaria has a long tradition of women's singing. The Bistritsa Babi (\"Bistritsa Grannies\") from the Shopluk region sing in three-part polyphony, and UNESCO has listed their tradition. In 1975 a record called Le Mystere des Voix Bulgares brought choir arrangements to the world. This photo shows a different group, from General Kiselovo."
+  },
+  {
+   "name": "Village folk orchestras",
+   "img": {
+    "src": "media/bulgaria/mokresh-band.webp",
+    "alt": "A folk orchestra from the village of Mokresh in northwestern Bulgaria.",
+    "credit": {
+     "by": "Mokresh",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Naroden_orkestar_mokresh.jpg"
+    },
+    "w": 1200,
+    "h": 790
+   },
+   "text": "Many villages and towns have their own folk orchestra. The photo shows the band from Mokresh in Montana Province (2014). In the Rhodope Mountains the \"100 Kaba Gaidi\" orchestra, on the top of this page, has had more than 100 bagpipe players."
+  },
+  {
+   "name": "Bagpipers of the Rhodope Mountains",
+   "img": {
+    "src": "media/bulgaria/gaida-players.webp",
+    "alt": "Kaba gaida players from the Rhodope Mountains, in a 2009 photo.",
+    "credit": {
+     "by": "Шикльо",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%B3%D0%B0%D0%B9%D0%B4%D0%B0.JPG"
+    },
+    "w": 1200,
+    "h": 780
+   },
+   "text": "The Rhodope Mountains in the south are the home of the kaba gaida. Players often play in groups, and the big gaida orchestras can have dozens of pipers at once. In the village of Gela, a gaida playing contest was filmed in 2013, as the video above shows."
+  },
+  {
+   "name": "Wedding bands",
+   "img": {
+    "src": "media/bulgaria/wedding-orchestra.webp",
+    "alt": "A wedding band playing at a wedding in Sofia in 2009; the file is filed under Romani people in Bulgaria and wind bands of Bulgaria.",
+    "credit": {
+     "by": "Edal Anton Lefterov",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:GypsyOrchestraFromBulgaria.jpg"
+    },
+    "w": 1000,
+    "h": 750
+   },
+   "text": "Wedding bands are a big part of Bulgarian music. Many of the best players are Romani musicians, such as the clarinetist Ivo Papazov and the saxophonist Yuri Yunakov, who play fast, jazz-like dance music for weddings. In socialist times this music was sometimes stigmatized, and now it is loved around the world. This band played at a wedding in Sofia in 2009."
+  },
+  {
+   "name": "Koprivshtitsa Folk Festival",
+   "img": {
+    "src": "media/bulgaria/koprivshtitsa.webp",
+    "alt": "A photo from the Koprivshtitsa Bulgarian Folk Festival in August 2015 (the file gives no further description).",
+    "credit": {
+     "by": "Savannah Rivka Powell",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Koprivshtitsa_Bulgarian_Folk_Festival_2015_24.jpg"
+    },
+    "w": 1200,
+    "h": 720
+   },
+   "text": "Every five years, singers, dancers and instrument players from all over Bulgaria meet in the town of Koprivshtitsa for a national folklore festival. It started in 1965 and the 13th one was held in August 2025."
+  },
+  {
+   "name": "Rose Valley and the Rose Festival",
+   "img": {
+    "src": "media/bulgaria/rose-festival.webp",
+    "alt": "A woman in folk dress at the Rose Festival in Kazanlak in 2019.",
+    "credit": {
+     "by": "Tencho B",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_Beauty.jpg"
+    },
+    "w": 1200,
+    "h": 966
+   },
+   "text": "Around Kazanlak, Bulgaria grows roses for rose oil. The Rose Festival began in 1903. It has early-morning rose picking, a Rose Queen, folk songs and dances, a horo, and a parade."
+  },
+  {
+   "name": "Nestinarstvo, a fire-dancing ritual (shown with respect)",
+   "img": {
+    "src": "media/bulgaria/nestinar.webp",
+    "alt": "A photo filed under Nestinarstvo, the fire-dancing ritual of the Strandzha region.",
+    "credit": {
+     "by": "RalicaKitova",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Inbound8888620291625002373.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Nestinarstvo is a religious ritual of the Strandzha region. People dance barefoot on glowing embers on 3 and 4 June, for Saints Constantine and Helena. Today it survives only in the village of Bulgari, and UNESCO listed it in 2009. It is a sacred feast, so we show one photo and no recording, and there is no game for it."
+  }
+ ],
+ "people": [
+  {
+   "name": "Valya Balkanska",
+   "role": "Folk singer from the Rhodope Mountains",
+   "years": "born 1942",
+   "text": "Born near Arda in the Rhodopes. She has sung with the Rodopa Ensemble in Smolyan since 1960. In 1968 she recorded \"Izlel e Delyu Haydutin\" with two gaida players, and in 1977 it was sent into space on the Voyager Golden Records.",
+   "img": {
+    "src": "media/bulgaria/p-valya.webp",
+    "alt": "Valya Balkanska.",
+    "credit": {
+     "by": "Izvora",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Valya_Balkanska_Iz1.jpg"
+    },
+    "w": 875,
+    "h": 876
+   }
+  },
+  {
+   "name": "Nadka Karadzhova",
+   "role": "Folk singer, soloist of the State Ensemble",
+   "years": "1937-2011",
+   "text": "Born in the Pazardzhik region into a family of singers. She joined the State Ensemble under Filip Kutev at age 16 and stayed for 40 years. She was the first Bulgarian folk singer to become well known around the world."
+  },
+  {
+   "name": "Yanka Rupkina",
+   "role": "Folk singer from Strandzha; Trio Bulgarka",
+   "years": "1938-2026",
+   "text": "Born in Bogdanovo, near the Black Sea. She was lead soloist of The Mystery of the Bulgarian Voices for over 30 years and sang in Trio Bulgarka. She also sang on albums by the British singer Kate Bush. She died on 7 April 2026, aged 87."
+  },
+  {
+   "name": "Kremena Stancheva",
+   "role": "Folk singer from the Shopluk region",
+   "years": "1941-2013",
+   "text": "Born in Kovachevtsi, near Sofia. She sang in the Bulgarian State Radio and Television Female Vocal Choir, recorded over a hundred songs for Bulgarian Radio, and toured the United States in 2000 and 2002."
+  },
+  {
+   "name": "Daniela Radkova",
+   "role": "Folk singer",
+   "years": "born 1972",
+   "text": "Born in Levski. After music school in Kotel she became a soloist of the Filip Kutev Ensemble. Since 1995 she has also sung in Goran Bregovic's Weddings and Funerals Orchestra.",
+   "img": {
+    "src": "media/bulgaria/p-radkova.webp",
+    "alt": "Daniela Radkova, smiling in a red shawl against a dark background, in a 2008 photo.",
+    "credit": {
+     "by": "Veni Markovski",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "source": "https://commons.wikimedia.org/wiki/File:Daniela_radkova.jpg"
+    },
+    "w": 900,
+    "h": 676
+   }
+  },
+  {
+   "name": "Filip Kutev",
+   "role": "Composer; founder of the State Ensemble",
+   "years": "1903-1982",
+   "text": "Born in Aytos. In 1951, with his wife Maria Kuteva, he founded Bulgaria's first professional folk ensemble. He arranged folk songs for choir, which helped create the modern Bulgarian choir sound."
+  },
+  {
+   "name": "Kostadin Varimezov",
+   "role": "Gaida player",
+   "years": "1918-2002",
+   "text": "Born in Rosenovo. He joined the Folk Song Ensemble of Radio Bulgaria in 1954 and toured more than 30 countries with the band Balkana.",
+   "img": {
+    "src": "media/bulgaria/p-varimezov.webp",
+    "alt": "Kostadin Varimezov playing the gaida in a 1980 photo.",
+    "credit": {
+     "by": "Martha Forsyth",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kostadin_Varimezov_playing_the_gaida.jpg"
+    },
+    "w": 377,
+    "h": 620
+   }
+  },
+  {
+   "name": "Theodosii Spassov",
+   "role": "Kaval player",
+   "years": "born 1961",
+   "text": "He studied at the Kotel music school and the music academy in Plovdiv. He mixes folk, jazz and classical music on the kaval and has toured on several continents.",
+   "img": {
+    "src": "media/bulgaria/p-spassov.webp",
+    "alt": "Theodosii Spassov, a Bulgarian jazz musician who plays kaval, in New York in 2022.",
+    "credit": {
+     "by": "Veni Markovski",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Theodosii_Spassov_in_NYC.jpg"
+    },
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "name": "Ivo Papazov",
+   "role": "Clarinetist and wedding-band leader",
+   "years": "born 1952",
+   "text": "Nicknamed Ibryama. He leads the Ivo Papazov Wedding Band and is one of the best-known creators of Bulgarian wedding music. His albums in the early 1990s won him a wide audience abroad.",
+   "img": {
+    "src": "media/bulgaria/p-papazov.webp",
+    "alt": "Ivo Papazov, nicknamed Ibryama.",
+    "credit": {
+     "by": "Ardinolu",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ivo_Papazov.jpg"
+    },
+    "w": 637,
+    "h": 960
+   }
+  },
+  {
+   "name": "Yuri Yunakov",
+   "role": "Saxophonist, master of wedding music",
+   "years": "moved to New York in 1994",
+   "text": "A Bulgarian Romani musician who grew up in Thrace and helped shape wedding music. In New York he formed the Yuri Yunakov Ensemble, and in 2011 he received a National Heritage Fellowship.",
+   "img": {
+    "src": "media/bulgaria/p-yunakov.webp",
+    "alt": "A saxophonist and a woman singing at a microphone, outdoors under trees. The Commons file is titled as the Yuri Yunakov Ensemble playing Bulgarian wedding music in 2011; the place is not stated.",
+    "credit": {
+     "by": "Allen Ruttenberg",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Yuri_Yunakov_Ensemble_1_copy.jpg"
+    },
+    "w": 900,
+    "h": 660
+   }
+  }
+ ],
+ "facts": [
+  "Bulgarian dance rhythms are built from short beats of two and long beats of three. The ruchenitsa is 2+2+3 (seven counts) and the chetvorno is 3+2+2: the same length but a different feel.",
+  "The paidushko horo (\"limping dance\") is counted in 5 as 2+3. The daychovo horo has nine beats, counted 2+2+2+3, and the kopanitsa is counted in 11 as 2+2+3+2+2.",
+  "The daychovo horo is a circle dance with a leader who calls out the variations. Most Bulgarian circle dances have no leader.",
+  "Surova, the folk feast of the Pernik region, was added to UNESCO's list in 2015. The Surva festival in Pernik began in 1966.",
+  "Kukeri wear wooden masks and large belt bells, and walk through villages around New Year to scare away evil spirits.",
+  "The gadulka has three main strings and up to sixteen sympathetic strings underneath that hum along without being touched.",
+  "The kaval has eight playing holes, seven in front and one for the thumb at the back.",
+  "The kaba gaida is the bagpipe of the central Rhodope Mountains. Its most common drone note is E, and UNESCO listed Bulgaria's bagpipe tradition in December 2025.",
+  "The tupan comes in two sizes: the golem, about 50-55 cm wide, and the mal, about 30-35 cm.",
+  "The Bistritsa Babi, a women's choir of the Shopluk region, sing in three-part polyphony. UNESCO proclaimed their tradition a Masterpiece in 2005.",
+  "Valya Balkanska's \"Izlel ye Delyo Haydutin\" was launched into space on the Voyager Golden Record in 1977.",
+  "Volume II of Le Mystere des Voix Bulgares won a Grammy Award for Best Traditional Folk Recording in 1990.",
+  "Chalga, or pop-folk, is Bulgaria's most popular music today. It mixes folk-inspired dance music with Greek, Serbian, Turkish, Romani and Arabic influences.",
+  "The orchestra \"100 Kaba Gaidi\" was founded in 1961 in Smolyan and has had more than 100 players."
+ ],
+ "sources": [
+  {
+   "label": "Bulgarian folk dance (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+  },
+  {
+   "label": "Meter in Bulgarian folk music (University of British Columbia)",
+   "url": "https://musiccycles.arts.ubc.ca/meter-in-bulgarian-folk-music/"
+  },
+  {
+   "label": "Kopanitsa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kopanitsa"
+  },
+  {
+   "label": "Daychovo horo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daychovo_horo"
+  },
+  {
+   "label": "Surova folk feast in Pernik region (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/surova-folk-feast-in-pernik-region-00968"
+  },
+  {
+   "label": "Surva Festival (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Surva_Festival"
+  },
+  {
+   "label": "Kukeri (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kukeri"
+  },
+  {
+   "label": "Gadulka (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gadulka"
+  },
+  {
+   "label": "Kaval (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kaval"
+  },
+  {
+   "label": "Kaba gaida (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kaba_gaida"
+  },
+  {
+   "label": "Bagpipes and bagpipe playing in Bulgaria (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/bagpipes-and-bagpipe-playing-in-bulgaria-transmission-of-knowledge-and-skills-02265"
+  },
+  {
+   "label": "Davul / tupan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Davul"
+  },
+  {
+   "label": "Bistritsa Babi (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/bistritsa-babi-archaic-polyphony-dances-and-rituals-from-the-shoplouk-region-00095"
+  },
+  {
+   "label": "Nestinarstvo (UNESCO)",
+   "url": "https://ich.unesco.org/en/RL/nestinarstvo-messages-from-the-past-the-panagyr-of-saints-constantine-and-helena-in-the-village-of-bulgari-00191"
+  },
+  {
+   "label": "Le Mystere des Voix Bulgares (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Le_Myst%C3%A8re_des_Voix_Bulgares"
+  },
+  {
+   "label": "Rose Festival, Bulgaria (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rose_Festival,_Bulgaria"
+  },
+  {
+   "label": "Koprivshtitsa festival (Radio Bulgaria)",
+   "url": "https://bnrnews.bg/en/post/11792/three-days-six-stages-and-over-7000-participants-koprivshtitsa-brings-together-the-best-amateurs-from-bulgaria"
+  },
+  {
+   "label": "Chalga (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chalga"
+  },
+  {
+   "label": "Bulgarian phrasebook (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Bulgarian_phrasebook"
+  },
+  {
+   "label": "Valya Balkanska (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Valya_Balkanska"
+  },
+  {
+   "label": "Nadka Karadzhova (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nadka_Karadzhova"
+  },
+  {
+   "label": "Yanka Rupkina (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yanka_Rupkina"
+  },
+  {
+   "label": "Kremena Stancheva (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kremena_Stancheva"
+  },
+  {
+   "label": "Daniela Radkova (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daniela_Radkova"
+  },
+  {
+   "label": "Filip Kutev (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Filip_Kutev"
+  },
+  {
+   "label": "Kostadin Varimezov (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kostadin_Varimezov"
+  },
+  {
+   "label": "Theodosii Spassov (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Theodosii_Spassov"
+  },
+  {
+   "label": "Ivo Papazov (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ivo_Papazov"
+  },
+  {
+   "label": "Yuri Yunakov (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Yunakov"
+  }
+ ]
+}

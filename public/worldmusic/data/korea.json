@@ -1,0 +1,563 @@
+{
+ "id": "korea",
+ "name": "Korea",
+ "tagline": "Farmers’ drums, pansori and the gayageum",
+ "region": "Asia",
+ "where": "South Korea, on the Korean peninsula in East Asia (many of these traditions are shared across the whole peninsula)",
+ "intro": "Korea’s traditional music is often called gugak, which means “national music”. It includes lively farmers’ band music called pungmul, with drums, gongs and dancing outdoors. It includes pansori, where one singer and one drummer tell a long story. It includes quiet court music, and plucked and bowed string instruments like the gayageum and the haegeum. Many of these traditions are shared by people on the whole Korean peninsula, north and south. This page is about South Korea. People in Korea also make lots of modern music, like K-pop, but here we listen to the old traditions.",
+ "hello": "Say hello in Korean: \"Annyeonghaseyo!\" (an-nyeong-ha-se-yo)",
+ "hero": {
+  "src": "media/korea/pungmul-hero.webp",
+  "alt": "A pungmul farmers’ dance performance at the Korean Folk Village in 2019.",
+  "credit": {
+   "by": "AnbyG",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Pungmul_Farmer%27s_Dance.jpg"
+  },
+  "w": 1600,
+  "h": 1066
+ },
+ "listen": [
+  {
+   "title": "Korean traditional percussion",
+   "performer": "A percussion group recorded in Ansan, South Korea",
+   "instrument": "Drums and gongs",
+   "src": "media/korea/percussion-ansan.mp3",
+   "listenFor": "Drums and gongs play fast patterns that repeat. This is the kind of music that samulnori and pungmul are made from. The players are not named on the recording page.",
+   "credit": {
+    "by": "kynodelia",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/kynodelia/sounds/829768/"
+   },
+   "img": {
+    "src": "media/korea/dulsori.webp",
+    "alt": "A smiling drummer in a white hanbok-style top holds a drum on a strap at a night show. She plays with the percussion troupe Dulsori, a different group from the one on the recording.",
+    "credit": {
+     "by": "William Murphy from Dublin, Ireland",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:South_Korean_percussion_troupe,_Dulsori_(3871445801).jpg"
+    },
+    "w": 1200,
+    "h": 1166
+   }
+  },
+  {
+   "title": "Drum, voice and dance at Sanchon, Seoul",
+   "performer": "Performers at Sanchon in Seoul",
+   "instrument": "Drums, voice",
+   "src": "media/korea/sanchon-drum.mp3",
+   "listenFor": "A live show with drums and singing. This was recorded at a place where people watch the show, so it is not a studio recording.",
+   "credit": {
+    "by": "RTB45",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/RTB45/sounds/161972/"
+   },
+   "img": {
+    "src": "media/korea/insadong.webp",
+    "alt": "Players in bright blue and yellow costumes and white feathered hats play drums, a gong and a small horn at a street show in Insadong, Seoul. This is a different group from the one on the recording.",
+    "credit": {
+     "by": "travel oriented",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pungmul_performance_at_Insadong_1.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   }
+  },
+  {
+   "title": "Janggu rhythm",
+   "performer": "A janggu player at an Imsil nongak event, 2019",
+   "instrument": "Janggu",
+   "src": "media/korea/janggu-garak.mp3",
+   "listenFor": "The janggu makes two different sounds. The left side (played with a hand) is low and deep. The right side (played with a stick) is high and sharp.",
+   "credit": {
+    "by": "Mjphome",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Janggu.ogg"
+   },
+   "img": {
+    "src": "media/korea/janggu-player.webp",
+    "alt": "A young woman in a yellow robe and tall yellow hat carries a janggu, the hourglass-shaped drum, and holds its thin stick, at an outdoor festival. This is a different player from the one on the recording.",
+    "credit": {
+     "by": "by m-louis",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Korean.Music-Janggu-01.jpg"
+    },
+    "w": 1200,
+    "h": 1804
+   }
+  },
+  {
+   "title": "Jindo Arirang",
+   "performer": "The singers are not named on the recording page",
+   "instrument": "Voice",
+   "src": "media/korea/jindo-arirang.mp3",
+   "listenFor": "Arirang is one of the best-known Korean songs, and it has many versions from different places. This one is the Jindo version. Listen for the long, bending notes.",
+   "credit": {
+    "by": "Korea Copyright Commission",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jindo_Arirang.wav"
+   },
+   "img": {
+    "src": "media/korea/pansori-busan.webp",
+    "alt": "A woman in a white jacket and long black skirt sings on stage with a fan in her hand, while a drummer in white kneels beside a large drum. This is a pansori performance, a different kind of Korean singing from Jindo Arirang, but it shows a folk-style singer with a drummer.",
+    "credit": {
+     "by": "Steve46814",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Korea-Busan_3404-06_Pansori.JPG"
+    },
+    "w": 1200,
+    "h": 722
+   }
+  },
+  {
+   "title": "Yeominrak: court music",
+   "performer": "The players are not named on the recording page",
+   "instrument": "Court orchestra",
+   "src": "media/korea/yeominrak.mp3",
+   "listenFor": "Court music is slow and calm, with long notes. Yeominrak means “enjoying it together with the people”. It is said to have been made by King Sejong. Compare it to the lively farmers’ drumming.",
+   "credit": {
+    "by": "02Wahyudi",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Yeominrak.ogg"
+   },
+   "img": {
+    "src": "media/korea/gukak-changgyeonggung.webp",
+    "alt": "Musicians in red court robes and black hats play zithers, flutes and fiddles in a palace hall at Changgyeonggung in Seoul while an audience watches. This is a different piece from Yeominrak, but it shows a court-style ensemble.",
+    "credit": {
+     "by": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Changyeonggung_Morning_Gukak_20130817_04_(9561140284).jpg"
+    },
+    "w": 1200,
+    "h": 742
+   }
+  }
+ ],
+ "watch": [
+  {
+   "title": "Playing the gayageum",
+   "src": "media/korea/gayageum-budapest.mp4",
+   "poster": "media/korea/gayageum-budapest.poster.webp",
+   "watchFor": "Watch the player’s right hand pluck the strings and the left hand press them. This player is not a professional and was filmed in Budapest, Hungary, at the Korean Culture Center, playing part of a folk song.",
+   "credit": {
+    "by": "Xia",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_gayageum_play.ogg"
+   }
+  },
+  {
+   "title": "A concert with the danso",
+   "src": "media/korea/danso-mim.mp4",
+   "poster": "media/korea/danso-mim.poster.webp",
+   "watchFor": "This is a concert of Korean traditional music at the Musical Instrument Museum in Brussels, Belgium, in 2011. Look for the small bamboo flute called a danso. The performers are not named on the video page.",
+   "credit": {
+    "by": "Paul K. Takahashi",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_Traditional_Music_(Part_Two).webm"
+   }
+  },
+  {
+   "title": "A concert with the daegeum",
+   "src": "media/korea/daegeum-mim.mp4",
+   "poster": "media/korea/daegeum-mim.poster.webp",
+   "watchFor": "This is from the same concert in Brussels. Look for the daegeum, a big bamboo flute held sideways. The performers are not named on the video page.",
+   "credit": {
+    "by": "Paul K. Takahashi",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_Traditional_Music_(Part_Seven).webm"
+   }
+  }
+ ],
+ "instruments": [
+  {
+   "name": "Gayageum",
+   "local": "(가야금)",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/korea/gayageum.webp",
+    "alt": "A 12-string gayageum on display at a train station in Busan.",
+    "caption": "A 12-string gayageum on display in Busan.",
+    "credit": {
+     "by": "Visviva",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Gayageum_12_string.jpg"
+    },
+    "w": 1024,
+    "h": 768
+   },
+   "text": "The traditional gayageum has 12 silk strings. Each string has its own movable bridge, and moving the bridges changes the notes. The player plucks with the right hand and bends the notes with the left. It was developed about 1,500 years ago in a place called Gaya."
+  },
+  {
+   "name": "Geomungo",
+   "local": "(거문고)",
+   "family": "String · plucked zither",
+   "img": {
+    "src": "media/korea/geomungo-met.webp",
+    "alt": "A long wooden geomungo with strings and frets, in The Met’s collection.",
+    "caption": "A geomungo from the late 1800s, in The Met.",
+    "credit": {
+     "by": "The Metropolitan Museum of Art",
+     "licence": "CC0",
+     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "https://www.metmuseum.org/art/collection/search/500725"
+    },
+    "fit": "contain",
+    "w": 891,
+    "h": 130
+   },
+   "text": "The traditional geomungo has six silk strings and movable frets. The player hits and plucks the strings with a short bamboo stick called a suldae, and presses the strings with the left hand. Modern geomungos can have 11 nylon strings."
+  },
+  {
+   "name": "Haegeum",
+   "local": "(해금)",
+   "family": "String · bowed fiddle",
+   "img": {
+    "src": "media/korea/haegeum-player.webp",
+    "alt": "A musician plays the haegeum, a two-stringed fiddle held upright, on a stage.",
+    "caption": "Jung Su-nyun plays the haegeum in Ohio, 2008.",
+    "credit": {
+     "by": "Badagnani",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Haegeum_player.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The haegeum has just two silk strings. The player holds it upright on the leg and plays it with a bow. It came from an old Chinese instrument, and it is used in both court music and folk music."
+  },
+  {
+   "name": "Daegeum",
+   "local": "(대금)",
+   "family": "Wind · bamboo flute",
+   "img": {
+    "src": "media/korea/daegeum-player.webp",
+    "alt": "A musician plays the daegeum, a large bamboo flute held sideways, on a stage.",
+    "caption": "Park Yong-ho plays the daegeum in Ohio, 2008.",
+    "credit": {
+     "by": "Badagnani",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Daegeum_player.jpg"
+    },
+    "w": 1200,
+    "h": 900
+   },
+   "text": "The daegeum is a big bamboo flute that you play sideways. It has a thin buzzing membrane that gives it a buzzy sound. It is used in court music, and also in folk music."
+  },
+  {
+   "name": "Janggu",
+   "local": "(장구)",
+   "family": "Percussion · hourglass drum",
+   "img": {
+    "src": "media/korea/janggu-berlin.webp",
+    "alt": "A janggu, an hourglass-shaped drum with two leather heads, in a museum.",
+    "caption": "A janggu in a museum in Berlin.",
+    "credit": {
+     "by": "FA2010",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Janggu_EthnM.jpg"
+    },
+    "w": 1200,
+    "h": 1058
+   },
+   "text": "The janggu is an hourglass-shaped drum with two heads. The left head is hit with the hand for a low sound. The right head is hit with a bamboo stick for a high sound. It is one of the four instruments of samulnori. People say the two sounds are like yin and yang, two sides that go together."
+  },
+  {
+   "name": "Buk, kkwaenggwari and jing",
+   "local": "(북, 꽹과리, 징)",
+   "family": "Percussion · drum and gongs",
+   "img": {
+    "src": "media/korea/kkwaenggwari-buk.webp",
+    "alt": "Musicians play a small gong (kkwaenggwari) and a barrel drum (buk) at a Lunar New Year event in Paris.",
+    "caption": "Kkwaenggwari and buk at a Seollal (Lunar New Year) event in Paris.",
+    "credit": {
+     "by": "Tonio Vega",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Seollal_Arco_2010_-_Kkwaenggwari_%26_Buk.jpg"
+    },
+    "w": 1200,
+    "h": 644
+   },
+   "text": "The buk is a barrel-shaped drum. The kkwaenggwari is a small gong, and the jing is a larger gong. Together with the janggu, they are the four instruments of samulnori. In pungmul, the kkwaenggwari player leads the whole band."
+  }
+ ],
+ "arts": [
+  {
+   "name": "Samulnori and pungmul",
+   "img": {
+    "src": "media/korea/samulnori-geoje.webp",
+    "alt": "A group plays samulnori drums and gongs.",
+    "caption": "A samulnori group from Geoje.",
+    "credit": {
+     "by": "Asfreeas",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Samul_Nori_Namdo.jpg"
+    },
+    "w": 1200,
+    "h": 806
+   },
+   "text": "Pungmul (also called nongak) is farmers’ music, played with drums, gongs, dancing and singing. Villagers played it during farm work, at holidays and at community events. UNESCO added nongak to its list of living traditions in 2014. Samulnori means “four things play”. It was first played on a stage in 1978, with the kkwaenggwari, jing, janggu and buk, and it is usually played sitting down. Kim Duk-soo started it."
+  },
+  {
+   "name": "Pansori: storytelling in song",
+   "img": {
+    "src": "media/korea/pansori-ahn.webp",
+    "alt": "Ahn Sook-sun performs a pansori at the Sejong Center in Seoul.",
+    "caption": "Ahn Sook-sun performs pansori in Seoul, 2006.",
+    "credit": {
+     "by": "Brian Negin (bdnegin)",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Korean_music-Pansori-Heungbuga-01.jpg"
+    },
+    "w": 1200,
+    "h": 800
+   },
+   "text": "Pansori is a story told in song. One singer sings and speaks, and a drummer (the gosu) keeps the beat and calls out words of encouragement. The audience calls out too. Of 12 old stories, five are still performed, and one of them is Chunhyangga. A whole story can last 3 to 8 hours. UNESCO listed pansori in 2003."
+  },
+  {
+   "name": "Court music: Jongmyo jeryeak",
+   "img": {
+    "src": "media/korea/jongmyo.webp",
+    "alt": "Musicians in red robes pause before they play at a ceremony at Jongmyo Shrine in Seoul.",
+    "caption": "Musicians at Jongmyo Shrine in Seoul, 2008.",
+    "credit": {
+     "by": "David McNally, USAG-Yongsan",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:2008-Korea-Seoul-Jongmyo_jeryeak-01.jpg"
+    },
+    "w": 1200,
+    "h": 1880
+   },
+   "text": "Jongmyo jeryeak is music and dance for a ceremony to honour old kings, held at Jongmyo Shrine in Seoul. King Sejong wrote new music for it in 1447 and 1462. UNESCO listed it in 2001."
+  },
+  {
+   "name": "Talchum: mask dance",
+   "img": {
+    "src": "media/korea/talchum.webp",
+    "alt": "A dancer in a talchum mask.",
+    "credit": {
+     "by": "Ralph Honsbeek",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Korean_dance-Talchum-Mask_Dancer.jpg"
+    },
+    "w": 1024,
+    "h": 684
+   },
+   "text": "Talchum is a Korean mask dance play, with music and singing. The plays make fun of greedy monks, rich men and shamans, and they grew into popular entertainment. UNESCO listed talchum in 2022."
+  },
+  {
+   "name": "Hanbok: traditional clothes",
+   "img": {
+    "src": "media/korea/hanbok.webp",
+    "alt": "Women in hanbok walk at Gyeongbokgung Palace.",
+    "caption": "Women in hanbok at Gyeongbokgung Palace.",
+    "credit": {
+     "by": "IssamBarhoumi",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Female_Hanbok_From_South_Korea.jpg"
+    },
+    "w": 1200,
+    "h": 882
+   },
+   "text": "Hanbok is traditional Korean clothing. It has a short jacket called a jeogori, a skirt called a chima for women and trousers called baji for men. People today wear it for weddings, festivals and holidays,."
+  }
+ ],
+ "people": [
+  {
+   "name": "Hwang Byungki",
+   "role": "Gayageum player and composer",
+   "years": "1937–2018",
+   "text": "He was the best-known South Korean gayageum player. He also wrote new music and was an expert on sanjo, a style of fast, improvised instrumental music.",
+   "img": {
+    "src": "media/korea/p-hwang.webp",
+    "alt": "Hwang Byung-ki at a music festival in 1976.",
+    "credit": {
+     "by": "Bureau of Public Information (South Korea)",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:HwangByungKi1976.png"
+    },
+    "w": 900,
+    "h": 964
+   }
+  },
+  {
+   "name": "Kim Duk-soo",
+   "role": "Percussionist and founder of samulnori",
+   "text": "He is best known for creating samulnori. He teaches at the Korea National University of Arts.",
+   "img": {
+    "src": "media/korea/p-kim.webp",
+    "alt": "Kim Duk-soo, in a close-up photo taken at the Théâtre du Soleil’s 60th anniversary party in Vincennes, France, in May 2024. He wears a dark coat and a blue scarf.",
+    "credit": {
+     "by": "Wikinade",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Kim_Duk-soo_-_2024.jpg"
+    },
+    "w": 824,
+    "h": 1138
+   }
+  },
+  {
+   "name": "Ahn Sook-sun",
+   "role": "Pansori singer",
+   "years": "born 1949",
+   "text": "A pansori master who is considered a Living National Treasure in South Korea. She sang at an Arirang concert at Cheong Wa Dae in 2013.",
+   "img": {
+    "src": "media/korea/p-ahn.webp",
+    "alt": "Ahn Sook-sun at an Arirang concert in 2013.",
+    "credit": {
+     "by": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Ahn_Sook-sun.jpg"
+    },
+    "w": 900,
+    "h": 1076
+   }
+  },
+  {
+   "name": "Jin Chae-seon",
+   "role": "Pansori singer",
+   "years": "born 1847",
+   "text": "Many people consider her the first female master of pansori, which was mostly sung by men then. She was a master of two stories, Chunhyangga and Simcheongga.",
+   "img": {
+    "src": "media/korea/p-jinchaeseon.webp",
+    "alt": "An old photograph of the pansori singer Jin Chae-seon.",
+    "caption": "An old photo taken before 1884.",
+    "credit": {
+     "by": "Unknown author",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Pansori_singer_Jin_Chae-seon_02.jpg"
+    },
+    "w": 779,
+    "h": 1024
+   }
+  },
+  {
+   "name": "Jin Hi Kim",
+   "role": "Geomungo player and composer",
+   "years": "born 1957",
+   "text": "She plays the geomungo (spelled “komungo” on many pages) and the electric komungo, and she writes her own music. She is also a specialist in Korean music.",
+   "img": {
+    "src": "media/korea/p-jinhikim.webp",
+    "alt": "Jin Hi Kim with her komungo.",
+    "credit": {
+     "by": "Jordandykstra (photo by Witjak Widhi Cahya)",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Jin_Hi_Kim_with_komungo.jpg"
+    },
+    "w": 900,
+    "h": 598
+   }
+  }
+ ],
+ "facts": [
+  "The traditional gayageum has 12 silk strings, and each string has its own movable bridge. People developed it about 1,500 years ago.",
+  "Samulnori means “four things play”. Its four instruments are the kkwaenggwari, jing, janggu and buk, and it was first played on a stage on 22 February 1978.",
+  "In pansori, one singer and one drummer (the gosu) tell a story that can last 3 to 8 hours. UNESCO listed pansori in 2003.",
+  "Arirang is a folk song more than 600 years old, with about 3,600 variations of about 60 versions. It is sung in both South and North Korea. UNESCO listed it for South Korea in 2012 and for North Korea in 2014.",
+  "Jongmyo jeryeak, the royal ceremony music of Seoul, was added to the UNESCO list in 2001.",
+  "K-pop is short for “Korean popular music”. It began in the 1990s and mixes dance music, hip-hop and rock."
+ ],
+ "sources": [
+  {
+   "label": "Gayageum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gayageum"
+  },
+  {
+   "label": "Geomungo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Geomungo"
+  },
+  {
+   "label": "Haegeum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Haegeum"
+  },
+  {
+   "label": "Daegeum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Daegeum"
+  },
+  {
+   "label": "Janggu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Janggu"
+  },
+  {
+   "label": "Samulnori (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Samulnori"
+  },
+  {
+   "label": "Nongak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nongak"
+  },
+  {
+   "label": "Pansori (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pansori"
+  },
+  {
+   "label": "Arirang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Arirang"
+  },
+  {
+   "label": "Jongmyo jeryeak (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jongmyo_jeryeak"
+  },
+  {
+   "label": "Talchum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Talchum"
+  },
+  {
+   "label": "Hanbok (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hanbok"
+  },
+  {
+   "label": "K-pop (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/K-pop"
+  },
+  {
+   "label": "Hwang Byungki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hwang_Byungki"
+  },
+  {
+   "label": "Kim Duk-soo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kim_Duk-soo"
+  },
+  {
+   "label": "Ahn Sook-sun (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ahn_Sook-sun"
+  },
+  {
+   "label": "Jin Chae-seon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jin_Chae-seon"
+  },
+  {
+   "label": "Jin Hi Kim (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jin_Hi_Kim"
+  }
+ ]
+}
