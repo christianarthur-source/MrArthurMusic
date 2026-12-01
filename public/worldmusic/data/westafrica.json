@@ -419,5 +419,24 @@
    "label": "Balafon tuning measurements (Qehn: tuning systems)",
    "url": "https://members.efn.org/~qehn/global/tuning/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Salif Keïta",
+  "line": "Singer from Mali, born 1949",
+  "bio": "Salif Keïta is a singer from Mali, often called the \"Golden Voice of Africa\". He mixes old Mande songs with guitars, keyboards and a big band. His songs are sung in Bambara and carry messages about home, respect and fairness.",
+  "tracks": [
+   {
+    "title": "Madan",
+    "album": "Moffou",
+    "coll": 1511482137,
+    "track": 1511482393
+   },
+   {
+    "title": "Tekere",
+    "album": "\"Folon\".....The Past",
+    "coll": 1442866997,
+    "track": 1442866999
+   }
+  ]
+ }
 }

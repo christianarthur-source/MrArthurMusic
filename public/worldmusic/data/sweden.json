@@ -823,5 +823,24 @@
    "label": "Swedish Radio folk music recordings, released by the Swedish Performing Arts Agency (Wikimedia Commons)",
    "url": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_the_Swedish_Performing_Arts_Agency"
   }
- ]
+ ],
+ "artist": {
+  "name": "ABBA",
+  "line": "Pop group from Stockholm, formed in 1972",
+  "bio": "ABBA is a Swedish pop group named after the first letters of its four members' names. They won the Eurovision Song Contest in 1974 with \"Waterloo\" and became one of the best-selling groups in history.",
+  "tracks": [
+   {
+    "title": "Dancing Queen",
+    "album": "ABBA Gold: Greatest Hits",
+    "coll": 1422648512,
+    "track": 1422648513
+   },
+   {
+    "title": "Waterloo",
+    "album": "ABBA Gold: Greatest Hits",
+    "coll": 1422648512,
+    "track": 1422649021
+   }
+  ]
+ }
 }

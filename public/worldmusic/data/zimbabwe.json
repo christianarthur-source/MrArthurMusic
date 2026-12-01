@@ -342,5 +342,30 @@
    "label": "Oliver Mtukudzi (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Oliver_Mtukudzi"
   }
- ]
+ ],
+ "artist": {
+  "name": "Oliver Mtukudzi",
+  "line": "Singer and guitarist from Zimbabwe, 1952–2019",
+  "bio": "Oliver Mtukudzi, known as \"Tuku\", was Zimbabwe's best-loved singer. His style, called Tuku music, blends the rhythms of Shona mbira music with guitar. He sang mostly in Shona and Ndebele and wrote about family, hard times and hope.",
+  "tracks": [
+   {
+    "title": "Todii",
+    "album": "Greatest Hits: The Tuku Years (1998-2002)",
+    "coll": 1627951733,
+    "track": 1627951734
+   },
+   {
+    "title": "Neria (Live)",
+    "album": "Greatest Hits: The Tuku Years (1998-2002)",
+    "coll": 1627951733,
+    "track": 1627951958
+   },
+   {
+    "title": "Dzoka Uyamwe",
+    "album": "Tuku Music",
+    "coll": 680043819,
+    "track": 680043831
+   }
+  ]
+ }
 }

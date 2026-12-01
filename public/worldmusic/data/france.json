@@ -859,5 +859,24 @@
    "label": "Accordion by Alexandre Père & Fils (The Met)",
    "url": "https://www.metmuseum.org/art/collection/search/503502"
   }
- ]
+ ],
+ "artist": {
+  "name": "Édith Piaf",
+  "line": "Singer from Paris, 1915–1963",
+  "bio": "Édith Piaf, nicknamed \"the Little Sparrow\", began singing on the streets of Paris. Her powerful voice and dramatic songs made her one of France's most loved singers.",
+  "tracks": [
+   {
+    "title": "La vie en rose",
+    "album": "The Best of Édith Piaf",
+    "coll": 726378402,
+    "track": 726378511
+   },
+   {
+    "title": "Non, je ne regrette rien",
+    "album": "The Best of Édith Piaf",
+    "coll": 726378402,
+    "track": 726380514
+   }
+  ]
+ }
 }

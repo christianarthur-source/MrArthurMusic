@@ -800,5 +800,24 @@
    "label": "Kamancheh (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Kamancheh"
   }
- ]
+ ],
+ "artist": {
+  "name": "Djivan Gasparyan",
+  "line": "Duduk master from Armenia, 1928–2021",
+  "bio": "Djivan Gasparyan played the duduk, an Armenian double-reed flute made from apricot wood. Its warm, breathy sound moved audiences around the world. His music was used in films, and he played with artists such as Peter Gabriel.",
+  "tracks": [
+   {
+    "title": "I Will Not Be Sad In This World",
+    "album": "I Will Not Be Sad In This World",
+    "coll": 684237853,
+    "track": 684237896
+   },
+   {
+    "title": "Brother Hunter",
+    "album": "I Will Not Be Sad In This World",
+    "coll": 684237853,
+    "track": 684237894
+   }
+  ]
+ }
 }

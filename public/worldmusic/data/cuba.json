@@ -551,5 +551,24 @@
    "label": "Silvio Rodríguez (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Silvio_Rodr%C3%ADguez"
   }
- ]
+ ],
+ "artist": {
+  "name": "Buena Vista Social Club",
+  "line": "Cuban musicians recorded in Havana in 1996",
+  "bio": "The Buena Vista Social Club was a group of Cuban musicians, many of them older masters, who recorded an album in Havana that became a worldwide hit. They play son, a Cuban style of guitars, percussion and singing. The album won a Grammy Award.",
+  "tracks": [
+   {
+    "title": "Chan Chan",
+    "album": "Buena Vista Social Club",
+    "coll": 1716598034,
+    "track": 1716598344
+   },
+   {
+    "title": "Dos Gardenias",
+    "album": "Buena Vista Social Club",
+    "coll": 1716598034,
+    "track": 1716598358
+   }
+  ]
+ }
 }

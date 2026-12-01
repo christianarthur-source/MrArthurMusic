@@ -569,5 +569,24 @@
    "label": "The Krar Collective (Louder Than War)",
    "url": "https://louderthanwar.com/new-band-of-the-day-the-krar-collective/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Mulatu Astatke",
+  "line": "Vibraphonist and composer from Ethiopia, born 1943",
+  "bio": "Mulatu Astatke is called the father of Ethio-jazz. He studied music in London and the United States, then mixed jazz and Latin sounds with Ethiopian scales. He plays the vibraphone, and his music was used in the film Broken Flowers.",
+  "tracks": [
+   {
+    "title": "Yègellé Tezeta",
+    "album": "Afrobeat Experience, Vol.1",
+    "coll": 1641494490,
+    "track": 1641494964
+   },
+   {
+    "title": "Mulatu",
+    "album": "The Story of Ethio Jazz (1965-1975) [New York - Addis - London]",
+    "coll": 335309234,
+    "track": 335309239
+   }
+  ]
+ }
 }

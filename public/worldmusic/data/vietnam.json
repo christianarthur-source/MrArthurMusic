@@ -710,5 +710,24 @@
    "label": "Văn Cao (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/V%C4%83n_Cao"
   }
- ]
+ ],
+ "artist": {
+  "name": "Khánh Ly",
+  "line": "Singer from Vietnam, born 1945",
+  "bio": "Khánh Ly is one of the best-known Vietnamese singers. She became famous in the 1960s for singing songs by the composer Trịnh Công Sơn in a low, soft voice. Her songs are loved by Vietnamese people around the world.",
+  "tracks": [
+   {
+    "title": "Diễm Xưa",
+    "album": "Tình Nhớ",
+    "coll": 1601354412,
+    "track": 1601354433
+   },
+   {
+    "title": "Ca Dao Mẹ",
+    "album": "Ướt Mi",
+    "coll": 1691959852,
+    "track": 1691960019
+   }
+  ]
+ }
 }

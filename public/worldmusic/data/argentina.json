@@ -760,5 +760,24 @@
    "label": "Charly García (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Charly_Garc%C3%ADa"
   }
- ]
+ ],
+ "artist": {
+  "name": "Mercedes Sosa",
+  "line": "Singer from Tucumán, Argentina, 1935–2009",
+  "bio": "Mercedes Sosa, nicknamed \"La Negra\", was called the \"voice of Latin America\". She sang Argentine folk and nueva canción (new song) music, and was loved for her warm, powerful voice. \"Gracias a la Vida\" is one of her best-known songs.",
+  "tracks": [
+   {
+    "title": "Gracias a La Vida",
+    "album": "Alfonsina Y El Mar",
+    "coll": 992104643,
+    "track": 992104648
+   },
+   {
+    "title": "Alfonsina Y El Mar",
+    "album": "Alfonsina Y El Mar",
+    "coll": 992104643,
+    "track": 992104647
+   }
+  ]
+ }
 }

@@ -709,5 +709,24 @@
    "label": "Yuri Yunakov (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Yuri_Yunakov"
   }
- ]
+ ],
+ "artist": {
+  "name": "Le Mystère des Voix Bulgares",
+  "line": "Bulgarian women's choir",
+  "bio": "Bulgarian State Radio and Television Female Vocal Choir (known abroad as \"Le Mystère des Voix Bulgares\") sings Bulgarian folk songs in close, bright harmonies. Their recordings became famous around the world from the 1970s.",
+  "tracks": [
+   {
+    "title": "Pilentze Pee",
+    "album": "Le Mystere Des Voix Bulgares",
+    "coll": 151627271,
+    "track": 151627037
+   },
+   {
+    "title": "Svatba (The Wedding)",
+    "album": "Le Mystere Des Voix Bulgares",
+    "coll": 151627271,
+    "track": 151627041
+   }
+  ]
+ }
 }

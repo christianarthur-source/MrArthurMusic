@@ -514,5 +514,24 @@
    "label": "Musical instruments of Iceland (Wikimedia Commons)",
    "url": "https://commons.wikimedia.org/wiki/Category:Musical_instruments_of_Iceland"
   }
- ]
+ ],
+ "artist": {
+  "name": "Björk",
+  "line": "Singer from Reykjavík, born 1965",
+  "bio": "Björk began singing as a child in Iceland and became world famous as an artist who mixes pop, electronic sounds, strings and nature. She often draws on Icelandic landscapes and voices.",
+  "tracks": [
+   {
+    "title": "Human Behaviour",
+    "album": "Debut",
+    "coll": 300205427,
+    "track": 300205497
+   },
+   {
+    "title": "Jóga",
+    "album": "Homogenic",
+    "coll": 20833577,
+    "track": 20833584
+   }
+  ]
+ }
 }

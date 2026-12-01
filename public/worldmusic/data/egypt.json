@@ -543,5 +543,24 @@
    "label": "Amr Diab (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Amr_Diab"
   }
- ]
+ ],
+ "artist": {
+  "name": "Umm Kulthum",
+  "line": "Singer from Egypt, about 1904–1975",
+  "bio": "Umm Kulthum was the most famous Arab singer of the 1900s. Her monthly radio concerts could last for hours, and people across the Arab world stopped to listen. Her huge funeral in Cairo in 1975 drew millions. These are very long songs, so you will hear only the start.",
+  "tracks": [
+   {
+    "title": "Lama Enta Nawy",
+    "album": "The Diva (Single Release)",
+    "coll": 580599815,
+    "track": 580599818
+   },
+   {
+    "title": "Serat El Hob",
+    "album": "Serat El Hob - Single",
+    "coll": 623239094,
+    "track": 623239105
+   }
+  ]
+ }
 }

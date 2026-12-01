@@ -950,5 +950,18 @@
    "label": "Mohammad Reza Azadehfar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Mohammad_Reza_Azadehfar"
   }
- ]
+ ],
+ "artist": {
+  "name": "Mohammad-Reza Shajarian",
+  "line": "Master of Persian classical singing, 1940–2020",
+  "bio": "Mohammad-Reza Shajarian, from Mashhad, was one of the greatest singers of Persian classical music. He sang poems by Rumi, Hafez and other poets. This recording is with the kamancheh player Kayhan Kalhor.",
+  "tracks": [
+   {
+    "title": "Silence of the Night",
+    "album": "Night Silence Desert",
+    "coll": 60929492,
+    "track": 60928075
+   }
+  ]
+ }
 }

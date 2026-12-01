@@ -508,5 +508,24 @@
    "label": "Eugénio Tavares (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Eug%C3%A9nio_Tavares"
   }
- ]
+ ],
+ "artist": {
+  "name": "Cesária Évora",
+  "line": "Singer from Cabo Verde, 1941–2011",
+  "bio": "Cesária Évora, from Mindelo on São Vicente island, was nicknamed the \"Barefoot Diva\" because she often sang without shoes. She sang morna, the slow, sweet music of Cabo Verde, and became famous around the world.",
+  "tracks": [
+   {
+    "title": "Petit Pays",
+    "album": "Anthologie / Mornas & Coladeras",
+    "coll": 1397952824,
+    "track": 1397955893
+   },
+   {
+    "title": "Sodade",
+    "album": "Anthologie / Mornas & Coladeras",
+    "coll": 1397952824,
+    "track": 1397955896
+   }
+  ]
+ }
 }

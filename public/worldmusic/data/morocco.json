@@ -1054,5 +1054,24 @@
    "label": "azul, Central Atlas Tamazight (Wiktionary)",
    "url": "https://en.wiktionary.org/wiki/%E2%B4%B0%E2%B5%A3%E2%B5%93%E2%B5%8D"
   }
- ]
+ ],
+ "artist": {
+  "name": "Nass El Ghiwane",
+  "line": "Band from Casablanca, formed in the late 1960s",
+  "bio": "Nass El Ghiwane mixed Moroccan folk songs, Gnawa rhythms and poetry with simple instruments like the guembri and bendir. They are sometimes called \"the Rolling Stones of Africa\", and their songs became voices of a generation.",
+  "tracks": [
+   {
+    "title": "Ya Bani Insane",
+    "album": "Best of Nass El Ghiwane (Double album remasterisé)",
+    "coll": 534150402,
+    "track": 534150405
+   },
+   {
+    "title": "Essiniya",
+    "album": "Best of Nass El Ghiwane (Double album remasterisé)",
+    "coll": 534150402,
+    "track": 534150630
+   }
+  ]
+ }
 }

@@ -546,5 +546,24 @@
    "label": "Silvestre Revueltas (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Silvestre_Revueltas"
   }
- ]
+ ],
+ "artist": {
+  "name": "Mariachi Vargas de Tecalitlán",
+  "line": "Mariachi from Jalisco, Mexico, founded in the late 1890s",
+  "bio": "Mariachi Vargas de Tecalitlán is one of the oldest and best-known mariachi groups. Mariachi bands play violins, trumpets, guitars and a deep guitarrón bass. They play at parties, weddings and festivals across Mexico.",
+  "tracks": [
+   {
+    "title": "Son de la Negra",
+    "album": "Los Sones Reyes",
+    "coll": 1443738757,
+    "track": 1443739706
+   },
+   {
+    "title": "El Jarabe Tapatío",
+    "album": "Las Canciones Mexicanas Que el Mundo Canta",
+    "coll": 1444007350,
+    "track": 1444008242
+   }
+  ]
+ }
 }

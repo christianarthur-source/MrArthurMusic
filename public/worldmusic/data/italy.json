@@ -645,5 +645,24 @@
    "label": "Putipù recordings by bbmario (Freesound)",
    "url": "https://freesound.org/people/bbmario/sounds/107898/"
   }
- ]
+ ],
+ "artist": {
+  "name": "Luciano Pavarotti",
+  "line": "Opera tenor from Modena, Italy, 1935–2007",
+  "bio": "Luciano Pavarotti was one of the most famous opera singers ever. A tenor is a high male voice. He sang in opera houses and big concerts, and also made Italian folk songs, like \"O sole mio\", known around the world.",
+  "tracks": [
+   {
+    "title": "Nessun Dorma",
+    "album": "The Greatest Tenors, Vol. 2",
+    "coll": 410215365,
+    "track": 410215790
+   },
+   {
+    "title": "O sole mio",
+    "album": "Romantica: The Very Best of Luciano Pavarotti",
+    "coll": 1467922957,
+    "track": 1467923539
+   }
+  ]
+ }
 }

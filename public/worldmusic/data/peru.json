@@ -523,5 +523,24 @@
    "label": "Aymara phrasebook (Wikivoyage)",
    "url": "https://en.wikivoyage.org/wiki/Aymara_phrasebook"
   }
- ]
+ ],
+ "artist": {
+  "name": "Yma Sumac",
+  "line": "Singer from Peru, 1922–2008",
+  "bio": "Yma Sumac was a Peruvian soprano famous for her enormous voice range, said to cover about five octaves. In the 1950s she became a star in the United States with songs inspired by Andean music and Inca stories.",
+  "tracks": [
+   {
+    "title": "Chuncho (The Forest Creatures)",
+    "album": "The Ultimate Yma Sumac Collection",
+    "coll": 723864750,
+    "track": 723864889
+   },
+   {
+    "title": "Ataypura (High Andes)",
+    "album": "The Ultimate Yma Sumac Collection",
+    "coll": 723864750,
+    "track": 723864848
+   }
+  ]
+ }
 }

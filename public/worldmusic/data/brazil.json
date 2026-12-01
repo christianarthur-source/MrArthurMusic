@@ -504,5 +504,24 @@
    "label": "Gilberto Gil (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gilberto_Gil"
   }
- ]
+ ],
+ "artist": {
+  "name": "Antônio Carlos Jobim",
+  "line": "Composer and pianist from Rio de Janeiro, 1927–1994",
+  "bio": "Antônio Carlos \"Tom\" Jobim helped create bossa nova, a gentle Brazilian style that mixes samba with jazz. He wrote \"The Girl from Ipanema\", one of the most recorded songs in the world.",
+  "tracks": [
+   {
+    "title": "Wave",
+    "album": "Wave",
+    "coll": 1484688152,
+    "track": 1484688971
+   },
+   {
+    "title": "Águas de Março (Waters of March)",
+    "album": "Jobim",
+    "coll": 1442932000,
+    "track": 1442932391
+   }
+  ]
+ }
 }

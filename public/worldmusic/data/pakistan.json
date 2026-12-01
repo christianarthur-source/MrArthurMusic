@@ -481,5 +481,24 @@
    "label": "Music of Pakistan (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Music_of_Pakistan"
   }
- ]
+ ],
+ "artist": {
+  "name": "Nusrat Fateh Ali Khan",
+  "line": "Qawwali singer from Pakistan, 1948–1997",
+  "bio": "Nusrat Fateh Ali Khan is known as the \"King of Kings of Qawwali\". Qawwali is Sufi devotional music with a lead singer, a chorus, clapping and harmonium. His powerful voice and long improvised passages made qawwali famous worldwide.",
+  "tracks": [
+   {
+    "title": "Mustt Mustt",
+    "album": "Mustt Mustt (Massive Attack Remix) - EP",
+    "coll": 1653541100,
+    "track": 1653541119
+   },
+   {
+    "title": "Tere Bin Nahi Lagda (Acoustic)",
+    "album": "Nusrat's (Club Mix)",
+    "coll": 1837419261,
+    "track": 1837419266
+   }
+  ]
+ }
 }

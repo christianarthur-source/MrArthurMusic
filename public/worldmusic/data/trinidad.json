@@ -378,5 +378,24 @@
    "label": "Beryl McBurnie (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Beryl_McBurnie"
   }
- ]
+ ],
+ "artist": {
+  "name": "The Mighty Sparrow",
+  "line": "Calypso singer, born 1935",
+  "bio": "The Mighty Sparrow (Slinger Francisco) was born in Grenada and grew up in Trinidad. He is known as the \"Calypso King of the World\". Calypso songs tell stories and share opinions with clever words and humor, often at Trinidad's Carnival.",
+  "tracks": [
+   {
+    "title": "Jean and Dinah",
+    "album": "Soca Anthology: Dr. Bird - The Mighty Sparrow",
+    "coll": 435399529,
+    "track": 435399530
+   },
+   {
+    "title": "The Slave",
+    "album": "The Slave",
+    "coll": 1432113542,
+    "track": 1432114068
+   }
+  ]
+ }
 }

@@ -527,5 +527,30 @@
    "label": "Powwow (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Powwow"
   }
- ]
+ ],
+ "artist": {
+  "name": "Louis Armstrong",
+  "line": "Trumpeter and singer from New Orleans, 1901–1971",
+  "bio": "Louis Armstrong, nicknamed \"Satchmo\", grew up in New Orleans and became one of the most famous jazz musicians in history. His trumpet playing and his gravelly singing voice changed how people play and sing jazz.",
+  "tracks": [
+   {
+    "title": "What a Wonderful World",
+    "album": "What a Wonderful World",
+    "coll": 1440787250,
+    "track": 1440787254
+   },
+   {
+    "title": "When the Saints Go Marching In (Single Version)",
+    "album": "The Definitive Collection",
+    "coll": 1445962080,
+    "track": 1445962526
+   },
+   {
+    "title": "Hello, Dolly!",
+    "album": "Hello, Dolly! (Remastered)",
+    "coll": 1422000964,
+    "track": 1422000970
+   }
+  ]
+ }
 }

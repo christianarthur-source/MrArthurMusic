@@ -502,5 +502,30 @@
    "label": "Mieko Miyazaki (concert biography on Wikimedia Commons)",
    "url": "https://commons.wikimedia.org/wiki/File:Mieko_Miyazaki_jouant_du_Koto_(mus%C3%A9e_Guimet).jpg"
   }
- ]
+ ],
+ "artist": {
+  "name": "Ryuichi Sakamoto (坂本龍一)",
+  "line": "Composer and pianist from Japan, 1952–2023",
+  "bio": "Ryuichi Sakamoto was a composer, pianist and electronic-music pioneer. He was part of the band Yellow Magic Orchestra and wrote the music for films, including an Oscar-winning score for The Last Emperor. His piano music is calm and thoughtful.",
+  "tracks": [
+   {
+    "title": "Merry Christmas Mr. Lawrence",
+    "album": "Merry Christmas, Mr. Lawrence",
+    "coll": 1500818100,
+    "track": 1500818105
+   },
+   {
+    "title": "Energy flow",
+    "album": "BTTB - 20th Anniversary Edition",
+    "coll": 1717829350,
+    "track": 1717831052
+   },
+   {
+    "title": "Rain",
+    "album": "1996 (Re-Mastered)",
+    "coll": 1488023157,
+    "track": 1488023159
+   }
+  ]
+ }
 }

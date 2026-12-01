@@ -546,5 +546,24 @@
    "label": "Pahu hula, The Met",
    "url": "https://www.metmuseum.org/art/collection/search/501417"
   }
- ]
+ ],
+ "artist": {
+  "name": "Israel Kamakawiwoʻole",
+  "line": "Singer and ukulele player from Hawaiʻi, 1959–1997",
+  "bio": "Israel Kamakawiwoʻole, called \"Bruddah Iz\", sang in Hawaiian and English and played the ukulele. His gentle version of \"Somewhere Over the Rainbow\" is loved around the world. His song \"Hawaiʻi ʻ78\" is about what Hawaiʻi has lost.",
+  "tracks": [
+   {
+    "title": "Over the Rainbow",
+    "album": "Somewhere Over The Rainbow: The Best of Israel Kamakawiwo'ole",
+    "coll": 1296697429,
+    "track": 1296697430
+   },
+   {
+    "title": "Hawai'i '78",
+    "album": "Facing Future",
+    "coll": 6920356,
+    "track": 6920354
+   }
+  ]
+ }
 }
