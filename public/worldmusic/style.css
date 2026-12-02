@@ -265,7 +265,7 @@ img.zoomable { cursor: zoom-in; }
 }
 .lightbox[hidden] { display: none; }
 .lightbox figure { margin: 0; max-width: min(1400px, 100%); max-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.lightbox img { max-width: 100%; max-height: calc(100vh - 150px); max-height: calc(100dvh - 150px); object-fit: contain; border-radius: 10px; background: #0003; }
+.lightbox img { flex: none; max-width: 100%; max-height: none; object-fit: contain; border-radius: 10px; background: #0003; }
 .lightbox figcaption { color: #e2e8f0; text-align: center; font-size: .95rem; max-width: 70ch; }
 .lightbox .credit { color: #9fb0c6; text-align: center; max-width: 80ch; }
 .lb-x { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(15, 23, 42, .9); color: #fff; font-size: 1.2rem; cursor: pointer; }
