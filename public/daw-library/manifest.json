@@ -1,8 +1,8 @@
 {
   "format": "mrdaw-catalog",
-  "version": 13,
-  "generatedAt": "2026-12-02T14:46:48.172Z",
-  "count": 2361,
+  "version": 14,
+  "generatedAt": "2026-12-02T15:40:43.747Z",
+  "count": 2442,
   "shards": [
     {
       "url": "shards/0.889ee97f.json",
@@ -10,9 +10,9 @@
       "bytes": 2045639
     },
     {
-      "url": "shards/1.cc649d99.json",
-      "count": 361,
-      "bytes": 330262
+      "url": "shards/1.bba9bc76.json",
+      "count": 442,
+      "bytes": 434329
     }
   ],
   "facets": {
@@ -21,15 +21,15 @@
       "electronic-drums": 349,
       "synth": 262,
       "drums": 213,
-      "piano": 149,
-      "percussion": 142,
-      "bass": 141,
-      "woodwinds": 122,
-      "strings": 113,
+      "piano": 169,
+      "bass": 151,
+      "percussion": 143,
+      "strings": 133,
+      "woodwinds": 132,
       "synth-bass": 101,
+      "mallets": 95,
       "electric-guitar": 86,
       "brass": 77,
-      "mallets": 75,
       "keys": 66,
       "world": 48,
       "acoustic-guitar": 44,
@@ -37,10 +37,11 @@
     },
     "genre": {
       "electronic": 729,
+      "pop": 262,
       "rock": 237,
       "cinematic": 217,
-      "pop": 181,
       "funk": 174,
+      "folk": 149,
       "world": 147,
       "hiphop": 141,
       "jazz": 111,
@@ -48,16 +49,15 @@
       "latin": 80,
       "rnb-soul": 80,
       "lofi": 70,
-      "folk": 68,
       "reggae": 58,
       "country": 54,
       "blues": 36
     },
     "mood": {
-      "happy": 215,
-      "warm": 167,
+      "happy": 296,
+      "warm": 247,
+      "uplifting": 193,
       "energetic": 122,
-      "uplifting": 113,
       "chill": 90,
       "nostalgic": 62,
       "dark": 59,
@@ -67,19 +67,19 @@
       "smooth": 55,
       "tense": 28,
       "groovy": 26,
+      "playful": 26,
       "emotional": 25,
       "gritty": 25,
       "mysterious": 25,
-      "playful": 25,
       "elegant": 24,
       "aggressive": 8,
       "moody": 4,
       "hypnotic": 1
     },
     "key": {
-      "C": 140,
+      "C": 180,
+      "G": 134,
       "F": 95,
-      "G": 94,
       "D": 75,
       "Cm": 67,
       "Am": 65,
@@ -132,6 +132,16 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "count": 1697
+    },
+    {
+      "id": "holiday-carols",
+      "name": "Holiday Carols (CC0)",
+      "license": {
+        "id": "CC0-1.0",
+        "attribution": "No attribution required.",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "count": 81
     },
     {
       "id": "legacy-staff-composer",

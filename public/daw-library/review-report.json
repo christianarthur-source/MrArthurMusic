@@ -1,18 +1,18 @@
 {
   "format": "mrdaw-review-report",
-  "catalogVersion": 13,
+  "catalogVersion": 14,
   "summary": {
-    "assets": 2361,
+    "assets": 2442,
     "needsReview": 90,
     "unverifiedLicense": 90,
     "bpmEstimated": 0,
     "bpmUnknown": 0,
-    "keyUnknown": 1378,
+    "keyUnknown": 1379,
     "durationMismatches": 0,
     "withNotes": 2,
     "rejected": 0,
     "duplicates": 0,
-    "warnings": 7
+    "warnings": 5
   },
   "packs": [
     {
@@ -34,6 +34,15 @@
       }
     },
     {
+      "id": "holiday-carols",
+      "review": "approved",
+      "license": {
+        "id": "CC0-1.0",
+        "attribution": "No attribution required.",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "id": "legacy-staff-composer",
       "review": "needs-review",
       "license": {
@@ -49,9 +58,7 @@
     "freesound-cc0/audio/electric-guitar/rock-guitar-4-485082.wav: metadata slug \"fs485082\" differs from persisted id freesound-cc0.fs485082-2; keeping the persisted id (edit ids.json to change it deliberately)",
     "freesound-cc0/audio/electric-guitar/rock-guitar-2-237583.wav: metadata slug \"fs237583\" differs from persisted id freesound-cc0.fs237583-2; keeping the persisted id (edit ids.json to change it deliberately)",
     "freesound-cc0/audio/electric-guitar/rock-guitar-566109.wav: metadata slug \"fs566109\" differs from persisted id freesound-cc0.fs566109-2; keeping the persisted id (edit ids.json to change it deliberately)",
-    "freesound-cc0/audio/percussion/world-percussion-2-219269.wav: metadata slug \"fs219269\" differs from persisted id freesound-cc0.fs219269-2; keeping the persisted id (edit ids.json to change it deliberately)",
-    "freesound-cc0/audio/fx/holiday/jingle-bell-127553.wav: encoded length 307631 frames differs from source 307586",
-    "freesound-cc0/audio/fx/holiday/jingle-jangle-bells-451645.wav: encoded length 753455 frames differs from source 753424"
+    "freesound-cc0/audio/percussion/world-percussion-2-219269.wav: metadata slug \"fs219269\" differs from persisted id freesound-cc0.fs219269-2; keeping the persisted id (edit ids.json to change it deliberately)"
   ],
   "assets": [
     {
@@ -37324,6 +37331,1304 @@
       "durationCheck": {
         "expectedSec": 10.666667,
         "measuredSec": 10.666667,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-bass",
+      "file": "audio/jingle-bells/chorus-1-c-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-flute-melody",
+      "file": "audio/jingle-bells/chorus-1-c-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-glockenspiel-melody",
+      "file": "audio/jingle-bells/chorus-1-c-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-harp-arpeggio",
+      "file": "audio/jingle-bells/chorus-1-c-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-piano-chords",
+      "file": "audio/jingle-bells/chorus-1-c-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-piano-melody",
+      "file": "audio/jingle-bells/chorus-1-c-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-string-pad",
+      "file": "audio/jingle-bells/chorus-1-c-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-c-tubular-bells-melody",
+      "file": "audio/jingle-bells/chorus-1-c-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-bass",
+      "file": "audio/jingle-bells/chorus-1-g-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-flute-melody",
+      "file": "audio/jingle-bells/chorus-1-g-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-glockenspiel-melody",
+      "file": "audio/jingle-bells/chorus-1-g-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-harp-arpeggio",
+      "file": "audio/jingle-bells/chorus-1-g-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-piano-chords",
+      "file": "audio/jingle-bells/chorus-1-g-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-piano-melody",
+      "file": "audio/jingle-bells/chorus-1-g-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-string-pad",
+      "file": "audio/jingle-bells/chorus-1-g-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-1-g-tubular-bells-melody",
+      "file": "audio/jingle-bells/chorus-1-g-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-bass",
+      "file": "audio/jingle-bells/chorus-2-c-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-flute-melody",
+      "file": "audio/jingle-bells/chorus-2-c-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-glockenspiel-melody",
+      "file": "audio/jingle-bells/chorus-2-c-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-harp-arpeggio",
+      "file": "audio/jingle-bells/chorus-2-c-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-piano-chords",
+      "file": "audio/jingle-bells/chorus-2-c-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-piano-melody",
+      "file": "audio/jingle-bells/chorus-2-c-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-string-pad",
+      "file": "audio/jingle-bells/chorus-2-c-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-c-tubular-bells-melody",
+      "file": "audio/jingle-bells/chorus-2-c-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-bass",
+      "file": "audio/jingle-bells/chorus-2-g-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-flute-melody",
+      "file": "audio/jingle-bells/chorus-2-g-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-glockenspiel-melody",
+      "file": "audio/jingle-bells/chorus-2-g-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-harp-arpeggio",
+      "file": "audio/jingle-bells/chorus-2-g-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-piano-chords",
+      "file": "audio/jingle-bells/chorus-2-g-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-piano-melody",
+      "file": "audio/jingle-bells/chorus-2-g-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-string-pad",
+      "file": "audio/jingle-bells/chorus-2-g-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-chorus-2-g-tubular-bells-melody",
+      "file": "audio/jingle-bells/chorus-2-g-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-jingle-bells-sleigh-shaker",
+      "file": "audio/jingle-bells/sleigh-shaker.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [
+        "key"
+      ],
+      "durationCheck": {
+        "expectedSec": 8,
+        "measuredSec": 8,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-bass",
+      "file": "audio/silent-night/phrase-1-c-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-flute-melody",
+      "file": "audio/silent-night/phrase-1-c-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-glockenspiel-melody",
+      "file": "audio/silent-night/phrase-1-c-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-harp-arpeggio",
+      "file": "audio/silent-night/phrase-1-c-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-piano-chords",
+      "file": "audio/silent-night/phrase-1-c-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-piano-melody",
+      "file": "audio/silent-night/phrase-1-c-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-string-pad",
+      "file": "audio/silent-night/phrase-1-c-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-c-tubular-bells-melody",
+      "file": "audio/silent-night/phrase-1-c-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-bass",
+      "file": "audio/silent-night/phrase-1-g-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-flute-melody",
+      "file": "audio/silent-night/phrase-1-g-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-glockenspiel-melody",
+      "file": "audio/silent-night/phrase-1-g-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-harp-arpeggio",
+      "file": "audio/silent-night/phrase-1-g-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-piano-chords",
+      "file": "audio/silent-night/phrase-1-g-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-piano-melody",
+      "file": "audio/silent-night/phrase-1-g-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-string-pad",
+      "file": "audio/silent-night/phrase-1-g-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-silent-night-phrase-1-g-tubular-bells-melody",
+      "file": "audio/silent-night/phrase-1-g-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 12,
+        "measuredSec": 12,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-bass",
+      "file": "audio/we-wish-you/part-1-c-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-flute-melody",
+      "file": "audio/we-wish-you/part-1-c-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-glockenspiel-melody",
+      "file": "audio/we-wish-you/part-1-c-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-harp-arpeggio",
+      "file": "audio/we-wish-you/part-1-c-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-piano-chords",
+      "file": "audio/we-wish-you/part-1-c-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-piano-melody",
+      "file": "audio/we-wish-you/part-1-c-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-string-pad",
+      "file": "audio/we-wish-you/part-1-c-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-c-tubular-bells-melody",
+      "file": "audio/we-wish-you/part-1-c-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-bass",
+      "file": "audio/we-wish-you/part-1-g-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-flute-melody",
+      "file": "audio/we-wish-you/part-1-g-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-glockenspiel-melody",
+      "file": "audio/we-wish-you/part-1-g-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-harp-arpeggio",
+      "file": "audio/we-wish-you/part-1-g-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-piano-chords",
+      "file": "audio/we-wish-you/part-1-g-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-piano-melody",
+      "file": "audio/we-wish-you/part-1-g-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-string-pad",
+      "file": "audio/we-wish-you/part-1-g-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-1-g-tubular-bells-melody",
+      "file": "audio/we-wish-you/part-1-g-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-bass",
+      "file": "audio/we-wish-you/part-2-c-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-flute-melody",
+      "file": "audio/we-wish-you/part-2-c-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-glockenspiel-melody",
+      "file": "audio/we-wish-you/part-2-c-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-harp-arpeggio",
+      "file": "audio/we-wish-you/part-2-c-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-piano-chords",
+      "file": "audio/we-wish-you/part-2-c-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-piano-melody",
+      "file": "audio/we-wish-you/part-2-c-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-string-pad",
+      "file": "audio/we-wish-you/part-2-c-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-c-tubular-bells-melody",
+      "file": "audio/we-wish-you/part-2-c-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-bass",
+      "file": "audio/we-wish-you/part-2-g-bass.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-flute-melody",
+      "file": "audio/we-wish-you/part-2-g-flute-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-glockenspiel-melody",
+      "file": "audio/we-wish-you/part-2-g-glockenspiel-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-harp-arpeggio",
+      "file": "audio/we-wish-you/part-2-g-harp-arpeggio.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-piano-chords",
+      "file": "audio/we-wish-you/part-2-g-piano-chords.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-piano-melody",
+      "file": "audio/we-wish-you/part-2-g-piano-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-string-pad",
+      "file": "audio/we-wish-you/part-2-g-string-pad.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
+        "diffMs": 0,
+        "diffFrames": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "holiday-carols.carol-we-wish-you-part-2-g-tubular-bells-melody",
+      "file": "audio/we-wish-you/part-2-g-tubular-bells-melody.wav",
+      "pack": "holiday-carols",
+      "review": "approved",
+      "license": "CC0-1.0",
+      "estimated": [],
+      "unknown": [],
+      "durationCheck": {
+        "expectedSec": 5.714286,
+        "measuredSec": 5.714286,
         "diffMs": 0,
         "diffFrames": 0
       },
