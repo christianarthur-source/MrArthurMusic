@@ -1,25 +1,25 @@
 {
   "format": "mrdaw-catalog",
-  "version": 12,
-  "generatedAt": "2026-11-09T03:31:41.207Z",
-  "count": 2247,
+  "version": 13,
+  "generatedAt": "2026-12-02T14:46:48.172Z",
+  "count": 2361,
   "shards": [
     {
-      "url": "shards/0.7769e405.json",
+      "url": "shards/0.889ee97f.json",
       "count": 2000,
-      "bytes": 2046399
+      "bytes": 2045639
     },
     {
-      "url": "shards/1.04c054a5.json",
-      "count": 247,
-      "bytes": 227686
+      "url": "shards/1.cc649d99.json",
+      "count": 361,
+      "bytes": 330262
     }
   ],
   "facets": {
     "instrument": {
+      "fx": 356,
       "electronic-drums": 349,
       "synth": 262,
-      "fx": 242,
       "drums": 213,
       "piano": 149,
       "percussion": 142,
@@ -131,7 +131,7 @@
         "attribution": "No attribution required. Loops from Freesound.org, credited to their uploaders.",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "count": 1583
+      "count": 1697
     },
     {
       "id": "legacy-staff-composer",
