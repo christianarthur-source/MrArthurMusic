@@ -711,17 +711,32 @@ function makeZoomable(root) {
     im.setAttribute('aria-label', `Enlarge picture: ${im.alt || ''}`.trim());
   });
 }
+// Size the enlarged picture to fill the screen. Small originals (about 1 in 10) are scaled up, at most 2.4x, instead of sitting small in the middle.
+function fitLightbox() {
+  const img = $('#lbImg');
+  if (!img.naturalWidth || $('#lightbox').hidden) return;
+  const capH = Math.min(170, $('#lbCap').offsetHeight + $('#lbCredit').offsetHeight + 30);
+  const availW = Math.min(1400, innerWidth - 32);
+  const availH = Math.max(160, innerHeight - 32 - capH - 8);
+  const s = Math.min(availW / img.naturalWidth, availH / img.naturalHeight, 2.4);
+  img.style.width = `${Math.round(img.naturalWidth * s)}px`;
+  img.style.height = `${Math.round(img.naturalHeight * s)}px`;
+}
+addEventListener('resize', fitLightbox);
+$('#lbImg')?.addEventListener('load', fitLightbox);
 function openLightbox(im) {
   const box = $('#lightbox');
+  $('#lbImg').style.width = ''; $('#lbImg').style.height = ''; // forget the size of the last picture
   const holder = im.closest('figure') || im.closest('li') || im.parentElement;
   // the picture's own credit: in a recording card the last credit line belongs to the picture
   const credits = [...(holder?.querySelectorAll('.credit') || [])];
   const credit = im.classList.contains('track-img') ? credits.slice(-1) : credits;
-  $('#lbImg').src = im.currentSrc || im.src;
   $('#lbImg').alt = im.alt || '';
   $('#lbCap').textContent = holder?.querySelector('figcaption')?.textContent || im.alt || '';
   $('#lbCredit').innerHTML = credit.map((c) => c.outerHTML).join('');
   box.hidden = false;
+  $('#lbImg').src = im.currentSrc || im.src; // set last: the load handler sizes it once caption and credit are in place
+  if ($('#lbImg').complete) fitLightbox();
   document.body.classList.add('lb-open');
   $('#lbClose').focus();
   box._from = im;
