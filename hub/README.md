@@ -30,7 +30,7 @@ This folder is the Hub's own Vite app. It is part of the Mr. Arthur's Music Lab 
 
 ### 🎹 Classroom & Music Tools
 - **Song Maker Sequencer**: Google Song Maker-style grid with acoustic percussion and xylophone melody channels.
-- **Audio Practice Lab**: Pitch-shifting (granular Web Audio processor) and variable speed playback for uploaded audio and local files, with playlist queuing.
+- **Audio Practice Lab**: Change the key and the tempo independently (the browser's pitch-preserving playback for tempo, a granular AudioWorklet pitch shifter for key), karaoke / voice-focus vocal modes, A–B loops and playlist queuing for local audio files.
 - **Chromatic Tuner & Metronome**: High-precision microphone pitch detection and multi-meter visual metronome.
 - **Classroom Timer**: Preset countdowns, chime alerts, and projector mode.
 
@@ -44,6 +44,9 @@ This folder is the Hub's own Vite app. It is part of the Mr. Arthur's Music Lab 
 - **Distraction-Free Classroom Embeds**: Powered by `youtube-nocookie.com` to eliminate advertising tracking cookies, recommended clickbait, and intrusive popups.
 - **Live YouTube Search**: Search directly inside the app with elementary music suggestion chips.
 - **Theater Mode & Warmup Looping**: Maximizes videos for smartboard projection and enables continuous loop practice.
+- **Player controls** (YouTube IFrame Player API): volume, speed (pitch kept), A–B section repeat. Falls back to a plain embed if the API script can't load.
+- **Playlists**: build playlists from the library or search results, play all or shuffled with an up-next queue and auto-advance. Synced under `mth_youtube_playlists`.
+- **Audio Enhancer** (`audio-enhancer.html`, Chrome only): a small window that captures the Staff Room tab's sound with tab sharing (original muted via `suppressLocalAudioPlayback`) and plays it back with volume boost + limiter, leveling (compression) and karaoke / voice focus. It must be its own window: a tab capturing itself would capture its own processed output.
 
 ### 🗂️ Teaching Resource Library
 - **Automatic 16:9 Thumbnail Previews**: High-resolution YouTube covers, Google Drive / Docs / Sheets / Slides badges, and live webpage preview snapshots.
@@ -82,5 +85,5 @@ From the repository root, `npm run build` builds the site and then the Hub into 
 - **Framework**: React 18, TypeScript, Vite
 - **Styling**: Tailwind CSS 3
 - **Icons**: Lucide React
-- **Audio Engine**: Web Audio API (granular pitch shifter, synthetic instruments, microphone pitch detection)
+- **Audio Engine**: Web Audio API (AudioWorklet pitch shifter, mid/side karaoke stage in `services/vocalModes.ts`, synthetic instruments, microphone pitch detection)
 - **Hosting**: Cloudflare Workers (static assets plus the API Worker), deployed by Cloudflare Workers Builds from GitHub

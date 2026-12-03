@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio Enhancer · The Staff Room</title>
+    <link rel="icon" type="image/png" href="%BASE_URL%logo-icon.png" />
+    <style>
+      :root { color-scheme: light dark; --rose: #e11d48; --stone: #78716c; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 14px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif; background: #fafaf9; color: #1c1917; }
+      main { max-width: 440px; margin: 0 auto; padding: 16px; display: grid; gap: 12px; }
+      h1 { font-size: 17px; margin: 0; }
+      .card { background: #fff; border: 1px solid #e7e5e4; border-radius: 18px; padding: 14px; display: grid; gap: 10px; }
+      .muted { color: var(--stone); font-size: 12px; margin: 0; }
+      ol { margin: 0; padding-left: 18px; font-size: 13px; display: grid; gap: 4px; }
+      button { font: inherit; font-weight: 700; border-radius: 12px; border: 1px solid #d6d3d1; padding: 8px 12px; background: #f5f5f4; color: inherit; cursor: pointer; }
+      button.primary { background: var(--rose); border-color: var(--rose); color: #fff; font-size: 15px; padding: 10px 14px; }
+      button.on { background: #1c1917; color: #fff; border-color: #1c1917; }
+      button:disabled { opacity: .45; cursor: default; }
+      .row { display: flex; gap: 6px; flex-wrap: wrap; }
+      .title { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--stone); }
+      input[type=range] { width: 100%; accent-color: var(--rose); }
+      .status { font-weight: 700; margin: 0; min-height: 1em; }
+      .status.live { color: #059669; }
+      .status.err { color: var(--rose); }
+      .meter { height: 8px; border-radius: 8px; background: #e7e5e4; overflow: hidden; }
+      .meter > div { height: 100%; width: 0; background: linear-gradient(90deg, #10b981, #f59e0b 75%, #e11d48); }
+      [hidden] { display: none !important; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #1c1917; color: #f5f5f4; }
+        .card { background: #292524; border-color: #44403c; }
+        button { background: #44403c; border-color: #57534e; }
+        button.on { background: #fafaf9; color: #1c1917; }
+        .meter { background: #44403c; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>🎚️ Audio Enhancer</h1>
+
+      <div class="card">
+        <p class="muted">Boost, level and karaoke-filter the sound of the Staff Room's YouTube player. Chrome and Chromebooks only.</p>
+        <ol>
+          <li>Press <b>Start</b>.</li>
+          <li>In Chrome's box, open <b>Chrome Tab</b> and pick <b>The Staff Room</b>.</li>
+          <li>Make sure <b>Also share tab audio</b> is on, then press <b>Share</b>.</li>
+          <li>Keep this small window open (move it aside). Close it to get the normal sound back.</li>
+        </ol>
+        <button class="primary" id="start">Start</button>
+        <button id="stop" hidden>Stop (normal sound)</button>
+        <p class="status" id="status" role="status"></p>
+      </div>
+
+      <div class="card">
+        <label class="title" for="boost">Volume boost <span id="boostLabel">+0 dB</span></label>
+        <input type="range" id="boost" min="0" max="15" step="1" value="0" />
+        <div class="meter" aria-hidden="true"><div id="meter"></div></div>
+        <p class="muted">A safety limiter keeps the boost from distorting.</p>
+      </div>
+
+      <div class="card">
+        <span class="title">Leveling (compression)</span>
+        <div class="row" id="levelButtons">
+          <button data-level="off">Off</button>
+          <button data-level="light">Light</button>
+          <button data-level="strong">Strong</button>
+        </div>
+        <p class="muted">Brings quiet and loud parts closer together, e.g. narration over music.</p>
+      </div>
+
+      <div class="card">
+        <span class="title">Vocals</span>
+        <div class="row" id="vocalButtons">
+          <button data-mode="normal">Original</button>
+          <button data-mode="remove">Karaoke</button>
+          <button data-mode="focus">Voice focus</button>
+        </div>
+        <p class="muted">Karaoke removes what is mixed in the centre (usually the singer). Best on studio songs; live or mono recordings change little.</p>
+      </div>
+    </main>
+    <script type="module" src="/src/enhancer/main.ts"></script>
+  </body>
+</html>

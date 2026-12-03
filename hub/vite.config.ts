@@ -57,6 +57,15 @@ export default defineConfig({
     // …and must share this app's copy of React rather than the main site's.
     dedupe: ['react', 'react-dom']
   },
+  build: {
+    rollupOptions: {
+      // The Audio Enhancer (YouTube boost/leveling/karaoke) is a small page of its own.
+      input: {
+        main: new URL('./index.html', import.meta.url).pathname,
+        enhancer: new URL('./audio-enhancer.html', import.meta.url).pathname
+      }
+    }
+  },
   server: {
     port: 5173,
     host: true

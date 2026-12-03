@@ -3,6 +3,7 @@ import { useRememberedState } from '../../hooks/useRememberedState';
 import { useApp } from '../../context/AppContext';
 import { audioEngine } from '../../services/audioEngine';
 import { studioAudioEngine, TrackWaveformData } from '../../services/pitchShifterAudio';
+import { VOCAL_MODE_LABELS, type VocalMode } from '../../services/vocalModes';
 import { addFiles, listTracks, removeTrack, StoredTrack } from '../../services/audioLibrary';
 import {
   Play,
@@ -62,6 +63,7 @@ export const AudioStudioView: React.FC = () => {
   const [duration, setDuration] = useState<number>(24);
   const [playbackRate, setPlaybackRate] = useRememberedState<number>('audio.speed', 1.0);
   const [pitchShift, setPitchShift] = useRememberedState<number>('audio.pitch', 0);
+  const [vocalMode, setVocalMode] = useRememberedState<VocalMode>('audio.vocals', 'normal');
   const [loopA, setLoopA] = useState<number | null>(null);
   const [loopB, setLoopB] = useState<number | null>(null);
   const [repeatMode, setRepeatMode] = useRememberedState<'off' | 'all' | 'one'>('audio.repeat', 'off');
@@ -162,6 +164,7 @@ export const AudioStudioView: React.FC = () => {
           setIsLoadingAudio(false);
           studioAudioEngine.setPitch(pitchShift);
           studioAudioEngine.setSpeed(playbackRate);
+          studioAudioEngine.setVocalMode(vocalMode);
         }
       })
       .catch((err) => {
@@ -202,19 +205,16 @@ export const AudioStudioView: React.FC = () => {
     };
   }, []);
 
-  // Handle Real-Time Pitch Shifting (Native Web Audio Detune)
+  // Pitch (key) changes keep the tempo; speed changes keep the key (see pitchShifterAudio.ts)
   const handlePitchChange = (newPitch: number) => {
     const clamped = Math.max(-12, Math.min(12, newPitch));
     setPitchShift(clamped);
     studioAudioEngine.setPitch(clamped);
+  };
 
-    const semitoneStr = clamped > 0 ? `+${clamped}` : `${clamped}`;
-    showToast(
-      clamped === 0
-        ? 'Pitch reset to original key (0¢)'
-        : `Pitch shifted ${semitoneStr} semitone${Math.abs(clamped) === 1 ? '' : 's'} (${clamped > 0 ? `+${clamped * 100}` : clamped * 100}¢)`,
-      'info'
-    );
+  const handleVocalModeChange = (mode: VocalMode) => {
+    setVocalMode(mode);
+    studioAudioEngine.setVocalMode(mode);
   };
 
   // Handle Real-Time Playback Speed
@@ -930,6 +930,30 @@ export const AudioStudioView: React.FC = () => {
                     </button>
                   </div>
                 </div>
+              </div>
+
+              {/* Vocals: karaoke / voice focus */}
+              <div className="p-4 rounded-2xl bg-stone-50 dark:bg-stone-800/50 border border-stone-200/60 dark:border-stone-800 space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400">Vocals</span>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {(['normal', 'remove', 'focus'] as VocalMode[]).map((mode) => (
+                    <button
+                      key={mode}
+                      onClick={() => handleVocalModeChange(mode)}
+                      className={`py-2 px-1 rounded-xl text-[11px] font-bold border transition-all ${
+                        vocalMode === mode
+                          ? 'bg-rose-600 text-white border-rose-600 shadow-sm'
+                          : 'bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border-stone-200 dark:border-stone-700 hover:bg-stone-100'
+                      }`}
+                    >
+                      {mode === 'remove' ? 'Karaoke' : VOCAL_MODE_LABELS[mode]}
+                    </button>
+                  ))}
+                </div>
+                <p className="text-[10px] text-stone-500 dark:text-stone-400">
+                  Karaoke removes what is mixed in the centre, usually the singer. Best on studio stereo songs; live or
+                  mono recordings change little.
+                </p>
               </div>
 
               {/* A-B Section Loop */}

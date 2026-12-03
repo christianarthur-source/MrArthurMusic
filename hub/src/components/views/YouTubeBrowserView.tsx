@@ -33,7 +33,8 @@ import {
   ChevronDown,
   X,
   Shuffle,
-  Square
+  Square,
+  SlidersHorizontal
 } from 'lucide-react';
 import { YouTubePlayerPane, type YouTubePlayerHandle } from './YouTubePlayerPane';
 
@@ -226,6 +227,27 @@ export const YouTubeBrowserView: React.FC = () => {
   const [abLoop, setAbLoop] = useState<{ a: number; b: number } | null>(null);
   const [playerApiOk, setPlayerApiOk] = useState(true);
   const playerHandle = useRef<YouTubePlayerHandle>(null);
+
+  // Audio Enhancer window (boost, leveling, karaoke; Chrome tab-audio sharing). It reports on/off here.
+  const canEnhance = typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getDisplayMedia;
+  const [enhancerOn, setEnhancerOn] = useState(false);
+  useEffect(() => {
+    if (!('BroadcastChannel' in window)) return;
+    const ch = new BroadcastChannel('staffroom-audio-enhancer');
+    ch.onmessage = (e) => {
+      if (e.data?.type === 'status') setEnhancerOn(!!e.data.active);
+    };
+    ch.postMessage({ type: 'ping' });
+    return () => ch.close();
+  }, []);
+  const openEnhancer = () => {
+    const win = window.open(
+      `${import.meta.env.BASE_URL}audio-enhancer.html`,
+      'staffroom-audio-enhancer',
+      'popup,width=460,height=720'
+    );
+    if (!win) showToast('Your browser blocked the Audio Enhancer window. Allow pop-ups for this site and try again.', 'info');
+  };
 
   // Playlists (synced like the library) and what is playing from one
   const [playlists, setPlaylists] = useState<YouTubePlaylist[]>(() => {
@@ -842,8 +864,26 @@ export const YouTubeBrowserView: React.FC = () => {
             {abLoop && <span className="text-amber-700 dark:text-amber-300 font-semibold">Repeating</span>}
           </div>
 
+          <button
+            onClick={openEnhancer}
+            disabled={!canEnhance}
+            className={`lg:ml-auto px-3 py-2 rounded-xl font-bold flex items-center gap-1.5 border disabled:opacity-40 ${
+              enhancerOn
+                ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-300 text-emerald-700 dark:text-emerald-300'
+                : 'bg-stone-100 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-200 hover:bg-stone-200'
+            }`}
+            title={
+              canEnhance
+                ? 'Volume boost, leveling and karaoke (opens a small window; Chrome only)'
+                : 'The Audio Enhancer needs Chrome on a computer or Chromebook'
+            }
+          >
+            <SlidersHorizontal className="w-4 h-4" />
+            {enhancerOn ? 'Enhancer ON' : 'Enhance audio'}
+          </button>
+
           {!playerApiOk && (
-            <p className="text-[11px] text-amber-700 dark:text-amber-300 lg:ml-auto">
+            <p className="text-[11px] text-amber-700 dark:text-amber-300">
               YouTube's player controls could not load here, so volume, speed and sections are off. Videos still play.
             </p>
           )}
