@@ -21,8 +21,21 @@ import {
   Filter,
   Flame,
   CheckCircle2,
-  RefreshCw
+  RefreshCw,
+  ListPlus,
+  ListVideo,
+  SkipForward,
+  SkipBack,
+  Volume2,
+  VolumeX,
+  Gauge,
+  ChevronUp,
+  ChevronDown,
+  X,
+  Shuffle,
+  Square
 } from 'lucide-react';
+import { YouTubePlayerPane, type YouTubePlayerHandle } from './YouTubePlayerPane';
 
 interface YouTubeVideoItem {
   id: string;
@@ -45,6 +58,40 @@ interface YouTubeSearchResult {
   views: string;
   publishedTime?: string;
 }
+
+/** A video as stored in a playlist: a copy, so it still plays after leaving the library. */
+interface PlaylistItem {
+  youtubeId: string;
+  title: string;
+  channel: string;
+  thumbnail?: string;
+  duration?: string;
+  notes?: string;
+}
+
+interface YouTubePlaylist {
+  id: string;
+  name: string;
+  items: PlaylistItem[];
+}
+
+/** What is playing from a playlist: a snapshot taken when Play was pressed (shuffled if asked). */
+interface PlayQueue {
+  playlistId: string;
+  name: string;
+  items: PlaylistItem[];
+  index: number;
+}
+
+const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5];
+
+const formatTime = (seconds: number) => {
+  const s = Math.max(0, Math.floor(seconds));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+};
+
+const thumbFor = (item: { youtubeId: string; thumbnail?: string }) =>
+  item.thumbnail || `https://img.youtube.com/vi/${item.youtubeId}/hqdefault.jpg`;
 
 const DEFAULT_VIDEOS: YouTubeVideoItem[] = [
   {
@@ -160,7 +207,7 @@ export const YouTubeBrowserView: React.FC = () => {
     notes: 'Calm background music for arrival, work time and clean-up.'
   });
 
-  const [mainTab, setMainTab] = useRememberedState<'search' | 'library'>('youtube.mainTab', 'library');
+  const [mainTab, setMainTab] = useRememberedState<'search' | 'library' | 'playlists'>('youtube.mainTab', 'library');
   const [searchQuery, setSearchQuery] = useRememberedState('youtube.search', 'Boomwhackers elementary music');
   const [isSearching, setIsSearching] = useState(false);
   const [searchResults, setSearchResults] = useRememberedState<YouTubeSearchResult[]>('youtube.results', []);
@@ -170,6 +217,47 @@ export const YouTubeBrowserView: React.FC = () => {
   const [adBlockEnabled, setAdBlockEnabled] = useRememberedState('youtube.noCookie', true);
   const [isTheaterMode, setIsTheaterMode] = useRememberedState('youtube.theater', false);
   const [isLooping, setIsLooping] = useRememberedState('youtube.loop', false);
+
+  // Player controls (YouTube IFrame API). Volume is remembered; speed and A–B reset per video.
+  const [volume, setVolume] = useRememberedState('youtube.volume', 100);
+  const [muted, setMuted] = useState(false);
+  const [speed, setSpeed] = useState(1);
+  const [pointA, setPointA] = useState<number | null>(null);
+  const [abLoop, setAbLoop] = useState<{ a: number; b: number } | null>(null);
+  const [playerApiOk, setPlayerApiOk] = useState(true);
+  const playerHandle = useRef<YouTubePlayerHandle>(null);
+
+  // Playlists (synced like the library) and what is playing from one
+  const [playlists, setPlaylists] = useState<YouTubePlaylist[]>(() => {
+    try {
+      const stored = localStorage.getItem('mth_youtube_playlists');
+      const parsed = stored ? JSON.parse(stored) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  });
+  const playlistsChanged = useRef(false);
+  useEffect(() => {
+    // Only save after a real change, so opening the screen never overwrites the cloud copy.
+    if (!playlistsChanged.current) return;
+    try {
+      localStorage.setItem('mth_youtube_playlists', JSON.stringify(playlists));
+      cloudSync.markDirty('mth_youtube_playlists');
+    } catch (e) {
+      console.error('Failed to save playlists', e);
+    }
+  }, [playlists]);
+  const updatePlaylists = (fn: (lists: YouTubePlaylist[]) => YouTubePlaylist[]) => {
+    playlistsChanged.current = true;
+    setPlaylists(fn);
+  };
+
+  const [selectedPlaylistId, setSelectedPlaylistId] = useRememberedState<string | null>('youtube.playlist', null);
+  const [queue, setQueue] = useRememberedState<PlayQueue | null>('youtube.queue', null);
+  const [autoAdvance, setAutoAdvance] = useRememberedState('youtube.autoAdvance', true);
+  const [pickerFor, setPickerFor] = useState<PlaylistItem | null>(null);
+  const [newPlaylistName, setNewPlaylistName] = useState('');
 
   // Library Filtering
   const [selectedCategory, setSelectedCategory] = useRememberedState<string>('youtube.category', 'all');
@@ -246,7 +334,7 @@ export const YouTubeBrowserView: React.FC = () => {
   };
 
   const handleSelectSearchResult = (result: YouTubeSearchResult) => {
-    setActiveVideo({
+    chooseVideo({
       id: 'yt-live-' + result.id,
       youtubeId: result.id,
       title: result.title,
@@ -296,7 +384,7 @@ export const YouTubeBrowserView: React.FC = () => {
     };
 
     setVideos([newItem, ...videos]);
-    setActiveVideo({
+    chooseVideo({
       id: newItem.id,
       youtubeId: ytId,
       title: newItem.title,
@@ -318,6 +406,135 @@ export const YouTubeBrowserView: React.FC = () => {
     showToast('Video removed from library', 'info');
   };
 
+  /** Play a video picked by hand: this ends any playlist that was playing. */
+  const chooseVideo = (v: typeof activeVideo) => {
+    setQueue(null);
+    setActiveVideo(v);
+  };
+
+  const playQueueAt = (q: PlayQueue, index: number) => {
+    const item = q.items[index];
+    if (!item) return;
+    setQueue({ ...q, index });
+    setActiveVideo({
+      id: 'yt-pl-' + item.youtubeId,
+      youtubeId: item.youtubeId,
+      title: item.title,
+      channel: item.channel,
+      category: 'playlist',
+      grade: q.name,
+      notes: item.notes
+    });
+  };
+
+  const startPlaylist = (pl: YouTubePlaylist, shuffle = false, from = 0) => {
+    if (pl.items.length === 0) {
+      showToast('This playlist is empty. Add videos with the playlist button on any video.', 'info');
+      return;
+    }
+    const items = [...pl.items];
+    if (shuffle) {
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+    }
+    playQueueAt({ playlistId: pl.id, name: pl.name, items, index: 0 }, shuffle ? 0 : from);
+    showToast(`Playing "${pl.name}"${shuffle ? ' (shuffled)' : ''}`, 'success');
+  };
+
+  const handleVideoEnded = () => {
+    if (!queue || !autoAdvance) return;
+    if (queue.index + 1 < queue.items.length) playQueueAt(queue, queue.index + 1);
+    else showToast(`Playlist "${queue.name}" finished`, 'info');
+  };
+
+  const createPlaylist = (name: string, firstItem?: PlaylistItem) => {
+    const clean = name.trim();
+    if (!clean) return;
+    const id = 'pl-' + Date.now().toString(36);
+    updatePlaylists((lists) => [...lists, { id, name: clean, items: firstItem ? [firstItem] : [] }]);
+    setSelectedPlaylistId(id);
+    showToast(firstItem ? `Created "${clean}" and added the video` : `Created playlist "${clean}"`, 'success');
+  };
+
+  const togglePlaylistItem = (playlistId: string, item: PlaylistItem) => {
+    updatePlaylists((lists) =>
+      lists.map((pl) => {
+        if (pl.id !== playlistId) return pl;
+        const has = pl.items.some((i) => i.youtubeId === item.youtubeId);
+        return {
+          ...pl,
+          items: has ? pl.items.filter((i) => i.youtubeId !== item.youtubeId) : [...pl.items, item]
+        };
+      })
+    );
+  };
+
+  const moveItem = (playlistId: string, index: number, dir: -1 | 1) => {
+    updatePlaylists((lists) =>
+      lists.map((pl) => {
+        if (pl.id !== playlistId) return pl;
+        const to = index + dir;
+        if (to < 0 || to >= pl.items.length) return pl;
+        const items = [...pl.items];
+        [items[index], items[to]] = [items[to], items[index]];
+        return { ...pl, items };
+      })
+    );
+  };
+
+  const removeItem = (playlistId: string, index: number) => {
+    updatePlaylists((lists) =>
+      lists.map((pl) => (pl.id === playlistId ? { ...pl, items: pl.items.filter((_, i) => i !== index) } : pl))
+    );
+  };
+
+  const renamePlaylist = (playlistId: string, name: string) => {
+    updatePlaylists((lists) => lists.map((pl) => (pl.id === playlistId ? { ...pl, name } : pl)));
+  };
+
+  const deletePlaylist = (pl: YouTubePlaylist) => {
+    if (!window.confirm(`Delete the playlist "${pl.name}"? The videos stay in your library.`)) return;
+    updatePlaylists((lists) => lists.filter((l) => l.id !== pl.id));
+    if (queue?.playlistId === pl.id) setQueue(null);
+    if (selectedPlaylistId === pl.id) setSelectedPlaylistId(null);
+    showToast('Playlist deleted', 'info');
+  };
+
+  // Speed and the A–B section belong to one video.
+  useEffect(() => {
+    setSpeed(1);
+    setPointA(null);
+    setAbLoop(null);
+  }, [activeVideo.youtubeId]);
+
+  const markA = () => {
+    const t = playerHandle.current?.getCurrentTime() ?? 0;
+    setPointA(t);
+    setAbLoop(null);
+    showToast(`Loop start (A) set at ${formatTime(t)}. Now play to the end point and press B.`, 'info');
+  };
+
+  const markB = () => {
+    if (pointA === null) return;
+    const t = playerHandle.current?.getCurrentTime() ?? 0;
+    if (t <= pointA + 0.5) {
+      showToast('B has to come after A. Play a little further, then press B.', 'info');
+      return;
+    }
+    setAbLoop({ a: pointA, b: t });
+    playerHandle.current?.seekTo(pointA);
+    showToast(`Looping ${formatTime(pointA)} – ${formatTime(t)}`, 'success');
+  };
+
+  const clearAB = () => {
+    setPointA(null);
+    setAbLoop(null);
+  };
+
+  const selectedPlaylist = playlists.find((pl) => pl.id === selectedPlaylistId) || null;
+
   const filteredLibrary = videos.filter((v) => {
     const matchesCat = selectedCategory === 'all' || v.category === selectedCategory;
     const matchesSearch =
@@ -330,28 +547,6 @@ export const YouTubeBrowserView: React.FC = () => {
 
   // The remembered video loads paused; a video picked during this visit plays right away.
   const videoOnOpen = useRef(activeVideo);
-
-  const getEmbedUrl = () => {
-    const base = adBlockEnabled
-      ? `https://www.youtube-nocookie.com/embed/${activeVideo.youtubeId}`
-      : `https://www.youtube.com/embed/${activeVideo.youtubeId}`;
-
-    const params = new URLSearchParams({
-      autoplay: activeVideo === videoOnOpen.current ? '0' : '1',
-      rel: '0',
-      modestbranding: '1',
-      iv_load_policy: '3',
-      controls: '1',
-      playsinline: '1'
-    });
-
-    if (isLooping) {
-      params.set('loop', '1');
-      params.set('playlist', activeVideo.youtubeId);
-    }
-
-    return `${base}?${params.toString()}`;
-  };
 
   return (
     <div className="p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto space-y-6 animate-in fade-in duration-200">
@@ -418,13 +613,19 @@ export const YouTubeBrowserView: React.FC = () => {
       <div className={`space-y-3 ${isTheaterMode ? 'max-w-6xl mx-auto' : ''}`}>
         {/* The Player Box */}
         <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-black border border-stone-800 aspect-video group">
-          <iframe
-            key={`${activeVideo.youtubeId}-${adBlockEnabled ? 'adblock' : 'standard'}-${isLooping ? 'loop' : 'noloop'}`}
-            src={getEmbedUrl()}
+          <YouTubePlayerPane
+            ref={playerHandle}
+            videoId={activeVideo.youtubeId}
             title={activeVideo.title}
-            className="w-full h-full"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
+            autoplay={activeVideo !== videoOnOpen.current}
+            noCookie={adBlockEnabled}
+            volume={volume}
+            muted={muted}
+            rate={speed}
+            loop={isLooping}
+            abLoop={abLoop}
+            onEnded={handleVideoEnded}
+            onApiStatus={setPlayerApiOk}
           />
 
           {/* Ad-Block Watermark Badge in top corner */}
@@ -522,6 +723,22 @@ export const YouTubeBrowserView: React.FC = () => {
               </div>
             )}
 
+            <button
+              onClick={() =>
+                setPickerFor({
+                  youtubeId: activeVideo.youtubeId,
+                  title: activeVideo.title,
+                  channel: activeVideo.channel,
+                  notes: activeVideo.notes
+                })
+              }
+              className="p-2.5 rounded-2xl bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:text-rose-600 border border-stone-200 dark:border-stone-700 text-xs font-semibold flex items-center gap-1.5"
+              title="Add this video to a playlist"
+            >
+              <ListPlus className="w-4 h-4" />
+              <span className="hidden sm:inline">Playlist</span>
+            </button>
+
             <a
               href={`https://www.youtube.com/watch?v=${activeVideo.youtubeId}`}
               target="_blank"
@@ -533,6 +750,178 @@ export const YouTubeBrowserView: React.FC = () => {
             </a>
           </div>
         </div>
+
+        {/* Sound & practice controls: volume, speed, A–B section loop */}
+        <div className="p-3 sm:p-4 rounded-3xl bg-white dark:bg-stone-900 border border-stone-200/80 dark:border-stone-800 shadow-xs flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-6 text-xs">
+          <div className="flex items-center gap-2 min-w-0 lg:w-64">
+            <button
+              onClick={() => setMuted(!muted)}
+              className={`p-2 rounded-xl border ${
+                muted
+                  ? 'bg-rose-50 dark:bg-rose-950/60 border-rose-300 text-rose-600'
+                  : 'bg-stone-100 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-300'
+              }`}
+              title={muted ? 'Unmute' : 'Mute'}
+              aria-label={muted ? 'Unmute' : 'Mute'}
+            >
+              {muted || volume === 0 ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+            </button>
+            <input
+              type="range"
+              min={0}
+              max={100}
+              step={5}
+              value={volume}
+              onChange={(e) => {
+                setVolume(Number(e.target.value));
+                if (muted) setMuted(false);
+              }}
+              className="flex-1 accent-rose-600"
+              aria-label="Video volume"
+            />
+            <span className="w-10 text-right font-bold tabular-nums text-stone-600 dark:text-stone-300">{volume}%</span>
+          </div>
+
+          <div className="flex items-center gap-1.5 flex-wrap">
+            <span className="font-extrabold uppercase text-[10px] text-stone-400 flex items-center gap-1 mr-1">
+              <Gauge className="w-3.5 h-3.5" /> Speed
+            </span>
+            {SPEEDS.map((r) => (
+              <button
+                key={r}
+                onClick={() => setSpeed(r)}
+                className={`px-2.5 py-1 rounded-xl font-bold tabular-nums transition-all ${
+                  speed === r
+                    ? 'bg-stone-900 text-white dark:bg-white dark:text-stone-900'
+                    : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200'
+                }`}
+                title={r === 1 ? 'Normal speed' : `${r * 100}% speed (pitch stays the same)`}
+              >
+                {r === 1 ? '1×' : `${r}×`}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex items-center gap-1.5 flex-wrap">
+            <span className="font-extrabold uppercase text-[10px] text-stone-400 flex items-center gap-1 mr-1">
+              <Repeat className="w-3.5 h-3.5" /> Section
+            </span>
+            <button
+              onClick={markA}
+              className={`px-2.5 py-1 rounded-xl font-bold ${
+                pointA !== null
+                  ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300'
+                  : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200'
+              }`}
+              title="Mark where the repeated section starts (the video's current spot)"
+            >
+              A{pointA !== null ? ` ${formatTime(pointA)}` : ''}
+            </button>
+            <button
+              onClick={markB}
+              disabled={pointA === null}
+              className={`px-2.5 py-1 rounded-xl font-bold disabled:opacity-40 ${
+                abLoop
+                  ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300'
+                  : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200'
+              }`}
+              title="Mark where the section ends; it then repeats from A"
+            >
+              B{abLoop ? ` ${formatTime(abLoop.b)}` : ''}
+            </button>
+            {pointA !== null && (
+              <button
+                onClick={clearAB}
+                className="p-1 rounded-lg text-stone-400 hover:text-rose-600"
+                title="Stop repeating the section"
+                aria-label="Clear section loop"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+            {abLoop && <span className="text-amber-700 dark:text-amber-300 font-semibold">Repeating</span>}
+          </div>
+
+          {!playerApiOk && (
+            <p className="text-[11px] text-amber-700 dark:text-amber-300 lg:ml-auto">
+              YouTube's player controls could not load here, so volume, speed and sections are off. Videos still play.
+            </p>
+          )}
+        </div>
+
+        {/* Playlist queue */}
+        {queue && (
+          <div className="p-3 sm:p-4 rounded-3xl bg-rose-50/60 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900 space-y-3">
+            <div className="flex flex-wrap items-center gap-2 justify-between">
+              <div className="flex items-center gap-2 text-xs min-w-0">
+                <ListVideo className="w-4 h-4 text-rose-600 shrink-0" />
+                <span className="font-black text-stone-900 dark:text-white truncate">{queue.name}</span>
+                <span className="text-stone-500 shrink-0">
+                  {queue.index + 1} of {queue.items.length}
+                </span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <button
+                  onClick={() => playQueueAt(queue, queue.index - 1)}
+                  disabled={queue.index === 0}
+                  className="p-2 rounded-xl bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 disabled:opacity-40"
+                  title="Previous video"
+                  aria-label="Previous video"
+                >
+                  <SkipBack className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => playQueueAt(queue, queue.index + 1)}
+                  disabled={queue.index + 1 >= queue.items.length}
+                  className="p-2 rounded-xl bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 disabled:opacity-40"
+                  title="Next video"
+                  aria-label="Next video"
+                >
+                  <SkipForward className="w-4 h-4" />
+                </button>
+                <label className="flex items-center gap-1.5 px-2 text-xs font-semibold text-stone-600 dark:text-stone-300 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={autoAdvance}
+                    onChange={(e) => setAutoAdvance(e.target.checked)}
+                    className="accent-rose-600"
+                  />
+                  Play next automatically
+                </label>
+                <button
+                  onClick={() => setQueue(null)}
+                  className="px-2.5 py-2 rounded-xl bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-xs font-bold flex items-center gap-1"
+                  title="Stop playing this playlist (the current video stays)"
+                >
+                  <Square className="w-3.5 h-3.5" /> End playlist
+                </button>
+              </div>
+            </div>
+            <div className="flex gap-2 overflow-x-auto pb-1">
+              {queue.items.map((item, i) => (
+                <button
+                  key={`${item.youtubeId}-${i}`}
+                  onClick={() => playQueueAt(queue, i)}
+                  className={`shrink-0 w-40 text-left rounded-2xl overflow-hidden border transition-all ${
+                    i === queue.index
+                      ? 'border-rose-500 ring-2 ring-rose-500/30 bg-white dark:bg-stone-900'
+                      : 'border-stone-200 dark:border-stone-800 bg-white/70 dark:bg-stone-900/70 opacity-80 hover:opacity-100'
+                  }`}
+                >
+                  <div className="relative aspect-video bg-black">
+                    <img src={thumbFor(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                    <span className="absolute top-1 left-1 bg-black/75 text-white text-[10px] font-bold px-1.5 rounded">
+                      {i + 1}
+                    </span>
+                  </div>
+                  <p className="px-2 py-1.5 text-[11px] font-semibold line-clamp-2 text-stone-800 dark:text-stone-200">
+                    {item.title}
+                  </p>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Tabs: "Search YouTube" vs "Classroom Library" */}
@@ -561,6 +950,18 @@ export const YouTubeBrowserView: React.FC = () => {
             >
               <Bookmark className="w-4 h-4" />
               <span>Classroom Library ({videos.length})</span>
+            </button>
+
+            <button
+              onClick={() => setMainTab('playlists')}
+              className={`px-4 py-2 rounded-2xl text-xs font-black flex items-center gap-2 transition-all ${
+                mainTab === 'playlists'
+                  ? 'bg-rose-600 text-white shadow-sm'
+                  : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400 hover:bg-stone-200'
+              }`}
+            >
+              <ListVideo className="w-4 h-4" />
+              <span>Playlists ({playlists.length})</span>
             </button>
           </div>
 
@@ -724,6 +1125,23 @@ export const YouTubeBrowserView: React.FC = () => {
                             </button>
 
                             <button
+                              onClick={() =>
+                                setPickerFor({
+                                  youtubeId: result.id,
+                                  title: result.title,
+                                  channel: result.channel,
+                                  thumbnail: result.thumbnail,
+                                  duration: result.duration
+                                })
+                              }
+                              className="ml-auto p-1.5 rounded-xl text-stone-500 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+                              title="Add to a playlist"
+                              aria-label="Add to a playlist"
+                            >
+                              <ListPlus className="w-4 h-4" />
+                            </button>
+
+                            <button
                               onClick={() => handleSaveToLibrary(result)}
                               className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 transition-all ${
                                 isSaved
@@ -773,7 +1191,7 @@ export const YouTubeBrowserView: React.FC = () => {
                   <div
                     key={video.id}
                     onClick={() =>
-                      setActiveVideo({
+                      chooseVideo({
                         id: video.id,
                         youtubeId: video.youtubeId,
                         title: video.title,
@@ -834,6 +1252,25 @@ export const YouTubeBrowserView: React.FC = () => {
                         </span>
 
                         <button
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setPickerFor({
+                              youtubeId: video.youtubeId,
+                              title: video.title,
+                              channel: video.channel,
+                              thumbnail: video.thumbnail,
+                              duration: video.duration,
+                              notes: video.notes
+                            });
+                          }}
+                          className="ml-auto p-1.5 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                          title="Add to a playlist"
+                          aria-label="Add to a playlist"
+                        >
+                          <ListPlus className="w-3.5 h-3.5" />
+                        </button>
+
+                        <button
                           onClick={(e) => handleDeleteVideo(video.id, e)}
                           className="p-1.5 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
                           title="Remove from saved library"
@@ -849,6 +1286,256 @@ export const YouTubeBrowserView: React.FC = () => {
           </div>
         )}
       </div>
+
+      {/* Tab 3: Playlists */}
+      {mainTab === 'playlists' && (
+        <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-4">
+          <div className="space-y-3">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                createPlaylist(newPlaylistName);
+                setNewPlaylistName('');
+              }}
+              className="flex gap-2"
+            >
+              <input
+                type="text"
+                value={newPlaylistName}
+                onChange={(e) => setNewPlaylistName(e.target.value)}
+                placeholder="New playlist, e.g. Grade 2 warm-ups"
+                className="flex-1 min-w-0 px-3 py-2 bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded-2xl text-xs"
+              />
+              <button
+                type="submit"
+                disabled={!newPlaylistName.trim()}
+                className="px-3 py-2 rounded-2xl bg-rose-600 hover:bg-rose-700 disabled:opacity-40 text-white text-xs font-bold flex items-center gap-1"
+              >
+                <Plus className="w-4 h-4" /> Create
+              </button>
+            </form>
+
+            {playlists.length === 0 ? (
+              <p className="p-4 text-xs text-stone-500 bg-white dark:bg-stone-900 rounded-2xl border border-stone-200 dark:border-stone-800">
+                No playlists yet. Name one above, then add videos with the{' '}
+                <ListPlus className="inline w-3.5 h-3.5" /> button on any video.
+              </p>
+            ) : (
+              <div className="space-y-1.5">
+                {playlists.map((pl) => (
+                  <button
+                    key={pl.id}
+                    onClick={() => setSelectedPlaylistId(pl.id)}
+                    className={`w-full text-left px-3 py-2.5 rounded-2xl border flex items-center gap-2 text-xs transition-all ${
+                      selectedPlaylist?.id === pl.id
+                        ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-400 text-rose-700 dark:text-rose-300'
+                        : 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300 hover:border-stone-300'
+                    }`}
+                  >
+                    <ListVideo className="w-4 h-4 shrink-0" />
+                    <span className="font-bold truncate flex-1">{pl.name}</span>
+                    <span className="text-stone-400 shrink-0">{pl.items.length}</span>
+                    {queue?.playlistId === pl.id && <Play className="w-3.5 h-3.5 fill-current text-rose-600 shrink-0" />}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <div>
+            {selectedPlaylist ? (
+              <div className="rounded-3xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <input
+                    type="text"
+                    value={selectedPlaylist.name}
+                    onChange={(e) => renamePlaylist(selectedPlaylist.id, e.target.value)}
+                    onBlur={(e) => {
+                      if (!e.target.value.trim()) renamePlaylist(selectedPlaylist.id, 'Untitled playlist');
+                    }}
+                    className="flex-1 min-w-[12rem] text-base font-black bg-transparent border-b border-transparent hover:border-stone-300 focus:border-rose-500 focus:outline-none text-stone-900 dark:text-white"
+                    aria-label="Playlist name"
+                  />
+                  <button
+                    onClick={() => startPlaylist(selectedPlaylist)}
+                    className="px-3.5 py-2 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold flex items-center gap-1.5"
+                  >
+                    <Play className="w-4 h-4 fill-current" /> Play all
+                  </button>
+                  <button
+                    onClick={() => startPlaylist(selectedPlaylist, true)}
+                    className="px-3 py-2 rounded-2xl bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-200 text-xs font-bold flex items-center gap-1.5"
+                  >
+                    <Shuffle className="w-4 h-4" /> Shuffle
+                  </button>
+                  <button
+                    onClick={() => deletePlaylist(selectedPlaylist)}
+                    className="p-2 rounded-2xl text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+                    title="Delete playlist"
+                    aria-label="Delete playlist"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
+                </div>
+
+                {selectedPlaylist.items.length === 0 ? (
+                  <p className="text-xs text-stone-500">
+                    Empty. Open your Classroom Library or search results and press <ListPlus className="inline w-3.5 h-3.5" /> on a
+                    video to add it here.
+                  </p>
+                ) : (
+                  <ol className="space-y-2">
+                    {selectedPlaylist.items.map((item, i) => {
+                      const isPlaying =
+                        queue?.playlistId === selectedPlaylist.id && activeVideo.youtubeId === item.youtubeId;
+                      return (
+                        <li
+                          key={item.youtubeId}
+                          className={`flex items-center gap-3 p-2 rounded-2xl border ${
+                            isPlaying
+                              ? 'border-rose-400 bg-rose-50/60 dark:bg-rose-950/30'
+                              : 'border-stone-200 dark:border-stone-800'
+                          }`}
+                        >
+                          <span className="w-5 text-center text-xs font-bold text-stone-400">{i + 1}</span>
+                          <button
+                            onClick={() => startPlaylist(selectedPlaylist, false, i)}
+                            className="relative w-28 shrink-0 aspect-video rounded-xl overflow-hidden bg-black group"
+                            title="Play the playlist from here"
+                          >
+                            <img src={thumbFor(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                            <span className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/0">
+                              <Play className="w-5 h-5 text-white fill-current" />
+                            </span>
+                          </button>
+                          <div className="flex-1 min-w-0">
+                            <p className="text-xs font-bold text-stone-900 dark:text-white line-clamp-2">{item.title}</p>
+                            <p className="text-[11px] text-stone-400 truncate">
+                              {item.channel}
+                              {item.duration ? ` · ${item.duration}` : ''}
+                            </p>
+                          </div>
+                          <div className="flex items-center gap-0.5 shrink-0">
+                            <button
+                              onClick={() => moveItem(selectedPlaylist.id, i, -1)}
+                              disabled={i === 0}
+                              className="p-1.5 rounded-lg text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-800 disabled:opacity-30"
+                              title="Move up"
+                              aria-label="Move up"
+                            >
+                              <ChevronUp className="w-4 h-4" />
+                            </button>
+                            <button
+                              onClick={() => moveItem(selectedPlaylist.id, i, 1)}
+                              disabled={i === selectedPlaylist.items.length - 1}
+                              className="p-1.5 rounded-lg text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-800 disabled:opacity-30"
+                              title="Move down"
+                              aria-label="Move down"
+                            >
+                              <ChevronDown className="w-4 h-4" />
+                            </button>
+                            <button
+                              onClick={() => removeItem(selectedPlaylist.id, i)}
+                              className="p-1.5 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+                              title="Remove from playlist"
+                              aria-label="Remove from playlist"
+                            >
+                              <X className="w-4 h-4" />
+                            </button>
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                )}
+              </div>
+            ) : (
+              <div className="p-8 text-center rounded-3xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-sm text-stone-500">
+                {playlists.length ? 'Pick a playlist on the left.' : 'Create your first playlist on the left.'}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Add to Playlist Modal */}
+      {pickerFor && (
+        <div
+          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setPickerFor(null)}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="bg-white dark:bg-stone-900 rounded-3xl p-6 max-w-sm w-full shadow-2xl border border-stone-200 dark:border-stone-800 space-y-4"
+            role="dialog"
+            aria-label="Add to playlist"
+          >
+            <div className="flex items-start gap-3">
+              <img src={thumbFor(pickerFor)} alt="" className="w-20 aspect-video object-cover rounded-lg shrink-0" />
+              <div className="min-w-0">
+                <h3 className="text-sm font-black text-stone-900 dark:text-white">Add to playlist</h3>
+                <p className="text-[11px] text-stone-500 line-clamp-2">{pickerFor.title}</p>
+              </div>
+            </div>
+
+            {playlists.length > 0 && (
+              <div className="space-y-1.5 max-h-64 overflow-y-auto">
+                {playlists.map((pl) => {
+                  const has = pl.items.some((i) => i.youtubeId === pickerFor.youtubeId);
+                  return (
+                    <label
+                      key={pl.id}
+                      className="flex items-center gap-2.5 px-3 py-2 rounded-xl border border-stone-200 dark:border-stone-800 text-xs cursor-pointer hover:bg-stone-50 dark:hover:bg-stone-800"
+                    >
+                      <input
+                        type="checkbox"
+                        checked={has}
+                        onChange={() => togglePlaylistItem(pl.id, pickerFor)}
+                        className="accent-rose-600 w-4 h-4"
+                      />
+                      <span className="font-bold flex-1 truncate text-stone-800 dark:text-stone-200">{pl.name}</span>
+                      <span className="text-stone-400">{pl.items.length}</span>
+                    </label>
+                  );
+                })}
+              </div>
+            )}
+
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                createPlaylist(newPlaylistName, pickerFor);
+                setNewPlaylistName('');
+              }}
+              className="flex gap-2"
+            >
+              <input
+                type="text"
+                value={newPlaylistName}
+                onChange={(e) => setNewPlaylistName(e.target.value)}
+                placeholder="New playlist name"
+                className="flex-1 min-w-0 px-3 py-2 bg-stone-50 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 rounded-xl text-xs"
+              />
+              <button
+                type="submit"
+                disabled={!newPlaylistName.trim()}
+                className="px-3 py-2 rounded-xl bg-rose-600 disabled:opacity-40 text-white text-xs font-bold"
+              >
+                Create
+              </button>
+            </form>
+
+            <div className="flex justify-end">
+              <button
+                onClick={() => setPickerFor(null)}
+                className="px-4 py-2 rounded-xl bg-stone-900 dark:bg-stone-100 text-white dark:text-stone-900 text-xs font-bold"
+              >
+                Done
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Add Custom Video Modal */}
       {isAddOpen && (
