@@ -131,37 +131,73 @@ export function Slider({
   );
 }
 
-/** Level meter that reads an analyser ~30x/s without re-rendering React. */
+/**
+ * One requestAnimationFrame loop shared by every meter, so twenty tracks cost one callback per frame
+ * and all meters move in step at the display's own refresh rate (60, 90 or 120 Hz).
+ */
+const frameSubs = new Set<(now: number) => void>();
+let frameRaf = 0;
+function frameLoop(now: number) {
+  frameRaf = frameSubs.size ? requestAnimationFrame(frameLoop) : 0;
+  for (const fn of frameSubs) fn(now);
+}
+export function onEveryFrame(fn: (now: number) => void): () => void {
+  frameSubs.add(fn);
+  if (!frameRaf) frameRaf = requestAnimationFrame(frameLoop);
+  return () => {
+    frameSubs.delete(fn);
+    if (!frameSubs.size && frameRaf) {
+      cancelAnimationFrame(frameRaf);
+      frameRaf = 0;
+    }
+  };
+}
+
+/** Meter ballistics: rises instantly, falls smoothly (dB per second), peak marker holds then falls. */
+export class MeterBallistics {
+  level = -90;
+  hold = -90;
+  private holdAt = 0;
+  private last = 0;
+  clipUntil = 0;
+  constructor(
+    private fall = 26,
+    private holdMs = 900,
+  ) {}
+  update(peak: number, now: number) {
+    const dt = this.last ? Math.min(0.1, (now - this.last) / 1000) : 0;
+    this.last = now;
+    const db = peak > 1e-5 ? 20 * Math.log10(peak) : -90;
+    this.level = Math.max(db, this.level - this.fall * dt);
+    if (db >= this.hold) {
+      this.hold = db;
+      this.holdAt = now;
+    } else if (now - this.holdAt > this.holdMs) this.hold = Math.max(this.level, this.hold - this.fall * 0.8 * dt);
+    if (peak >= 0.99) this.clipUntil = now + 1500;
+  }
+}
+
+/** Level meter that reads an analyser every frame without re-rendering React. */
 export function Meter({ read, vertical, className }: { read: () => number; vertical?: boolean; className?: string }) {
   const bar = useRef<HTMLDivElement>(null);
   const clip = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    let raf = 0;
-    let last = 0;
-    let held = 0;
-    let clipUntil = 0;
-    const tick = (t: number) => {
-      raf = requestAnimationFrame(tick);
-      if (t - last < 33) return;
-      last = t;
-      const peak = read();
-      held = Math.max(peak, held * 0.85);
-      const db = held > 0 ? 20 * Math.log10(held) : -90;
-      const f = Math.max(0, Math.min(1, (db + 54) / 54));
-      if (bar.current) {
-        if (vertical) bar.current.style.height = `${f * 100}%`;
-        else bar.current.style.width = `${f * 100}%`;
-        bar.current.style.background = db > -1 ? '#f43f5e' : db > -9 ? '#fbbf24' : '#34d399';
+    const b = new MeterBallistics();
+    let lastF = -1;
+    return onEveryFrame((t) => {
+      b.update(read(), t);
+      const f = Math.max(0, Math.min(1, (b.level + 54) / 54));
+      if (bar.current && Math.abs(f - lastF) > 0.001) {
+        lastF = f;
+        bar.current.style.transform = vertical ? `scaleY(${f})` : `scaleX(${f})`;
+        bar.current.style.background = b.level > -1 ? '#f43f5e' : b.level > -9 ? '#fbbf24' : '#34d399';
       }
-      if (peak >= 0.99) clipUntil = t + 1500;
-      if (clip.current) clip.current.style.opacity = t < clipUntil ? '1' : '0';
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
+      if (clip.current) clip.current.style.opacity = t < b.clipUntil ? '1' : '0';
+    });
   }, [read, vertical]);
   return (
     <div className={cx('relative overflow-hidden rounded-sm bg-slate-950', vertical ? 'w-2' : 'h-1.5', className)} aria-hidden>
-      <div ref={bar} className={cx('absolute bottom-0 left-0', vertical ? 'w-full' : 'h-full')} />
+      <div ref={bar} className={cx('absolute bottom-0 left-0 will-change-transform', vertical ? 'h-full w-full origin-bottom' : 'h-full w-full origin-left')} style={{ transform: vertical ? 'scaleY(0)' : 'scaleX(0)' }} />
       <div ref={clip} className={cx('absolute bg-rose-500 opacity-0', vertical ? 'top-0 h-1 w-full' : 'right-0 h-full w-1')} />
     </div>
   );
@@ -412,6 +448,141 @@ export function Fader({
         style={{ height: CAP, top: `calc(${1 - t} * (100% - ${CAP}px))` }}
       >
         <div className="h-0.5 w-full" style={{ background: accent }} />
+      </div>
+    </div>
+  );
+}
+
+const LF_CAP = 9; // fader cap width in px
+
+/**
+ * Small horizontal volume fader for a track header, with the track's live level shown inside its
+ * groove (same taper as the mixer faders, so sound at full scale reaches the 0 dB mark).
+ * The meter runs every animation frame and never re-renders React.
+ */
+export function LevelFader({
+  value,
+  onChange,
+  onCommit,
+  read,
+  label,
+  defaultValue = 0,
+  className,
+}: {
+  value: number;
+  onChange: (db: number) => void;
+  onCommit?: () => void;
+  read: () => number;
+  label: string;
+  defaultValue?: number;
+  className?: string;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const fill = useRef<HTMLDivElement>(null);
+  const peak = useRef<HTMLDivElement>(null);
+  const clip = useRef<HTMLDivElement>(null);
+  const drag = useRef<{ x: number; t: number; w: number } | null>(null);
+  const t = dbToTravel(value);
+  const set = (travel: number) => onChange(Math.round(travelToDb(Math.max(0, Math.min(1, travel))) * 10) / 10);
+
+  useEffect(() => {
+    const b = new MeterBallistics();
+    let lastL = -1;
+    let lastH = -1;
+    let lastClip = false;
+    return onEveryFrame((now) => {
+      b.update(read(), now);
+      const l = b.level <= -60 ? 0 : dbToTravel(b.level);
+      const h = b.hold <= -60 ? 0 : dbToTravel(b.hold);
+      if (fill.current && Math.abs(l - lastL) > 0.0005) {
+        lastL = l;
+        fill.current.style.clipPath = `inset(0 ${((1 - l) * 100).toFixed(2)}% 0 0)`;
+      }
+      if (peak.current && Math.abs(h - lastH) > 0.0005) {
+        lastH = h;
+        peak.current.style.left = `${(h * 100).toFixed(2)}%`;
+        peak.current.style.opacity = h > 0.01 ? '1' : '0';
+        peak.current.style.background = b.hold > -0.5 ? '#f43f5e' : b.hold > -9 ? '#fde68a' : '#d1fae5';
+      }
+      const c = now < b.clipUntil;
+      if (clip.current && c !== lastClip) {
+        lastClip = c;
+        clip.current.style.opacity = c ? '1' : '0';
+      }
+    });
+  }, [read]);
+
+  const z = (db: number) => `${(dbToTravel(db) * 100).toFixed(1)}%`;
+  const gradient = `linear-gradient(to right, #059669 0%, #34d399 ${z(-12)}, #fbbf24 ${z(-6)}, #fb923c ${z(-1)}, #f43f5e ${z(0)}, #f43f5e 100%)`;
+
+  return (
+    <div
+      ref={ref}
+      role="slider"
+      tabIndex={0}
+      aria-label={label}
+      aria-orientation="horizontal"
+      aria-valuemin={-60}
+      aria-valuemax={6}
+      aria-valuenow={value}
+      aria-valuetext={fmtDb(value)}
+      title={`${label}: ${fmtDb(value)} (drag; Shift = fine; double-click = 0 dB)`}
+      data-testid="track-level-fader"
+      className={cx('relative h-4 cursor-ew-resize touch-none select-none rounded outline-none focus-visible:ring-2 focus-visible:ring-sky-400', className)}
+      onPointerDown={(e) => {
+        const r = ref.current!.getBoundingClientRect();
+        const w = Math.max(1, r.width - LF_CAP);
+        const capLeft = r.left + t * w;
+        e.currentTarget.setPointerCapture(e.pointerId);
+        if (e.clientX < capLeft - 2 || e.clientX > capLeft + LF_CAP + 2) {
+          const nt = (e.clientX - r.left - LF_CAP / 2) / w;
+          set(nt);
+          drag.current = { x: e.clientX, t: Math.max(0, Math.min(1, nt)), w };
+        } else drag.current = { x: e.clientX, t, w };
+      }}
+      onPointerMove={(e) => {
+        const d = drag.current;
+        if (!d) return;
+        set(d.t + ((e.clientX - d.x) / d.w) * (e.shiftKey ? 0.2 : 1));
+      }}
+      onPointerUp={() => {
+        if (!drag.current) return;
+        drag.current = null;
+        onCommit?.();
+      }}
+      onPointerCancel={() => {
+        if (!drag.current) return;
+        drag.current = null;
+        onCommit?.();
+      }}
+      onDoubleClick={() => {
+        onChange(defaultValue);
+        onCommit?.();
+      }}
+      onKeyDown={(e) => {
+        const up = e.key === 'ArrowUp' || e.key === 'ArrowRight';
+        const down = e.key === 'ArrowDown' || e.key === 'ArrowLeft';
+        if (!up && !down) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const step = e.shiftKey ? 3 : 0.5;
+        onChange(Math.max(-60, Math.min(6, value + (up ? step : -step))));
+      }}
+      onKeyUp={(e) => ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key) && onCommit?.()}
+    >
+      {/* groove with the live level inside it */}
+      <div className="pointer-events-none absolute inset-x-0 top-1/2 h-2 -translate-y-1/2 overflow-hidden rounded-sm bg-slate-950 ring-1 ring-slate-700/80">
+        <div ref={fill} className="absolute inset-0 will-change-[clip-path]" style={{ background: gradient, clipPath: 'inset(0 100% 0 0)' }} />
+        <div ref={peak} className="absolute inset-y-0 w-0.5 -translate-x-1/2 opacity-0" />
+        <div className="absolute inset-y-0 w-px bg-slate-400/60" style={{ left: z(0) }} />
+        <div ref={clip} className="absolute inset-y-0 right-0 w-1 bg-rose-500 opacity-0" />
+      </div>
+      {/* cap */}
+      <div
+        className="pointer-events-none absolute top-0 flex h-4 items-center justify-center rounded-[3px] border border-slate-950/70 bg-gradient-to-r from-slate-200 via-slate-300 to-slate-400 shadow-[0_1px_3px_rgba(0,0,0,.6)]"
+        style={{ width: LF_CAP, left: `calc(${t} * (100% - ${LF_CAP}px))` }}
+      >
+        <div className="h-2.5 w-px bg-slate-700" />
       </div>
     </div>
   );

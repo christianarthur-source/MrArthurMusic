@@ -52,6 +52,109 @@ export const SYNTH_PRESETS: InstrumentDescriptor[] = [
 ];
 
 const mtof = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
+
+/**
+ * Loudness matching. Sample sets from different sources were recorded at very different levels
+ * (about 24 dB apart), so every sampled instrument is measured once when it loads and turned up or
+ * down to the same loudness: the loudest 50 ms (RMS) in the first 1.5 s of each sample, median over
+ * the middle of the keyboard (or every pad of a drum kit). Grand Piano sits at about the target, so
+ * the default sound barely changes.
+ */
+export const LOUDNESS_TARGET_DB = -15;
+const LOUDNESS_MAX_BOOST_DB = 30;
+const LOUDNESS_MAX_CUT_DB = -15;
+
+/** Loudest 50 ms RMS in the first 1.5 s (power averaged over channels, so out-of-phase stereo is not under-read). */
+export function sampleLoudness(channels: Float32Array[], sampleRate: number): { rms: number; peak: number } {
+  const n = Math.min(channels[0]?.length ?? 0, Math.round(sampleRate * 1.5));
+  const w = Math.max(1, Math.round(sampleRate * 0.05));
+  const hop = Math.max(1, w >> 1);
+  const nCh = Math.max(1, channels.length);
+  let best = 0;
+  let peak = 0;
+  for (let s = 0; s < Math.max(1, n - w); s += hop) {
+    let sum = 0;
+    const end = Math.min(n, s + w);
+    for (const d of channels) {
+      for (let i = s; i < end; i++) {
+        const v = d[i];
+        sum += v * v;
+        const a = v < 0 ? -v : v;
+        if (a > peak) peak = a;
+      }
+    }
+    best = Math.max(best, Math.sqrt(sum / (nCh * Math.max(1, end - s))));
+  }
+  return { rms: best, peak };
+}
+
+/** Linear gain that brings a set of samples to LOUDNESS_TARGET_DB without pushing any peak past full scale. */
+export function matchLoudness(samples: Map<number, { channels: Float32Array[]; sampleRate: number }>, kind: 'melodic' | 'drumkit'): number {
+  let keys = [...samples.keys()];
+  if (kind === 'melodic') {
+    const mid = keys.filter((k) => k >= 45 && k <= 79);
+    if (mid.length) keys = mid;
+  }
+  const measured = keys.map((k) => sampleLoudness(samples.get(k)!.channels, samples.get(k)!.sampleRate)).filter((m) => m.rms > 1e-5);
+  if (!measured.length) return 1;
+  const rms = measured.map((m) => m.rms).sort((a, b) => a - b);
+  const median = rms.length % 2 ? rms[rms.length >> 1] : (rms[rms.length / 2 - 1] + rms[rms.length / 2]) / 2;
+  const db = Math.max(LOUDNESS_MAX_CUT_DB, Math.min(LOUDNESS_MAX_BOOST_DB, LOUDNESS_TARGET_DB - 20 * Math.log10(median)));
+  let gain = Math.pow(10, db / 20);
+  const peak = Math.max(...measured.map((m) => m.peak));
+  if (peak * gain > 1) gain = Math.max(Math.pow(10, LOUDNESS_MAX_CUT_DB / 20), 1 / peak);
+  return gain;
+}
+
+/**
+ * Melodic sets: one gain per sample, so an instrument is just as loud low and high on the keyboard
+ * (some sets were recorded 25 dB softer at the bottom). Drum kits keep ONE gain for the whole kit,
+ * so the balance between kick, snare and cymbals stays as recorded.
+ */
+export function loudnessGains(samples: Map<number, { channels: Float32Array[]; sampleRate: number }>, kind: 'melodic' | 'drumkit'): Map<number, number> {
+  if (kind === 'drumkit') {
+    const g = kitGain(samples);
+    return new Map([...samples.keys()].map((k) => [k, g]));
+  }
+  return new Map([...samples].map(([k, v]) => [k, matchLoudness(new Map([[k, v]]), kind)]));
+}
+
+/** Beat loudness a kit is brought to (RMS of one bar of kick, snare and eighth-note hi-hat). */
+export const KIT_TARGET_DB = -21;
+
+/**
+ * Drum kits are levelled on what students actually hear: one bar at 100 BPM of kick on 1 and 3,
+ * snare on 2 and 4, and hi-hat eighths (velocity 80). Pads ring for very different lengths, so this
+ * uses each pad's whole energy, not its loudest moment. Missing pads fall back to GM neighbours.
+ */
+export function kitGain(samples: Map<number, { channels: Float32Array[]; sampleRate: number }>): number {
+  let peak = 0;
+  const energy = (k: number[]) => {
+    const hit = k.find((n) => samples.has(n));
+    if (hit === undefined) return 0;
+    const { channels, sampleRate } = samples.get(hit)!;
+    for (const d of channels) for (let i = 0; i < d.length; i++) peak = Math.max(peak, Math.abs(d[i]));
+    const n = Math.min(channels[0].length, Math.round(sampleRate * 2.4));
+    let sum = 0;
+    for (const d of channels) for (let i = 0; i < n; i++) sum += d[i] * d[i];
+    return sum / channels.length / sampleRate; // energy in "full-scale seconds"
+  };
+  const v = velGain(100) * 0.9;
+  const h = velGain(80) * 0.9;
+  const total = 2 * energy([36, 35]) * v * v + 2 * energy([38, 40, 37]) * v * v + 8 * energy([42, 44, 46]) * h * h;
+  if (total <= 1e-9) return 1;
+  const rms = Math.sqrt(total / 2.4);
+  const db = Math.max(LOUDNESS_MAX_CUT_DB, Math.min(LOUDNESS_MAX_BOOST_DB, KIT_TARGET_DB - 20 * Math.log10(rms)));
+  let gain = Math.pow(10, db / 20);
+  // Kick, snare and hi-hat may reach about +3 dB over full scale at velocity 127: the track fader and the
+  // master's summing headroom and limiter take care of that, and very spiky kits still get loud enough.
+  const KIT_PEAK_MAX = 1.4;
+  if (peak * gain * 0.9 > KIT_PEAK_MAX) gain = Math.max(Math.pow(10, LOUDNESS_MAX_CUT_DB / 20), KIT_PEAK_MAX / (peak * 0.9));
+  return gain;
+}
+
+/** Synth presets: hand-set trims so each sits at the same loudness as the matched samples. */
+const SYNTH_TRIM: Record<string, number> = { lead: 0.54, bass: 0.7, pad: 0.62, pluck: 0.57 };
 const velGain = (v: number) => Math.pow(v / 127, 1.6);
 
 class SynthInstrument implements PlayableInstrument {
@@ -77,7 +180,7 @@ class SynthInstrument implements PlayableInstrument {
       o.connect(filt);
       oscs.push(o);
     };
-    const peak = velGain(velocity) * 0.22;
+    const peak = velGain(velocity) * 0.22 * (SYNTH_TRIM[this.preset] ?? 1);
     let attack = 0.004;
     let sustain = peak * 0.7;
     switch (this.preset) {
@@ -134,6 +237,8 @@ class SampledInstrument implements PlayableInstrument {
     readonly id: string,
     readonly kind: 'melodic' | 'drumkit',
     protected samples: Map<number, AudioBuffer>,
+    /** Loudness-matching gain per sample key (see loudnessGains); missing keys play at 1. */
+    readonly levels: Map<number, number> = new Map(),
   ) {
     this.notes = [...samples.keys()].sort((a, b) => a - b);
     this.release = kind === 'drumkit' ? 0 : 0.25;
@@ -176,7 +281,7 @@ class SampledInstrument implements PlayableInstrument {
     const rate = this.kind === 'drumkit' ? 1 : Math.pow(2, (pitch - root) / 12);
     src.playbackRate.value = rate;
     const amp = ctx.createGain();
-    const g = velGain(velocity) * (this.kind === 'drumkit' ? 0.9 : 0.8);
+    const g = velGain(velocity) * (this.kind === 'drumkit' ? 0.9 : 0.8) * (this.levels.get(root) ?? 1);
     amp.gain.setValueAtTime(0, when);
     amp.gain.linearRampToValueAtTime(g, when + 0.002);
     src.connect(amp).connect(dest);
@@ -453,6 +558,7 @@ export class InstrumentBank {
       }),
     );
     if (samples.size === 0) return new SynthInstrument(id, 'lead');
-    return new SampledInstrument(id, def.kind, samples);
+    const measure = new Map([...samples].map(([k, b]) => [k, { channels: Array.from({ length: b.numberOfChannels }, (_, c) => b.getChannelData(c)), sampleRate: b.sampleRate }]));
+    return new SampledInstrument(id, def.kind, samples, loudnessGains(measure, def.kind));
   }
 }

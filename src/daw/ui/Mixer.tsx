@@ -20,7 +20,7 @@ export function Mixer() {
 
 function Strip({ track }: { track: Track }) {
   const s = useStudio();
-  const buf = useMemo(() => new Float32Array(512), []);
+  const buf = useMemo(() => new Float32Array(1024), []);
   const read = useCallback(() => s.engine.meterLevel(s.engine.graph.strip(track.id)?.meter, buf), [s, track.id, buf]);
   const live = (patch: Partial<Track>) => {
     s.store.beginGesture();

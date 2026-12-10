@@ -96,7 +96,7 @@ export class TrackStrip {
     this.chainOut.connect(this.volume).connect(this.pan).connect(this.muteGain).connect(dest);
     this.meter = withMeter ? ctx.createAnalyser() : null;
     if (this.meter) {
-      this.meter.fftSize = 512;
+      this.meter.fftSize = 1024; // covers a whole 60 Hz frame, so short hits are not missed
       this.muteGain.connect(this.meter);
     }
     this.volume.gain.value = dbToGain(track.volumeDb);

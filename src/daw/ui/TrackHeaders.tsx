@@ -5,7 +5,7 @@ import { automatableTargets, automationTargetInfo } from '../model/automation';
 import * as ops from '../model/ops';
 import { Track } from '../model/types';
 import { addTrack, removeTrack } from './actions';
-import { cx, EditableText, fmtDb, fmtPan, leaveWithMouse, Meter, SmallToggle, Slider, useMenuDismiss } from './controls';
+import { cx, EditableText, fmtPan, LevelFader, leaveWithMouse, SmallToggle, Slider, useMenuDismiss } from './controls';
 import { useProject, useStudio, useUi } from './studio';
 import { computeRows, HEADER_W, RULER_H } from './timeline/layout';
 
@@ -112,7 +112,7 @@ function TrackHeader({ track, height, selected, instruments, index, count }: { t
   const [menu, setMenu] = useState(false);
   useMenuDismiss(menu, () => setMenu(false));
   const update = (label: string, patch: Partial<Track>, key?: string) => s.store.exec(label, (p) => ops.updateTrack(p, track.id, patch), key);
-  const meterBuf = useMemo(() => new Float32Array(512), []);
+  const meterBuf = useMemo(() => new Float32Array(1024), []);
   const readMeter = useCallback(() => s.engine.meterLevel(s.engine.graph.strip(track.id)?.meter, meterBuf), [s, track.id, meterBuf]);
   const compact = height < 64;
   const assets = useProject((p) => p.assets);
@@ -181,15 +181,11 @@ function TrackHeader({ track, height, selected, instruments, index, count }: { t
           </div>
         )}
         <div className="flex items-center gap-1.5">
-          <Slider
-            label="Volume"
+          <LevelFader
+            label={`${track.name} volume`}
             className="min-w-0 flex-1"
-            min={-60}
-            max={6}
-            step={0.5}
             value={track.volumeDb}
-            defaultValue={0}
-            format={fmtDb}
+            read={readMeter}
             onChange={(v) => {
               s.store.beginGesture();
               s.store.preview((p) => ops.updateTrack(p, track.id, { volumeDb: v }));
@@ -212,7 +208,6 @@ function TrackHeader({ track, height, selected, instruments, index, count }: { t
             onCommit={() => s.store.commitGesture('Change pan')}
           />
         </div>
-        <Meter read={readMeter} />
       </div>
       {menu && (
         <div data-menu-root className="absolute right-1 top-7 z-50 w-56 rounded-xl border border-slate-700 bg-slate-900 p-1 text-sm shadow-xl" onPointerLeave={leaveWithMouse(() => setMenu(false))}>

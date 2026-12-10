@@ -396,6 +396,68 @@ function drawLane(ctx: CanvasRenderingContext2D, track: Track, target: string, x
   }
 }
 
+/**
+ * The MIDI clip that is being recorded right now, drawn every frame on the playhead overlay so
+ * students see their notes appear as they play (the real clip is created when recording stops).
+ */
+export function drawRecordingTake(
+  ctx: CanvasRenderingContext2D,
+  take: { startTick: number; notes: { pitch: number; start: number; length: number }[] },
+  color: string,
+  nowTick: number,
+  rowY: number,
+  rowH: number,
+  scrollX: number,
+  pxPerBeat: number,
+  W: number,
+) {
+  const x = (t: number) => (t * pxPerBeat) / PPQ - scrollX;
+  const x0 = x(take.startTick);
+  const x1 = Math.max(x0 + 4, x(nowTick));
+  if (x1 < -2 || x0 > W + 2) return;
+  const y = rowY + 2;
+  const h = rowH - 4;
+  ctx.save();
+  ctx.fillStyle = hexA(color, 0.3);
+  roundRect(ctx, x0, y, x1 - x0, h, 5);
+  ctx.fill();
+  ctx.save();
+  roundRect(ctx, x0, y, x1 - x0, h, 5);
+  ctx.clip();
+  ctx.fillStyle = 'rgba(244,63,94,0.85)';
+  ctx.fillRect(Math.max(x0, -2), y, Math.min(x1, W + 2) - Math.max(x0, -2), 15);
+  ctx.fillStyle = '#fff';
+  ctx.font = '600 11px Inter, system-ui, sans-serif';
+  const n = take.notes.length;
+  ctx.fillText(`● Recording${n ? ` · ${n} note${n === 1 ? '' : 's'}` : ''}`, Math.max(x0, 0) + 6, y + 11, Math.max(0, x1 - Math.max(x0, 0) - 10));
+  const ny0 = y + 16;
+  const nhAll = h - 17;
+  if (n && nhAll >= 6) {
+    let lo = 127;
+    let hi = 0;
+    for (const note of take.notes) {
+      lo = Math.min(lo, note.pitch);
+      hi = Math.max(hi, note.pitch);
+    }
+    const range = Math.max(12, hi - lo + 1);
+    const nh = Math.max(2, Math.min(6, nhAll / range));
+    ctx.fillStyle = hexA(color, 1);
+    for (const note of take.notes) {
+      const a = x(take.startTick + note.start);
+      const b = x(take.startTick + note.start + note.length);
+      if (b < -2 || a > W + 2) continue;
+      const ny = ny0 + nhAll - 2 - ((note.pitch - lo + (range - (hi - lo + 1)) / 2) / range) * (nhAll - 4) - nh;
+      ctx.fillRect(a, ny, Math.max(2, b - a - 1), nh);
+    }
+  }
+  ctx.restore();
+  ctx.strokeStyle = 'rgba(244,63,94,0.95)';
+  ctx.lineWidth = 1.5;
+  roundRect(ctx, x0 + 0.5, y + 0.5, x1 - x0 - 1, h - 1, 5);
+  ctx.stroke();
+  ctx.restore();
+}
+
 function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
   const rr = Math.max(0, Math.min(r, w / 2, h / 2));
   ctx.beginPath();

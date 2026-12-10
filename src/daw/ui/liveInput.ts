@@ -106,6 +106,21 @@ export class LiveInput {
     take.notes.push({ id: newId('n'), pitch, start: Math.round(start - take.startTick), length: Math.round(end - start), velocity: o.velocity });
   }
 
+  /**
+   * The take as it is being played, for drawing the clip while it records: finished notes plus the
+   * keys still held (their length grows up to `nowTick`). Ticks are relative to the take's start.
+   */
+  takeView(nowTick: number): { trackId: string; startTick: number; notes: { pitch: number; start: number; length: number }[] } | null {
+    const t = this.take;
+    if (!t) return null;
+    const notes: { pitch: number; start: number; length: number }[] = t.notes.slice();
+    for (const [pitch, o] of t.open) {
+      const start = Math.max(o.start, t.startTick);
+      if (nowTick > start) notes.push({ pitch, start: start - t.startTick, length: nowTick - start });
+    }
+    return { trackId: t.trackId, startTick: t.startTick, notes };
+  }
+
   get recordingMidi() {
     return !!this.take;
   }

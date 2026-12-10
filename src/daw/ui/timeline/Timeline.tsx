@@ -6,7 +6,7 @@ import { AutomationPoint, PPQ, Project, Region } from '../../model/types';
 import { addLoop, copy, cut, deleteSelection, duplicate, importFiles, paste, snap, splitAt, zoom } from '../actions';
 import { useProject, useStudio, useUi } from '../studio';
 import { useTheme } from '../theme';
-import { COLORS, drawTimeline, laneValueToY, laneYToValue, View } from './draw';
+import { COLORS, drawRecordingTake, drawTimeline, laneValueToY, laneYToValue, View } from './draw';
 import { computeRows, contentHeight, Row, rowAt, ticksToPx } from './layout';
 import { Ruler } from './Ruler';
 
@@ -92,7 +92,11 @@ export function Timeline() {
     return () => cancelAnimationFrame(raf);
   }, [project, rows, view, size, assetTick, s, theme]);
 
+  const rowsRef = useRef(rows);
+  rowsRef.current = rows;
+
   // Playhead overlay: reads the audio clock every frame; never drives audio.
+  // While a MIDI take records, the clip being played is drawn here too, so it grows live.
   useEffect(() => {
     const c = overlay.current;
     if (!c) return;
@@ -113,11 +117,17 @@ export function Timeline() {
       if (s.engine.state === 'playing' && p.editor.followPlayhead && !drag.current && (px > u.timelineWidth * 0.92 || px < 0)) {
         s.ui.set({ scrollX: Math.max(0, u.scrollX + px - u.timelineWidth * 0.1) });
       }
-      if (Math.abs(px - lastX) < 0.25) return;
-      lastX = px;
+      const take = u.recording ? s.live.takeView(tick) : null;
+      if (!take && Math.abs(px - lastX) < 0.25) return;
+      lastX = take ? -1 : px;
       const g = c.getContext('2d')!;
       g.setTransform(dpr, 0, 0, dpr, 0, 0);
       g.clearRect(0, 0, size.w, size.h);
+      if (take) {
+        const row = rowsRef.current.find((r) => r.kind === 'track' && r.trackId === take.trackId);
+        const track = p.tracks.find((t) => t.id === take.trackId);
+        if (row && track) drawRecordingTake(g, take, track.color, tick, row.y - u.scrollY, row.h, u.scrollX, p.editor.pxPerBeat, size.w);
+      }
       if (px >= -1 && px <= size.w + 1) {
         g.fillStyle = s.ui.get().recording ? '#f43f5e' : COLORS.accent;
         g.fillRect(Math.round(px) - 0.5, 0, 2, size.h);
