@@ -1,6 +1,7 @@
 // Offline support for the Hub. Registered with scope /Hub/, so it never touches the rest of
 // mrarthurmusic.com. Pages are network-first (fresh when online, cached copy offline); built
-// assets under assets/ are cache-first (their filenames change on every build). /api/ calls are never
+// assets under assets/ and the converter's ffmpeg/core/ files are cache-first (their filenames change
+// with every build or version). /api/ calls are never
 // cached. Registered only in production builds (see index.html).
 const CACHE_NAME = 'music-teacher-hub-v3'; // v3 drops any page that was stored under a script/style URL
 const SCOPE = new URL(self.registration.scope);
@@ -41,7 +42,10 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== SCOPE.origin || !url.pathname.startsWith(SCOPE.pathname)) return;
   if (url.pathname.startsWith('/api/')) return;
 
-  if (url.pathname.startsWith(new URL('assets/', SCOPE).pathname)) {
+  // Built assets and the video converter's versioned core files never change under the same name.
+  const coreDir = new URL('ffmpeg/core/', SCOPE).pathname;
+  const isConverterCore = url.pathname.startsWith(coreDir) && !url.pathname.endsWith('/manifest.json');
+  if (url.pathname.startsWith(new URL('assets/', SCOPE).pathname) || isConverterCore) {
     event.respondWith(
       caches.match(request).then((cached) => cached || fetch(request).then((response) => putInCache(request, response)))
     );

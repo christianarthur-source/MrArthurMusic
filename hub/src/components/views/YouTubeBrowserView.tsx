@@ -34,9 +34,36 @@ import {
   X,
   Shuffle,
   Square,
-  SlidersHorizontal
+  SlidersHorizontal,
+  HardDrive,
+  FolderOpen,
+  WifiOff,
+  Wand2,
+  Download,
+  Pencil
 } from 'lucide-react';
 import { YouTubePlayerPane, type YouTubePlayerHandle } from './YouTubePlayerPane';
+import { LocalVideoPane } from './LocalVideoPane';
+import {
+  type LocalVideo,
+  type ConvertStage,
+  type ConvertJob,
+  VIDEO_ACCEPT,
+  listVideos,
+  saveVideo,
+  removeVideo,
+  renameVideo,
+  checkPlayable,
+  convertVideo,
+  prepareConverterOffline,
+  newVideoId,
+  extOf,
+  titleOf,
+  formatBytes,
+  LOCAL_PREFIX,
+  isLocalId,
+  localIdOf
+} from '../../services/videoLibrary';
 
 interface YouTubeVideoItem {
   id: string;
@@ -93,6 +120,21 @@ const formatTime = (seconds: number) => {
 
 const thumbFor = (item: { youtubeId: string; thumbnail?: string }) =>
   item.thumbnail || `https://img.youtube.com/vi/${item.youtubeId}/hqdefault.jpg`;
+
+/** Stand-in picture for a sound file or a My Videos item that is on another device. */
+const LOCAL_THUMB =
+  'data:image/svg+xml;utf8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#1c1917"/>' +
+      '<rect x="125" y="62" width="70" height="56" rx="8" fill="none" stroke="#a8a29e" stroke-width="6"/>' +
+      '<path d="M148 78 L174 90 L148 102 Z" fill="#a8a29e"/></svg>'
+  );
+
+const CONVERT_STAGE_TEXT: Record<ConvertStage, string> = {
+  loading: 'Getting the converter ready',
+  checking: 'Reading the file',
+  converting: 'Converting to MP4'
+};
 
 const DEFAULT_VIDEOS: YouTubeVideoItem[] = [
   {
@@ -208,7 +250,7 @@ export const YouTubeBrowserView: React.FC = () => {
     notes: 'Calm background music for arrival, work time and clean-up.'
   });
 
-  const [mainTab, setMainTab] = useRememberedState<'search' | 'library' | 'playlists'>('youtube.mainTab', 'library');
+  const [mainTab, setMainTab] = useRememberedState<'search' | 'library' | 'local' | 'playlists'>('youtube.mainTab', 'library');
   const [searchQuery, setSearchQuery] = useRememberedState('youtube.search', 'Boomwhackers elementary music');
   const [isSearching, setIsSearching] = useState(false);
   const [searchResults, setSearchResults] = useRememberedState<YouTubeSearchResult[]>('youtube.results', []);
@@ -281,6 +323,221 @@ export const YouTubeBrowserView: React.FC = () => {
   const [pickerFor, setPickerFor] = useState<PlaylistItem | null>(null);
   const [newPlaylistName, setNewPlaylistName] = useState('');
 
+  // My Videos: files from this device (IndexedDB), playable with no internet or when YouTube is blocked
+  const [localVideos, setLocalVideos] = useState<LocalVideo[]>([]);
+  const refreshLocal = () => listVideos().then(setLocalVideos).catch(() => {});
+  useEffect(() => {
+    refreshLocal();
+  }, []);
+  const localById = new Map(localVideos.map((v) => [v.id, v]));
+  const fileInput = useRef<HTMLInputElement>(null);
+  const playAfterImport = useRef(false);
+  const [importing, setImporting] = useState<{
+    name: string;
+    index: number;
+    total: number;
+    stage: ConvertStage | 'opening';
+    ratio: number;
+  } | null>(null);
+  const convertJob = useRef<ConvertJob | null>(null);
+  const [dragOver, setDragOver] = useState(false);
+  const [renamingId, setRenamingId] = useState<string | null>(null);
+  const [storageInfo, setStorageInfo] = useState<{ used: number; free: number } | null>(null);
+  const [converterReady, setConverterReady] = useState<boolean | null>(null);
+  const [online, setOnline] = useState(() => navigator.onLine);
+  useEffect(() => {
+    const on = () => setOnline(true);
+    const off = () => setOnline(false);
+    window.addEventListener('online', on);
+    window.addEventListener('offline', off);
+    return () => {
+      window.removeEventListener('online', on);
+      window.removeEventListener('offline', off);
+    };
+  }, []);
+  useEffect(() => {
+    navigator.storage
+      ?.estimate?.()
+      .then((e) => setStorageInfo({ used: e.usage || 0, free: Math.max(0, (e.quota || 0) - (e.usage || 0)) }))
+      .catch(() => {});
+  }, [localVideos]);
+  useEffect(() => {
+    // Is the converter already saved for offline use on this device?
+    if (!('caches' in window)) return;
+    const base = `${import.meta.env.BASE_URL}ffmpeg/`;
+    fetch(`${base}core/manifest.json`)
+      .then((r) => r.json())
+      .then(async (m) => {
+        const files = [`${base}core/${m.core}`, ...m.wasmParts.map((p: string) => `${base}core/${p}`)];
+        const hits = await Promise.all(files.map((f) => caches.match(f)));
+        setConverterReady(hits.every(Boolean));
+      })
+      .catch(() => setConverterReady(false));
+  }, []);
+
+  const localVideoItem = (v: LocalVideo) => ({
+    id: 'local-' + v.id,
+    youtubeId: LOCAL_PREFIX + v.id,
+    title: v.title,
+    channel: 'My Videos (this device)',
+    category: 'my video',
+    grade: v.fileType,
+    notes: ''
+  });
+
+  const playLocal = (v: LocalVideo) => chooseVideo(localVideoItem(v));
+
+  /** Adds files to My Videos, converting the ones this browser cannot play. */
+  const importFiles = async (files: File[]) => {
+    if (importing || files.length === 0) return;
+    const added: LocalVideo[] = [];
+    const failed: string[] = [];
+    let sessionOnly = 0;
+    for (let i = 0; i < files.length; i++) {
+      const file = files[i];
+      const base = { name: file.name, index: i + 1, total: files.length };
+      setImporting({ ...base, stage: 'opening', ratio: 0 });
+      try {
+        let blob: Blob = file;
+        let converted = false;
+        let check = await checkPlayable(file, file.name);
+        if (!check.playable) {
+          const job = convertVideo(
+            file,
+            (stage) => setImporting((cur) => (cur ? { ...cur, stage, ratio: 0 } : cur)),
+            (ratio) => setImporting((cur) => (cur ? { ...cur, ratio } : cur))
+          );
+          convertJob.current = job;
+          const result = await job.promise;
+          convertJob.current = null;
+          blob = result.blob;
+          converted = true;
+          check = await checkPlayable(blob, `video.${result.ext}`);
+          if (!check.playable) throw new Error('still not playable');
+        }
+        const video: LocalVideo = {
+          id: newVideoId(),
+          title: titleOf(file.name),
+          fileName: file.name,
+          fileType: (extOf(file.name) || 'video').toUpperCase(),
+          size: blob.size,
+          duration: check.duration,
+          thumbnail: check.thumbnail,
+          audioOnly: check.audioOnly,
+          converted,
+          addedAt: Date.now() + i,
+          blob
+        };
+        if (!(await saveVideo(video))) sessionOnly++;
+        added.push(video);
+      } catch (err) {
+        convertJob.current = null;
+        if ((err as Error).message === 'cancelled') break;
+        console.warn('Could not add video', file.name, err);
+        failed.push(file.name);
+      }
+    }
+    setImporting(null);
+    await refreshLocal();
+    if (added.length) {
+      if (playAfterImport.current) playLocal(added[0]);
+      showToast(
+        added.length === 1 ? `Added "${added[0].title}" to My Videos` : `Added ${added.length} videos to My Videos`,
+        'success'
+      );
+    }
+    playAfterImport.current = false;
+    if (sessionOnly)
+      showToast('This computer is out of storage space, so some videos will only play until you close the Hub.', 'info');
+    if (failed.length) showToast(`Could not open ${failed.join(', ')}. The file may be damaged or protected.`, 'info');
+  };
+
+  /** Re-makes a stored video as MP4 (for files that play without sound or picture). */
+  const reconvertLocal = async (v: LocalVideo) => {
+    if (importing) return;
+    setImporting({ name: v.fileName, index: 1, total: 1, stage: 'loading', ratio: 0 });
+    try {
+      const job = convertVideo(
+        new File([v.blob], v.fileName, { type: v.blob.type }),
+        (stage) => setImporting((cur) => (cur ? { ...cur, stage, ratio: 0 } : cur)),
+        (ratio) => setImporting((cur) => (cur ? { ...cur, ratio } : cur)),
+        true
+      );
+      convertJob.current = job;
+      const result = await job.promise;
+      const check = await checkPlayable(result.blob, `video.${result.ext}`);
+      await saveVideo({
+        ...v,
+        blob: result.blob,
+        size: result.blob.size,
+        converted: true,
+        duration: check.duration || v.duration,
+        thumbnail: check.thumbnail || v.thumbnail,
+        audioOnly: check.audioOnly
+      });
+      await refreshLocal();
+      if (activeVideo.youtubeId === LOCAL_PREFIX + v.id) setActiveVideo({ ...localVideoItem(v) });
+      showToast(`"${v.title}" converted to MP4`, 'success');
+    } catch (err) {
+      if ((err as Error).message !== 'cancelled') showToast(`Could not convert "${v.title}": ${(err as Error).message}`, 'info');
+    } finally {
+      convertJob.current = null;
+      setImporting(null);
+    }
+  };
+
+  const deleteLocal = async (v: LocalVideo) => {
+    const inPlaylists = playlists.some((pl) => pl.items.some((i) => i.youtubeId === LOCAL_PREFIX + v.id));
+    if (
+      !window.confirm(
+        `Remove "${v.title}" from My Videos on this computer?${inPlaylists ? ' It is also taken out of your playlists.' : ''} The original file on your computer is not touched.`
+      )
+    )
+      return;
+    await removeVideo(v.id);
+    if (inPlaylists)
+      updatePlaylists((lists) =>
+        lists.map((pl) => ({ ...pl, items: pl.items.filter((i) => i.youtubeId !== LOCAL_PREFIX + v.id) }))
+      );
+    await refreshLocal();
+    showToast('Removed from My Videos', 'info');
+  };
+
+  const commitRename = async (v: LocalVideo, title: string) => {
+    setRenamingId(null);
+    const clean = title.trim();
+    if (!clean || clean === v.title) return;
+    await renameVideo(v.id, clean);
+    updatePlaylists((lists) =>
+      lists.map((pl) => ({
+        ...pl,
+        items: pl.items.map((i) => (i.youtubeId === LOCAL_PREFIX + v.id ? { ...i, title: clean } : i))
+      }))
+    );
+    if (activeVideo.youtubeId === LOCAL_PREFIX + v.id) setActiveVideo({ ...activeVideo, title: clean });
+    await refreshLocal();
+  };
+
+  const getConverterReady = async () => {
+    setConverterReady(null);
+    try {
+      await prepareConverterOffline();
+      setConverterReady(true);
+      showToast('The video converter is saved on this device and works offline.', 'success');
+    } catch {
+      setConverterReady(false);
+      showToast('Could not download the converter. Check the internet connection and try again.', 'info');
+    }
+  };
+
+  const openFilePicker = (playFirst: boolean) => {
+    playAfterImport.current = playFirst;
+    fileInput.current?.click();
+  };
+
+  const thumbOf = (item: { youtubeId: string; thumbnail?: string }): string =>
+    isLocalId(item.youtubeId) ? localById.get(localIdOf(item.youtubeId))?.thumbnail || LOCAL_THUMB : thumbFor(item);
+
   // Library Filtering
   const [selectedCategory, setSelectedCategory] = useRememberedState<string>('youtube.category', 'all');
   const [libraryFilterQuery, setLibraryFilterQuery] = useRememberedState('youtube.libraryFilter', '');
@@ -347,7 +604,7 @@ export const YouTubeBrowserView: React.FC = () => {
 
   // Search on first visit; after that, the last search and its results are remembered
   useEffect(() => {
-    if (searchResults.length === 0) performLiveSearch(searchQuery || 'Boomwhackers elementary music');
+    if (searchResults.length === 0 && navigator.onLine) performLiveSearch(searchQuery || 'Boomwhackers elementary music');
   }, []);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
@@ -463,6 +720,14 @@ export const YouTubeBrowserView: React.FC = () => {
     }
     playQueueAt({ playlistId: pl.id, name: pl.name, items, index: 0 }, shuffle ? 0 : from);
     showToast(`Playing "${pl.name}"${shuffle ? ' (shuffled)' : ''}`, 'success');
+  };
+
+  const isLocalActive = isLocalId(activeVideo.youtubeId);
+
+  const handleLocalUnavailable = (reason: 'missing' | 'unplayable') => {
+    if (reason !== 'missing' || !queue || !autoAdvance) return;
+    showToast(`"${activeVideo.title}" is on another computer. Skipping to the next video.`, 'info');
+    setTimeout(handleVideoEnded, 1500);
   };
 
   const handleVideoEnded = () => {
@@ -597,7 +862,7 @@ export const YouTubeBrowserView: React.FC = () => {
             </div>
           </div>
           <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 mt-1">
-            Search YouTube directly, play ad-free in distraction-free classroom theater mode, and organize favorite play-alongs.
+            Search YouTube, play ad-free in classroom theater mode, play video files from this computer (even offline), and mix both in playlists.
           </p>
         </div>
 
@@ -622,6 +887,28 @@ export const YouTubeBrowserView: React.FC = () => {
           </button>
 
           <button
+            onClick={() => openFilePicker(true)}
+            disabled={!!importing}
+            className="px-3.5 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-xs font-bold flex items-center gap-1.5 shadow-xs transition-all"
+            title="Play a video or sound file from this computer (works offline and when YouTube is blocked)"
+          >
+            <FolderOpen className="w-4 h-4" />
+            <span>Play a video file</span>
+          </button>
+          <input
+            ref={fileInput}
+            type="file"
+            accept={VIDEO_ACCEPT}
+            multiple
+            className="hidden"
+            onChange={(e) => {
+              const files = Array.from(e.target.files || []);
+              e.target.value = '';
+              importFiles(files);
+            }}
+          />
+
+          <button
             onClick={() => setIsAddOpen(true)}
             className="px-3.5 py-1.5 rounded-xl bg-stone-900 hover:bg-black dark:bg-stone-100 dark:hover:bg-white dark:text-stone-900 text-white text-xs font-bold flex items-center gap-1.5 shadow-xs transition-all"
           >
@@ -635,6 +922,21 @@ export const YouTubeBrowserView: React.FC = () => {
       <div className={`space-y-3 ${isTheaterMode ? 'max-w-6xl mx-auto' : ''}`}>
         {/* The Player Box */}
         <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-black border border-stone-800 aspect-video group">
+          {isLocalActive ? (
+            <LocalVideoPane
+              ref={playerHandle}
+              localId={localIdOf(activeVideo.youtubeId)}
+              title={activeVideo.title}
+              autoplay={activeVideo !== videoOnOpen.current}
+              volume={volume}
+              muted={muted}
+              rate={speed}
+              loop={isLooping}
+              abLoop={abLoop}
+              onEnded={handleVideoEnded}
+              onUnavailable={handleLocalUnavailable}
+            />
+          ) : (
           <YouTubePlayerPane
             ref={playerHandle}
             videoId={activeVideo.youtubeId}
@@ -649,9 +951,10 @@ export const YouTubeBrowserView: React.FC = () => {
             onEnded={handleVideoEnded}
             onApiStatus={setPlayerApiOk}
           />
+          )}
 
           {/* Ad-Block Watermark Badge in top corner */}
-          {adBlockEnabled && (
+          {adBlockEnabled && !isLocalActive && (
             <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-md px-2.5 py-1 rounded-xl text-[10px] font-bold text-emerald-400 border border-emerald-500/30 flex items-center gap-1.5 shadow-md pointer-events-none opacity-85 group-hover:opacity-100 transition-opacity">
               <ShieldCheck className="w-3 h-3 text-emerald-400" />
               <span>Ad-Free Theater</span>
@@ -721,7 +1024,12 @@ export const YouTubeBrowserView: React.FC = () => {
             </button>
 
             {/* Save to library if not already saved */}
-            {!videos.some((v) => v.youtubeId === activeVideo.youtubeId) ? (
+            {isLocalActive ? (
+              <div className="px-3 py-2 rounded-2xl bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 text-xs font-bold flex items-center gap-1.5 border border-sky-200 dark:border-sky-800">
+                <HardDrive className="w-4 h-4" />
+                <span>On this device</span>
+              </div>
+            ) : !videos.some((v) => v.youtubeId === activeVideo.youtubeId) ? (
               <button
                 onClick={() =>
                   handleSaveToLibrary({
@@ -761,6 +1069,7 @@ export const YouTubeBrowserView: React.FC = () => {
               <span className="hidden sm:inline">Playlist</span>
             </button>
 
+            {!isLocalActive && (
             <a
               href={`https://www.youtube.com/watch?v=${activeVideo.youtubeId}`}
               target="_blank"
@@ -770,6 +1079,7 @@ export const YouTubeBrowserView: React.FC = () => {
             >
               <ExternalLink className="w-4 h-4" />
             </a>
+            )}
           </div>
         </div>
 
@@ -882,12 +1192,63 @@ export const YouTubeBrowserView: React.FC = () => {
             {enhancerOn ? 'Enhancer ON' : 'Enhance audio'}
           </button>
 
-          {!playerApiOk && (
+          {!playerApiOk && !isLocalActive && online && (
             <p className="text-[11px] text-amber-700 dark:text-amber-300">
               YouTube's player controls could not load here, so volume, speed and sections are off. Videos still play.
             </p>
           )}
         </div>
+
+        {!isLocalActive && (!online || !playerApiOk) && (
+          <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 flex flex-wrap items-center gap-3 text-xs text-amber-800 dark:text-amber-200">
+            <WifiOff className="w-4 h-4 shrink-0" />
+            <span className="flex-1 min-w-[12rem]">
+              {online
+                ? 'YouTube may be blocked on this network. Videos saved in My Videos still play.'
+                : 'No internet connection, so YouTube videos cannot play. Videos saved in My Videos still play.'}
+            </span>
+            <button
+              onClick={() => setMainTab('local')}
+              className="px-3 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold flex items-center gap-1.5"
+            >
+              <HardDrive className="w-3.5 h-3.5" /> Open My Videos
+            </button>
+          </div>
+        )}
+
+        {importing && (
+          <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800 space-y-2 text-xs text-sky-900 dark:text-sky-100" role="status">
+            <div className="flex items-center gap-2">
+              <RefreshCw className="w-4 h-4 animate-spin shrink-0" />
+              <span className="font-bold truncate flex-1">
+                {importing.total > 1 ? `${importing.index} of ${importing.total}: ` : ''}
+                {importing.name}
+              </span>
+              <span className="shrink-0">
+                {importing.stage === 'opening' ? 'Opening' : CONVERT_STAGE_TEXT[importing.stage]}
+                {importing.stage === 'converting' && importing.ratio > 0 ? ` ${Math.round(importing.ratio * 100)}%` : '…'}
+              </span>
+              {importing.stage !== 'opening' && (
+                <button
+                  onClick={() => convertJob.current?.cancel()}
+                  className="px-2 py-1 rounded-lg bg-white dark:bg-stone-800 border border-sky-200 dark:border-sky-800 font-bold"
+                >
+                  Cancel
+                </button>
+              )}
+            </div>
+            {importing.stage === 'converting' && (
+              <div className="h-1.5 rounded-full bg-sky-100 dark:bg-sky-900 overflow-hidden">
+                <div className="h-full bg-sky-600 transition-all" style={{ width: `${Math.round(importing.ratio * 100)}%` }} />
+              </div>
+            )}
+            {importing.stage !== 'opening' && (
+              <p className="text-[11px] text-sky-700 dark:text-sky-300">
+                This file type needs converting so every browser can play it. It stays on this computer; long videos can take a few minutes.
+              </p>
+            )}
+          </div>
+        )}
 
         {/* Playlist queue */}
         {queue && (
@@ -949,7 +1310,7 @@ export const YouTubeBrowserView: React.FC = () => {
                   }`}
                 >
                   <div className="relative aspect-video bg-black">
-                    <img src={thumbFor(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                    <img src={thumbOf(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
                     <span className="absolute top-1 left-1 bg-black/75 text-white text-[10px] font-bold px-1.5 rounded">
                       {i + 1}
                     </span>
@@ -967,7 +1328,7 @@ export const YouTubeBrowserView: React.FC = () => {
       {/* Tabs: "Search YouTube" vs "Classroom Library" */}
       <div className="space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-200 dark:border-stone-800 pb-3">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               onClick={() => setMainTab('search')}
               className={`px-4 py-2 rounded-2xl text-xs font-black flex items-center gap-2 transition-all ${
@@ -990,6 +1351,19 @@ export const YouTubeBrowserView: React.FC = () => {
             >
               <Bookmark className="w-4 h-4" />
               <span>Classroom Library ({videos.length})</span>
+            </button>
+
+            <button
+              onClick={() => setMainTab('local')}
+              className={`px-4 py-2 rounded-2xl text-xs font-black flex items-center gap-2 transition-all ${
+                mainTab === 'local'
+                  ? 'bg-rose-600 text-white shadow-sm'
+                  : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400 hover:bg-stone-200'
+              }`}
+              title="Video files saved on this computer: they play offline and when YouTube is blocked"
+            >
+              <HardDrive className="w-4 h-4" />
+              <span>My Videos ({localVideos.length})</span>
             </button>
 
             <button
@@ -1327,6 +1701,172 @@ export const YouTubeBrowserView: React.FC = () => {
         )}
       </div>
 
+      {/* Tab: My Videos (files on this device) */}
+      {mainTab === 'local' && (
+        <div
+          className={`space-y-4 rounded-3xl transition-all ${dragOver ? 'ring-4 ring-sky-400/60 bg-sky-50/60 dark:bg-sky-950/30' : ''}`}
+          onDragOver={(e) => {
+            if (!e.dataTransfer.types.includes('Files')) return;
+            e.preventDefault();
+            setDragOver(true);
+          }}
+          onDragLeave={(e) => {
+            if (e.currentTarget === e.target) setDragOver(false);
+          }}
+          onDrop={(e) => {
+            e.preventDefault();
+            setDragOver(false);
+            importFiles(Array.from(e.dataTransfer.files || []));
+          }}
+        >
+          <div className="p-4 rounded-3xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 flex flex-col md:flex-row md:items-center gap-3">
+            <div className="flex-1 space-y-1 text-xs text-stone-600 dark:text-stone-300">
+              <p className="font-bold text-stone-900 dark:text-white text-sm flex items-center gap-2">
+                <HardDrive className="w-4 h-4 text-sky-600" /> Videos saved on this computer
+              </p>
+              <p>
+                Add video or sound files (MP4, MOV, WebM, MKV, AVI, WMV, FLV, MPEG, 3GP, MP3, WAV and more), or drag them
+                here. They play with no internet and when YouTube is blocked, and you can mix them into playlists with
+                YouTube videos. Files that browsers cannot play are converted to MP4 on this computer.
+              </p>
+              <p className="text-[11px] text-stone-400">
+                Saved only in this browser on this device (not synced, not uploaded).
+                {storageInfo && ` Using ${formatBytes(storageInfo.used)}, about ${formatBytes(storageInfo.free)} free.`}
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2 shrink-0">
+              <button
+                onClick={() => openFilePicker(false)}
+                disabled={!!importing}
+                className="px-4 py-2 rounded-2xl bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-xs font-bold flex items-center gap-1.5"
+              >
+                <Plus className="w-4 h-4" /> Add video files
+              </button>
+              <button
+                onClick={getConverterReady}
+                disabled={converterReady === null || !online}
+                className={`px-3 py-2 rounded-2xl border text-xs font-bold flex items-center gap-1.5 disabled:opacity-60 ${
+                  converterReady
+                    ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300'
+                    : 'bg-stone-100 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-200 hover:bg-stone-200'
+                }`}
+                title="Download the video converter (about 32 MB) once so unusual file types can also be converted offline"
+              >
+                {converterReady ? <CheckCircle2 className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+                {converterReady === null ? 'Checking…' : converterReady ? 'Converter works offline' : 'Save converter for offline'}
+              </button>
+            </div>
+          </div>
+
+          {localVideos.length === 0 ? (
+            <button
+              onClick={() => openFilePicker(false)}
+              className="w-full p-10 rounded-3xl border-2 border-dashed border-stone-300 dark:border-stone-700 text-center text-sm text-stone-500 hover:border-sky-400 hover:text-sky-600"
+            >
+              <FolderOpen className="w-8 h-8 mx-auto mb-2" />
+              No videos yet. Click here or drop video files on this area.
+            </button>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {localVideos.map((v) => {
+                const isSelected = activeVideo.youtubeId === LOCAL_PREFIX + v.id;
+                return (
+                  <div
+                    key={v.id}
+                    className={`group rounded-3xl overflow-hidden border transition-all flex flex-col ${
+                      isSelected
+                        ? 'bg-sky-50/50 dark:bg-sky-950/30 border-sky-500 ring-2 ring-sky-500/20 shadow-md'
+                        : 'bg-white dark:bg-stone-900 border-stone-200/80 dark:border-stone-800 hover:shadow-md'
+                    }`}
+                  >
+                    <button onClick={() => playLocal(v)} className="relative aspect-video bg-black overflow-hidden" title="Play">
+                      <img src={v.thumbnail || LOCAL_THUMB} alt="" className="w-full h-full object-cover" />
+                      <span className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/5">
+                        <span className="w-10 h-10 rounded-full bg-sky-600/90 text-white flex items-center justify-center shadow-lg">
+                          <Play className="w-4 h-4 fill-current ml-0.5" />
+                        </span>
+                      </span>
+                      <span className="absolute top-2 left-2 bg-sky-600 text-white px-2 py-0.5 rounded-lg text-[10px] font-black">
+                        {v.fileType}
+                        {v.converted ? ' → MP4' : ''}
+                      </span>
+                      {v.duration > 0 && (
+                        <span className="absolute bottom-2 right-2 bg-black/80 text-white px-2 py-0.5 rounded-lg text-[10px] font-bold">
+                          {formatTime(v.duration)}
+                        </span>
+                      )}
+                    </button>
+                    <div className="p-3 flex-1 flex flex-col gap-2">
+                      {renamingId === v.id ? (
+                        <input
+                          autoFocus
+                          defaultValue={v.title}
+                          onBlur={(e) => commitRename(v, e.target.value)}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter') (e.target as HTMLInputElement).blur();
+                            if (e.key === 'Escape') setRenamingId(null);
+                          }}
+                          className="text-xs font-bold px-2 py-1 rounded-lg border border-sky-300 bg-white dark:bg-stone-800"
+                          aria-label="Video name"
+                        />
+                      ) : (
+                        <h4 className="text-xs sm:text-sm font-bold text-stone-900 dark:text-white line-clamp-2 leading-snug">{v.title}</h4>
+                      )}
+                      <p className="text-[11px] text-stone-400 truncate" title={v.fileName}>
+                        {v.fileName} · {formatBytes(v.size)}
+                      </p>
+                      <div className="flex items-center gap-1 pt-2 mt-auto border-t border-stone-100 dark:border-stone-800">
+                        <button
+                          onClick={() => playLocal(v)}
+                          className="px-3 py-1.5 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-200 text-xs font-bold flex items-center gap-1"
+                        >
+                          <Play className="w-3.5 h-3.5 fill-current" /> Play
+                        </button>
+                        <button
+                          onClick={() => setPickerFor({ youtubeId: LOCAL_PREFIX + v.id, title: v.title, channel: 'My Videos (this device)', duration: v.duration ? formatTime(v.duration) : undefined })}
+                          className="ml-auto p-1.5 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+                          title="Add to a playlist"
+                          aria-label="Add to a playlist"
+                        >
+                          <ListPlus className="w-3.5 h-3.5" />
+                        </button>
+                        <button
+                          onClick={() => setRenamingId(v.id)}
+                          className="p-1.5 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800"
+                          title="Rename"
+                          aria-label="Rename"
+                        >
+                          <Pencil className="w-3.5 h-3.5" />
+                        </button>
+                        {!v.converted && (
+                          <button
+                            onClick={() => reconvertLocal(v)}
+                            disabled={!!importing}
+                            className="p-1.5 rounded-lg text-stone-400 hover:text-sky-600 hover:bg-sky-50 dark:hover:bg-sky-950/40 disabled:opacity-40"
+                            title="No sound or no picture? Convert to MP4 so this browser plays it"
+                            aria-label="Convert to MP4"
+                          >
+                            <Wand2 className="w-3.5 h-3.5" />
+                          </button>
+                        )}
+                        <button
+                          onClick={() => deleteLocal(v)}
+                          className="p-1.5 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+                          title="Remove from My Videos"
+                          aria-label="Remove from My Videos"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Tab 3: Playlists */}
       {mainTab === 'playlists' && (
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-4">
@@ -1420,7 +1960,7 @@ export const YouTubeBrowserView: React.FC = () => {
 
                 {selectedPlaylist.items.length === 0 ? (
                   <p className="text-xs text-stone-500">
-                    Empty. Open your Classroom Library or search results and press <ListPlus className="inline w-3.5 h-3.5" /> on a
+                    Empty. Open your Classroom Library, My Videos or search results and press <ListPlus className="inline w-3.5 h-3.5" /> on a
                     video to add it here.
                   </p>
                 ) : (
@@ -1443,7 +1983,7 @@ export const YouTubeBrowserView: React.FC = () => {
                             className="relative w-28 shrink-0 aspect-video rounded-xl overflow-hidden bg-black group"
                             title="Play the playlist from here"
                           >
-                            <img src={thumbFor(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                            <img src={thumbOf(item)} alt="" className="w-full h-full object-cover" loading="lazy" />
                             <span className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/0">
                               <Play className="w-5 h-5 text-white fill-current" />
                             </span>
@@ -1511,7 +2051,7 @@ export const YouTubeBrowserView: React.FC = () => {
             aria-label="Add to playlist"
           >
             <div className="flex items-start gap-3">
-              <img src={thumbFor(pickerFor)} alt="" className="w-20 aspect-video object-cover rounded-lg shrink-0" />
+              <img src={thumbOf(pickerFor)} alt="" className="w-20 aspect-video object-cover rounded-lg shrink-0" />
               <div className="min-w-0">
                 <h3 className="text-sm font-black text-stone-900 dark:text-white">Add to playlist</h3>
                 <p className="text-[11px] text-stone-500 line-clamp-2">{pickerFor.title}</p>

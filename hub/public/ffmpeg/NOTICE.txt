@@ -1,0 +1,5 @@
+The Staff Room video converter uses ffmpeg.wasm (@ffmpeg/core 0.12.10), FFmpeg compiled to
+WebAssembly, licensed GPL-2.0-or-later. Source code: https://github.com/ffmpegwasm/ffmpeg.wasm
+(tag v0.12.10) and https://ffmpeg.org/. The files in core/ are unmodified; the .wasm is only split
+into parts to fit the host's file size limit (hub/scripts/copy-ffmpeg.mjs); convert-worker.js joins
+them again in the browser.
