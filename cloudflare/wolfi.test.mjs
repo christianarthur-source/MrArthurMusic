@@ -88,6 +88,10 @@ r = await call({ action: 'signup', username: 'MrArthur', password: 'password1', 
 expect('teacher signup with wrong key -> 403', r[0] === 403, r);
 r = await call({ action: 'signup', username: 'mrarthur', password: 'password1', teacherKey: 'T3acher!' }, null, { WOLFI_DB: env.WOLFI_DB });
 expect('teacher signup when no key configured -> 403', r[0] === 403, r);
+for (let i = 0; i < 7; i++) await call({ action: 'signup', username: 'guess' + i, password: 'password1', teacherKey: 'guess' + i });
+r = await call({ action: 'signup', username: 'guessx', password: 'password1', teacherKey: 'T3acher!' });
+expect('teacher key guessing is stopped after 8 wrong keys (even the right key waits)', r[0] === 429, r);
+await env.WOLFI_DB.prepare(`DELETE FROM login_attempts WHERE username = ?`).bind('#teacher-key').run();
 r = await call({ action: 'signup', username: 'MrArthur', password: 'password1', displayName: 'Mr. Arthur', teacherKey: 'T3acher!' });
 expect('teacher signup', r[0] === 200 && r[1].ok && r[1].token && r[1].user.role === 'teacher' && r[1].user.username === 'mrarthur' && r[1].user.displayName === 'Mr. Arthur' && Array.isArray(r[1].classes), r);
 const teacher = { token: r[1].token, id: r[1].user.id };

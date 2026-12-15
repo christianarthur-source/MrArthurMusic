@@ -40,7 +40,7 @@ import { EdLawPrivacyModal } from './EdLawPrivacyModal';
 import { LeaderboardManager } from './LeaderboardManager';
 import { Score } from '../types/music';
 import { parseRosterCsv } from '../utils/rosterCsv';
-import { PublicStudentInfo, SavedProjectRecord, StudentRecord, StudentSession, MusicLabAppType, ClassroomRecord, TeacherRecord, STANDARD_GRADES, deleteStudentProject, fetchPublicRoster, fetchStudentProjects, loginStudent, loginTeacher, fetchPublicTeachers, setMyClasses, PublicTeacher, teacherBulkAddStudents, teacherDeleteStudent, teacherRenameProject, teacherSaveStudent, teacherUpdateSettings, teacherSaveClassroom, teacherDeleteClassroom, teacherSaveTeacher, teacherDeleteTeacher, teacherAssignProject, normalizeStudentName, formatStudentDisplayName, changeStudentPin, saveStudentSession } from '../utils/classroomApi';
+import { PublicStudentInfo, SavedProjectRecord, StudentRecord, StudentSession, MusicLabAppType, ClassroomRecord, TeacherRecord, STANDARD_GRADES, deleteStudentProject, fetchPublicRoster, fetchStudentProjects, loginStudent, loginTeacher, fetchPublicTeachers, setMyClasses, PublicTeacher, teacherBulkAddStudents, teacherDeleteStudent, teacherRenameProject, teacherSaveStudent, teacherUpdateSettings, teacherSaveClassroom, teacherDeleteClassroom, teacherSaveTeacher, teacherDeleteTeacher, teacherAssignProject, normalizeStudentName, formatStudentDisplayName, changeStudentPin, saveStudentSession, checkJoinCode, teacherJoinCode, formatJoinCode, joinLinkFor, normalizeJoinCode, getDeviceJoinCode, setDeviceJoinCode, takePendingJoinCode } from '../utils/classroomApi';
 import { createShortLink } from '../utils/shortLinkService';
 import { containsProfanity } from '../utils/profanityFilter';
 import { DialogBehavior, useDialogBehavior } from './Modal';
@@ -192,6 +192,13 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
   const [teachers, setTeachers] = useState<TeacherRecord[]>([]);
   const [isMasterAdmin, setIsMasterAdmin] = useState<boolean>(false);
   const [allowSelfCreate, setAllowSelfCreate] = useState<boolean>(true);
+  // Class join codes. Students: the class whose code this device has (unlocks its name list and
+  // lets a new student join). Teachers: every class's code.
+  const [unlockedClass, setUnlockedClass] = useState<{ classId: string; code: string; canJoin: boolean } | null>(null);
+  const [joinCodeInput, setJoinCodeInput] = useState<string>('');
+  const [joinCodeError, setJoinCodeError] = useState<string | null>(null);
+  const [joinCodeBusy, setJoinCodeBusy] = useState<boolean>(false);
+  const [joinCodes, setJoinCodes] = useState<Record<string, string>>({});
   const [firstNameInput, setFirstNameInput] = useState<string>('');
   const [pinInput, setPinInput] = useState<string>('');
   const [loginError, setLoginError] = useState<string | null>(null);
@@ -353,6 +360,7 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
           setIsCloudServer(!!data.cloud);
           setSignedInTeacher(data.currentTeacher ?? null);
           setMyClassIds(data.myClassIds);
+          setJoinCodes(data.joinCodes || {});
           setAllStudents(data.students);
           setAllProjects(data.projects);
           setAllowSelfCreate(data.allowStudentSelfCreate);
@@ -370,10 +378,17 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
     setMode('student');
     // A slow answer must not pull the student back if they have already moved on to another step.
     const stepWhenAsked = studentStepRef.current;
+    const pendingJoin = takePendingJoinCode();
     fetchPublicRoster()
       .then((data) => {
         setRoster(data.roster);
         setAllowSelfCreate(data.allowStudentSelfCreate);
+        if (pendingJoin) {
+          // Opened from a teacher's invite link: that class is chosen and its name list unlocked.
+          void unlockClassWithCode(pendingJoin, true);
+          if (data.classrooms && data.classrooms.length > 0) setClassrooms(data.classrooms);
+          return;
+        }
         const stillOnSameStep = studentStepRef.current === stepWhenAsked;
         if (data.classrooms && data.classrooms.length > 0) {
           setClassrooms(data.classrooms);
@@ -392,6 +407,8 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
             setSelectedGrade(matchedClass.grade);
             setSelectedClassId(matchedClass.id);
             setStudentStep('login');
+            const saved = getDeviceJoinCode(matchedClass.id);
+            if (saved) void unlockClassWithCode(saved, false);
           } else if (savedGrade && data.classrooms.some((c) => c.grade === savedGrade)) {
             setSelectedGrade(savedGrade);
             setStudentStep('classroom');
@@ -432,6 +449,67 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
   const selectedClassroom = useMemo(() => {
     return classrooms.find((c) => c.id === selectedClassId);
   }, [classrooms, selectedClassId]);
+
+  /**
+   * Checks a class code with the server. A good code picks that class, shows its name list and
+   * (when the teacher allows it) lets a new student make an account. The device remembers it.
+   */
+  async function unlockClassWithCode(rawCode: string, fromLink: boolean) {
+    const code = normalizeJoinCode(rawCode);
+    if (!code) return;
+    setJoinCodeBusy(true);
+    setJoinCodeError(null);
+    try {
+      const res = await checkJoinCode(code);
+      setRoster(res.roster);
+      setUnlockedClass({ classId: res.classroom.id, code: res.code || code, canJoin: res.canJoin });
+      setDeviceJoinCode(res.classroom.id, res.code || code);
+      setClassrooms((prev) => (prev.some((c) => c.id === res.classroom.id) ? prev : [...prev, res.classroom]));
+      setSelectedGrade(res.classroom.grade);
+      setSelectedClassId(res.classroom.id);
+      try {
+        localStorage.setItem('staff_composer_student_grade', res.classroom.grade);
+        localStorage.setItem('staff_composer_student_class_id', res.classroom.id);
+      } catch {
+        // storage blocked
+      }
+      setJoinCodeInput('');
+      setStudentStep('login');
+    } catch (err: any) {
+      if (!fromLink && err?.status === 404) {
+        // A saved code the teacher has since changed: forget it quietly.
+        setDeviceJoinCode(selectedClassId, null);
+      } else {
+        setJoinCodeError(err?.message || "That class code didn't work. Check it with your teacher.");
+      }
+    } finally {
+      setJoinCodeBusy(false);
+    }
+  }
+
+  async function handleTeacherJoinCode(mode: 'new' | 'fill' | 'off', cls?: ClassroomRecord) {
+    if (mode === 'new' && cls && joinCodes[cls.id] && !window.confirm(`Make a new code for ${cls.name}? The old code and invite link stop working (students already signed up are not affected).`)) return;
+    if (mode === 'off' && cls && !window.confirm(`Turn off the code for ${cls.name}? Nobody new can join until you make a new code. Students already signed up still sign in.`)) return;
+    setTeacherError(null);
+    try {
+      const codes = await teacherJoinCode({ teacherPin: activeTeacherPin, mode, classroomId: cls?.id });
+      setJoinCodes(codes);
+      setTeacherNotice(mode === 'off' ? 'Class code turned off.' : 'Class code ready.');
+      window.setTimeout(() => setTeacherNotice(null), 2500);
+    } catch (err: any) {
+      setTeacherError(err?.message || 'Could not change the class code.');
+    }
+  }
+
+  async function copyText(text: string, what: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      setTeacherNotice(`${what} copied.`);
+    } catch {
+      window.prompt(`Copy the ${what.toLowerCase()}:`, text);
+    }
+    window.setTimeout(() => setTeacherNotice(null), 2500);
+  }
 
   // Students belonging to the currently selected classroom
   const studentsInSelectedClass = useMemo(() => {
@@ -519,12 +597,15 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
       setLoginError('Please enter your First Name and Last Initial (e.g. Alex M or Alex M.)');
       return;
     }
-    // Check for space between first name and last initial
+    // Check for space between first name and last initial (only when making a new account:
+    // without the class's name list we can't tell, and the server knows existing names).
     const parts = cleanName.split(' ');
     const isKnownRosterStudent = roster.some(
       (r) => normalizeStudentName(r.firstName) === normalizeStudentName(cleanName)
     );
-    if (parts.length < 2 && !isKnownRosterStudent) {
+    const joiningWithCode =
+      !!unlockedClass && unlockedClass.classId === selectedClassId && !isKnownRosterStudent;
+    if (parts.length < 2 && joiningWithCode) {
       setLoginError('Please enter both your First Name and Last Initial separated by a space (e.g. Alex M or Alex M.)');
       return;
     }
@@ -553,6 +634,7 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
         classId: selectedClassId || undefined,
         grade: selectedGrade || undefined,
         classGroup: selectedClassroom?.name || undefined,
+        joinCode: joiningWithCode ? unlockedClass!.code : undefined,
       });
       clearWrongPins(pinId);
       setStudentProjects(res.projects);
@@ -694,6 +776,7 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
       setSignedInTeacher(data.currentTeacher ?? null);
       setMyClassIds(data.myClassIds);
       setClassView(data.myClassIds.length ? 'mine' : 'all');
+      setJoinCodes(data.joinCodes || {});
       setAllStudents(data.students);
       setAllProjects(data.projects);
       setAllowSelfCreate(data.allowStudentSelfCreate);
@@ -1490,9 +1573,6 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
                     {classesInSelectedGrade.map((cls) => {
-                      const stuCount = roster.filter(
-                        (r) => r.classId === cls.id || (cls.name && r.classGroup === cls.name)
-                      ).length;
                       const isSelected = selectedClassId === cls.id;
                       return (
                         <button
@@ -1502,6 +1582,12 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                             setSelectedClassId(cls.id);
                             try { localStorage.setItem('staff_composer_student_class_id', cls.id); } catch { /* storage blocked */ }
                             setStudentStep('login');
+                            setJoinCodeError(null);
+                            if (unlockedClass?.classId !== cls.id) {
+                              setRoster([]);
+                              const saved = getDeviceJoinCode(cls.id);
+                              if (saved) void unlockClassWithCode(saved, false);
+                            }
                           }}
                           className={`p-3.5 rounded-xl border text-left transition-all cursor-pointer flex flex-col justify-between gap-2 ${
                             isSelected
@@ -1511,9 +1597,6 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                         >
                           <div className="flex items-start justify-between gap-2">
                             <div className="font-bold text-sm text-white">{cls.name}</div>
-                            <span className="text-[12px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-amber-300 border border-slate-700 shrink-0">
-                              {stuCount} {stuCount === 1 ? 'student' : 'students'}
-                            </span>
                           </div>
                           {cls.teacherName && cls.teacherName.toLowerCase() !== cls.name.toLowerCase() && (
                             <div className="text-xs text-slate-400">
@@ -1610,13 +1693,56 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                         </div>
                       )}
 
+                      {/* Class code: unlocks the name list; new students need it to join */}
+                      {unlockedClass?.classId !== selectedClassId && (
+                        <div className="p-2.5 rounded-xl bg-slate-950/60 border border-slate-800 space-y-1.5">
+                          <p className="text-[12px] text-slate-300">
+                            <strong>Already have an account?</strong> Type your name and PIN.
+                            <br />
+                            <strong>New student?</strong> Type the class code from your teacher:
+                          </p>
+                          <div className="flex gap-1.5">
+                            <input
+                              type="text"
+                              value={joinCodeInput}
+                              onChange={(e) => setJoinCodeInput(e.target.value.toUpperCase())}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter') {
+                                  e.preventDefault();
+                                  void unlockClassWithCode(joinCodeInput, true);
+                                }
+                              }}
+                              placeholder="Class code"
+                              aria-label="Class code"
+                              maxLength={12}
+                              autoComplete="off"
+                              autoCapitalize="characters"
+                              spellCheck={false}
+                              className="flex-1 min-w-0 px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-sky-400 focus:outline-hidden text-sm font-bold tracking-[0.2em] text-white uppercase"
+                            />
+                            <button
+                              type="button"
+                              disabled={joinCodeBusy || !normalizeJoinCode(joinCodeInput)}
+                              onClick={() => void unlockClassWithCode(joinCodeInput, true)}
+                              className="px-3 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 disabled:opacity-50 text-slate-950 text-xs font-bold cursor-pointer"
+                            >
+                              {joinCodeBusy ? '…' : 'Join'}
+                            </button>
+                          </div>
+                          {joinCodeError && <p className="text-[12px] text-rose-300 font-semibold">{joinCodeError}</p>}
+                        </div>
+                      )}
+                      {unlockedClass?.classId === selectedClassId && !unlockedClass.canJoin && (
+                        <p className="text-[12px] text-amber-300">New sign-ups are paused for this class. Ask your teacher to add your name.</p>
+                      )}
+
                       {/* Self registration feedback badge */}
                       {firstNameInput.trim() &&
                         !studentsInSelectedClass.some(
                           (r) => normalizeStudentName(r.firstName) === normalizeStudentName(firstNameInput)
                         ) &&
-                        selectedClassroom?.allowSelfRegister !== false &&
-                        allowSelfCreate && (
+                        unlockedClass?.classId === selectedClassId &&
+                        unlockedClass.canJoin && (
                           <div className="p-2 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-[12px] text-emerald-300 font-semibold">
                             ✓ New student "{formatStudentDisplayName(firstNameInput.trim())}" joining {selectedClassroom?.name || 'Class'} — enter a 4-digit PIN to create your account!
                           </div>
@@ -2915,6 +3041,16 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                     </div>
                   ) : (
                     <div className="space-y-2">
+                      <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-between gap-3 flex-wrap">
+                        <div className="text-xs text-emerald-100 flex-1 min-w-[220px]">
+                          <span className="font-bold">🔑 Class codes:</span> new students can only make an account with their class&apos;s code (or your invite link). Students who already have an account just sign in with their name and PIN. Student names stay hidden from visitors until a code is entered.
+                        </div>
+                        {classrooms.some((c) => !joinCodes[c.id]) && (
+                          <button type="button" onClick={() => void handleTeacherJoinCode('fill')} className="px-3 py-1.5 rounded-lg bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold text-xs cursor-pointer shrink-0">
+                            Make codes for all classes
+                          </button>
+                        )}
+                      </div>
                       <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-between gap-2">
                         <div className="text-xs text-amber-200">
                           <span className="font-bold">👉 Interactive Classroom Selector:</span> Click any classroom below or use its <strong className="text-white">View Students</strong> button to see all students enrolled in that class, inspect their compositions, or share work.
@@ -2962,15 +3098,43 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                               <span className="px-2.5 py-0.5 rounded-md bg-amber-500/20 text-amber-300 font-bold font-mono">
                                 {studentCount} student{studentCount === 1 ? '' : 's'}
                               </span>
-                              {cls.allowSelfRegister !== false ? (
-                                <span className="text-[12px] text-emerald-400 font-semibold">
-                                  ✓ Self-Register Open
-                                </span>
-                              ) : (
+                              {cls.allowSelfRegister === false ? (
                                 <span className="text-[12px] text-amber-400 font-semibold">
-                                  🔒 Self-Register Closed
+                                  🔒 New sign-ups paused
                                 </span>
-                              )}
+                              ) : !joinCodes[cls.id] ? (
+                                <span className="text-[12px] text-slate-400 font-semibold">
+                                  🔒 No class code: nobody new can join
+                                </span>
+                              ) : null}
+                              <span
+                                className="flex items-center gap-1.5 flex-wrap"
+                                onClick={(e) => e.stopPropagation()}
+                              >
+                                {joinCodes[cls.id] ? (
+                                  <>
+                                    <span
+                                      className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 font-mono font-extrabold tracking-wider"
+                                      title="New students type this code to join this class"
+                                    >
+                                      Code: {formatJoinCode(joinCodes[cls.id])}
+                                    </span>
+                                    <button type="button" onClick={() => void copyText(joinLinkFor(joinCodes[cls.id]), 'Invite link')} className="px-2 py-0.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold cursor-pointer" title="Copy a link that opens sign-in with this class's code filled in">
+                                      Copy invite link
+                                    </button>
+                                    <button type="button" onClick={() => void handleTeacherJoinCode('new', cls)} className="px-2 py-0.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold cursor-pointer" title="Make a new code; the old code and link stop working">
+                                      New code
+                                    </button>
+                                    <button type="button" onClick={() => void handleTeacherJoinCode('off', cls)} className="px-2 py-0.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-400 font-semibold cursor-pointer" title="Nobody new can join until you make a new code">
+                                      Turn off
+                                    </button>
+                                  </>
+                                ) : (
+                                  <button type="button" onClick={() => void handleTeacherJoinCode('new', cls)} className="px-2 py-0.5 rounded-md bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-bold cursor-pointer">
+                                    Make class code
+                                  </button>
+                                )}
+                              </span>
                             </div>
 
                             <div
@@ -3571,10 +3735,10 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                   <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-4">
                     <div>
                       <div className="font-bold text-white text-sm">
-                        Allow New Students to Self-Register on Sign In
+                        Allow New Students to Join With a Class Code
                       </div>
                       <p className="text-slate-400 text-[12px]">
-                        When enabled, a student whose first name isn&apos;t on the list yet can type their first name and choose a 4-digit PIN to create their account automatically.
+                        When on, a new student who has their class&apos;s code (Classrooms tab) can make an account with a 4-digit PIN. Turn off to pause new sign-ups in every class. Students who already have an account can always sign in.
                       </p>
                     </div>
                     <input

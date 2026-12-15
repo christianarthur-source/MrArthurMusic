@@ -76,7 +76,7 @@ const ToolLoading = () => (
 );
 import { ShieldCheck, Plus, Play, Square } from 'lucide-react';
 import { EighthNoteUIIcon, RestUIIcon } from './components/NotationSymbols';
-import { StudentSession, getSavedStudentSession, saveStudentProject, saveStudentSession } from './utils/classroomApi';
+import { StudentSession, getSavedStudentSession, saveStudentProject, saveStudentSession, setPendingJoinCode } from './utils/classroomApi';
 import { containsProfanity } from './utils/profanityFilter';
 import { MrArthurAvatarImg } from './components/MrArthurAvatarImg';
 import { createShortLink, fetchShortLink } from './utils/shortLinkService';
@@ -310,7 +310,22 @@ export default function App() {
   const [isEdLawModalOpen, setIsEdLawModalOpen] = useState<boolean>(false);
   const [isPrintView, setIsPrintView] = useState<boolean>(false);
   const [isShareModalOpen, setIsShareModalOpen] = useState<boolean>(false);
-  const [isClassroomModalOpen, setIsClassroomModalOpen] = useState<boolean>(false);
+  // A teacher's invite link (?join=CODE) opens sign-in with the class code filled in. The code is
+  // taken out of the address bar so it isn't left in history or copied along with a song link.
+  const [isClassroomModalOpen, setIsClassroomModalOpen] = useState<boolean>(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const join = params.get('join');
+      if (!join) return false;
+      setPendingJoinCode(join);
+      params.delete('join');
+      const q = params.toString();
+      window.history.replaceState(window.history.state, '', window.location.pathname + (q ? `?${q}` : '') + window.location.hash);
+      return true;
+    } catch {
+      return false;
+    }
+  });
   const [openInTeacherMode, setOpenInTeacherMode] = useState<boolean>(false);
   const [isAvatarOpen, setIsAvatarOpen] = useState<boolean>(false);
   const [shareUrl, setShareUrl] = useState<string>('');

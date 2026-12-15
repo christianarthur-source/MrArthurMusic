@@ -162,6 +162,22 @@ const studentKey = (studentId: string) => `stu:${studentId}`;
 const teacherKey = (pickedId: string, ip: string) =>
   pickedId ? `tch:${isMasterAccountId(pickedId) ? MASTER_ACCOUNT_ID : pickedId}` : `tip:${ip}`;
 const teacherMaxFails = (key: string) => (key.startsWith('tch:') ? PIN_MAX_FAILS : PIN_MAX_FAILS_UNIDENTIFIED);
+const teacherKeys = (pickedId: string, ip: string) => (pickedId ? [teacherKey(pickedId, ip), `tip:${ip}`] : [`tip:${ip}`]);
+
+/**
+ * Wrong student PINs (and unknown names) from one network address. Generous because a whole school
+ * shares one address, but it stops one computer from guessing through many students' PINs.
+ */
+const STUDENT_IP_MAX_FAILS = 120;
+const studentIpKey = (ip: string) => `sip:${ip}`;
+function noteStudentMiss(key: string, ctx?: RequestContext) {
+  recordWrongPin(key);
+  if (ctx) recordWrongPin(studentIpKey(ctx.ip), STUDENT_IP_MAX_FAILS);
+}
+function assertStudentNotPaused(key: string, ctx?: RequestContext) {
+  assertNotPaused(key, STUDENT_PAUSE_MESSAGE);
+  if (ctx) assertNotPaused(studentIpKey(ctx.ip), STUDENT_PAUSE_MESSAGE);
+}
 
 /** True when `pin` is a teacher's or the master PIN (used by other API routes such as /api/omr). */
 export async function isTeacherPin(env: ClassroomEnv, pin: string): Promise<boolean> {
@@ -186,12 +202,14 @@ async function requireTeacher(
 ): Promise<TeacherAuth> {
   const pin = String(payload.teacherPin ?? '').trim();
   if (!pin) throw new UserError('Teacher PIN required.', 401);
-  const key = teacherKey(pickedId, ctx.ip);
-  assertNotPaused(key, TEACHER_PAUSE_MESSAGE);
+  // Every guess also counts against the caller's address, so picking a different (or made-up)
+  // teacher for each guess can't dodge the pause.
+  const keys = teacherKeys(pickedId, ctx.ip);
+  keys.forEach((k) => assertNotPaused(k, TEACHER_PAUSE_MESSAGE));
   try {
     return await checkTeacherPin(db, env, pin);
   } catch (err) {
-    if (err instanceof UserError && err.status === 401) recordWrongPin(key, teacherMaxFails(key));
+    if (err instanceof UserError && err.status === 401) keys.forEach((k) => recordWrongPin(k, teacherMaxFails(k)));
     throw err;
   }
 }
@@ -214,13 +232,13 @@ async function requireMaster(db: Db, env: ClassroomEnv, payload: Record<string, 
   return auth;
 }
 
-async function requireStudent(db: Db, studentId: string, pin: string, message: string) {
+async function requireStudent(db: Db, studentId: string, pin: string, message: string, ctx?: RequestContext) {
   if (!studentId || !pin) throw new UserError(message, 401);
-  assertNotPaused(studentKey(studentId), STUDENT_PAUSE_MESSAGE);
+  assertStudentNotPaused(studentKey(studentId), ctx);
   const rows = (await db.fetch(`students?select=*&id=${eq(studentId)}`)) || [];
   const student = rows[0];
   if (!student || String(student.pin).trim() !== pin.trim()) {
-    recordWrongPin(studentKey(studentId));
+    noteStudentMiss(studentKey(studentId), ctx);
     throw new UserError(message, 401);
   }
   return student;
@@ -289,6 +307,71 @@ async function selfCreateAllowed(db: Db) {
   return configs && configs.length > 0 && configs[0].value !== undefined ? Boolean(configs[0].value) : true;
 }
 
+// ---------------------------------------------------------------------------
+// Class join codes: the invite that a new student needs to make an account, and that unlocks a
+// class's name list on the sign-in screen. Stored as { classId: code } in classroom_config, so no
+// table change is needed. A class without a code takes no new students.
+
+const JOIN_CODES_KEY = 'classJoinCodes';
+// No 0/O, 1/I/L, 5/S or 2/Z: easy for children to read off the board.
+const JOIN_CODE_ALPHABET = 'ABCDEFGHJKMNPQRTUVWXY346789';
+const JOIN_CODE_LENGTH = 6;
+/** Wrong class codes from one network address before a short pause (a whole school shares one). */
+const JOIN_CODE_MAX_FAILS = 60;
+const JOIN_CODE_PAUSE_MESSAGE = 'Too many tries. Please wait a minute and try again.';
+
+export const normalizeJoinCode = (code: unknown) =>
+  String(code ?? '')
+    .toUpperCase()
+    .replace(/[^A-Z0-9]/g, '')
+    .slice(0, 16);
+
+function newJoinCode(taken: Set<string>): string {
+  for (;;) {
+    const bytes = crypto.getRandomValues(new Uint8Array(JOIN_CODE_LENGTH));
+    // 256 % 27 bias is negligible for a classroom invite.
+    const code = Array.from(bytes, (b) => JOIN_CODE_ALPHABET[b % JOIN_CODE_ALPHABET.length]).join('');
+    if (!taken.has(code)) return code;
+  }
+}
+
+async function readJoinCodes(db: Db): Promise<Record<string, string>> {
+  const rows = await db.fetch(`classroom_config?key=${eq(JOIN_CODES_KEY)}`).catch(() => []);
+  const v = rows && rows[0] ? rows[0].value : null;
+  if (!v || typeof v !== 'object' || Array.isArray(v)) return {};
+  const out: Record<string, string> = {};
+  for (const [k, code] of Object.entries(v)) {
+    const c = normalizeJoinCode(code);
+    if (k && c) out[k] = c;
+  }
+  return out;
+}
+
+async function writeJoinCodes(db: Db, codes: Record<string, string>) {
+  await db.upsert('classroom_config', [{ key: JOIN_CODES_KEY, value: codes }]);
+}
+
+/** The class a join code belongs to, or null. Wrong codes count toward a per-address pause. */
+async function classForJoinCode(db: Db, rawCode: unknown, ctx: RequestContext): Promise<any | null> {
+  const code = normalizeJoinCode(rawCode);
+  if (!code) return null;
+  const key = `join:${ctx.ip}`;
+  assertNotPaused(key, JOIN_CODE_PAUSE_MESSAGE);
+  const codes = await readJoinCodes(db);
+  const classId = Object.keys(codes).find((id) => codes[id] === code);
+  const classroom = classId
+    ? ((await db.fetch(`classrooms?select=*&id=${eq(classId)}`)) || [])[0] ?? null
+    : null;
+  if (!classroom) {
+    recordWrongPin(key, JOIN_CODE_MAX_FAILS);
+    return null;
+  }
+  return classroom;
+}
+
+/** Same answer for an unknown name and a wrong PIN, so the sign-in screen can't be used to find names. */
+const NO_MATCH_MESSAGE = "That name and PIN don't match. Check both and try again. New to the class? Ask your teacher for the class code.";
+
 /** Finds a student's project by title (case-insensitive) without PostgREST wildcards. */
 // Songs made before app_type existed are staff scores.
 const appTypeOf = (row: any) => String(row?.app_type || 'staff-composer');
@@ -310,24 +393,32 @@ async function findProjectByTitle(db: Db, studentId: string, title: string, appT
 async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv, ctx: RequestContext): Promise<any> {
   const action = String(payload.action || '');
 
-  // 1. PUBLIC ROSTER (names and classes for the login picker; no PINs)
+  // 1. PUBLIC ROSTER: classes only. Student names are no longer public: a class's name list is
+  // only sent to someone who has that class's join code (join_code_check below).
   if (action === 'public_roster') {
-    const [classrooms, students, allowStudentSelfCreate] = await Promise.all([
-      listClassrooms(db),
-      db.fetch('students?select=id,first_name,class_group,class_id,grade&order=first_name.asc'),
-      selfCreateAllowed(db),
-    ]);
+    const [classrooms, allowStudentSelfCreate] = await Promise.all([listClassrooms(db), selfCreateAllowed(db)]);
+    return { ok: true, roster: [], classrooms, allowStudentSelfCreate };
+  }
+
+  // 1b. CLASS JOIN CODE: unlocks one class's name list (and lets a new student join it).
+  if (action === 'join_code_check') {
+    const classroom = await classForJoinCode(db, payload.code, ctx);
+    if (!classroom) throw new UserError("That class code didn't work. Check it with your teacher.", 404);
+    const students =
+      (await db.fetch(`students?select=id,first_name,class_group,class_id,grade&class_id=${eq(classroom.id)}&order=first_name.asc`)) || [];
+    const allowAll = await selfCreateAllowed(db);
     return {
       ok: true,
-      roster: (students || []).map((s: any) => ({
+      classroom: classroomOut(classroom),
+      code: normalizeJoinCode(payload.code),
+      canJoin: allowAll && classroom.allow_self_register !== false,
+      roster: students.map((s: any) => ({
         id: s.id,
         firstName: s.first_name,
         classGroup: s.class_group || '',
         classId: s.class_id || '',
         grade: s.grade || '',
       })),
-      classrooms,
-      allowStudentSelfCreate,
     };
   }
 
@@ -335,12 +426,22 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
   if (action === 'student_login') {
     const firstName = String(payload.firstName || '').trim();
     const pin = String(payload.pin || '').trim();
-    const classId = String(payload.classId || '').trim();
-    const grade = String(payload.grade || '').trim();
-    const classGroup = String(payload.classGroup || payload.className || '').trim();
+    let classId = String(payload.classId || '').trim();
+    let grade = String(payload.grade || '').trim();
+    let classGroup = String(payload.classGroup || payload.className || '').trim();
 
     if (!firstName || !pin) throw new UserError('Please enter your first name and PIN.');
     if (containsProfanity(firstName)) throw new UserError('Please use a school-appropriate student name.');
+
+    // A join code (only needed by new students) decides the class.
+    const hasJoinCode = normalizeJoinCode(payload.joinCode) !== '';
+    const joinClass = hasJoinCode ? await classForJoinCode(db, payload.joinCode, ctx) : null;
+    if (hasJoinCode && !joinClass) throw new UserError("That class code didn't work. Check it with your teacher.", 404);
+    if (joinClass) {
+      classId = joinClass.id;
+      grade = joinClass.grade || grade;
+      classGroup = joinClass.name || classGroup;
+    }
 
     const normInput = normalizeStudentName(firstName);
     const candidates = (await db.fetch(`students?select=*&first_name=ilike.${encodeURIComponent(firstName.replace(/[%_*\\]/g, ''))}*`)) || [];
@@ -352,10 +453,10 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
     });
 
     if (found) {
-      assertNotPaused(studentKey(found.id), STUDENT_PAUSE_MESSAGE);
+      assertStudentNotPaused(studentKey(found.id), ctx);
       if (String(found.pin).trim() !== pin) {
-        recordWrongPin(studentKey(found.id));
-        throw new UserError('Incorrect PIN for ' + found.first_name + '. Please try again!', 401);
+        noteStudentMiss(studentKey(found.id), ctx);
+        throw new UserError(NO_MATCH_MESSAGE, 401);
       }
       clearWrongPins(studentKey(found.id));
       if ((classId && !found.class_id) || (grade && !found.grade) || (classGroup && !found.class_group)) {
@@ -386,22 +487,31 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
       };
     }
 
-    const classrooms = (await db.fetch('classrooms?select=*').catch(() => [])) || [];
-    const classroom = classrooms.find((c: any) => c.id === classId);
-    const selfRegisterAllowed = classroom ? classroom.allow_self_register !== false : await selfCreateAllowed(db);
-    if (!selfRegisterAllowed) {
-      throw new UserError('Self-registration is currently closed for this class. Ask your teacher to add your name.', 403);
+    // No account with this name. Without a class code this looks exactly like a wrong PIN
+    // (same message, same pause), so strangers can't use it to find out which names exist.
+    if (!joinClass) {
+      const unknownKey = `stuname:${classId}:${normalizeStudentName(firstName)}`;
+      assertStudentNotPaused(unknownKey, ctx);
+      noteStudentMiss(unknownKey, ctx);
+      throw new UserError(NO_MATCH_MESSAGE, 401);
     }
-    if (pin.length < 3) throw new UserError('Please choose a PIN with at least 3 digits.');
+    const classroom = joinClass;
+    // Both switches must be on: the "all classes" one in Settings and the class's own.
+    if (!(await selfCreateAllowed(db)) || classroom.allow_self_register === false) {
+      throw new UserError('New sign-ups are paused for this class right now. Ask your teacher to add your name.', 403);
+    }
+    if (pin.length < 4) throw new UserError('Please choose a PIN with at least 4 digits.');
+    if (!/^\d{4,8}$/.test(pin)) throw new UserError('Please choose a PIN made of 4 to 8 numbers.');
+    if (firstName.length > 40) throw new UserError('Please use just your first name and last initial.');
 
     const newStudent = {
       id: randomId('stu'),
       first_name: formatStudentDisplayName(firstName),
       pin,
-      class_group: classroom ? classroom.name : classGroup,
-      class_id: classId,
-      grade: classroom ? classroom.grade : grade,
-      school_name: classroom?.school_name || DEFAULT_SCHOOL,
+      class_group: classroom.name || classGroup,
+      class_id: classroom.id,
+      grade: classroom.grade || grade,
+      school_name: classroom.school_name || DEFAULT_SCHOOL,
     };
     await db.upsert('students', [newStudent]);
     return {
@@ -422,7 +532,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
   // 3. STUDENT PROJECTS
   if (action === 'student_projects') {
     const studentId = String(payload.studentId || '');
-    await requireStudent(db, studentId, String(payload.pin || ''), 'Invalid student session.');
+    await requireStudent(db, studentId, String(payload.pin || ''), 'Invalid student session.', ctx);
     const projects = (await db.fetch(`projects?student_id=${eq(studentId)}&order=updated_at.desc`)) || [];
     return { ok: true, projects: projects.map(projectOut) };
   }
@@ -432,7 +542,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
     const studentId = String(payload.studentId || '');
     const newPin = String(payload.newPin || '').trim();
     if (!newPin || newPin.length < 3) throw new UserError('New PIN must be at least 3 digits.');
-    await requireStudent(db, studentId, String(payload.currentPin || ''), 'Current session verification failed.');
+    await requireStudent(db, studentId, String(payload.currentPin || ''), 'Current session verification failed.', ctx);
     await db.fetch(`students?id=${eq(studentId)}`, { method: 'PATCH', body: JSON.stringify({ pin: newPin }) });
     return { ok: true, newPin };
   }
@@ -464,7 +574,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
         else throw new UserError('That student was not found.', 404);
       }
     } else {
-      const st = await requireStudent(db, studentId, String(payload.pin || ''), 'Unauthorized save request.');
+      const st = await requireStudent(db, studentId, String(payload.pin || ''), 'Unauthorized save request.', ctx);
       studentName = st.first_name;
     }
 
@@ -521,7 +631,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
       await db.fetch(`projects?id=${eq(projectId)}`, { method: 'DELETE' });
     } else {
       const studentId = String(payload.studentId || '');
-      await requireStudent(db, studentId, String(payload.pin || ''), 'Unauthorized delete request.');
+      await requireStudent(db, studentId, String(payload.pin || ''), 'Unauthorized delete request.', ctx);
       await db.fetch(`projects?id=${eq(projectId)}&student_id=${eq(studentId)}`, { method: 'DELETE' });
     }
     return { ok: true };
@@ -546,17 +656,19 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
     const pauseKey = teacherKey(picked, ctx.ip);
     if (picked && !(picked === accountId || (isMasterAccountId(picked) && isMasterAccountId(accountId)))) {
       // A real teacher's PIN typed for someone else's name is still a wrong guess for that name.
-      recordWrongPin(pauseKey, teacherMaxFails(pauseKey));
-      throw new UserError("That PIN doesn't match the teacher you picked.", 401);
+      // Same answer as any wrong PIN, so the reply never reveals that a guess was somebody's PIN.
+      teacherKeys(picked, ctx.ip).forEach((k) => recordWrongPin(k, teacherMaxFails(k)));
+      throw new UserError('Invalid Teacher PIN.', 401);
     }
     clearWrongPins(pauseKey);
-    const [students, projects, classrooms, teachers, allowStudentSelfCreate, myClasses] = await Promise.all([
+    const [students, projects, classrooms, teachers, allowStudentSelfCreate, myClasses, joinCodes] = await Promise.all([
       db.fetch('students?select=*&order=first_name.asc'),
       db.fetch('projects?select=*&order=updated_at.desc'),
       listClassrooms(db),
       db.fetch('teachers?select=*&order=name.asc'),
       selfCreateAllowed(db),
       myClassesMap(db),
+      readJoinCodes(db),
     ]);
     return {
       ok: true,
@@ -581,8 +693,35 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
       projects: (projects || []).map(projectOut),
       allowStudentSelfCreate,
       myClassIds: myClasses[accountId] || [],
+      joinCodes,
       teacherPin,
     };
+  }
+
+  // 7c. CLASS JOIN CODES: make a new code (the old one stops working), fill in codes for every
+  // class that has none, or turn a class's code off (then nobody new can join it).
+  if (action === 'teacher_join_code') {
+    await requireTeacher(db, env, payload, ctx);
+    const mode = String(payload.mode || '');
+    const classroomId = String(payload.classroomId || '').trim();
+    const [codes, classrooms] = await Promise.all([readJoinCodes(db), db.fetch('classrooms?select=id')]);
+    const classIds = new Set<string>((classrooms || []).map((c: any) => String(c.id)));
+    // Codes of deleted classes are dropped.
+    for (const id of Object.keys(codes)) if (!classIds.has(id)) delete codes[id];
+    const taken = () => new Set(Object.values(codes));
+    if (mode === 'new') {
+      if (!classIds.has(classroomId)) throw new UserError('Pick a class first.');
+      codes[classroomId] = newJoinCode(taken());
+    } else if (mode === 'off') {
+      if (!classroomId) throw new UserError('Pick a class first.');
+      delete codes[classroomId];
+    } else if (mode === 'fill') {
+      for (const id of classIds) if (!codes[id]) codes[id] = newJoinCode(taken());
+    } else {
+      throw new UserError('Unknown join code request.');
+    }
+    await writeJoinCodes(db, codes);
+    return { ok: true, joinCodes: codes };
   }
 
   // 7b. A TEACHER'S OWN CLASS LIST ("My Classes")
@@ -800,7 +939,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
     // Signed-in students must send their PIN; guests post under a typed name only.
     const studentId = payload.studentId ? String(payload.studentId) : null;
     const student = studentId
-      ? await requireStudent(db, studentId, String(payload.pin || ''), 'Please sign in again to save your score.')
+      ? await requireStudent(db, studentId, String(payload.pin || ''), 'Please sign in again to save your score.', ctx)
       : null;
     const name = student ? String(student.first_name || '').trim() : String(payload.name || '').trim().slice(0, 40);
     const score = parseInt(payload.score, 10);
@@ -866,7 +1005,7 @@ async function runAction(payload: Record<string, any>, db: Db, env: ClassroomEnv
 
   if (action === 'rhythm_rockstars_submit_score') {
     const studentId = String(payload.studentId || '').trim();
-    const studentRow = await requireStudent(db, studentId, String(payload.pin || ''), 'Please sign in again to save your score.');
+    const studentRow = await requireStudent(db, studentId, String(payload.pin || ''), 'Please sign in again to save your score.', ctx);
     const name = String(studentRow.first_name || '').trim() || 'Rockstar';
 
     // Points are added on the server, trimmed to what one round can earn. Totals, quiz counts and

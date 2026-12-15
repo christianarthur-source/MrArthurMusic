@@ -44,6 +44,8 @@ const SESSION_REFRESH_MS = 24 * 60 * 60 * 1000;
 const ACTIVE_UPDATE_MS = 5 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const LOGIN_MAX_FAILS = 8;
+/** Not a possible username (usernames can't contain '#'): the counter for wrong teacher keys. */
+const TEACHER_KEY_ATTEMPTS = '#teacher-key';
 const SNAPSHOT_EVERY_MS = 10 * 60 * 1000;
 const MAX_SNAPSHOTS = 30;
 const MAX_COMMENT = 1000;
@@ -484,8 +486,26 @@ async function runAction(c: Ctx, action: string, p: Record<string, any>): Promis
       let role: 'student' | 'teacher' = 'student';
       let classRow: any = null;
       if (teacherKey) {
-        const master = str(c.env.MASTER_TEACHER_PIN).trim();
-        if (!master || teacherKey !== master) throw new UserError('That teacher key is not right.', 403);
+        // Wrong teacher keys are counted in the database for the whole site (not per isolate), so
+        // the key can't be guessed: 8 wrong keys and teacher sign-up rests for 15 minutes.
+        // WOLFI_TEACHER_KEY, when set, is used instead of the classroom master PIN.
+        const t = now();
+        const recent = await c.first<{ n: number }>(
+          `SELECT COUNT(*) AS n FROM login_attempts WHERE username = ? AND at > ?`,
+          TEACHER_KEY_ATTEMPTS,
+          t - LOGIN_WINDOW_MS,
+        );
+        if ((recent?.n ?? 0) >= LOGIN_MAX_FAILS) {
+          throw new UserError('Too many wrong teacher keys. Please wait 15 minutes and try again.', 429);
+        }
+        const expected = str((c.env as any).WOLFI_TEACHER_KEY || c.env.MASTER_TEACHER_PIN).trim();
+        if (!expected || teacherKey !== expected) {
+          await c.db.batch([
+            c.q(`DELETE FROM login_attempts WHERE at <= ?`, t - LOGIN_WINDOW_MS),
+            c.q(`INSERT INTO login_attempts (username, at) VALUES (?, ?)`, TEACHER_KEY_ATTEMPTS, t),
+          ]);
+          throw new UserError('That teacher key is not right.', 403);
+        }
         role = 'teacher';
       } else {
         const code = normCode(p.classCode);

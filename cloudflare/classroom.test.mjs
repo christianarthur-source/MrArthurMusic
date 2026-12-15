@@ -74,13 +74,63 @@ const mine = (id) => T.projects.filter((p) => p.student_id === id);
 let r;
 
 r = await call({ action: 'public_roster' });
-expect('roster has no PINs', r[0] === 200 && r[1].roster.length === 2 && !JSON.stringify(r[1]).includes('4321'), r);
+expect('public roster lists no student names or PINs', r[0] === 200 && r[1].roster.length === 0 && !JSON.stringify(r[1]).includes('Test A') && !JSON.stringify(r[1]).includes('4321'), r);
 r = await call({ action: 'student_login', firstName: 'test a', pin: '4321', classId: 'c1' });
 expect('student login (name normalised)', r[0] === 200 && r[1].student.id === 'stu_a', r);
 r = await call({ action: 'student_login', firstName: 'Test A', pin: '0000', classId: 'c1' });
 expect('wrong student PIN refused', r[0] === 401, r);
 r = await call({ action: 'student_login', firstName: 'Newbie', pin: '1234', classId: 'c1' });
-expect('self-register respects closed class', r[0] === 403, r);
+expect('no class code: unknown name cannot make an account', r[0] === 401 && !T.students.some((x) => x.first_name.startsWith('Newbie')), r);
+r = await call({ action: 'student_login', firstName: 'Test A', pin: '0000', classId: 'c1' });
+const wrongPinMsg = r[1].error;
+r = await call({ action: 'student_login', firstName: 'Nobody Here', pin: '0000', classId: 'c1' });
+expect('unknown name and wrong PIN give the same answer', r[0] === 401 && r[1].error === wrongPinMsg, r);
+
+// --- class join codes ---
+T.classrooms.push({ id: 'c2', name: 'Open Class', grade: '4', allow_self_register: true });
+T.students.push({ id: 'stu_e', first_name: 'Eli E.', pin: '5555', class_id: 'c2' });
+r = await call({ action: 'teacher_join_code', mode: 'fill' });
+expect('join codes need a teacher PIN', r[0] === 401, r);
+r = await call({ action: 'teacher_join_code', mode: 'fill', teacherPin: 'tpin1' });
+const codes = r[1].joinCodes || {};
+expect('teacher fills in a code for every class', r[0] === 200 && /^[A-Z0-9]{6}$/.test(codes.c1) && /^[A-Z0-9]{6}$/.test(codes.c2) && codes.c1 !== codes.c2, r);
+r = await call({ action: 'teacher_login', teacherPin: 'tpin1' });
+expect('teacher portal shows the codes', r[1].joinCodes?.c2 === codes.c2, r[1].joinCodes);
+r = await call({ action: 'join_code_check', code: 'ZZZZZZ' });
+expect('a wrong code unlocks nothing', r[0] === 404 && !r[1].roster, r);
+r = await call({ action: 'join_code_check', code: codes.c2.toLowerCase().replace(/(...)/, '$1-') });
+expect('right code (any case, with a dash) shows only that class', r[0] === 200 && r[1].classroom.id === 'c2' && r[1].roster.length === 1 && r[1].roster[0].firstName === 'Eli E.' && !JSON.stringify(r[1]).includes('5555'), r);
+r = await call({ action: 'student_login', firstName: 'Nora N', pin: '2468', joinCode: 'ZZZZZZ' });
+expect('wrong code: no account', r[0] === 404 && !T.students.some((x) => x.first_name.startsWith('Nora')), r);
+r = await call({ action: 'student_login', firstName: 'Nora N', pin: '12', joinCode: codes.c2 });
+expect('new student PIN must be 4+ numbers', r[0] === 400, r);
+r = await call({ action: 'student_login', firstName: 'Nora N', pin: '2468', joinCode: codes.c2, classId: 'c1' });
+const nora = T.students.find((x) => x.first_name.startsWith('Nora'));
+expect('with the code a new student joins the code\'s class', r[0] === 200 && nora && nora.class_id === 'c2', r);
+r = await call({ action: 'student_login', firstName: 'Eli E', pin: '0000', joinCode: codes.c2 });
+expect('a code cannot take over an existing name', r[0] === 401 && T.students.filter((x) => x.first_name.startsWith('Eli')).length === 1, r);
+r = await call({ action: 'student_login', firstName: 'Eli E', pin: '5555' });
+expect('existing students still sign in with no code', r[0] === 200 && r[1].student.id === 'stu_e', r);
+r = await call({ action: 'student_login', firstName: 'Gus G', pin: '2468', joinCode: codes.c1 });
+expect('class switch closed: code alone is not enough', r[0] === 403, r);
+await call({ action: 'teacher_update_settings', teacherPin: 'tpin1', allowStudentSelfCreate: false });
+r = await call({ action: 'student_login', firstName: 'Hal H', pin: '2468', joinCode: codes.c2 });
+expect('the all-classes switch now really pauses every class', r[0] === 403, r);
+await call({ action: 'teacher_update_settings', teacherPin: 'tpin1', allowStudentSelfCreate: true });
+r = await call({ action: 'teacher_join_code', mode: 'new', classroomId: 'c2', teacherPin: 'tpin1' });
+const newC2 = r[1].joinCodes.c2;
+r = await call({ action: 'join_code_check', code: codes.c2 });
+expect('a new code retires the old one', newC2 !== codes.c2 && r[0] === 404, r);
+await call({ action: 'teacher_join_code', mode: 'off', classroomId: 'c2', teacherPin: 'tpin1' });
+r = await call({ action: 'student_login', firstName: 'Ivy I', pin: '2468', joinCode: newC2 });
+expect('code turned off: nobody new can join', r[0] === 404, r);
+// teacher PIN guessing with a made-up teacher picked each time still gets paused, and a real
+// PIN typed for the wrong teacher gets the same answer as a wrong PIN
+r = await call({ action: 'teacher_login', teacherPin: 'tpin1', teacherId: 'teach_master' });
+expect('another teacher\'s PIN looks like any wrong PIN', r[0] === 401 && r[1].error === 'Invalid Teacher PIN.', r);
+T.students = T.students.filter((x) => !['c2'].includes(x.class_id));
+T.classrooms = T.classrooms.filter((c) => c.id !== 'c2');
+T.classroom_config = T.classroom_config.filter((c) => !['classJoinCodes', 'allowStudentSelfCreate'].includes(c.key));
 r = await call({ action: 'student_projects', studentId: 'stu_b', pin: '' });
 expect('songs need the PIN', r[0] === 401, r);
 r = await call({ action: 'student_projects', studentId: 'stu_b', pin: '9999' });
@@ -302,6 +352,23 @@ r = await call({ action: 'public_roster' }, {});
 expect('no secret key -> 503', r[0] === 503, r);
 r = await call({ action: 'nope' });
 expect('unknown action -> 400', r[0] === 400, r);
+
+// A made-up teacher picked for every guess no longer dodges the pause (counted per address too).
+let teacherPaused = false;
+for (let i = 0; i < 40 && !teacherPaused; i++) {
+  const g = await callFrom({ action: 'teacher_login', teacherPin: 'g' + i, teacherId: 'fake_' + i }, '203.0.113.9');
+  teacherPaused = g[0] === 429;
+}
+expect('teacher PIN guessing with made-up teachers gets paused', teacherPaused, null);
+// Many students' PINs guessed from one address get paused too.
+let studentPaused = false;
+for (let i = 0; i < 200 && !studentPaused; i++) {
+  const g = await callFrom({ action: 'student_projects', studentId: 'stu_x' + (i % 30), pin: String(1000 + i) }, '203.0.113.10');
+  studentPaused = g[0] === 429;
+}
+expect('guessing many students\' PINs from one address gets paused', studentPaused, null);
+r = await callFrom({ action: 'student_login', firstName: 'test a', pin: '4321', classId: 'c1' }, '203.0.113.11');
+expect('a different address is not affected', r[0] === 200, r);
 
 console.log(fails ? `${fails} FAILED` : 'ALL PASSED');
 process.exit(fails ? 1 : 0);

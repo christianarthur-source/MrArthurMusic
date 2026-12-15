@@ -94,6 +94,8 @@ export interface TeacherPortalData {
   currentTeacher?: TeacherRecord;
   /** Classes this teacher marked as theirs ("My Classes"). */
   myClassIds: string[];
+  /** Each class's join code ({ classId: code }); a class without one takes no new students. */
+  joinCodes?: Record<string, string>;
   /** True when the real class server answered (it cannot change the admin PIN or restore backups). */
   cloud?: boolean;
 }
@@ -1204,6 +1206,8 @@ export async function loginStudent(
         classId?: string;
         grade?: string;
         classGroup?: string;
+        /** Only for a new student joining a class. */
+        joinCode?: string;
       },
   param2?: string
 ): Promise<{ student: StudentSession; projects: SavedProjectRecord[] }> {
@@ -1212,6 +1216,7 @@ export async function loginStudent(
   let classId = '';
   let grade = '';
   let classGroup = '';
+  let joinCode = '';
 
   if (typeof param1 === 'object') {
     firstName = param1.firstName;
@@ -1219,6 +1224,7 @@ export async function loginStudent(
     classId = param1.classId || '';
     grade = param1.grade || '';
     classGroup = param1.classGroup || '';
+    joinCode = param1.joinCode || '';
   } else {
     firstName = param1;
     pin = param2 || '';
@@ -1231,6 +1237,7 @@ export async function loginStudent(
     classId,
     grade,
     classGroup,
+    ...(joinCode ? { joinCode: normalizeJoinCode(joinCode) } : {}),
   });
 
   const student: StudentSession = {
@@ -1344,9 +1351,88 @@ export async function loginTeacher(teacherPin: string, teacherId?: string): Prom
     currentTeacher: res.currentTeacher,
     allowStudentSelfCreate: res.allowStudentSelfCreate ?? true,
     myClassIds: res.myClassIds || [],
+    joinCodes: res.joinCodes || {},
     teacherPin: res.teacherPin || teacherPin,
     cloud: res.cloud === true,
   };
+}
+
+/** Teacher: make a new code for one class, fill in codes for all classes without one, or turn one off. */
+export async function teacherJoinCode(params: {
+  teacherPin: string;
+  mode: 'new' | 'fill' | 'off';
+  classroomId?: string;
+}): Promise<Record<string, string>> {
+  const res = await callClassroomBackend({ action: 'teacher_join_code', ...params });
+  if (res?.offline) throw new Error('Class codes need the class server. Check the internet connection.');
+  return res.joinCodes || {};
+}
+
+/** Class codes as students type them: capitals and digits only (dashes and spaces dropped). */
+export const normalizeJoinCode = (code: string) => String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 16);
+
+/** Shown to teachers as "ABC 234" so it is easy to read off the board. */
+export const formatJoinCode = (code: string) => {
+  const c = normalizeJoinCode(code);
+  return c.length === 6 ? `${c.slice(0, 3)} ${c.slice(3)}` : c;
+};
+
+/** The link a teacher shares: opens the site with the sign-in window and the class code filled in. */
+export const joinLinkFor = (code: string) => `${window.location.origin}/?join=${normalizeJoinCode(code)}`;
+
+export interface JoinCodeResult {
+  classroom: ClassroomRecord;
+  code: string;
+  /** False while the teacher has paused new sign-ups (existing students still sign in). */
+  canJoin: boolean;
+  roster: PublicStudentInfo[];
+}
+
+/** A class code unlocks that class's name list on the sign-in screen and lets a new student join. */
+export async function checkJoinCode(code: string): Promise<JoinCodeResult> {
+  const res = await callClassroomBackend({ action: 'join_code_check', code: normalizeJoinCode(code) });
+  if (res?.offline || !res?.classroom) throw new Error('Class codes need the internet. Please try again.');
+  return { classroom: res.classroom, code: res.code, canJoin: res.canJoin !== false, roster: res.roster || [] };
+}
+
+// Codes this device has used, per class, so a class's name list opens without typing the code again.
+const JOIN_CODES_ON_DEVICE_KEY = 'mra_class_join_codes_v1';
+export function getDeviceJoinCode(classId: string): string {
+  try {
+    const all = JSON.parse(localStorage.getItem(JOIN_CODES_ON_DEVICE_KEY) || '{}');
+    return typeof all?.[classId] === 'string' ? all[classId] : '';
+  } catch {
+    return '';
+  }
+}
+export function setDeviceJoinCode(classId: string, code: string | null): void {
+  try {
+    const all = JSON.parse(localStorage.getItem(JOIN_CODES_ON_DEVICE_KEY) || '{}') || {};
+    if (code) all[classId] = normalizeJoinCode(code);
+    else delete all[classId];
+    localStorage.setItem(JOIN_CODES_ON_DEVICE_KEY, JSON.stringify(all));
+  } catch {
+    // storage blocked: the code is simply asked for again next time
+  }
+}
+
+/** A code that arrived in a ?join= link, kept for this tab until the sign-in window reads it. */
+const PENDING_JOIN_KEY = 'mra_pending_join_code';
+export function takePendingJoinCode(): string {
+  try {
+    const c = sessionStorage.getItem(PENDING_JOIN_KEY) || '';
+    sessionStorage.removeItem(PENDING_JOIN_KEY);
+    return c;
+  } catch {
+    return '';
+  }
+}
+export function setPendingJoinCode(code: string): void {
+  try {
+    sessionStorage.setItem(PENDING_JOIN_KEY, normalizeJoinCode(code));
+  } catch {
+    // storage blocked
+  }
 }
 
 /**
