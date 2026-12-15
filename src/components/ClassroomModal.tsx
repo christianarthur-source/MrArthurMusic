@@ -1494,6 +1494,13 @@ export const ClassroomModal: React.FC<ClassroomModalProps> = ({
                 )
               )}
 
+              {/* An invite link whose code didn't work (the class box below only shows on the name step) */}
+              {joinCodeError && studentStep !== 'login' && (
+                <div className="p-3 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-200 text-xs font-semibold">
+                  {joinCodeError} You can still pick your class below.
+                </div>
+              )}
+
               {/* STEP 1: CHOOSE GRADE */}
               {studentStep === 'grade' && classrooms.length > 0 && (
                 <div className="space-y-3">
