@@ -26,6 +26,7 @@ import { livePitchDetector, PitchDetectionResult } from './audio/pitchDetector';
 import { SpaceCanvas } from './components/SpaceCanvas';
 import { DialogBehavior } from '../components/Modal';
 import { shouldIgnoreShortcut } from '../utils/keyGuard';
+import { MrArthurAvatarImg } from '../components/MrArthurAvatarImg';
 
 interface StaffWarsAppProps {
   onBackToHub: () => void;
@@ -998,8 +999,8 @@ export const StaffWarsApp: React.FC<StaffWarsAppProps> = ({
               className="w-8 h-8 rounded-full overflow-hidden border-2 border-amber-400/70 hover:border-amber-300 transition-all hover:scale-105 cursor-pointer shadow-md shrink-0 ml-1"
               title="Click to enlarge Mr. Arthur's avatar"
             >
-              <img
-                src="/mr-arthur-avatar-96.webp"
+              <MrArthurAvatarImg
+                size={96}
                 alt="Mr. Arthur"
                 className="w-full h-full object-cover"
               />

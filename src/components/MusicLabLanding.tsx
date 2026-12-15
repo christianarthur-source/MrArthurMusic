@@ -7,6 +7,7 @@ import { GRADE_BANDS, GradeFilter, LabEntry, entryById, hrefForEntry, matchesGra
 import { isToolId, urlForRoute } from '../routes';
 import { LAB_TOOL_ART } from './LabToolArt';
 import { useHoliday } from '../utils/holiday';
+import { MrArthurAvatarImg } from './MrArthurAvatarImg';
 
 export type MusicLabAppId = 'hub' | 'staff-composer' | 'rhythm-rockstars' | 'beat-machine' | 'daw' | 'staff-wars' | 'big-staff';
 
@@ -67,16 +68,6 @@ interface Feature {
   accent: AccentName;
   art: React.ReactNode;
 }
-
-/** A red Santa hat that sits on Mr. Arthur's picture while the holiday theme is on. */
-const SANTA_HAT = (
-  <svg viewBox="0 0 48 40" className="w-full h-auto drop-shadow-md" aria-hidden="true">
-    <path d="M6 30 C10 14 22 4 34 6 C40 7 43 12 44 18 C40 14 36 13 33 15 C36 20 37 26 37 30 Z" fill="#dc2626" />
-    <path d="M33 15 C36 20 37 26 37 30 L31 30 C31 24 31 19 33 15 Z" fill="#b91c1c" />
-    <circle cx="44" cy="20" r="4.5" fill="#f8fafc" />
-    <rect x="3" y="28" width="38" height="9" rx="4.5" fill="#f8fafc" />
-  </svg>
-);
 
 /** Snow piled along the bottom of the page while the holiday theme is on. */
 const SNOWDRIFT = (
@@ -473,15 +464,12 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
               className="w-12 h-12 rounded-2xl bg-slate-950 overflow-hidden flex items-center justify-center shadow-lg ring-2 ring-amber-300/60 hover:ring-amber-300 hover:scale-105 active:scale-95 transition-all select-none shrink-0 cursor-pointer"
               title="Click to view Mr. Arthur"
             >
-              <img
-                src="/mr-arthur-avatar-96.webp"
+              <MrArthurAvatarImg
+                size={96}
                 alt="Mr. Arthur"
                 className="w-full h-full object-cover object-top"
               />
             </button>
-            {holiday.active && (
-              <span className="absolute -top-2.5 -left-2.5 w-9 -rotate-[18deg] pointer-events-none select-none">{SANTA_HAT}</span>
-            )}
             </div>
             <h1 aria-label="Mr. Arthur's Music Lab" className="flex flex-col justify-center select-none m-0 font-normal">
               <span className="text-xs font-extrabold tracking-wider uppercase text-amber-300/95 font-['Fredoka',sans-serif] leading-tight">

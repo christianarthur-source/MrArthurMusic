@@ -78,6 +78,7 @@ import { ShieldCheck, Plus, Play, Square } from 'lucide-react';
 import { EighthNoteUIIcon, RestUIIcon } from './components/NotationSymbols';
 import { StudentSession, getSavedStudentSession, saveStudentProject, saveStudentSession } from './utils/classroomApi';
 import { containsProfanity } from './utils/profanityFilter';
+import { MrArthurAvatarImg } from './components/MrArthurAvatarImg';
 import { createShortLink, fetchShortLink } from './utils/shortLinkService';
 import { recordRecentTool } from './labCatalog';
 import { RouteState, goHomeInHistory, hasShareParams, isBigStaffLocation, pushRoute, readUrlParam, replaceRoute, routeFromLocation, titleForRoute } from './routes';
@@ -2538,8 +2539,8 @@ export default function App() {
             className="relative bg-slate-900 border-2 border-amber-400/60 rounded-3xl p-4 sm:p-5 shadow-2xl max-w-sm w-full flex flex-col items-center gap-3 animate-in zoom-in-95 duration-150 cursor-pointer select-none"
           >
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-2xl overflow-hidden bg-black border border-slate-700 shadow-xl ring-2 ring-amber-400/30">
-              <img
-                src="/mr-arthur-avatar-512.webp"
+              <MrArthurAvatarImg
+                size={512}
                 alt="Mr. Arthur"
                 className="w-full h-full object-contain cursor-pointer"
               />

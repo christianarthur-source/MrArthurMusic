@@ -34,6 +34,7 @@ import { CountingMode, KeySignature, NoteLabelMode, ViewLayout } from '../types/
 import { BOOMWHACKER_COLORS, getTempoDescription } from '../utils/musicMath';
 import { soundEngine } from '../audio/soundEngine';
 import { MidiDeviceInfo } from '../audio/webMidiService';
+import { MrArthurAvatarImg } from './MrArthurAvatarImg';
 
 interface TransportBarProps {
   onBackToHub?: () => void;
@@ -214,8 +215,8 @@ export const TransportBar: React.FC<TransportBarProps> = ({
             title="Click to enlarge Mr. Arthur's avatar!"
             className="w-11 h-11 rounded-2xl bg-slate-950 overflow-hidden flex items-center justify-center shadow-lg ring-2 ring-amber-300/50 hover:ring-amber-300 hover:scale-110 active:scale-95 transition-all select-none shrink-0 cursor-pointer"
           >
-            <img
-              src="/mr-arthur-avatar-96.webp"
+            <MrArthurAvatarImg
+              size={96}
               alt="Mr. Arthur"
               className="w-full h-full object-cover object-top"
             />

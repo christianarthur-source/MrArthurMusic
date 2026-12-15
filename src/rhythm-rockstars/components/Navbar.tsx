@@ -3,6 +3,7 @@ import { GameMode } from '../types/game';
 import { Trophy, Flame, Settings, UserCheck, ArrowLeft, Star } from 'lucide-react';
 import { StudentSession } from '../../utils/classroomApi';
 import { soundEngine } from '../../audio/soundEngine';
+import { MrArthurAvatarImg } from '../../components/MrArthurAvatarImg';
 
 interface NavbarProps {
   currentMode: GameMode;
@@ -59,8 +60,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             title="Click to view Mr. Arthur (Secret Admin Portal available here!)"
             className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-slate-950 overflow-hidden flex items-center justify-center shadow-lg ring-2 ring-amber-300/50 hover:ring-amber-300 hover:scale-105 active:scale-95 transition-all select-none shrink-0 cursor-pointer"
           >
-            <img
-              src="/mr-arthur-avatar-96.webp"
+            <MrArthurAvatarImg
+              size={96}
               alt="Mr. Arthur"
               className="w-full h-full object-cover object-top"
             />
