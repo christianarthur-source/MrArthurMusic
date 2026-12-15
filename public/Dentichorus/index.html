@@ -778,7 +778,9 @@ footer p { font-size: 15px; }
   var SOLMIDI = [60, 62, 64, 65, 67, 69, 71, 72];
   function rand(a) { return a[Math.floor(Math.random() * a.length)]; }
 
-  document.getElementById("dorian-btn").addEventListener("click", function () {
+  // The "hear Dorian mode" button belonged to a song card; only wire it up when it is on the page.
+  var dorianBtn = document.getElementById("dorian-btn");
+  if (dorianBtn) dorianBtn.addEventListener("click", function () {
     seq([62, 64, 65, 67, 69, 71, 72, 74], 0.4, 0.55);
   });
 
