@@ -1,0 +1,61 @@
+/* Holiday theme (loaded by /suite/holiday.js only while the theme is on). Nothing here takes clicks. */
+
+/* ---------- Twinkle lights along the very top of the window ---------- */
+.mra-lights {
+  position: fixed; top: 0; left: 0; right: 0; height: 14px; z-index: 9999;
+  pointer-events: none; overflow: hidden;
+  /* the wire: a gentle sag between bulbs, 46 px apart (same as BULB_GAP in holiday.js) */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='8'%3E%3Cpath d='M0 1 Q23 7 46 1' fill='none' stroke='%23123b24' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0;
+}
+.mra-bulb {
+  position: absolute; top: 3px; width: 8px; height: 10px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--bulb); box-shadow: 0 0 6px 2px var(--glow);
+  animation: mra-twinkle 1.6s ease-in-out infinite alternate;
+}
+.mra-bulb::before { /* the little cap */
+  content: ''; position: absolute; top: -2px; left: 2px; width: 4px; height: 3px; border-radius: 1px; background: #1f2937;
+}
+.mra-bulb-0 { --bulb: #ef4444; --glow: rgba(239, 68, 68, .75); }
+.mra-bulb-1 { --bulb: #fbbf24; --glow: rgba(251, 191, 36, .75); }
+.mra-bulb-2 { --bulb: #22c55e; --glow: rgba(34, 197, 94, .75); }
+.mra-bulb-3 { --bulb: #f8fafc; --glow: rgba(186, 230, 253, .8); }
+@keyframes mra-twinkle {
+  from { opacity: 1; }
+  to { opacity: .45; box-shadow: 0 0 2px 0 var(--glow); }
+}
+
+/* ---------- Snow ---------- */
+.mra-snow {
+  position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 9998; pointer-events: none;
+}
+
+/* ---------- Snow switch in the header strip of the plain-HTML tools ---------- */
+.mra-snow-toggle {
+  width: 30px; height: 30px; padding: 0; border-radius: 50%; flex: 0 0 auto;
+  border: 1px solid #166534; background: rgba(20, 83, 45, .55); color: #e0f2fe;
+  font-size: 15px; line-height: 1; cursor: pointer;
+}
+.mra-snow-toggle[aria-pressed='false'] { opacity: .55; background: rgba(30, 41, 59, .9); border-color: #334155; }
+.mra-snow-toggle:hover { background: rgba(22, 101, 52, .8); }
+.mra-snow-toggle[hidden] { display: none; }
+
+/* ---------- Snow resting on top of the Music Lab tool cards ---------- */
+html.mra-holiday [data-holiday-frost] { position: relative; }
+html.mra-holiday [data-holiday-frost]::after {
+  content: ''; position: absolute; z-index: 6; pointer-events: none;
+  top: -6px; left: 12px; right: 12px; height: 13px; border-radius: 8px 8px 4px 4px;
+  /* a lumpy snow pile with little drips, repeated along the top edge */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='13'%3E%3Cpath d='M0 2 Q22 -1 44 2 L44 7 Q39 12 33 8 Q28 5 22 9 Q15 14 10 8 Q5 4 0 7 Z' fill='%23f8fafc'/%3E%3C/svg%3E") repeat-x 0 0 / 44px 13px;
+  filter: drop-shadow(0 2px 1.5px rgba(0, 0, 0, .4));
+}
+html.mra-holiday [data-holiday-frost]:hover {
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, .35), 0 12px 32px -8px rgba(34, 197, 94, .35) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mra-bulb { animation: none; }
+}
+@media print {
+  .mra-lights, .mra-snow, .mra-snow-toggle { display: none !important; }
+}

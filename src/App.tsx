@@ -461,6 +461,11 @@ export default function App() {
     document.title = titleForRoute({ app: currentApp, bigStaff: isBigStaff, tool: landingTool });
   }, [currentApp, isBigStaff, landingTool]);
 
+  // Tells page-wide extras which tool is open (the holiday snow stays off in the DAW and Beat Machine).
+  useEffect(() => {
+    document.documentElement.setAttribute('data-lab-app', currentApp);
+  }, [currentApp]);
+
   // Switching between Big Staff and the normal staff inside Staff Composer keeps the address in step,
   // so a refresh or a copied link opens the view the student is looking at (not a stale one).
   useEffect(() => {

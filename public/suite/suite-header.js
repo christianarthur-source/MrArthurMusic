@@ -95,4 +95,11 @@
   }
   setHeight();
   if (touchQuery && touchQuery.addEventListener) touchQuery.addEventListener('change', setHeight);
+
+  // Seasonal theme (lights + snow). holiday.js checks the date itself and does nothing out of season.
+  if (!window.mraHoliday) {
+    var holiday = document.createElement('script');
+    holiday.src = script.src.replace(/[^/]*$/, '') + 'holiday.js';
+    document.head.appendChild(holiday);
+  }
 })();

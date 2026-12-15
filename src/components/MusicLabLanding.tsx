@@ -6,6 +6,7 @@ import type { ToolId } from './tools/ClassroomToolBoxModal';
 import { GRADE_BANDS, GradeFilter, LabEntry, entryById, hrefForEntry, matchesGrade, readRecentTools } from '../labCatalog';
 import { isToolId, urlForRoute } from '../routes';
 import { LAB_TOOL_ART } from './LabToolArt';
+import { useHoliday } from '../utils/holiday';
 
 export type MusicLabAppId = 'hub' | 'staff-composer' | 'rhythm-rockstars' | 'beat-machine' | 'daw' | 'staff-wars' | 'big-staff';
 
@@ -66,6 +67,24 @@ interface Feature {
   accent: AccentName;
   art: React.ReactNode;
 }
+
+/** A red Santa hat that sits on Mr. Arthur's picture while the holiday theme is on. */
+const SANTA_HAT = (
+  <svg viewBox="0 0 48 40" className="w-full h-auto drop-shadow-md" aria-hidden="true">
+    <path d="M6 30 C10 14 22 4 34 6 C40 7 43 12 44 18 C40 14 36 13 33 15 C36 20 37 26 37 30 Z" fill="#dc2626" />
+    <path d="M33 15 C36 20 37 26 37 30 L31 30 C31 24 31 19 33 15 Z" fill="#b91c1c" />
+    <circle cx="44" cy="20" r="4.5" fill="#f8fafc" />
+    <rect x="3" y="28" width="38" height="9" rx="4.5" fill="#f8fafc" />
+  </svg>
+);
+
+/** Snow piled along the bottom of the page while the holiday theme is on. */
+const SNOWDRIFT = (
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" className="block w-full h-10 sm:h-14" aria-hidden="true">
+    <path d="M0 34 C120 10 240 40 360 26 C480 12 600 38 720 24 C840 10 960 36 1080 22 C1140 15 1180 20 1200 24 L1200 60 L0 60 Z" fill="#e2e8f0" />
+    <path d="M0 44 C150 30 300 52 450 40 C600 28 750 50 900 38 C1020 29 1120 40 1200 36 L1200 60 L0 60 Z" fill="#f8fafc" />
+  </svg>
+);
 
 /** Small pictures for the four featured cards (all the same height). */
 const KEYBOARD_ART = (
@@ -177,6 +196,8 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
   onOpenAvatar,
 }) => {
   const [grade, setGradeState] = useState<GradeFilter>(readGradeFilter);
+  // Holiday lights and snow (/suite/holiday.js): on only between its dates, off again from New Year's Day.
+  const holiday = useHoliday();
   const setGrade = (g: GradeFilter) => {
     setGradeState(g);
     try {
@@ -236,6 +257,7 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
       <a
         key={id}
         {...linkProps(id)}
+        data-holiday-frost
         className={`group relative h-full flex flex-col rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 border-2 ${a.border} p-5 transition-all duration-200 hover:shadow-xl ${a.shadow} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300`}
       >
         <div className="flex items-center justify-between gap-2">
@@ -267,6 +289,7 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
       <a
         key={id}
         {...linkProps(id)}
+        data-holiday-frost
         className={`group h-full flex flex-col items-center gap-3 rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 border ${a.border} p-4 transition-all duration-200 hover:shadow-xl hover:-translate-y-0.5 ${a.shadow} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300`}
       >
         <div className={`w-full aspect-square max-w-[9.5rem] rounded-2xl border p-3 shadow-inner transition-transform group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${a.tile}`}>
@@ -435,10 +458,15 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
     <div className="min-h-screen bg-[#0B0F19] text-slate-100 flex flex-col font-sans selection:bg-amber-400 selection:text-slate-950">
       {/* Top Bar - Clean & Kid-Friendly */}
       {/* Top Bar - Clean & Kid-Friendly */}
-      <header className="bg-slate-900 border-b border-slate-800 px-4 py-3 sticky top-0 z-40 text-white shadow-xl">
+      <header
+        className={`border-b px-4 py-3 sticky top-0 z-40 text-white shadow-xl ${
+          holiday.active ? 'bg-gradient-to-r from-[#0b2a1a] via-[#123b24] to-[#0b2a1a] border-red-700/60' : 'bg-slate-900 border-slate-800'
+        }`}
+      >
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
           {/* Mr. Arthur Avatar & Brand */}
           <div className="flex items-center gap-3">
+            <div className="relative shrink-0">
             <button aria-label="Click to view Mr. Arthur"
               type="button"
               onClick={onOpenAvatar}
@@ -451,11 +479,19 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
                 className="w-full h-full object-cover object-top"
               />
             </button>
+            {holiday.active && (
+              <span className="absolute -top-2.5 -left-2.5 w-9 -rotate-[18deg] pointer-events-none select-none">{SANTA_HAT}</span>
+            )}
+            </div>
             <h1 aria-label="Mr. Arthur's Music Lab" className="flex flex-col justify-center select-none m-0 font-normal">
               <span className="text-xs font-extrabold tracking-wider uppercase text-amber-300/95 font-['Fredoka',sans-serif] leading-tight">
                 Mr. Arthur&apos;s
               </span>
-              <span className="text-2xl sm:text-3xl font-black tracking-wide bg-gradient-to-r from-amber-300 via-rose-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent font-['Fredoka',sans-serif] leading-none">
+              <span
+                className={`text-2xl sm:text-3xl font-black tracking-wide bg-gradient-to-r ${
+                  holiday.active ? 'from-red-400 via-amber-200 to-emerald-400' : 'from-amber-300 via-rose-300 via-sky-300 to-emerald-300'
+                } bg-clip-text text-transparent font-['Fredoka',sans-serif] leading-none`}
+              >
                 Music Lab
               </span>
             </h1>
@@ -485,6 +521,47 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
       </header>
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8 sm:space-y-10">
+        {holiday.active && (
+          <section
+            aria-label="Happy Holidays"
+            className="rounded-3xl p-1.5 shadow-2xl bg-[repeating-linear-gradient(45deg,#dc2626_0_14px,#f8fafc_14px_28px)]"
+          >
+            <div className="rounded-[1.25rem] bg-gradient-to-br from-[#0f3d24] via-[#0b2a1a] to-[#14100c] px-5 py-4 sm:px-7 sm:py-5 flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
+              <span aria-hidden="true" className="text-5xl sm:text-6xl drop-shadow-[0_0_14px_rgba(251,191,36,0.45)]">🎄</span>
+              <div className="flex-1 min-w-0">
+                <h2 className="text-2xl sm:text-3xl font-black font-['Fredoka',sans-serif] bg-gradient-to-r from-red-300 via-amber-200 to-emerald-300 bg-clip-text text-transparent">
+                  Happy Holidays from the Music Lab!
+                </h2>
+                <p className="mt-1 text-sm sm:text-base font-semibold text-emerald-100/90">
+                  Make a holiday song: open the Studio DAW and search the loops for <b className="text-amber-200">holiday</b> or{' '}
+                  <b className="text-amber-200">jingle</b>. Sleigh bells, music boxes and carols are waiting!
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+                <a
+                  {...link('daw')}
+                  className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-red-600 hover:bg-red-500 border-2 border-red-300/70 text-white font-black text-sm sm:text-base shadow-lg font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+                >
+                  <span aria-hidden="true">🎁</span>
+                  <span>Make a holiday song</span>
+                </a>
+                {window.mraHoliday?.snowAllowed() && (
+                  <button
+                    type="button"
+                    aria-pressed={holiday.snowOn}
+                    onClick={() => holiday.setSnow(!holiday.snowOn)}
+                    title={holiday.snowOn ? 'Stop the snow' : 'Let it snow'}
+                    className="flex items-center gap-1.5 px-4 py-3 rounded-2xl bg-slate-900/70 hover:bg-slate-800 border border-emerald-700/70 text-sky-100 font-black text-sm cursor-pointer font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+                  >
+                    <span aria-hidden="true">❄</span>
+                    <span>{holiday.snowOn ? 'Snow: on' : 'Snow: off'}</span>
+                  </button>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
+
         {studentSession && (
           <div className="text-center">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold shadow-inner">
@@ -628,6 +705,8 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
           </div>
         </footer>
       </main>
+
+      {holiday.active && SNOWDRIFT}
 
       {/* Classroom Tool Box Modal: each tool has its own address (/?app=metronome ...) */}
       <LazyClassroomToolBoxModal
