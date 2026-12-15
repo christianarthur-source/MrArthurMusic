@@ -73,6 +73,8 @@
   window.mraHoliday = api;
   if (!shouldShow(new Date())) return;
   api.active = true;
+  // A page that started before this file arrived can listen for this.
+  try { window.dispatchEvent(new Event('mraholiday')); } catch (e) { /* very old browser */ }
 
   var root = document.documentElement;
   root.classList.add('mra-holiday');

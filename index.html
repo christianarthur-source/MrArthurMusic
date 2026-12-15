@@ -8,6 +8,9 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <!-- Shared design tokens (colours, radius, spacing, type scale, focus ring) used by the main app and every sub-site. -->
     <link rel="stylesheet" href="/suite/tokens.css" />
+    <!-- Holiday lights + snow: switches itself on and off by date (see the top of the file). Small, and in the
+         head on purpose so it is ready before the app starts (Vite puts the app's own script in the head too). -->
+    <script src="/suite/holiday.js"></script>
     <meta name="theme-color" content="#0B0F19" />
     <title>Mr. Arthur's Music Lab</title>
     <meta name="description" content="Music tools and games for students: Staff Composer, Beat Machine, Studio DAW, Staff Wars, Rhythm Rock Stars and a classroom tool box." />
@@ -20,8 +23,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <!-- Holiday lights + snow: switches itself on and off by date (see the top of the file). Runs before the app. -->
-    <script src="/suite/holiday.js" defer></script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

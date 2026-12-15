@@ -30,10 +30,20 @@ function read(): { active: boolean; snowOn: boolean } {
 export function useHoliday(): HolidayState {
   const [state, setState] = useState(read);
   useEffect(() => {
-    const h = window.mraHoliday;
-    if (!h) return;
-    setState(read());
-    return h.onChange(() => setState(read()));
+    let stop: (() => void) | undefined;
+    const attach = () => {
+      const h = window.mraHoliday;
+      if (!h || stop) return;
+      setState(read());
+      stop = h.onChange(() => setState(read()));
+    };
+    attach();
+    // If holiday.js loads after the app (it should not), pick it up when it arrives.
+    window.addEventListener('mraholiday', attach);
+    return () => {
+      window.removeEventListener('mraholiday', attach);
+      stop?.();
+    };
   }, []);
   return {
     ...state,
