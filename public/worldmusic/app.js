@@ -562,8 +562,17 @@ async function openPlayer(id) {
     </button>`;
   }).join('');
   play.els = [...board.querySelectorAll('.pk')];
-  status.textContent = 'Ready! Click, tap or use the letter keys. A MIDI keyboard works too.';
+  fitBoard();
+  status.textContent = board.classList.contains('scrolls')
+    ? 'Ready! Tap the keys, and swipe sideways to reach the rest. Letter keys and a MIDI keyboard work too.'
+    : 'Ready! Click, tap or use the letter keys. A MIDI keyboard works too.';
   setUpMidi();
+}
+
+/** On a narrow screen some instruments are wider than the window: let a finger swipe scroll them. */
+function fitBoard() {
+  const board = $('#playBoard');
+  board.classList.toggle('scrolls', board.scrollWidth > board.clientWidth + 2);
 }
 
 function strike(i, velocity = 0.9) {
@@ -635,6 +644,8 @@ function wirePlayer() {
     if (el) strike(+el.dataset.i, 0.6);
   });
   addEventListener('pointerup', () => { down = false; });
+  addEventListener('pointercancel', () => { down = false; }); // a swipe that turned into scrolling
+  addEventListener('resize', () => { if (dlg.open) fitBoard(); });
   board.addEventListener('keydown', (e) => {
     if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.pk')) {
       e.preventDefault();
