@@ -1,13 +1,14 @@
-import React, { useState } from 'react';
-import { Sparkles, Play, ArrowRight, ShieldCheck, UserCheck, GraduationCap } from 'lucide-react';
+import React, { useRef, useState } from 'react';
+import { ShieldCheck, GraduationCap, ChevronLeft, ChevronRight } from 'lucide-react';
 import { StudentSession } from '../utils/classroomApi';
 import { LazyClassroomToolBoxModal } from './tools/LazyClassroomToolBoxModal';
 import type { ToolId } from './tools/ClassroomToolBoxModal';
-import { GRADE_BANDS, GradeFilter, LabEntry, entryById, hrefForEntry, matchesGrade, readRecentTools } from '../labCatalog';
+import { LabEntry, entryById, hrefForEntry, readRecentTools } from '../labCatalog';
 import { isToolId, urlForRoute } from '../routes';
-import { LAB_TOOL_ART } from './LabToolArt';
 import { useHoliday } from '../utils/holiday';
 import { MrArthurAvatarImg } from './MrArthurAvatarImg';
+import { ICON_SPRITE, SLIDE_ART } from './landing/labArt';
+import './landing/landing.css';
 
 export type MusicLabAppId = 'hub' | 'staff-composer' | 'rhythm-rockstars' | 'beat-machine' | 'daw' | 'staff-wars' | 'big-staff';
 
@@ -23,159 +24,77 @@ interface MusicLabLandingProps {
   onOpenAvatar: () => void;
 }
 
-const GRADE_KEY = 'mrarthur_lab_grade_v1';
-
-function readGradeFilter(): GradeFilter {
-  try {
-    const v = localStorage.getItem(GRADE_KEY);
-    return v === 'K-2' || v === '3-5' || v === '6-8' ? v : 'all';
-  } catch {
-    return 'all';
-  }
+/** How each tool looks on the page: its icon (a <symbol> in labArt.ts), its own colour, the text colour on that
+ *  colour, and one short line. Titles come from labCatalog.ts. */
+interface ToolLook {
+  icon: string;
+  color: string;
+  on: string;
+  blurb: string;
+  fact?: string;
+  isNew?: boolean;
 }
 
-type AccentName = 'amber' | 'sky' | 'rose' | 'indigo' | 'violet' | 'cyan' | 'emerald' | 'orange' | 'teal';
-
-interface Accent {
-  border: string;
-  shadow: string;
-  tile: string;
-  chip: string;
-  text: string;
-  titleHover: string;
-  btnHover: string;
-}
-
-// Whole class names are written out so Tailwind can see them.
-const ACCENTS: Record<AccentName, Accent> = {
-  amber: { border: 'border-amber-500/40 hover:border-amber-400', shadow: 'hover:shadow-amber-500/15', tile: 'bg-amber-500/20 border-amber-400/40', chip: 'bg-amber-500/15 text-amber-300 border-amber-400/40', text: 'text-amber-300', titleHover: 'group-hover:text-amber-300', btnHover: 'group-hover:bg-amber-400' },
-  sky: { border: 'border-sky-500/40 hover:border-sky-400', shadow: 'hover:shadow-sky-500/15', tile: 'bg-sky-500/20 border-sky-400/40', chip: 'bg-sky-500/15 text-sky-300 border-sky-400/40', text: 'text-sky-300', titleHover: 'group-hover:text-sky-300', btnHover: 'group-hover:bg-sky-400' },
-  rose: { border: 'border-rose-500/40 hover:border-rose-400', shadow: 'hover:shadow-rose-500/15', tile: 'bg-rose-500/20 border-rose-400/40', chip: 'bg-rose-500/15 text-rose-300 border-rose-400/40', text: 'text-rose-300', titleHover: 'group-hover:text-rose-300', btnHover: 'group-hover:bg-rose-400' },
-  indigo: { border: 'border-indigo-500/40 hover:border-indigo-400', shadow: 'hover:shadow-indigo-500/15', tile: 'bg-indigo-500/20 border-indigo-400/40', chip: 'bg-indigo-500/15 text-indigo-300 border-indigo-400/40', text: 'text-indigo-300', titleHover: 'group-hover:text-indigo-300', btnHover: 'group-hover:bg-indigo-400' },
-  violet: { border: 'border-violet-500/40 hover:border-violet-400', shadow: 'hover:shadow-violet-500/15', tile: 'bg-violet-500/20 border-violet-400/40', chip: 'bg-violet-500/15 text-violet-300 border-violet-400/40', text: 'text-violet-300', titleHover: 'group-hover:text-violet-300', btnHover: 'group-hover:bg-violet-400' },
-  cyan: { border: 'border-cyan-500/40 hover:border-cyan-400', shadow: 'hover:shadow-cyan-500/15', tile: 'bg-cyan-500/20 border-cyan-400/40', chip: 'bg-cyan-500/15 text-cyan-300 border-cyan-400/40', text: 'text-cyan-300', titleHover: 'group-hover:text-cyan-300', btnHover: 'group-hover:bg-cyan-400' },
-  emerald: { border: 'border-emerald-500/40 hover:border-emerald-400', shadow: 'hover:shadow-emerald-500/15', tile: 'bg-emerald-500/20 border-emerald-400/40', chip: 'bg-emerald-500/15 text-emerald-300 border-emerald-400/40', text: 'text-emerald-300', titleHover: 'group-hover:text-emerald-300', btnHover: 'group-hover:bg-emerald-400' },
-  orange: { border: 'border-orange-500/40 hover:border-orange-400', shadow: 'hover:shadow-orange-500/15', tile: 'bg-orange-500/20 border-orange-400/40', chip: 'bg-orange-500/15 text-orange-300 border-orange-400/40', text: 'text-orange-300', titleHover: 'group-hover:text-orange-300', btnHover: 'group-hover:bg-orange-400' },
-  teal: { border: 'border-teal-500/40 hover:border-teal-400', shadow: 'hover:shadow-teal-500/15', tile: 'bg-teal-500/20 border-teal-400/40', chip: 'bg-teal-500/15 text-teal-300 border-teal-400/40', text: 'text-teal-300', titleHover: 'group-hover:text-teal-300', btnHover: 'group-hover:bg-teal-400' },
+const LOOK: Record<string, ToolLook> = {
+  'staff-composer': { icon: 'staff', color: '#fbbf24', on: '#1a1405', blurb: 'Write songs on the musical staff and hear them play.', fact: 'Most used' },
+  midimusic: { icon: 'midi', color: '#3b82f6', on: '#fff', blurb: 'Plug in a keyboard and play 140+ instruments, learn songs, jam with a beat.', fact: '140+ instruments' },
+  daw: { icon: 'daw', color: '#f43f5e', on: '#fff', blurb: 'Mix loops, record your voice and make full songs.', fact: 'Full songs' },
+  looper: { icon: 'looper', color: '#14b8a6', on: '#042f2e', blurb: 'Record loops of your voice or instrument and stack up to 24 layers.', fact: '24 layers' },
+  chromeextra: { icon: 'chrome', color: '#f1f5f9', on: '#0b0f19', blurb: 'Song Maker, Kandinsky, Shared Piano and Rhythm experiments.' },
+  soundblocks: { icon: 'blocks', color: '#f97316', on: '#1a0a00', blurb: 'Snap sound blocks together into a song.' },
+  'beat-machine': { icon: 'beat', color: '#a3e635', on: '#1a2e05', blurb: 'Program drum beats on a pad grid.' },
+  typebeat: { icon: 'type', color: '#f472b6', on: '#2a0416', blurb: 'Your computer keyboard becomes a drum kit.' },
+  'rhythm-rockstars': { icon: 'rock', color: '#8b5cf6', on: '#fff', blurb: 'Play rhythms in time and level up.' },
+  'staff-wars': { icon: 'wars', color: '#6366f1', on: '#fff', blurb: 'Blast notes on the staff before they reach you.' },
+  'music-symbol-match': { icon: 'match', color: '#38bdf8', on: '#082f49', blurb: 'Match music symbols to their names.' },
+  worldmusic: { icon: 'world', color: '#10b981', on: '#022c22', blurb: 'Visit 50 places and hear their real music.', isNew: true },
+  'solfege-trainer': { icon: 'solfege', color: '#d946ef', on: '#2a0430', blurb: 'Sing and hear do, re, mi.' },
+  'dynamic-ears': { icon: 'dynamic', color: '#22d3ee', on: '#083344', blurb: 'Hear loud and soft: piano, forte and more.' },
+  'instrument-zoo': { icon: 'zoo', color: '#facc15', on: '#1a1405', blurb: 'Meet the instruments and hear them.' },
+  metronome: { icon: 'metro', color: '#ef4444', on: '#fff', blurb: 'Keep a steady beat.' },
+  'tempo-tapper': { icon: 'tap', color: '#818cf8', on: '#1e1b4b', blurb: 'Tap along to find the speed of a song.' },
+  tuner: { icon: 'tuner', color: '#22c55e', on: '#052e16', blurb: 'Tune your instrument with the microphone.' },
 };
 
-interface Feature {
-  emoji: string;
-  title: string;
-  badge: string;
-  blurb: string;
-  cta: string;
-  accent: AccentName;
-  art: React.ReactNode;
-}
+/** The featured carousel, in order (Staff Composer first). */
+const SLIDES: { id: string; art: keyof typeof SLIDE_ART; cta: string }[] = [
+  { id: 'staff-composer', art: 'staff', cta: 'Open Staff Composer' },
+  { id: 'midimusic', art: 'midi', cta: 'Play MIDI MUSIC' },
+  { id: 'daw', art: 'daw', cta: 'Open the studio' },
+  { id: 'looper', art: 'looper', cta: 'Start looping' },
+];
+
+/** The four big cards at the top of "Make music", then the rest as rows. */
+const MAKE_BIG = ['staff-composer', 'midimusic', 'daw', 'looper'];
+const SECTIONS: { key: string; title: string; note: string; dot: string; ids: string[]; two?: boolean; teacher?: boolean }[] = [
+  { key: 'make', title: 'Make music', note: 'Write it, play it, record it, loop it.', dot: '#f97316', ids: ['chromeextra', 'soundblocks', 'beat-machine', 'typebeat'], two: true },
+  { key: 'games', title: 'Play a game', note: 'Level up your rhythm and note reading.', dot: '#8b5cf6', ids: ['rhythm-rockstars', 'staff-wars', 'music-symbol-match'] },
+  { key: 'practice', title: 'Practice & explore', note: 'Train your ears and hear music from around the world.', dot: '#10b981', ids: ['worldmusic', 'solfege-trainer', 'dynamic-ears', 'instrument-zoo'], two: true },
+  { key: 'teacher', title: 'Teacher tools', note: 'Quick class helpers for the smartboard and rehearsal.', dot: '#94a3b8', ids: ['metronome', 'tempo-tapper', 'tuner'], teacher: true },
+];
+
+const titleOf = (id: string) => entryById(id)?.title ?? id;
+const toolStyle = (id: string) => ({ '--c': LOOK[id].color, '--on': LOOK[id].on }) as React.CSSProperties;
+
+const Icon: React.FC<{ name: string }> = ({ name }) => (
+  <svg className="ml-ic" viewBox="0 0 72 80" aria-hidden="true" focusable="false">
+    <use href={`#ml-${name}`} />
+  </svg>
+);
+
+const ArrowIcon = () => (
+  <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+    <path d="M4 9h10M10 5l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
 
 /** Snow piled along the bottom of the page while the holiday theme is on. */
 const SNOWDRIFT = (
-  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" className="block w-full h-10 sm:h-14" aria-hidden="true">
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" className="ml-snow" aria-hidden="true">
     <path d="M0 34 C120 10 240 40 360 26 C480 12 600 38 720 24 C840 10 960 36 1080 22 C1140 15 1180 20 1200 24 L1200 60 L0 60 Z" fill="#e2e8f0" />
     <path d="M0 44 C150 30 300 52 450 40 C600 28 750 50 900 38 C1020 29 1120 40 1200 36 L1200 60 L0 60 Z" fill="#f8fafc" />
   </svg>
 );
-
-/** Small pictures for the four featured cards (all the same height). */
-const KEYBOARD_ART = (
-  <div className="relative h-full flex gap-0.5">
-    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-      <div key={i} className="flex-1 rounded-b-md bg-slate-100" />
-    ))}
-    {[1, 2, 4, 5, 6].map((i) => (
-      <div key={i} className="absolute top-0 h-[58%] w-[7%] rounded-b-sm bg-slate-900 border border-slate-700" style={{ left: `calc(${(i / 8) * 100}% - 3.5%)` }} />
-    ))}
-  </div>
-);
-
-const BARS_ART = (
-  <div className="h-full flex items-end gap-1.5">
-    {[
-      ['h-[40%]', 'bg-rose-400'],
-      ['h-[75%]', 'bg-amber-400'],
-      ['h-[55%]', 'bg-emerald-400'],
-      ['h-[95%]', 'bg-sky-400'],
-      ['h-[65%]', 'bg-violet-400'],
-      ['h-[85%]', 'bg-pink-400'],
-      ['h-[45%]', 'bg-teal-400'],
-    ].map(([h, c], i) => (
-      <div key={i} className={`flex-1 rounded-t-md ${h} ${c}`} />
-    ))}
-  </div>
-);
-
-const DAW_ART = (
-  <div className="relative h-full flex flex-col justify-around">
-    {[
-      [['w-[34%] bg-rose-400', ''], ['w-[22%] bg-amber-400', 'ml-[6%]'], ['w-[24%] bg-rose-400', 'ml-[4%]']],
-      [['w-[18%] bg-sky-400', 'ml-[10%]'], ['w-[40%] bg-emerald-400', 'ml-[4%]'], ['w-[14%] bg-sky-400', 'ml-[4%]']],
-      [['w-[50%] bg-violet-400', ''], ['w-[30%] bg-indigo-400', 'ml-[6%]']],
-    ].map((clips, row) => (
-      <div key={row} className="flex h-3.5 rounded bg-slate-900">
-        {clips.map(([c, m], i) => (
-          <div key={i} className={`h-full rounded-sm ${c} ${m}`} />
-        ))}
-      </div>
-    ))}
-    <div className="absolute inset-y-0 left-[46%] w-0.5 bg-white/90 rounded-full" />
-  </div>
-);
-
-const LOOP_ART = (
-  <div className="relative h-full flex flex-col justify-center gap-1.5">
-    {[
-      ['bg-amber-400', [70, 35, 85, 50, 70, 35, 85, 50]],
-      ['bg-rose-400', [40, 80, 40, 80, 40, 80, 40, 80]],
-      ['bg-sky-400', [55, 30, 65, 90, 55, 30, 65, 90]],
-    ].map(([c, hs], row) => (
-      <div key={row} className="flex items-center gap-0.5 h-4 rounded bg-slate-900 px-1">
-        {(hs as number[]).map((h, i) => (
-          <div key={i} className={`flex-1 rounded-sm ${c as string}`} style={{ height: `${h}%` }} />
-        ))}
-      </div>
-    ))}
-    <div className="absolute inset-y-0 left-[50%] w-0.5 bg-white/90 rounded-full" />
-  </div>
-);
-
-/** The four tools right under Staff Composer, in this order. */
-const FEATURED: { id: string; f: Feature }[] = [
-  { id: 'midimusic', f: { emoji: '🎹', title: 'MIDI MUSIC', badge: 'Keyboard', blurb: 'Plug in a MIDI keyboard and play 140+ instruments, learn songs and jam with a beat.', cta: 'Open MIDI MUSIC', accent: 'amber', art: KEYBOARD_ART } },
-  { id: 'chromeextra', f: { emoji: '🧪', title: 'Chrome Music Lab EXTRA', badge: 'Experiments', blurb: 'Song Maker, Kandinsky, Shared Piano and Rhythm, with custom colour themes.', cta: 'Open Music Lab EXTRA', accent: 'sky', art: BARS_ART } },
-  { id: 'daw', f: { emoji: '🎚️', title: 'Studio DAW', badge: 'Studio', blurb: 'Mix loops, record microphone vocals and make full songs.', cta: 'Launch Studio DAW', accent: 'indigo', art: DAW_ART } },
-  { id: 'looper', f: { emoji: '🔁', title: 'Looper', badge: 'Loop station', blurb: 'Record your voice or instrument in loops, stack up to 24 layers and add a beat.', cta: 'Open Looper', accent: 'rose', art: LOOP_ART } },
-];
-
-interface ToolCardDef {
-  /** The only text on the tile. */
-  title: string;
-  accent: AccentName;
-}
-
-/** The additional classroom tools: one grid of picture tiles (see LabToolArt.tsx), every tile the same size. */
-const TOOL_GROUPS: { heading: string; note: string; ids: string[] }[] = [
-  { heading: 'Make and play', note: 'Beats, songs and games', ids: ['soundblocks', 'beat-machine', 'rhythm-rockstars', 'typebeat', 'staff-wars'] },
-  { heading: 'Practice and explore', note: 'Ears, symbols, instruments and music from around the world', ids: ['worldmusic', 'solfege-trainer', 'music-symbol-match', 'dynamic-ears', 'instrument-zoo'] },
-  { heading: 'Teacher helpers', note: 'Smartboard ready', ids: ['metronome', 'tempo-tapper', 'tuner'] },
-];
-const TOOL_ORDER = TOOL_GROUPS.flatMap((g) => g.ids);
-
-const TOOL_CARDS: Record<string, ToolCardDef> = {
-  'beat-machine': { title: 'Beat Machine', accent: 'amber' },
-  soundblocks: { title: 'Sound Blocks', accent: 'emerald' },
-  'rhythm-rockstars': { title: 'Rhythm Rock Stars', accent: 'orange' },
-  typebeat: { title: 'Type Beat', accent: 'rose' },
-  'staff-wars': { title: 'Staff Wars', accent: 'sky' },
-  'solfege-trainer': { title: 'Do-Re-Mi Trainer', accent: 'rose' },
-  'music-symbol-match': { title: 'Symbol Match', accent: 'violet' },
-  'dynamic-ears': { title: 'Dynamic Ears', accent: 'emerald' },
-  'instrument-zoo': { title: 'Instrument Zoo', accent: 'cyan' },
-  worldmusic: { title: 'World Music Map', accent: 'sky' },
-  metronome: { title: 'Metronome', accent: 'amber' },
-  'tempo-tapper': { title: 'Tap Tempo', accent: 'orange' },
-  tuner: { title: 'Instrument Tuner', accent: 'teal' },
-};
 
 export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
   onSelectApp,
@@ -187,17 +106,11 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
   onOpenEdLaw,
   onOpenAvatar,
 }) => {
-  const [grade, setGradeState] = useState<GradeFilter>(readGradeFilter);
   // Holiday lights and snow (/suite/holiday.js): on only between its dates, off again from New Year's Day.
   const holiday = useHoliday();
-  const setGrade = (g: GradeFilter) => {
-    setGradeState(g);
-    try {
-      localStorage.setItem(GRADE_KEY, g);
-    } catch {
-      // a remembered filter is a convenience only
-    }
-  };
+  const [slide, setSlide] = useState(0);
+  const thumbsRef = useRef<HTMLDivElement>(null);
+  const swipeX = useRef<number | null>(null);
 
   /**
    * Every card is a real link (so it can be opened in a new tab or bookmarked). A plain click is handled here,
@@ -227,473 +140,289 @@ export const MusicLabLanding: React.FC<MusicLabLandingProps> = ({
     };
   };
 
-  const visible = (id: string) => {
-    const entry = entryById(id);
-    return !entry || matchesGrade(entry, grade);
-  };
-
-  const recent = readRecentTools(studentSession)
-    .map((id) => entryById(id))
-    .filter((e): e is LabEntry => !!e);
-
-  /** Links for an entry: app and tool cards stay on the page; separate sites (MIDI MUSIC, Chrome Music Lab EXTRA) are plain links. */
+  /** Links for an entry: app and tool cards stay on the page; separate sites (MIDI MUSIC, Looper...) are plain links. */
   const linkProps = (id: string) => {
     const entry = entryById(id);
     return entry && 'path' in entry.to ? { href: hrefForEntry(entry) } : link(id);
   };
 
-  /** One of the four featured tools: same size, same layout, only the picture and colour differ. */
-  const featureCard = (id: string, f: Feature) => {
-    const a = ACCENTS[f.accent];
+  const recent = readRecentTools(studentSession)
+    .map((id) => entryById(id))
+    .filter((e): e is LabEntry => !!e && !!LOOK[e.id]);
+
+  const go = (i: number, focusThumb = false) => {
+    const n = (i + SLIDES.length) % SLIDES.length;
+    setSlide(n);
+    if (focusThumb) thumbsRef.current?.querySelectorAll<HTMLButtonElement>('button')[n]?.focus();
+  };
+
+  const onThumbKey = (e: React.KeyboardEvent) => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(slide + 1, true); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); go(slide - 1, true); }
+    else if (e.key === 'Home') { e.preventDefault(); go(0, true); }
+    else if (e.key === 'End') { e.preventDefault(); go(SLIDES.length - 1, true); }
+  };
+
+  /** A big card: the four most-used makers. */
+  const bigCard = (id: string) => {
+    const t = LOOK[id];
     return (
-      <a
-        key={id}
-        {...linkProps(id)}
-        data-holiday-frost
-        className={`group relative h-full flex flex-col rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 border-2 ${a.border} p-5 transition-all duration-200 hover:shadow-xl ${a.shadow} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300`}
-      >
-        <div className="flex items-center justify-between gap-2">
-          <div className={`w-12 h-12 shrink-0 rounded-2xl border flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shadow-inner ${a.tile}`}>
-            <span aria-hidden="true">{f.emoji}</span>
-          </div>
-          <span className={`px-2.5 py-1 rounded-full text-[12px] font-black uppercase tracking-wide border font-['Fredoka',sans-serif] ${a.chip}`}>{f.badge}</span>
+      <a key={id} {...linkProps(id)} className="ml-fav" style={toolStyle(id)} data-holiday-frost>
+        <div className="hd">
+          <Icon name={`i-${t.icon}`} />
+          {t.fact && <span className="meta"><span className="ml-chip">{t.fact}</span></span>}
         </div>
-        <div aria-hidden="true" className="mt-3 h-20 shrink-0 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden p-2">
-          {f.art}
+        <div className="txt">
+          <h3>{titleOf(id)}</h3>
+          <p>{t.blurb}</p>
         </div>
-        <h3 className={`mt-3 text-xl font-black text-white font-['Fredoka',sans-serif] transition-colors ${a.titleHover}`}>{f.title}</h3>
-        <p className={`mt-1 mb-4 text-xs font-bold leading-snug ${a.text}`}>{f.blurb}</p>
-        <span className={`mt-auto w-full py-2.5 rounded-xl bg-slate-800 group-hover:text-slate-950 font-black text-sm flex items-center justify-center gap-1.5 transition-colors font-['Fredoka',sans-serif] ${a.text} ${a.btnHover}`}>
-          <span>{f.cta}</span>
-          <ArrowRight className="w-4 h-4" />
-        </span>
+        <div className="ft">
+          <span className="ml-open">Open <ArrowIcon /></span>
+        </div>
       </a>
     );
   };
 
-  /** A picture tile for the rest of the classroom tools: a big logo and just the tool's name. */
-  const toolCard = (id: string) => {
-    const t = TOOL_CARDS[id];
-    const Art = LAB_TOOL_ART[id];
-    if (!t || !Art) return null;
-    const a = ACCENTS[t.accent];
+  /** A compact row for everything else. */
+  const rowCard = (id: string, verb: string) => {
+    const t = LOOK[id];
     return (
-      <a
-        key={id}
-        {...linkProps(id)}
-        data-holiday-frost
-        className={`group h-full flex flex-col items-center gap-3 rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 border ${a.border} p-4 transition-all duration-200 hover:shadow-xl hover:-translate-y-0.5 ${a.shadow} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300`}
-      >
-        <div className={`w-full aspect-square max-w-[9.5rem] rounded-2xl border p-3 shadow-inner transition-transform group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${a.tile}`}>
-          <Art />
+      <a key={id} {...linkProps(id)} className="ml-row" style={toolStyle(id)}>
+        <Icon name={`i-${t.icon}`} />
+        <div>
+          <div className="nm">
+            <h3>{titleOf(id)}</h3>
+            {t.isNew && <span className="ml-chip new">NEW</span>}
+          </div>
+          <p>{t.blurb}</p>
         </div>
-        <h3 className={`mt-auto text-base sm:text-lg font-black text-white text-center leading-tight font-['Fredoka',sans-serif] transition-colors ${a.titleHover}`}>{t.title}</h3>
+        <span className="ml-open">{verb} <ArrowIcon /></span>
       </a>
     );
   };
 
-
-  const heroCard = (
-        <section
-          className="relative rounded-3xl bg-gradient-to-br from-slate-900 via-[#0E1A33] to-[#080E1C] border-3 border-sky-400/60 hover:border-sky-300 p-6 sm:p-8 shadow-2xl transition-all duration-300 group overflow-hidden hover:shadow-sky-500/20"
-        >
-          {/* The whole card is one real link (a stretched link), so it can be opened in a new tab, bookmarked and reached by keyboard. */}
-          <a
-            {...link('staff-composer')}
-            aria-label="Open Staff Composer"
-            className="absolute inset-0 z-[5] rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-          />
-          {/* Decorative Staff Lines */}
-          <div className="absolute inset-0 opacity-15 pointer-events-none flex flex-col justify-around py-8">
-            <div className="h-0.5 bg-sky-200 w-full" />
-            <div className="h-0.5 bg-sky-200 w-full" />
-            <div className="h-0.5 bg-sky-200 w-full" />
-            <div className="h-0.5 bg-sky-200 w-full" />
-            <div className="h-0.5 bg-sky-200 w-full" />
-          </div>
-
-          <div className="relative z-10 pointer-events-none flex flex-col lg:flex-row items-center justify-between gap-6">
-            <div className="space-y-4 max-w-2xl text-center lg:text-left w-full">
-              <div className="flex items-center justify-center lg:justify-start gap-2">
-                <span className="px-3.5 py-1 rounded-xl bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider font-['Fredoka',sans-serif] shadow-md flex items-center gap-1.5">
-                  ⭐ Star App
-                </span>
-                <span className="px-3 py-1 rounded-xl bg-sky-500/20 text-sky-300 border border-sky-500/40 text-xs font-bold font-['Fredoka',sans-serif]">
-                  🎼 Sheet Music Maker
-                </span>
-              </div>
-
-              <div>
-                <h3 className="text-3xl sm:text-5xl font-black text-white font-['Fredoka',sans-serif] tracking-wide">
-                  <span className="bg-gradient-to-r from-amber-300 via-rose-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent">
-                    Staff Composer
-                  </span>
-                </h3>
-                <p className="text-sm sm:text-base text-sky-200 font-bold mt-1">
-                  Compose songs on the musical staff and hear them play! 🎼
-                </p>
-              </div>
-
-              {/* Simple Music Staff with Notes Graphic */}
-              <div className="w-full max-w-xl p-3 sm:p-4 rounded-2xl bg-slate-950/90 border-2 border-sky-500/30 group-hover:border-sky-400 transition-colors shadow-inner overflow-hidden">
-                <svg
-                  viewBox="0 0 520 120"
-                  className="w-full h-auto text-slate-100"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  {/* 5 Horizontal Staff Lines */}
-                  <line x1="8" y1="26" x2="512" y2="26" stroke="#94a3b8" strokeWidth="1.75" opacity="0.6" />
-                  <line x1="8" y1="44" x2="512" y2="44" stroke="#94a3b8" strokeWidth="1.75" opacity="0.6" />
-                  <line x1="8" y1="62" x2="512" y2="62" stroke="#94a3b8" strokeWidth="1.75" opacity="0.6" />
-                  <line x1="8" y1="80" x2="512" y2="80" stroke="#94a3b8" strokeWidth="1.75" opacity="0.6" />
-                  <line x1="8" y1="98" x2="512" y2="98" stroke="#94a3b8" strokeWidth="1.75" opacity="0.6" />
-
-                  {/* Treble Clef */}
-                  <text
-                    x="16"
-                    y="93"
-                    fontSize="82"
-                    fontFamily="serif, 'Noto Music', 'Bravura'"
-                    fill="#f8fafc"
-                    className="select-none pointer-events-none"
-                  >
-                    𝄞
-                  </text>
-
-                  {/* Time Signature 3/4 */}
-                  <text
-                    x="84"
-                    y="58"
-                    fontSize="32"
-                    fontWeight="800"
-                    fontFamily="serif"
-                    textAnchor="middle"
-                    fill="#f8fafc"
-                    className="select-none"
-                  >
-                    3
-                  </text>
-                  <text
-                    x="84"
-                    y="94"
-                    fontSize="32"
-                    fontWeight="800"
-                    fontFamily="serif"
-                    textAnchor="middle"
-                    fill="#f8fafc"
-                    className="select-none"
-                  >
-                    4
-                  </text>
-
-                  {/* Measure 1 - Note 1: E4 (Quarter Note) */}
-                  <ellipse cx="138" cy="98" rx="8.5" ry="6" transform="rotate(-20 138 98)" fill="#f8fafc" />
-                  <line x1="146" y1="98" x2="146" y2="44" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  {/* Measure 1 - Note 2: G4 (Quarter Note) */}
-                  <ellipse cx="192" cy="80" rx="8.5" ry="6" transform="rotate(-20 192 80)" fill="#f8fafc" />
-                  <line x1="200" y1="80" x2="200" y2="26" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  {/* Measure 1 - Notes 3 & 4: Beamed 8th Notes (B4 & C5) */}
-                  <ellipse cx="244" cy="62" rx="8.5" ry="6" transform="rotate(-20 244 62)" fill="#f8fafc" />
-                  <line x1="236" y1="62" x2="236" y2="114" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  <ellipse cx="284" cy="53" rx="8.5" ry="6" transform="rotate(-20 284 53)" fill="#f8fafc" />
-                  <line x1="276" y1="53" x2="276" y2="105" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  {/* Beam connecting stems */}
-                  <polygon points="235,108 277,99 277,105 235,114" fill="#f8fafc" />
-
-                  {/* Measure Barline */}
-                  <line x1="330" y1="26" x2="330" y2="98" stroke="#94a3b8" strokeWidth="1.5" opacity="0.6" />
-
-                  {/* Measure 2 - Note 5: D5 (Quarter Note) */}
-                  <ellipse cx="372" cy="44" rx="8.5" ry="6" transform="rotate(-20 372 44)" fill="#f8fafc" />
-                  <line x1="364" y1="44" x2="364" y2="98" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  {/* Measure 2 - Note 6: E5 (Half Note) */}
-                  <ellipse cx="430" cy="35" rx="8.5" ry="6" transform="rotate(-20 430 35)" fill="none" stroke="#f8fafc" strokeWidth="2.5" />
-                  <line x1="422" y1="35" x2="422" y2="89" stroke="#f8fafc" strokeWidth="2.5" strokeLinecap="round" />
-
-                  {/* Double End Barline */}
-                  <line x1="488" y1="26" x2="488" y2="98" stroke="#94a3b8" strokeWidth="1.5" opacity="0.8" />
-                  <line x1="496" y1="26" x2="496" y2="98" stroke="#f8fafc" strokeWidth="4" />
-                </svg>
-              </div>
-            </div>
-
-            {/* Giant Action Button */}
-            <div className="w-full lg:w-auto shrink-0 flex flex-col items-center gap-2.5">
-              <span
-                className="w-full sm:w-auto px-8 py-5 rounded-3xl bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 group-hover:from-sky-300 group-hover:to-indigo-400 text-slate-950 font-black text-lg sm:text-xl flex items-center justify-center gap-3 shadow-2xl shadow-sky-500/40 group-hover:scale-105 active:scale-95 transition-all cursor-pointer font-['Fredoka',sans-serif] border-2 border-white/20"
-              >
-                <Play className="w-6 h-6 fill-current" />
-                <span>Open Staff Composer</span>
-                <ArrowRight className="w-6 h-6" />
-              </span>
-
-              <a
-                {...link('big-staff')}
-                className="pointer-events-auto relative z-10 w-full sm:w-auto px-5 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 active:scale-95 text-slate-950 font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition-all cursor-pointer font-['Fredoka',sans-serif] border border-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                title="Launch Staff Composer directly into Big Staff 1-bar view with Easy Mode for K-1st grade"
-              >
-                <Sparkles className="w-4 h-4 text-slate-950" />
-                <span>Big Staff (K-1st Easy Mode)</span>
-              </a>
-            </div>
-          </div>
-        </section>
-  );
+  const current = SLIDES[slide];
 
   return (
-    <div className="min-h-screen bg-[#0B0F19] text-slate-100 flex flex-col font-sans selection:bg-amber-400 selection:text-slate-950">
-      {/* Top Bar - Clean & Kid-Friendly */}
-      {/* Top Bar - Clean & Kid-Friendly */}
-      <header
-        className={`border-b px-4 py-3 sticky top-0 z-40 text-white shadow-xl ${
-          holiday.active ? 'bg-gradient-to-r from-[#0b2a1a] via-[#123b24] to-[#0b2a1a] border-red-700/60' : 'bg-slate-900 border-slate-800'
-        }`}
-      >
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
-          {/* Mr. Arthur Avatar & Brand */}
-          <div className="flex items-center gap-3">
-            <div className="relative shrink-0">
-            <button aria-label="Click to view Mr. Arthur"
-              type="button"
-              onClick={onOpenAvatar}
-              className="w-12 h-12 rounded-2xl bg-slate-950 overflow-hidden flex items-center justify-center shadow-lg ring-2 ring-amber-300/60 hover:ring-amber-300 hover:scale-105 active:scale-95 transition-all select-none shrink-0 cursor-pointer"
-              title="Click to view Mr. Arthur"
-            >
-              <MrArthurAvatarImg
-                size={96}
-                alt="Mr. Arthur"
-                className="w-full h-full object-cover object-top"
-              />
-            </button>
-            </div>
-            <h1 aria-label="Mr. Arthur's Music Lab" className="flex flex-col justify-center select-none m-0 font-normal">
-              <span className="text-xs font-extrabold tracking-wider uppercase text-amber-300/95 font-['Fredoka',sans-serif] leading-tight">
-                Mr. Arthur&apos;s
-              </span>
-              <span
-                className={`text-2xl sm:text-3xl font-black tracking-wide bg-gradient-to-r ${
-                  holiday.active ? 'from-red-400 via-amber-200 to-emerald-400' : 'from-amber-300 via-rose-300 via-sky-300 to-emerald-300'
-                } bg-clip-text text-transparent font-['Fredoka',sans-serif] leading-none`}
-              >
-                Music Lab
-              </span>
-            </h1>
-          </div>
+    <div className="ml">
+      {/* The icon drawings, used below with <use href="#ml-i-…">: fixed SVG written for this page, no user input. */}
+      <svg className="ml-sprite" aria-hidden="true" focusable="false" dangerouslySetInnerHTML={{ __html: ICON_SPRITE }} />
 
-          {/* Right Header: Student Sign In & Help */}
-          <div className="flex items-center gap-2 sm:gap-3">
+      <header className={`ml-top${holiday.active ? ' is-holiday' : ''}`}>
+        <div className="ml-wrap">
+          <h1 className="ml-brand" aria-label="Mr. Arthur's Music Lab">
+            <Icon name="logo" />
+            <span className="ml-wm" aria-hidden="true">
+              <small>Mr. Arthur&apos;s</small>
+              <b>Music Lab</b>
+            </span>
+          </h1>
+          <div className="ml-acct">
+            <button type="button" className="ml-avatar" onClick={onOpenAvatar} aria-label="Show a bigger picture of Mr. Arthur" title="Click to view Mr. Arthur">
+              <MrArthurAvatarImg size={96} alt="" />
+            </button>
             <button
               type="button"
               onClick={onOpenClassroom}
-              title={
-                studentSession
-                  ? `Signed in as ${studentSession.firstName} — click to view saved songs or log out`
-                  : 'Student Sign In'
-              }
-              className={`flex items-center gap-2 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-black border transition-all cursor-pointer shadow-md font-['Fredoka',sans-serif] ${
-                studentSession
-                  ? 'bg-sky-500/20 border-sky-400/60 text-sky-300 hover:bg-sky-500/30'
-                  : 'bg-slate-800/90 border-slate-700 text-slate-200 hover:text-white hover:bg-slate-700'
-              }`}
+              className={`ml-signin${studentSession ? ' is-in' : ''}`}
+              title={studentSession ? `Signed in as ${studentSession.firstName}: click to see your saved songs or log out` : 'Student Sign In'}
             >
-              <UserCheck className="w-4 h-4 text-amber-400" />
-              <span>{studentSession ? studentSession.firstName : 'Student Sign In'}</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <circle cx="8" cy="5" r="3" fill="currentColor" />
+                <path d="M2 15c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5Z" fill="currentColor" />
+              </svg>
+              {studentSession ? <span>{studentSession.firstName}</span> : <span><span className="long">Student </span>Sign In</span>}
             </button>
           </div>
         </div>
       </header>
 
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8 sm:space-y-10">
-        {holiday.active && (
-          <section
-            aria-label="Happy Holidays"
-            className="rounded-3xl p-1.5 shadow-2xl bg-[repeating-linear-gradient(45deg,#dc2626_0_14px,#f8fafc_14px_28px)]"
-          >
-            <div className="rounded-[1.25rem] bg-gradient-to-br from-[#0f3d24] via-[#0b2a1a] to-[#14100c] px-5 py-4 sm:px-7 sm:py-5 flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
-              <span aria-hidden="true" className="text-5xl sm:text-6xl drop-shadow-[0_0_14px_rgba(251,191,36,0.45)]">🎄</span>
-              <div className="flex-1 min-w-0">
-                <h2 className="text-2xl sm:text-3xl font-black font-['Fredoka',sans-serif] bg-gradient-to-r from-red-300 via-amber-200 to-emerald-300 bg-clip-text text-transparent">
-                  Happy Holidays from the Music Lab!
-                </h2>
-                <p className="mt-1 text-sm sm:text-base font-semibold text-emerald-100/90">
-                  Make a holiday song: open the Studio DAW and search the loops for <b className="text-amber-200">holiday</b> or{' '}
-                  <b className="text-amber-200">jingle</b>. Sleigh bells, music boxes and carols are waiting!
-                </p>
-              </div>
-              <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
-                <a
-                  {...link('daw')}
-                  className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-red-600 hover:bg-red-500 border-2 border-red-300/70 text-white font-black text-sm sm:text-base shadow-lg font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-                >
-                  <span aria-hidden="true">🎁</span>
-                  <span>Make a holiday song</span>
-                </a>
-                {window.mraHoliday?.snowAllowed() && (
-                  <button
-                    type="button"
-                    aria-pressed={holiday.snowOn}
-                    onClick={() => holiday.setSnow(!holiday.snowOn)}
-                    title={holiday.snowOn ? 'Stop the snow' : 'Let it snow'}
-                    className="flex items-center gap-1.5 px-4 py-3 rounded-2xl bg-slate-900/70 hover:bg-slate-800 border border-emerald-700/70 text-sky-100 font-black text-sm cursor-pointer font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-                  >
-                    <span aria-hidden="true">❄</span>
-                    <span>{holiday.snowOn ? 'Snow: on' : 'Snow: off'}</span>
-                  </button>
-                )}
-              </div>
+      <main className="ml-main ml-wrap">
+        <div className="ml-hello">
+          <h2>
+            What are we making <span>today?</span>
+          </h2>
+          {holiday.active && (
+            <div className="ml-pill" role="note" aria-label="Happy Holidays">
+              <span className="tag">Holidays</span>
+              <span className="txt"><b>Happy Holidays!</b> Search the DAW loops for &ldquo;holiday&rdquo; or &ldquo;jingle&rdquo;.</span>
+              <a {...link('daw')}>Make a holiday song</a>
+              {window.mraHoliday?.snowAllowed() && (
+                <button type="button" aria-pressed={holiday.snowOn} onClick={() => holiday.setSnow(!holiday.snowOn)} title={holiday.snowOn ? 'Stop the snow' : 'Let it snow'}>
+                  ❄ {holiday.snowOn ? 'Snow: on' : 'Snow: off'}
+                </button>
+              )}
             </div>
-          </section>
-        )}
+          )}
+        </div>
 
         {studentSession && (
-          <div className="text-center">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold shadow-inner">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Welcome, {studentSession.firstName}! Your work saves automatically.</span>
-            </div>
+          <div className="ml-welcome">
+            <i aria-hidden="true" />
+            Welcome, {studentSession.firstName}! Your work saves automatically.
           </div>
         )}
 
         {/* Continue where you left off: the last tools this signed-in student opened on this device */}
         {studentSession && recent.length > 0 && (
-          <section aria-labelledby="continue-heading" className="space-y-3">
-            <h2 id="continue-heading" className="text-xl font-black text-white font-['Fredoka',sans-serif]">
-              Continue where you left off
-            </h2>
-            <ul className="flex flex-wrap gap-3">
-              {recent.map((entry) => {
-                const props = 'path' in entry.to ? { href: hrefForEntry(entry) } : link(entry.id);
-                return (
-                  <li key={entry.id}>
-                    <a
-                      {...props}
-                      className="flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-100 font-black text-sm font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-                    >
-                      <span aria-hidden="true">{entry.emoji}</span>
-                      <span>{entry.title}</span>
-                      <ArrowRight className="w-4 h-4 text-amber-400" />
-                    </a>
-                  </li>
-                );
-              })}
+          <section className="ml-recent" aria-labelledby="ml-recent-h">
+            <h2 id="ml-recent-h">Continue where you left off</h2>
+            <ul>
+              {recent.map((entry) => (
+                <li key={entry.id}>
+                  <a {...linkProps(entry.id)}>
+                    <Icon name={`i-${LOOK[entry.id].icon}`} />
+                    {entry.title}
+                  </a>
+                </li>
+              ))}
             </ul>
           </section>
         )}
 
-        {/* Grade filter: hides what does not suit the chosen grades (everything stays one click away under "All grades") */}
-        <div role="group" aria-label="Show activities for a grade" className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-bold text-slate-400 mr-1">Show:</span>
-          {(['all', ...GRADE_BANDS] as GradeFilter[]).map((g) => (
-            <button
-              key={g}
-              type="button"
-              aria-pressed={grade === g}
-              onClick={() => setGrade(g)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-black border transition-colors cursor-pointer font-['Fredoka',sans-serif] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
-                grade === g
-                  ? 'bg-amber-400 border-amber-300 text-slate-950'
-                  : 'bg-slate-800/80 border-slate-700 text-slate-300 hover:text-white hover:bg-slate-700'
-              }`}
-            >
-              {g === 'all' ? 'All grades' : `Grades ${g}`}
+        {/* Featured carousel: Staff Composer first, then three more to flip through */}
+        <section
+          className="ml-feat"
+          aria-roledescription="carousel"
+          aria-label="Featured tools"
+          style={{ '--c': LOOK[current.id].color } as React.CSSProperties}
+        >
+          <div
+            className="ml-slides"
+            onPointerDown={(e) => { if (e.pointerType !== 'mouse') swipeX.current = e.clientX; }}
+            onPointerUp={(e) => {
+              if (swipeX.current === null) return;
+              const dx = e.clientX - swipeX.current;
+              swipeX.current = null;
+              if (Math.abs(dx) > 60) go(slide + (dx < 0 ? 1 : -1));
+            }}
+            onPointerCancel={() => { swipeX.current = null; }}
+          >
+            {SLIDES.map((s, i) => {
+              const t = LOOK[s.id];
+              const on = i === slide;
+              return (
+                <div
+                  key={s.id}
+                  className={`ml-slide${on ? ' is-on' : ''}`}
+                  role="group"
+                  aria-roledescription="slide"
+                  aria-label={`${i + 1} of ${SLIDES.length}: ${titleOf(s.id)}`}
+                  aria-hidden={!on}
+                  style={toolStyle(s.id)}
+                >
+                  <div className="ml-lead">
+                    <Icon name={`i-${t.icon}`} />
+                    <div className="ml-chips">
+                      {i === 0 && (
+                        <span className="ml-starthere">
+                          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                            <path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5Z" fill="#fbbf24" stroke="#0b0f19" strokeWidth="1.4" strokeLinejoin="round" />
+                          </svg>
+                          Start here
+                        </span>
+                      )}
+                      {t.fact && <span className="ml-chip hot">{t.fact}</span>}
+                    </div>
+                    <h3>{titleOf(s.id)}</h3>
+                    <p>{t.blurb}</p>
+                    <div className="ml-acts">
+                      <a {...linkProps(s.id)} className="ml-btn primary" tabIndex={on ? undefined : -1}>
+                        {s.cta} <ArrowIcon />
+                      </a>
+                      {s.id === 'staff-composer' && (
+                        <a {...link('big-staff')} className="ml-btn ghost" tabIndex={on ? undefined : -1}>
+                          <b>Big Staff</b> <small>Easy mode</small>
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                  <div className="ml-screen" aria-hidden="true" dangerouslySetInnerHTML={{ __html: SLIDE_ART[s.art] }} />
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="ml-ctrl">
+            <button type="button" className="ml-arrow" onClick={() => go(slide - 1)} aria-label="Previous featured tool">
+              <ChevronLeft />
             </button>
-          ))}
-        </div>
-
-        {/* Main tools: Staff Composer first, then the four featured tools in one even row */}
-        {(visible('staff-composer') || FEATURED.some((x) => visible(x.id))) && (
-          <section aria-labelledby="main-heading" className="space-y-4">
-            <div className="flex flex-col sm:flex-row items-start sm:items-baseline gap-1 sm:gap-3">
-              <h2 id="main-heading" className="text-2xl sm:text-3xl font-black text-white font-['Fredoka',sans-serif]">
-                Main tools
-              </h2>
-              <span className="text-xs sm:text-sm text-slate-400 font-semibold">Where most music-making happens</span>
+            <div className="ml-thumbs" ref={thumbsRef} role="group" aria-label="Choose a featured tool" onKeyDown={onThumbKey}>
+              {SLIDES.map((s, i) => (
+                <button
+                  key={s.id}
+                  type="button"
+                  className="ml-thumb"
+                  aria-current={i === slide}
+                  aria-label={`Show ${titleOf(s.id)}`}
+                  tabIndex={i === slide ? 0 : -1}
+                  onClick={() => go(i)}
+                >
+                  <Icon name={`i-${LOOK[s.id].icon}`} />
+                  <span aria-hidden="true">{titleOf(s.id)}</span>
+                </button>
+              ))}
             </div>
-            {visible('staff-composer') && heroCard}
-            {FEATURED.some((x) => visible(x.id)) && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                {FEATURED.filter((x) => visible(x.id)).map((x) => featureCard(x.id, x.f))}
-              </div>
-            )}
-          </section>
-        )}
+            <button type="button" className="ml-arrow" onClick={() => go(slide + 1)} aria-label="Next featured tool">
+              <ChevronRight />
+            </button>
+            <span className="ml-count" aria-live="polite">
+              {slide + 1} / {SLIDES.length}
+            </span>
+          </div>
+        </section>
 
-        {/* The rest of the classroom tools: one grid, every card the same size */}
-        {TOOL_ORDER.some(visible) && (
-          <section aria-labelledby="more-heading" className="space-y-4">
-            <div className="flex flex-col sm:flex-row items-start sm:items-baseline gap-1 sm:gap-3">
-              <h2 id="more-heading" className="text-2xl sm:text-3xl font-black text-white font-['Fredoka',sans-serif]">
-                More classroom tools
-              </h2>
-              <span className="text-xs sm:text-sm text-slate-400 font-semibold">Drums, games, practice and teacher helpers · smartboard ready</span>
+        {SECTIONS.map((sec) => (
+          <section key={sec.key} className={`ml-sec${sec.teacher ? ' ml-teacher' : ''}`} aria-labelledby={`ml-h-${sec.key}`} style={{ '--d': sec.dot } as React.CSSProperties}>
+            <div className="ml-sh">
+              <h2 id={`ml-h-${sec.key}`}>{sec.title}</h2>
+              <p>{sec.note}</p>
             </div>
-            {TOOL_GROUPS.filter((g) => g.ids.some(visible)).map((g) => (
-              <div key={g.heading} className="space-y-3">
-                <h3 className="flex items-baseline gap-2 text-sm sm:text-base font-black uppercase tracking-wider text-slate-300 font-['Fredoka',sans-serif]">
-                  {g.heading}
-                  <span className="text-xs font-semibold normal-case tracking-normal text-slate-500">{g.note}</span>
-                </h3>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">{g.ids.filter(visible).map((id) => toolCard(id))}</div>
-              </div>
-            ))}
+            {sec.key === 'make' && <div className="ml-dock">{MAKE_BIG.map(bigCard)}</div>}
+            <div className={`ml-list${sec.two ? ' two' : ''}`}>
+              {sec.ids.map((id) => rowCard(id, sec.key === 'games' ? 'Play' : 'Open'))}
+            </div>
           </section>
-        )}
+        ))}
+      </main>
 
-        {/* Visible Footer with NY Ed Law § 2-d & Parents' Bill of Rights */}
-        <footer className="w-full pt-6 pb-10 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div className="flex items-center gap-2">
-            <span className="font-bold text-slate-300">Mr. Arthur&apos;s Music Lab</span>
-            <span className="opacity-40">•</span>
-            <span>Elementary &amp; Middle School Music</span>
-            <span className="opacity-40">•</span>
+      {/* Footer with NY Ed Law § 2-d & Parents' Bill of Rights */}
+      <footer className="ml-foot">
+        <div className="ml-wrap">
+          <div className="fb">
+            <Icon name="logo" />
+            Mr. Arthur&apos;s Music Lab
+          </div>
+          <ul>
+            <li>
+              <button type="button" onClick={onOpenEdLaw}>
+                <ShieldCheck aria-hidden="true" />
+                NY Ed Law § 2-d &amp; Parents&apos; Bill of Rights
+              </button>
+            </li>
+            <li>
+              <a href="/educators/">
+                <GraduationCap aria-hidden="true" />
+                For Educators: Curriculum &amp; Standards
+              </a>
+            </li>
+            <li>
+              <a href="/Dentichorus/index.html" target="_blank" rel="noopener noreferrer">
+                Denti Chorus
+              </a>
+            </li>
+          </ul>
+          <p className="credit">
+            <span>Free music tools for Mr. Arthur&apos;s students.</span>
             <span>
               Instrument sounds: MusyngKite soundfont,{' '}
-              <a
-                href="https://creativecommons.org/licenses/by-sa/3.0/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-sky-300"
-              >
+              <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">
                 CC BY-SA 3.0
               </a>
             </span>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={onOpenEdLaw}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 hover:text-emerald-200 border border-emerald-500/30 font-semibold transition-all cursor-pointer shadow-xs"
-            >
-              <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>NY Ed Law § 2-d &amp; Parents&apos; Bill of Rights</span>
-            </button>
-
-            <a
-              href="/educators/"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 text-sky-300 hover:text-sky-200 border border-sky-500/30 font-semibold transition-all shadow-xs"
-            >
-              <GraduationCap className="w-3.5 h-3.5 text-sky-400" />
-              <span>For Educators: Curriculum &amp; Standards</span>
-            </a>
-
-            <a
-              href="/Dentichorus/index.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 py-1.5 rounded-lg text-slate-500 hover:text-amber-300 hover:bg-slate-800/60 transition-colors text-[12px]"
-            >
-              Denti Chorus
-            </a>
-          </div>
-        </footer>
-      </main>
+          </p>
+        </div>
+      </footer>
 
       {holiday.active && SNOWDRIFT}
 
