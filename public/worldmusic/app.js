@@ -503,7 +503,7 @@ async function renderCredits() {
 // ---------------------------------------------------------------- Play it!
 
 const KEYS = ['z', 'x', 'c', 'v', 'b', 'n', 'm', ',', '.', '/', 'a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', ';', 'q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'];
-const play = { ctx: null, inst: null, buffers: [], els: [], midi: null, master: null };
+const play = { ctx: null, inst: null, buffers: [], els: [], midi: null, master: null, loadId: 0 };
 
 function audioCtx() {
   if (!play.ctx) {
@@ -524,7 +524,11 @@ async function openPlayer(id) {
   if (!inst) return;
   document.querySelectorAll('audio, video').forEach((m) => m.pause()); // the instrument is the only sound now
   const dlg = $('#playDialog');
+  // a newer Play it! (or a closed one) wins: an older, slower download must not fill the board later
+  const loadId = ++play.loadId;
   play.inst = inst;
+  play.buffers = [];
+  play.els = [];
   $('#playTitle').textContent = `Play it! ${inst.name}`;
   $('#playHint').textContent = inst.hint;
   $('#playCredit').innerHTML = creditLine(inst.credit, 'Samples').replace(/^<p class="credit">|<\/p>$/g, '');
@@ -539,11 +543,12 @@ async function openPlayer(id) {
     // several bars or strings can share one real recording, retuned by a small amount (note.rate)
     const srcs = [...new Set(inst.notes.flatMap((n) => [n.src, ...(n.layer || [])]))];
     const decoded = new Map(await Promise.all(srcs.map(async (src) => [src, await ctx.decodeAudioData(await (await fetch(src)).arrayBuffer())])));
-    // some real recordings are very quiet (marimba, guiro): lift a quiet sample toward a comfortable peak (never more than 10x)
-    const lift = (buf) => { let pk = 0; const d = buf.getChannelData(0); for (let k = 0; k < d.length; k += 5) pk = Math.max(pk, Math.abs(d[k])); return pk > 0 && pk < 0.3 ? Math.min(10, 0.5 / pk) : 1; };
+    // some real recordings are very quiet (marimba, mbira, guiro): lift a quiet sample toward a comfortable peak (never more than 40x)
+    const lift = (buf) => { let pk = 0; const d = buf.getChannelData(0); for (let k = 0; k < d.length; k += 5) pk = Math.max(pk, Math.abs(d[k])); return pk > 0 && pk < 0.3 ? Math.min(40, 0.5 / pk) : 1; };
+    if (loadId !== play.loadId) return;
     play.buffers = inst.notes.map((n) => ({ buf: decoded.get(n.src), rate: n.rate || 1, boost: lift(decoded.get(n.src)), layer: (n.layer || []).map((l) => decoded.get(l)) }));
   } catch (err) {
-    status.textContent = 'Sorry, the sounds did not load. Check your connection and try again.';
+    if (loadId === play.loadId) status.textContent = 'Sorry, the sounds did not load. Check your connection and try again.';
     return;
   }
   const n = inst.notes.length;
@@ -557,8 +562,17 @@ async function openPlayer(id) {
     </button>`;
   }).join('');
   play.els = [...board.querySelectorAll('.pk')];
-  status.textContent = 'Ready! Click, tap or use the letter keys. A MIDI keyboard works too.';
+  fitBoard();
+  status.textContent = board.classList.contains('scrolls')
+    ? 'Ready! Tap the keys, and swipe sideways to reach the rest. Letter keys and a MIDI keyboard work too.'
+    : 'Ready! Click, tap or use the letter keys. A MIDI keyboard works too.';
   setUpMidi();
+}
+
+/** On a narrow screen some instruments are wider than the window: let a finger swipe scroll them. */
+function fitBoard() {
+  const board = $('#playBoard');
+  board.classList.toggle('scrolls', board.scrollWidth > board.clientWidth + 2);
 }
 
 function strike(i, velocity = 0.9) {
@@ -630,6 +644,8 @@ function wirePlayer() {
     if (el) strike(+el.dataset.i, 0.6);
   });
   addEventListener('pointerup', () => { down = false; });
+  addEventListener('pointercancel', () => { down = false; }); // a swipe that turned into scrolling
+  addEventListener('resize', () => { if (dlg.open) fitBoard(); });
   board.addEventListener('keydown', (e) => {
     if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.pk')) {
       e.preventDefault();

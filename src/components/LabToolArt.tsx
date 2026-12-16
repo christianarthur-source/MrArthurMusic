@@ -339,7 +339,41 @@ const TunerArt = () => {
   );
 };
 
+/** World Music Map: a globe with green continents, gold place pins and music notes flying around it. */
+const WorldMusicArt = () => (
+  <Svg>
+    <circle cx="60" cy="62" r="42" fill="#0c4a6e" />
+    <circle cx="60" cy="62" r="42" fill="none" stroke={P.sky} strokeWidth="3" />
+    {/* continents */}
+    <path d="M30 40 Q38 30 50 34 Q56 40 50 48 Q44 52 46 60 Q40 66 34 58 Q26 50 30 40 Z" fill={P.emerald} />
+    <path d="M56 30 Q68 26 80 32 Q88 38 82 44 Q74 44 70 50 Q62 48 60 40 Z" fill={P.lime} />
+    <path d="M62 54 Q72 52 76 60 Q78 72 70 82 Q64 88 62 78 Q58 66 62 54 Z" fill={P.amber} />
+    <path d="M40 70 Q48 70 50 78 Q48 90 42 92 Q36 84 40 70 Z" fill={P.orange} />
+    <path d="M84 70 Q92 70 92 78 Q88 82 84 78 Z" fill={P.rose} />
+    {/* gold pins */}
+    {[[40, 44], [72, 36], [68, 66], [44, 80], [88, 75]].map(([x, y], i) => (
+      <g key={i}>
+        <circle cx={x} cy={y} r="5" fill={P.amberDeep} stroke={P.white} strokeWidth="2" />
+      </g>
+    ))}
+    {/* music notes around the globe */}
+    <g fill={P.white}>
+      <ellipse cx="16" cy="26" rx="5" ry="4" transform="rotate(-20 16 26)" />
+      <rect x="19.5" y="8" width="2.5" height="18" rx="1" />
+      <path d="M22 8 Q30 10 28 18 Q26 12 22 13 Z" />
+      <ellipse cx="100" cy="20" rx="5" ry="4" transform="rotate(-20 100 20)" />
+      <ellipse cx="112" cy="16" rx="5" ry="4" transform="rotate(-20 112 16)" />
+      <rect x="103.5" y="4" width="2.5" height="16" rx="1" />
+      <rect x="115.5" y="0" width="2.5" height="16" rx="1" />
+      <rect x="104" y="3" width="14" height="3" rx="1" transform="rotate(-16 104 3)" />
+    </g>
+    <path d="M14 98 Q20 92 26 98" stroke={P.pink} strokeWidth="3" fill="none" strokeLinecap="round" />
+    <path d="M96 104 Q102 98 108 104" stroke={P.violet} strokeWidth="3" fill="none" strokeLinecap="round" />
+  </Svg>
+);
+
 export const LAB_TOOL_ART: Record<string, React.FC> = {
+  worldmusic: WorldMusicArt,
   'beat-machine': BeatMachineArt,
   soundblocks: SoundBlocksArt,
   looper: LooperArt,

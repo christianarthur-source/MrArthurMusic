@@ -38,6 +38,7 @@ export const LAB_ENTRIES: readonly LabEntry[] = [
   { id: 'music-symbol-match', title: 'Symbol Match', emoji: '🃏', group: 'practice', grades: ['K-2', '3-5'], to: { app: 'music-symbol-match' } },
   { id: 'dynamic-ears', title: 'Dynamic Ears', emoji: '👂', group: 'practice', grades: 'all', to: { app: 'dynamic-ears' } },
   { id: 'instrument-zoo', title: 'Instrument Zoo', emoji: '🎻', group: 'practice', grades: ['K-2', '3-5'], to: { app: 'instrument-zoo' } },
+  { id: 'worldmusic', title: 'World Music Map', emoji: '🌍', group: 'practice', grades: 'all', to: { path: '/worldmusic/' } },
   { id: 'metronome', title: 'Metronome', emoji: '⏱️', group: 'tools', grades: 'all', to: { app: 'metronome' } },
   { id: 'tempo-tapper', title: 'Tap Tempo', emoji: '👆', group: 'tools', grades: 'all', to: { app: 'tempo-tapper' } },
   { id: 'tuner', title: 'Instrument Tuner', emoji: '🎸', group: 'tools', grades: ['3-5', '6-8'], to: { app: 'tuner' } },

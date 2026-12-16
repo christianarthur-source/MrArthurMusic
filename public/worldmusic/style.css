@@ -211,7 +211,13 @@ table.credits th { color: var(--muted); font-weight: 600; }
 .x { width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); font-size: 1.1rem; cursor: pointer; }
 .play-hint { margin: 6px 0 12px; color: #cbd5e1; }
 .play-status { margin: 10px 0 0; color: var(--muted); font-size: .95rem; min-height: 1.4em; }
-.play-board { display: flex; gap: 6px; justify-content: center; align-items: center; min-height: 220px; padding: 16px 8px; background: #0b1222; border-radius: 16px; touch-action: none; overflow-x: auto; }
+.play-board { display: flex; gap: 6px; justify-content: flex-start; align-items: center; min-height: 220px; padding: 16px 8px; background: #0b1222; border-radius: 16px; touch-action: none; overflow-x: auto; }
+/* centred when the keys fit, but when they don't, the first key stays reachable (justify-content: center would cut it off) */
+.play-board:not(.pads) > .pk:first-child { margin-left: auto; }
+.play-board:not(.pads) > .pk:last-child { margin-right: auto; }
+.pads { justify-content: center; }
+/* too many keys for the screen (phones): a finger swipe scrolls sideways, a tap still plays */
+.play-board.scrolls { touch-action: pan-x; }
 .pk { position: relative; border: 0; padding: 0; background: none; color: var(--text); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; font: inherit; }
 .pk kbd { font: 700 .75rem var(--suite-font-mono, monospace); background: var(--panel-2); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; margin-top: 4px; }
 .pk-note { font-size: .7rem; color: var(--muted); margin-top: 4px; white-space: nowrap; }
