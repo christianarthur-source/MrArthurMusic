@@ -59,7 +59,7 @@ const EnsembleTemplatesModal = lazyModal(() => import('./components/EnsembleTemp
 const ShareModal = lazyModal(() => import('./components/ShareModal').then((m) => ({ default: m.ShareModal })));
 const TransposeModal = lazyModal(() => import('./components/TransposeModal').then((m) => ({ default: m.TransposeModal })));
 const PrintView = React.lazy(() => import('./components/PrintView').then((m) => ({ default: m.PrintView })));
-const ThanksgivingThemeOverlay = React.lazy(() => import('./components/ThanksgivingThemeOverlay').then((m) => ({ default: m.ThanksgivingThemeOverlay })));
+const ChristmasThemeOverlay = React.lazy(() => import('./components/ChristmasThemeOverlay').then((m) => ({ default: m.ChristmasThemeOverlay })));
 // The other tools load only when opened, so the hub and Staff Composer start faster.
 const RhythmRockStarsApp = React.lazy(() => import('./rhythm-rockstars/RhythmRockStarsApp'));
 const BeatMachineApp = React.lazy(() => import('./beat-machine/App'));
@@ -1794,7 +1794,7 @@ export default function App() {
       // When Mr. Arthur's avatar popup is enlarged:
       // Keyboard input has NO effect on composition at all, but ONLY listens for secret shortcuts:
       // - "adminbaby" -> Teacher / Classroom Admin mode
-      // - "secret" -> Secret seasonal theme (Thanksgiving)
+      // - "secret" -> Secret seasonal theme (Christmas)
       if (isAvatarOpen) {
         e.preventDefault();
         e.stopPropagation();
@@ -1835,10 +1835,9 @@ export default function App() {
               secretKeyBufferRef.current = '';
               adminKeyBufferRef.current = '';
               setIsAvatarOpen(false);
-              setIsSecretTheme(true);
-              soundEngine.playWelcomeChime();
+              setIsSecretTheme(true); // the Christmas overlay plays its own Jingle Bells fanfare
 
-              // Seasonal FX: a warm, cozy room sound on every instrument (a little more on the first track)
+              // Seasonal FX: a sparkly winter-hall sound on every instrument (a little more on the first track)
               setScore((prev) => {
                 const updatedTracks = prev.tracks.map((track, idx) => {
                   const isDrums = track.instrumentId.startsWith('drum_');
@@ -2856,7 +2855,7 @@ export default function App() {
       className={`${
         isFullScreen ? 'fixed inset-0 z-50' : 'min-h-screen'
       } bg-[#0B0F19] flex flex-col font-sans select-none text-slate-100 ${
-        isSecretTheme ? 'thanksgiving-theme' : ''
+        isSecretTheme ? 'christmas-theme' : ''
       }`}
     >
       <input
@@ -3583,7 +3582,7 @@ export default function App() {
 
       {isSecretTheme && currentApp === 'staff-composer' && (
         <React.Suspense fallback={null}>
-          <ThanksgivingThemeOverlay onClose={() => setIsSecretTheme(false)} />
+          <ChristmasThemeOverlay onClose={() => setIsSecretTheme(false)} />
         </React.Suspense>
       )}
 

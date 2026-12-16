@@ -77,86 +77,103 @@
   }
 }
 
-/* Secret Thanksgiving Theme Styling: an orange "harvest" staff with warm brown notes */
-.thanksgiving-theme #staff-composer-main-scroll {
-  background: radial-gradient(circle at 50% 0%, #7c2d12 0%, #451a03 45%, #1c0a02 100%) !important;
+/* Secret Christmas mode (Staff Composer avatar + "secret"): only red and green, with snow-white paper */
+.christmas-theme #staff-composer-main-scroll {
+  background: radial-gradient(circle at 50% 0%, #166534 0%, #14532d 42%, #052e16 100%) !important;
 }
 
-.thanksgiving-theme header {
-  background: linear-gradient(90deg, #431407 0%, #7c2d12 50%, #431407 100%) !important;
-  border-bottom-color: rgba(251, 146, 60, 0.5) !important;
+.christmas-theme header {
+  background: linear-gradient(90deg, #7f1d1d 0%, #b91c1c 50%, #7f1d1d 100%) !important;
+  border-bottom: 3px solid #22c55e !important;
 }
 
-/* Orange paper under the staff */
-.thanksgiving-theme #staff-composer-scroll-container {
-  background: linear-gradient(180deg, #fdba74 0%, #fb923c 100%) !important;
-  color: #3b1d0b !important;
-  border: 3px solid rgba(194, 65, 12, 0.75) !important;
-  box-shadow: 0 0 40px rgba(251, 146, 60, 0.35), 0 25px 50px -12px rgba(0, 0, 0, 0.8) !important;
+/* Snow-white paper with a red and green ribbon around it */
+.christmas-theme #staff-composer-scroll-container {
+  background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%) !important;
+  color: #14532d !important;
+  border: 3px solid #ffffff !important;
+  box-shadow: 0 0 0 5px #b91c1c, 0 0 0 10px #15803d, 0 0 46px rgba(34, 197, 94, 0.45), 0 25px 50px -12px rgba(0, 0, 0, 0.8) !important;
 }
 
-/* Staff lines & barlines in a deep autumn brown */
-.thanksgiving-theme #staff-composer-score-svg line[stroke="#94A3B8"],
-.thanksgiving-theme #staff-composer-score-svg line[stroke="#64748B"],
-.thanksgiving-theme #staff-composer-score-svg line[stroke="#334155"],
-.thanksgiving-theme #staff-composer-score-svg line[stroke="#0F172A"] {
-  stroke: #7c2d12 !important;
+/* Staff lines & barlines in evergreen */
+.christmas-theme #staff-composer-score-svg line[stroke="#94A3B8"],
+.christmas-theme #staff-composer-score-svg line[stroke="#64748B"],
+.christmas-theme #staff-composer-score-svg line[stroke="#334155"],
+.christmas-theme #staff-composer-score-svg line[stroke="#0F172A"] {
+  stroke: #15803d !important;
 }
 
-/* Noteheads, stems, beams, rests & clefs in dark chocolate brown */
-.thanksgiving-theme #staff-composer-score-svg path[fill="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg path[fill="#000000"],
-.thanksgiving-theme #staff-composer-score-svg path[fill="#1E293B"],
-.thanksgiving-theme #staff-composer-score-svg path[fill="#020617"],
-.thanksgiving-theme #staff-composer-score-svg path[fill="#334155"],
-.thanksgiving-theme #staff-composer-score-svg polygon[fill="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg polygon[fill="#000000"],
-.thanksgiving-theme #staff-composer-score-svg circle[fill="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg circle[fill="#000000"],
-.thanksgiving-theme #staff-composer-score-svg circle[fill="#1E293B"],
-.thanksgiving-theme #staff-composer-score-svg circle[fill="#020617"],
-.thanksgiving-theme #staff-composer-score-svg circle[fill="#334155"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[fill="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[fill="#000000"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[fill="#1E293B"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[fill="#020617"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[fill="#334155"] {
-  fill: #3b1d0b !important;
+/* Noteheads, stems, beams, rests & clefs in deep holly red */
+.christmas-theme #staff-composer-score-svg path[fill="#0F172A"],
+.christmas-theme #staff-composer-score-svg path[fill="#000000"],
+.christmas-theme #staff-composer-score-svg path[fill="#1E293B"],
+.christmas-theme #staff-composer-score-svg path[fill="#020617"],
+.christmas-theme #staff-composer-score-svg path[fill="#334155"],
+.christmas-theme #staff-composer-score-svg polygon[fill="#0F172A"],
+.christmas-theme #staff-composer-score-svg polygon[fill="#000000"],
+.christmas-theme #staff-composer-score-svg circle[fill="#0F172A"],
+.christmas-theme #staff-composer-score-svg circle[fill="#000000"],
+.christmas-theme #staff-composer-score-svg circle[fill="#1E293B"],
+.christmas-theme #staff-composer-score-svg circle[fill="#020617"],
+.christmas-theme #staff-composer-score-svg circle[fill="#334155"],
+.christmas-theme #staff-composer-score-svg ellipse[fill="#0F172A"],
+.christmas-theme #staff-composer-score-svg ellipse[fill="#000000"],
+.christmas-theme #staff-composer-score-svg ellipse[fill="#1E293B"],
+.christmas-theme #staff-composer-score-svg ellipse[fill="#020617"],
+.christmas-theme #staff-composer-score-svg ellipse[fill="#334155"] {
+  fill: #991b1b !important;
 }
-/* Half and whole note open noteheads */
-.thanksgiving-theme #staff-composer-score-svg ellipse[stroke="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[stroke="#000000"],
-.thanksgiving-theme #staff-composer-score-svg ellipse[stroke="#334155"],
-.thanksgiving-theme #staff-composer-score-svg circle[stroke="#0F172A"],
-.thanksgiving-theme #staff-composer-score-svg circle[stroke="#000000"] {
-  stroke: #3b1d0b !important;
+.christmas-theme #staff-composer-score-svg ellipse[stroke="#0F172A"],
+.christmas-theme #staff-composer-score-svg ellipse[stroke="#000000"],
+.christmas-theme #staff-composer-score-svg ellipse[stroke="#334155"],
+.christmas-theme #staff-composer-score-svg circle[stroke="#0F172A"],
+.christmas-theme #staff-composer-score-svg circle[stroke="#000000"] {
+  stroke: #991b1b !important;
+}
+.christmas-theme #staff-composer-score-svg path[stroke="#0F172A"],
+.christmas-theme #staff-composer-score-svg line[stroke="#1E293B"] {
+  stroke: #991b1b !important;
 }
 
 /* Time signatures, measure numbers and labels */
-.thanksgiving-theme #staff-composer-score-svg text[fill="#64748B"],
-.thanksgiving-theme #staff-composer-score-svg text[fill="#94A3B8"] {
-  fill: #431407 !important;
+.christmas-theme #staff-composer-score-svg text[fill="#64748B"],
+.christmas-theme #staff-composer-score-svg text[fill="#94A3B8"] {
+  fill: #166534 !important;
 }
-.thanksgiving-theme #staff-composer-score-svg text[fill="#0F172A"] {
-  fill: #3b1d0b !important;
+.christmas-theme #staff-composer-score-svg text[fill="#0F172A"] {
+  fill: #7f1d1d !important;
 }
 
-/* Falling leaves */
-@keyframes tg-fall {
-  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
-  25% { transform: translate3d(28px, 27vh, 0) rotate(80deg); }
-  50% { transform: translate3d(-18px, 55vh, 0) rotate(170deg); }
-  75% { transform: translate3d(24px, 82vh, 0) rotate(250deg); }
-  100% { transform: translate3d(-10px, 112vh, 0) rotate(340deg); }
-}
-.tg-leaf {
-  animation-name: tg-fall;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-  will-change: transform;
-}
+/* The site's gentle holiday snow steps aside while the secret snowstorm runs */
+html.mra-xmas-secret .mra-snow { display: none !important; }
+
+/* Christmas mode animations */
+@keyframes xmas-fly-ltr { from { transform: translateX(-420px); } to { transform: translateX(calc(100vw + 40px)); } }
+@keyframes xmas-fly-rtl { from { transform: translateX(calc(100vw + 40px)); } to { transform: translateX(-420px); } }
+.xmas-fly-ltr, .xmas-fly-rtl { animation-timing-function: linear; animation-fill-mode: forwards; will-change: transform; }
+.xmas-fly-ltr { animation-name: xmas-fly-ltr; }
+.xmas-fly-rtl { animation-name: xmas-fly-rtl; }
+@keyframes xmas-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.xmas-bob { animation: xmas-bob 3s ease-in-out infinite; }
+@keyframes xmas-sway { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+.xmas-sway { animation: xmas-sway 3.2s ease-in-out infinite; }
+.xmas-sway-slow { animation: xmas-sway 5s ease-in-out infinite; }
+@keyframes xmas-jiggle { 0% { transform: rotate(0); } 20% { transform: rotate(22deg) scale(1.15); } 45% { transform: rotate(-18deg) scale(1.1); } 70% { transform: rotate(9deg); } 100% { transform: rotate(0); } }
+.xmas-jiggle { animation: xmas-jiggle 0.6s ease-out 1, xmas-sway 3.2s ease-in-out 0.6s infinite; }
+@keyframes xmas-ring { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(18deg); } 30% { transform: rotate(-16deg); } 45% { transform: rotate(12deg); } 60% { transform: rotate(-9deg); } 75% { transform: rotate(5deg); } }
+.xmas-ring { animation: xmas-ring 0.9s ease-out 1; }
+@keyframes xmas-twinkle { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.8); } }
+.xmas-twinkle { animation: xmas-twinkle 1.4s ease-in-out infinite; display: inline-block; }
+@keyframes xmas-wiggle { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }
+.xmas-wiggle { animation: xmas-wiggle 1.2s ease-in-out infinite; display: inline-block; }
+@keyframes xmas-glow { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.7; } }
+.xmas-nose-glow { animation: xmas-glow 1s ease-in-out infinite; }
+@keyframes xmas-drop { 0% { transform: translateY(0) rotate(0); opacity: 1; } 85% { opacity: 1; } 100% { transform: translateY(70vh) rotate(200deg); opacity: 0; } }
+.xmas-drop { animation: xmas-drop 3s cubic-bezier(0.45, 0, 0.8, 0.6) forwards; }
+@keyframes xmas-float { 0% { transform: translateY(0) scale(0.6); opacity: 0; } 15% { opacity: 1; transform: translateY(-10px) scale(1.1); } 100% { transform: translateY(-130px) scale(1); opacity: 0; } }
+.xmas-float { animation: xmas-float 2s ease-out forwards; }
 @media (prefers-reduced-motion: reduce) {
-  .tg-leaf { animation: none; display: none; }
+  .xmas-bob, .xmas-sway, .xmas-sway-slow, .xmas-jiggle, .xmas-ring, .xmas-twinkle, .xmas-wiggle, .xmas-nose-glow { animation: none; }
 }
 
 @media print {

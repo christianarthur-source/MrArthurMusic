@@ -223,11 +223,11 @@ export const TransportBar: React.FC<TransportBarProps> = ({
           </button>
           <div className="flex flex-col justify-center select-none">
             <span className="text-[12px] sm:text-xs font-extrabold tracking-wider uppercase text-amber-300/95 font-['Fredoka',sans-serif] leading-tight">
-              {isSecretTheme ? '🦃 Thankful Mr. Arthur\'s' : 'Mr. Arthur\'s'}
+              {isSecretTheme ? '🎄 Merry Mr. Arthur\'s' : 'Mr. Arthur\'s'}
             </span>
             <span className={`text-2xl sm:text-3xl font-black tracking-wide font-['Fredoka',sans-serif] leading-none ${
               isSecretTheme
-                ? 'bg-gradient-to-r from-orange-400 via-amber-300 to-red-400 bg-clip-text text-transparent'
+                ? 'bg-gradient-to-r from-red-300 via-white to-green-300 bg-clip-text text-transparent'
                 : 'bg-gradient-to-r from-amber-300 via-rose-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent'
             }`}>
               Staff Composer

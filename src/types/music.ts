@@ -189,22 +189,22 @@ export const DEFAULT_TRACK_FX: TrackFxSettings = {
   drive: 0,
 };
 
-// Secret seasonal theme FX (Thanksgiving): a warm, cozy room around the music
+// Secret seasonal theme FX (Christmas): a sparkly, snowy concert-hall sound around the music
 export const THEME_TRACK_FX_FIRST: TrackFxSettings = {
-  reverb: 0.5,
-  delay: 0.12, // a soft slapback
-  chorus: 0.18, // gentle width
-  eqBass: 2, // warm
-  eqTreble: -1, // mellow
+  reverb: 0.55,
+  delay: 0.12, // a soft echo, like a big hall
+  chorus: 0.2, // gentle shimmer
+  eqBass: 1,
+  eqTreble: 2, // sparkly
   drive: 0,
 };
 
 export const THEME_TRACK_FX_MELODIC: TrackFxSettings = {
-  reverb: 0.42,
+  reverb: 0.45,
   delay: 0.08,
-  chorus: 0.12,
-  eqBass: 1,
-  eqTreble: -1,
+  chorus: 0.14,
+  eqBass: 0,
+  eqTreble: 1,
   drive: 0,
 };
 
@@ -212,8 +212,8 @@ export const THEME_TRACK_FX_DRUMS: TrackFxSettings = {
   reverb: 0.35,
   delay: 0,
   chorus: 0,
-  eqBass: 2,
-  eqTreble: 0,
+  eqBass: 1,
+  eqTreble: 1,
   drive: 0,
 };
 
