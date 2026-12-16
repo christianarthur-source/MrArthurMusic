@@ -156,7 +156,7 @@ interface ToolCardDef {
 /** The additional classroom tools: one grid of picture tiles (see LabToolArt.tsx), every tile the same size. */
 const TOOL_GROUPS: { heading: string; note: string; ids: string[] }[] = [
   { heading: 'Make and play', note: 'Beats, songs and games', ids: ['soundblocks', 'beat-machine', 'rhythm-rockstars', 'typebeat', 'staff-wars'] },
-  { heading: 'Practice', note: 'Ears, symbols and instruments', ids: ['solfege-trainer', 'music-symbol-match', 'dynamic-ears', 'instrument-zoo'] },
+  { heading: 'Practice and explore', note: 'Ears, symbols, instruments and music from around the world', ids: ['worldmusic', 'solfege-trainer', 'music-symbol-match', 'dynamic-ears', 'instrument-zoo'] },
   { heading: 'Teacher helpers', note: 'Smartboard ready', ids: ['metronome', 'tempo-tapper', 'tuner'] },
 ];
 const TOOL_ORDER = TOOL_GROUPS.flatMap((g) => g.ids);
@@ -171,6 +171,7 @@ const TOOL_CARDS: Record<string, ToolCardDef> = {
   'music-symbol-match': { title: 'Symbol Match', accent: 'violet' },
   'dynamic-ears': { title: 'Dynamic Ears', accent: 'emerald' },
   'instrument-zoo': { title: 'Instrument Zoo', accent: 'cyan' },
+  worldmusic: { title: 'World Music Map', accent: 'sky' },
   metronome: { title: 'Metronome', accent: 'amber' },
   'tempo-tapper': { title: 'Tap Tempo', accent: 'orange' },
   tuner: { title: 'Instrument Tuner', accent: 'teal' },
