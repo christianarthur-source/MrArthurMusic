@@ -13,6 +13,7 @@
  *   POST /api/wolfi                                   Wolfi: accounts, classes and cloud-saved scores (D1 database WOLFI_DB)
  *   GET  /api/piano-room/<CODE>                     Chrome Music Lab EXTRA Shared Piano: WebSocket room (Durable Object PianoRoom)
  *   GET  /worldmusic/media/<place>/<file>             World Music Map photos, recordings and videos from the R2 bucket worldmusic-media (WM_MEDIA)
+ *   /assets/*, /Hub/assets/* (missing files only)     404 that is never cached, instead of index.html (assetMiss.mjs)
  *   /api/hub/*                                        Music Teacher Hub (/Hub/): PIN lock, cloud sync (D1 HUB_DB), YouTube, calendar, Claude, free AI (AI binding) (hub/server)
  */
 import { handleDriveVideo } from './driveVideo.mjs';
@@ -22,6 +23,7 @@ import { handleWolfi } from '../src/server/wolfi.ts';
 import { HUB_API_ROUTES } from '../hub/server/routes.mjs';
 import { handlePianoRoom, PianoRoom } from './pianoRoom.mjs';
 import { handleWorldMusicMedia } from './worldmusicMedia.mjs';
+import { serveAsset } from './assetMiss.mjs';
 
 // Durable Object classes must be exported from the Worker entry.
 export { PianoRoom };
@@ -37,6 +39,7 @@ export default {
     if (HUB_API_ROUTES[url.pathname]) return HUB_API_ROUTES[url.pathname](request, env);
     if (url.pathname.startsWith('/worldmusic/media/')) return handleWorldMusicMedia(request, env);
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
-    return env.ASSETS.fetch(request);
+    // A file that matched nothing: page addresses get index.html, a missing /assets/ file gets a 404 (assetMiss.mjs).
+    return serveAsset(request, env.ASSETS);
   },
 };
